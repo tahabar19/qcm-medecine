@@ -19,9 +19,12 @@ Bilan des lacunes :
   Sur le PC : python3 blancs/bilan.py  (lit donnees/etat.json, liste les chapitres faibles et les questions ratées)
   → sert à préparer des concours blancs ciblés.
 
-En ligne (GitHub Pages + Firebase) :
-  Site de l'élève : https://tahabar19.github.io/qcm-medecine/      → il ne voit que les épreuves ouvertes et sa note.
-  Page admin      : https://tahabar19.github.io/qcm-medecine/#/admin → connexion Google ; résultats détaillés, temps,
-                    progression, erreurs, lacunes par chapitre, ouverture des épreuves, export des résultats.
-  config.js        : nom de l'élève, épreuves ouvertes par défaut, configuration Firebase.
-  firestore.rules  : règles de sécurité à coller dans Firebase (fichier gardé sur le PC, pas publié).
+En ligne :
+  Site de Mohamed : https://tahabar19.github.io/qcm-medecine/  → il ne voit que les épreuves ouvertes et sa note.
+                    Ses copies partent dans la base Supabase (projet « rafiq », tables qcm_*, voir supabase.sql).
+                    La clé publique du site permet seulement d'envoyer une copie, pas de lire les résultats.
+  Page admin (sur ce PC seulement, jamais publiée) : http://127.0.0.1:8790/admin.html  (raccourci « Suivi Mohamed » sur le Bureau)
+                    serveur.py va chercher ses copies dans Supabase avec la clé service (~/.config/achat-revente/).
+                    Résultats détaillés, temps, progression, erreurs, lacunes par chapitre, épreuves ouvertes, export.
+  config.js        : nom de l'élève, épreuves ouvertes par défaut, adresse de la base.
+  Publier une modification : git add -A && git commit -m "…" && git push  (le site se met à jour en 1 minute).

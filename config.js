@@ -3,6 +3,7 @@ window.CONFIG = {
   eleve: "Mohamed Ismaili",
   // Épreuves ouvertes par défaut (ensuite, c'est la page admin qui décide).
   ouverts: ["blanc-00"],
-  // Stockage en ligne des résultats : coller ici la configuration Firebase (console Firebase → Paramètres du projet → Vos applications → Web).
-  firebase: null,
+  // Base où partent les copies. Clé publique : elle permet seulement d'envoyer une copie et de lire
+  // la liste des épreuves ouvertes (fonctions qcm_enregistrer et qcm_acces), pas de lire les résultats.
+  supabase: { url: "https://bieaivnzrxeskwnhpvxp.supabase.co", cle: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJpZWFpdm56cnhlc2t3bmhwdnhwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwMTg4NjYsImV4cCI6MjExMDU5NDg2Nn0.Hrf3_9BbaTtRyrLS8xkLB_v3Vzywn5s-jZldvvWlNIQ" },
 };

@@ -2,3 +2,5 @@ donnees/
 firestore.rules
 __pycache__/
 *.pyc
+admin.html
+admin.js
