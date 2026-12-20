@@ -1,0 +1,194 @@
+TITRE: Test de niveau n°4
+DUREE: 40
+
+## SVT
+C: Quantité d'ADN par cellule au cours d'un cycle cellulaire : 1 u.a. de 0 à 6 h ; elle augmente progressivement de 1 à 2 u.a. entre 6 h et 14 h ; elle reste à 2 u.a. de 14 h à 18 h ; elle retombe à 1 u.a. à 20 h.
+T: Lecture d'un cycle cellulaire | P: 1.5 | CH: ADN | TY: document
+Q: D'après ce document :
++ la phase S dure 8 h et la cellule se divise en deux vers 20 h
+- la phase S dure 14 h
+- la réplication a lieu pendant la mitose, entre 14 h et 20 h
+- la phase G2 dure 8 h
+- la quantité d'ADN double pendant l'anaphase
+E: La quantité d'ADN double pendant la phase S (réplication), ici de 6 h à 14 h, soit 8 h. G1 va de 0 à 6 h, G2 et la mitose de 14 h à 20 h. Le retour à 1 u.a. correspond à la séparation en deux cellules filles (fin de mitose). Pendant l'anaphase, la quantité d'ADN ne double pas, elle se répartit.
+
+T: Rigidité cadavérique | P: 1.5 | CH: Muscle | TY: piège
+Q: Après la mort, l'ATP disparaît des muscles, qui deviennent rigides. Cette rigidité s'explique car :
++ sans ATP, les têtes de myosine ne peuvent plus se détacher de l'actine
+- sans ATP, les têtes de myosine ne peuvent plus se fixer à l'actine
+- les ions Ca²⁺ sont repompés dans le réticulum sarcoplasmique
+- les filaments d'actine se raccourcissent
+- la phosphocréatine bloque les ponts actine-myosine
+E: La fixation d'un ATP sur la tête de myosine provoque son détachement de l'actine, puis son hydrolyse « réarme » la tête. Sans ATP, les ponts actine-myosine restent bloqués : c'est la rigidité. Le piège est de croire que l'ATP sert à attacher la myosine.
+
+T: Sites de restriction | P: 1.5 | CH: Génie génétique | TY: raisonnement
+Q: Un plasmide circulaire de 6 kb, digéré par EcoRI, donne deux fragments de 2 kb et 4 kb. Le nombre de sites EcoRI sur ce plasmide est :
++ 2
+- 1
+- 3
+- 4
+- 6
+E: Sur une molécule circulaire, n coupures donnent n fragments : 2 fragments signifient 2 sites. Sur une molécule linéaire, n coupures donneraient n + 1 fragments. Vérification : 2 + 4 = 6 kb.
+
+C: Levures dans un milieu glucosé, en enceinte fermée. De 0 à 5 min, le dioxygène diminue de 8 à 0 mg/L et le CO₂ augmente. Après 5 min, le dioxygène reste à 0, le CO₂ continue d'augmenter et de l'éthanol apparaît.
+T: Respiration puis fermentation | P: 1 | CH: Énergie | TY: document
+Q: Ces résultats montrent que les levures :
++ respirent tant que le dioxygène est disponible, puis réalisent la fermentation alcoolique
+- fermentent d'abord, puis respirent
+- ne font que fermenter
+- arrêtent leur métabolisme à 5 min
+- réalisent une fermentation lactique
+E: De 0 à 5 min, la consommation d'O₂ et le rejet de CO₂ montrent une respiration. Sans O₂, le CO₂ et l'éthanol montrent une fermentation alcoolique (glucose → 2 éthanol + 2 CO₂). La levure est anaérobie facultative.
+
+T: Mutation silencieuse | P: 1 | CH: Expression | TY: piège
+Q: Une substitution d'un nucléotide dans la partie codante d'un gène :
++ peut n'avoir aucun effet sur la protéine, car plusieurs codons codent le même acide aminé
+- modifie toujours la séquence de la protéine
+- décale toujours le cadre de lecture
+- ajoute toujours un acide aminé
+- touche toujours le promoteur
+E: Le code génétique est redondant : GCU, GCC, GCA et GCG codent tous l'alanine. Une substitution peut donc être silencieuse, faux-sens (un autre acide aminé) ou non-sens (codon stop). Seules les insertions et délétions décalent le cadre de lecture.
+
+## Physique
+C: Diffraction par des fils de diamètre a, écran à D = 1,5 m. Largeur L de la tache centrale : a = 0,10 mm → L = 2,0 cm ; a = 0,20 mm → L = 1,0 cm ; a = 0,05 mm → L = 4,0 cm.
+T: Exploiter des mesures de diffraction | P: 2 | CH: Ondes lumineuses | TY: document
+Q: On en déduit que :
++ L est inversement proportionnelle à a, et λ ≈ 670 nm
+- L est proportionnelle à a, et λ ≈ 670 nm
+- L est inversement proportionnelle à a, et λ ≈ 1,3 µm
+- L est inversement proportionnelle à a, et λ ≈ 330 nm
+- L ne dépend pas de a
+E: Quand a double, L est divisée par 2 : L·a est constant. L = 2λD/a, d'où λ = L·a/(2D) = 0,020 × 1,0×10⁻⁴ / 3,0 ≈ 6,7×10⁻⁷ m. Oublier le facteur 2 donne 1,3 µm.
+
+T: Masse du satellite | P: 1 | CH: Satellites | TY: piège
+Q: Deux satellites de masses m et 2m décrivent la même orbite circulaire autour de la Terre. Ils ont :
++ la même vitesse et la même période
+- des vitesses différentes : celui de masse 2m va deux fois plus vite
+- des périodes différentes : celle du satellite de masse 2m est deux fois plus grande
+- des vitesses différentes : celui de masse 2m est plus lent
+- la même vitesse mais des périodes différentes
+E: v = √(GM/r) et T = 2πr/v ne dépendent que de la masse M de la Terre et du rayon r, pas de la masse du satellite. Celle-ci se simplifie dans la deuxième loi de Newton.
+
+T: Pendule élastique vertical | P: 2 | CH: Oscillateurs | TY: raisonnement
+Q: À l'équilibre, un ressort vertical est allongé de 10 cm par la masse accrochée (g = 10 m/s²). La période propre des oscillations vaut :
++ T₀ ≈ 0,63 s
+- T₀ ≈ 2 s
+- T₀ ≈ 0,1 s
+- T₀ ≈ 6,3 s
+- T₀ ≈ 0,2 s
+E: À l'équilibre, k·Δl = m·g, donc k/m = g/Δl = 10/0,1 = 100 s⁻². ω₀ = 10 rad/s et T₀ = 2π/ω₀ ≈ 0,63 s. On n'a besoin ni de m ni de k séparément.
+
+C: Chronophotographie d'un mobile lâché sans vitesse sur un plan incliné ; intervalle entre deux images : 0,1 s. Positions successives : x = 0 ; 1,0 ; 4,0 ; 9,0 ; 16,0 cm.
+T: Exploiter une chronophotographie | P: 1.5 | CH: Mécanique | TY: document
+Q: Le mouvement est rectiligne uniformément accéléré, d'accélération :
++ a = 2 m/s²
+- a = 1 m/s²
+- a = 4 m/s²
+- a = 0,2 m/s²
+- a = 10 m/s²
+E: x = ½at² : à t = 0,4 s, x = 0,16 m, donc a = 2x/t² = 0,32/0,16 = 2 m/s². Les distances suivent 1, 4, 9, 16 : x est bien proportionnel à t². Oublier le ½ donne 1 m/s².
+
+T: Fin de charge | P: 1 | CH: Dipôle RC | TY: piège
+Q: En fin de charge (régime permanent), dans un circuit RC série alimenté par une tension E constante :
++ l'intensité est nulle et uC = E
+- l'intensité est maximale
+- uC = 0
+- la tension aux bornes de R vaut E
+- uC = E/2
+E: En régime permanent, uC est constante, donc i = C·duC/dt = 0. uR = R·i = 0, et toute la tension est aux bornes du condensateur : uC = E. Le courant est maximal au contraire au début de la charge.
+
+## Chimie
+C: Électrolyse d'une solution de chlorure de sodium. À une électrode, il se dégage du dichlore. À l'autre, il se dégage du dihydrogène, et la phénolphtaléine y devient rose.
+T: Électrodes d'un électrolyseur | P: 1.5 | CH: Électrolyse | TY: document
+Q: On en déduit que :
++ le dichlore se forme à l'anode (oxydation de Cl⁻) et le dihydrogène à la cathode (réduction de l'eau)
+- le dichlore se forme à la cathode
+- du sodium métallique se dépose à la cathode
+- le dihydrogène se forme à l'anode
+- la transformation est spontanée
+E: Anode : 2Cl⁻ → Cl₂ + 2e⁻ (oxydation). Cathode : 2H₂O + 2e⁻ → H₂ + 2HO⁻ (réduction de l'eau, d'où la coloration rose). En solution aqueuse, c'est l'eau qui est réduite, pas Na⁺. Une électrolyse est une transformation forcée.
+
+T: Dilution | P: 1 | CH: Calculs de base | TY: piège
+Q: Pour préparer 100 mL d'une solution à 0,050 mol/L à partir d'une solution mère à 1,0 mol/L, on prélève :
++ 5,0 mL de solution mère
+- 50 mL
+- 0,5 mL
+- 20 mL
+- 2,0 mL
+E: Conservation de la matière : c_mère × V_mère = c_fille × V_fille, d'où V_mère = 0,050 × 100 / 1,0 = 5,0 mL (facteur de dilution 20).
+
+T: Loi de Hess | P: 1.5 | CH: Thermochimie | TY: raisonnement
+Q: On donne : C + O₂ → CO₂, ΔH₁ = −393 kJ/mol ; CO + ½O₂ → CO₂, ΔH₂ = −283 kJ/mol. L'enthalpie de C + ½O₂ → CO vaut :
++ −110 kJ/mol
+- −676 kJ/mol
+- +110 kJ/mol
+- −393 kJ/mol
+- −55 kJ/mol
+E: C + ½O₂ → CO s'obtient en faisant (réaction 1) − (réaction 2) : ΔH = ΔH₁ − ΔH₂ = −393 − (−283) = −110 kJ/mol.
+
+C: Dosage de 20 mL d'une base B par HCl à 0,10 mol/L. Le pH initial vaut 11,0 ; le saut de pH est centré sur VE = 10 mL (pH à l'équivalence : 5,3) ; pour V = 5 mL, pH = 9,2.
+T: Exploiter une courbe de dosage | P: 2 | CH: Acide-base | TY: document
+Q: On en déduit :
++ c_B = 5,0×10⁻² mol/L et pKa(BH⁺/B) = 9,2
+- c_B = 0,10 mol/L et pKa = 9,2
+- c_B = 5,0×10⁻² mol/L et pKa = 5,3
+- B est une base forte
+- c_B = 5,0×10⁻² mol/L et pKa = 11,0
+E: À l'équivalence, c_B × 20 = 0,10 × 10, donc c_B = 5,0×10⁻² mol/L. À la demi-équivalence (5 mL), pH = pKa = 9,2 (couple NH₄⁺/NH₃). Le pH acide à l'équivalence (5,3) montre que B est une base faible.
+
+T: Effet de la température | P: 1 | CH: Cinétique | TY: piège
+Q: On refait une réaction totale à une température plus élevée, avec les mêmes quantités de réactifs. Alors :
++ elle est plus rapide et l'avancement final est le même
+- l'avancement final est plus grand
+- elle est plus lente
+- le temps de demi-réaction augmente
+- x_max double
+E: La température est un facteur cinétique : la réaction est plus rapide et t½ diminue. x_max dépend seulement des quantités initiales et du réactif limitant, qui n'ont pas changé.
+
+## Maths
+C: Une fonction f est continue sur ℝ. Elle est croissante sur ]−∞ ; 0], avec lim (x→−∞) f(x) = 0 et f(0) = 2, puis décroissante sur [0 ; +∞[, avec lim (x→+∞) f(x) = −∞.
+T: Théorème des valeurs intermédiaires | P: 1.5 | CH: Limites | TY: document
+Q: Le nombre de solutions de l'équation f(x) = 1 est :
++ exactement 2
+- exactement 1
+- 0
+- 3
+- une infinité
+E: Sur ]−∞ ; 0], f est continue, strictement croissante et prend ses valeurs dans ]0 ; 2] : une seule solution. Sur [0 ; +∞[, f est strictement décroissante de 2 vers −∞ : une seule solution. Au total, 2 solutions.
+
+T: Plans parallèles | P: 1.5 | CH: Géométrie | TY: piège
+Q: Les plans P : x + 2y − z = 1 et Q : 2x + 4y − 2z = 3 sont :
++ strictement parallèles
+- confondus
+- sécants selon une droite
+- perpendiculaires
+- sécants en un seul point
+E: Les vecteurs normaux (1 ; 2 ; −1) et (2 ; 4 ; −2) sont colinéaires : les plans sont parallèles. En multipliant P par 2, on obtient 2x + 4y − 2z = 2 ≠ 3 : ils ne sont pas confondus. Deux plans ne sont jamais sécants en un seul point.
+
+T: Solution avec condition initiale | P: 1.5 | CH: Équations différentielles | TY: raisonnement
+Q: La solution de y′ = −2y telle que y(0) = 3 prend en x = ln 2 la valeur :
++ 3/4
+- 3/2
+- 12
+- −3/4
+- 3 ln 2
+E: y = 3e^(−2x), donc y(ln 2) = 3e^(−2 ln 2) = 3 × 2⁻² = 3/4.
+
+C: Dans le plan complexe : A(1 + i), B(3 + 2i) et C(3i).
+T: Nature d'un triangle | P: 2 | CH: Nombres complexes | TY: document
+Q: Le triangle ABC est :
++ rectangle isocèle en A
+- équilatéral
+- rectangle en B
+- isocèle en A mais pas rectangle
+- aplati (A, B et C sont alignés)
+E: z_C − z_A = −1 + 2i et z_B − z_A = 2 + i. Or i(2 + i) = −1 + 2i, donc (z_C − z_A)/(z_B − z_A) = i = e^(iπ/2). On a AC = AB et l'angle (AB, AC) vaut π/2 : le triangle est rectangle isocèle en A.
+
+T: Incompatibles ou indépendants ? | P: 1.5 | CH: Probabilités | TY: piège
+Q: A et B sont deux événements de probabilités non nulles. S'ils sont incompatibles, alors :
++ ils ne sont pas indépendants
+- P(A ∩ B) = P(A) × P(B)
+- P(A ∪ B) = P(A) × P(B)
+- ils sont indépendants
+- P(A | B) = P(A)
+E: Incompatibles : P(A ∩ B) = 0. Or P(A) × P(B) > 0, donc P(A ∩ B) ≠ P(A)P(B) : ils ne sont pas indépendants. Si A est réalisé, B ne peut pas l'être, ce qui est le contraire de l'indépendance.

@@ -1,0 +1,193 @@
+TITRE: Test de niveau n°1
+DUREE: 40
+// 5 questions par matière. Chaque question porte un chapitre (CH) et un type (TY) :
+// cours, application, document, piège, raisonnement. Le bilan par type montre d'où viennent les erreurs.
+
+## SVT
+T: Fermentation lactique | P: 1 | CH: Énergie | TY: cours
+Q: Dans une cellule musculaire privée de dioxygène, la fermentation lactique :
++ réduit le pyruvate en lactate, ce qui régénère le NAD⁺ nécessaire à la glycolyse ; le bilan reste de 2 ATP par glucose
+- produit 36 ATP par molécule de glucose
+- se déroule dans la matrice mitochondriale
+- libère du CO₂ et de l'éthanol
+- utilise le dioxygène comme accepteur final d'électrons
+E: Sans O₂, la chaîne respiratoire est bloquée. Le pyruvate est réduit en lactate dans le hyaloplasme, ce qui réoxyde le NADH,H⁺ en NAD⁺ et permet à la glycolyse de continuer. Seule la glycolyse produit de l'ATP : 2 ATP par glucose. L'éthanol et le CO₂ sont les produits de la fermentation alcoolique (levures).
+
+T: Longueur d'une protéine | P: 1.5 | CH: Expression | TY: application
+Q: Un ARNm mature compte 1 503 nucléotides du codon initiateur AUG (inclus) jusqu'au codon stop (inclus). Le polypeptide traduit contient :
++ 500 acides aminés
+- 501 acides aminés
+- 1 503 acides aminés
+- 499 acides aminés
+- 250 acides aminés
+E: 1 503 / 3 = 501 codons. Le codon stop ne code aucun acide aminé, donc 501 − 1 = 500 acides aminés (la méthionine du codon AUG est comptée).
+
+C: On croise une drosophile F1 double hétérozygote (issue de parents de lignées pures [AB] et [ab]) avec une drosophile double récessive. On obtient : [AB] 420 ; [ab] 410 ; [Ab] 85 ; [aB] 85.
+T: Gènes liés et distance | P: 2 | CH: Méiose | TY: document
+Q: L'analyse de ce croisement-test montre que :
++ les deux gènes sont liés, distants de 17 cM, et la F1 a le génotype AB/ab
+- les deux gènes sont indépendants (ségrégation 1/1/1/1)
+- les deux gènes sont liés de façon absolue (aucun recombiné)
+- les deux gènes sont liés, distants de 83 cM
+- les deux gènes sont liés, distants de 17 cM, et la F1 a le génotype Ab/aB
+E: Les phénotypes parentaux ([AB], [ab]) sont majoritaires : gènes liés. Recombinés : (85 + 85)/1 000 = 17 % → 17 cM. Les parents étant [AB] et [ab] de lignées pures, la F1 a reçu AB et ab : génotype AB/ab (phase cis).
+
+T: Mode de transmission (arbre) | P: 1.5 | CH: Génétique humaine | TY: piège
+Q: Deux parents sains ont une fille atteinte d'une maladie génétique (on exclut toute mutation nouvelle). On peut conclure que l'allèle responsable est :
++ récessif et porté par un autosome
+- récessif et porté par le chromosome X
+- dominant et porté par un autosome
+- dominant et porté par le chromosome X
+- porté par le chromosome Y
+E: Parents sains et enfant atteint : l'allèle est récessif. S'il était lié à X, la fille atteinte (Xᵃ Xᵃ) aurait reçu un Xᵃ de son père, qui serait donc atteint. Or le père est sain : l'allèle est autosomique. Le piège est de répondre « lié à X » sans vérifier le père.
+
+C: Trois lots de souris irradiées (elles n'ont plus de lymphocytes) reçoivent une greffe de peau d'une souris d'une autre lignée. Lot 1 : injection de lymphocytes B → greffe acceptée. Lot 2 : injection de lymphocytes T → greffe rejetée. Lot 3 : injection de sérum d'une souris ayant déjà rejeté ce type de greffe → greffe acceptée.
+T: Rejet de greffe | P: 1.5 | CH: Immunologie | TY: raisonnement
+Q: Ces résultats montrent que le rejet de greffe :
++ est une réponse à médiation cellulaire assurée par les lymphocytes T
+- est une réponse à médiation humorale assurée par des anticorps
+- nécessite uniquement des lymphocytes B
+- est provoqué par des anticorps présents dans le sérum
+- est dû à l'irradiation, qui détruit la greffe
+E: Seuls les LT permettent le rejet (lot 2). Les LB (lot 1) et le sérum, donc les anticorps (lot 3), ne suffisent pas. Le rejet est une réponse à médiation cellulaire : ce sont les LT cytotoxiques (LT8) qui détruisent les cellules greffées.
+
+## Physique
+T: Chute libre | P: 1 | CH: Mécanique | TY: cours
+Q: Un objet en chute libre (soumis à son seul poids) dans un référentiel galiléen :
++ a un vecteur accélération égal à g, quelle que soit sa masse
+- tombe avec une accélération d'autant plus grande qu'il est lourd
+- a une vitesse constante
+- a une accélération nulle au sommet de sa trajectoire
+- a toujours une accélération colinéaire à sa vitesse
+E: Deuxième loi de Newton : m·a = m·g, donc a = g, indépendante de la masse. Au sommet d'un tir oblique, la vitesse est horizontale mais l'accélération vaut toujours g (verticale) : elle n'est donc pas toujours colinéaire à la vitesse.
+
+T: Constante de temps RC | P: 1.5 | CH: Dipôle RC | TY: application
+Q: Un condensateur C = 5 µF, initialement déchargé, se charge à travers R = 2 kΩ sous E = 10 V. La constante de temps τ et la tension uC à t = τ valent :
++ τ = 10 ms et uC(τ) ≈ 6,3 V
+- τ = 10 ms et uC(τ) ≈ 3,7 V
+- τ = 10 ms et uC(τ) = 5 V
+- τ = 10 s et uC(τ) ≈ 6,3 V
+- τ = 0,4 ms et uC(τ) ≈ 6,3 V
+E: τ = RC = 2×10³ × 5×10⁻⁶ = 10⁻² s = 10 ms. uC(τ) = E(1 − e⁻¹) ≈ 0,63 × 10 ≈ 6,3 V. La valeur 3,7 V correspond à la décharge (E·e⁻¹).
+
+C: Activité d'un échantillon radioactif : t = 0 j : 80 MBq ; t = 8 j : 40 MBq ; t = 16 j : 20 MBq ; t = 24 j : 10 MBq.
+T: Demi-vie (tableau) | P: 1.5 | CH: Radioactivité | TY: document
+Q: La demi-vie et l'activité à t = 40 jours sont :
++ t½ = 8 jours et A(40 j) = 2,5 MBq
+- t½ = 8 jours et A(40 j) = 5 MBq
+- t½ = 8 jours et A(40 j) = 0 MBq
+- t½ = 16 jours et A(40 j) = 5 MBq
+- t½ = 4 jours et A(40 j) = 1,25 MBq
+E: L'activité est divisée par 2 tous les 8 jours : t½ = 8 j. 40 j = 5 t½, donc A = 80 / 2⁵ = 80 / 32 = 2,5 MBq. Elle ne devient jamais nulle.
+
+T: Célérité et longueur d'onde | P: 1.5 | CH: Ondes mécaniques | TY: piège
+Q: Une onde de fréquence 50 Hz se propage sur une corde à 10 m/s. On double la fréquence du vibreur sans changer la corde ni sa tension. Alors :
++ la célérité reste 10 m/s et la longueur d'onde devient 0,1 m
+- la célérité devient 20 m/s et la longueur d'onde reste 0,2 m
+- la célérité reste 10 m/s et la longueur d'onde devient 0,4 m
+- la célérité devient 5 m/s et la longueur d'onde devient 0,1 m
+- la période double
+E: La célérité dépend du milieu (corde, tension), pas de la source : elle reste 10 m/s. λ = v/f : 10/50 = 0,2 m avant, 10/100 = 0,1 m après. La période est divisée par 2.
+
+T: Circuit LC : période et courant max | P: 2 | CH: Circuits | TY: raisonnement
+Q: Un condensateur C = 10 µF chargé sous 10 V est relié à une bobine idéale L = 0,1 H. La période propre T₀ et l'intensité maximale I_max valent :
++ T₀ ≈ 6,3 ms et I_max = 0,1 A
+- T₀ ≈ 6,3 ms et I_max = 1 A
+- T₀ ≈ 0,63 ms et I_max = 0,1 A
+- T₀ ≈ 6,3 ms et I_max = 0,01 A
+- T₀ ≈ 3,1 ms et I_max = 0,1 A
+E: T₀ = 2π√(LC) = 2π√(0,1 × 10⁻⁵) = 2π × 10⁻³ ≈ 6,3 ms. Conservation de l'énergie : ½CU² = ½L·I_max², d'où I_max = U√(C/L) = 10 × √(10⁻⁴) = 0,1 A.
+
+## Chimie
+T: pH = pKa | P: 1 | CH: Acide-base | TY: cours
+Q: Pour un couple AH/A⁻, lorsque le pH de la solution est égal au pKa :
++ [AH] = [A⁻]
+- [AH] = 0
+- la solution est neutre
+- [A⁻] = 10 [AH]
+- l'acide AH est totalement dissocié
+E: pH = pKa + log([A⁻]/[AH]). Si pH = pKa, alors log([A⁻]/[AH]) = 0, donc [A⁻] = [AH]. C'est le cas à la demi-équivalence d'un dosage d'acide faible.
+
+T: Vitesse volumique | P: 1.5 | CH: Cinétique | TY: application
+Q: Dans un volume V = 200 mL, la tangente à la courbe x(t) à t = 0 a pour pente 4×10⁻⁴ mol/min. La vitesse volumique initiale vaut :
++ 2×10⁻³ mol·L⁻¹·min⁻¹
+- 8×10⁻⁵ mol·L⁻¹·min⁻¹
+- 4×10⁻⁴ mol·L⁻¹·min⁻¹
+- 2×10⁻⁶ mol·L⁻¹·min⁻¹
+- 8×10⁻² mol·L⁻¹·min⁻¹
+E: v = (1/V)·dx/dt = 4×10⁻⁴ / 0,200 = 2×10⁻³ mol·L⁻¹·min⁻¹. Erreur fréquente : multiplier par V au lieu de diviser (8×10⁻⁵).
+
+C: Une solution d'acide éthanoïque de concentration c = 1,0×10⁻² mol/L a un pH mesuré de 3,4 (10⁻³·⁴ ≈ 4×10⁻⁴).
+T: Taux d'avancement final | P: 1.5 | CH: Équilibre | TY: document
+Q: Le taux d'avancement final de la réaction de l'acide avec l'eau vaut environ :
++ 4 % : la réaction est très limitée
+- 100 % : la réaction est totale
+- 40 %
+- 0,4 %
+- 34 %
+E: τ = [H₃O⁺]f / c = 4×10⁻⁴ / 1,0×10⁻² = 0,04 = 4 %. Seuls 4 % des molécules d'acide ont réagi : c'est un acide faible.
+
+T: Rôle du catalyseur | P: 1.5 | CH: Esters | TY: piège
+Q: On ajoute quelques gouttes d'acide sulfurique concentré à un mélange équimolaire d'acide éthanoïque et d'éthanol. Alors :
++ l'équilibre est atteint plus vite, mais le rendement final reste d'environ 67 %
+- le rendement final devient 100 %
+- le rendement final passe à environ 90 %
+- la réaction devient totale et rapide
+- la réaction est ralentie
+E: L'acide sulfurique est un catalyseur : il accélère la réaction sans changer l'état final. Pour un mélange équimolaire avec un alcool primaire, le rendement reste d'environ 67 %. Pour l'augmenter, il faut un réactif en excès ou éliminer l'eau ou l'ester.
+
+T: Perte de masse d'une électrode | P: 2 | CH: Piles | TY: raisonnement
+Q: Une pile Daniell (Zn/Cu) débite I = 0,2 A pendant 965 s. M(Zn) = 65,4 g/mol ; F = 96 500 C/mol. La masse de l'électrode de zinc :
++ diminue d'environ 65 mg
+- augmente d'environ 65 mg
+- diminue d'environ 131 mg
+- diminue d'environ 32 mg
+- diminue d'environ 6,5 mg
+E: Q = I·Δt = 0,2 × 965 = 193 C, donc n(e⁻) = 193/96 500 = 2×10⁻³ mol. Zn → Zn²⁺ + 2e⁻ : n(Zn) = 1×10⁻³ mol, soit m = 65,4 mg consommés. Le zinc est oxydé, donc l'électrode perd de la masse. Oublier le « 2 » donne 131 mg.
+
+## Maths
+T: Forme exponentielle | P: 1 | CH: Nombres complexes | TY: cours
+Q: La forme exponentielle de z = 1 + i√3 est :
++ 2e^(iπ/3)
+- 2e^(iπ/6)
+- 4e^(iπ/3)
+- √2 e^(iπ/4)
+- 2e^(−iπ/3)
+E: |z| = √(1 + 3) = 2. cos θ = 1/2 et sin θ = √3/2, donc θ = π/3. z = 2e^(iπ/3).
+
+T: Tirage simultané | P: 1.5 | CH: Probabilités | TY: application
+Q: Une urne contient 4 boules rouges et 6 noires. On tire simultanément 2 boules. La probabilité d'obtenir 2 rouges est :
++ 2/15
+- 4/25
+- 1/15
+- 2/5
+- 1/3
+E: Nombre de tirages : C(10,2) = 45. Tirages de 2 rouges : C(4,2) = 6. P = 6/45 = 2/15. Le résultat 4/25 = (4/10)² correspond à un tirage avec remise.
+
+C: Sur ]0 ; +∞[, la fonction h(x) = ln x − x/e est croissante sur ]0 ; e], décroissante sur [e ; +∞[, et h(e) = 0.
+T: Lecture d'un tableau de variations | P: 1.5 | CH: Logarithme | TY: document
+Q: On peut en déduire que :
++ pour tout x > 0, ln x ≤ x/e, avec égalité seulement pour x = e
+- pour tout x > 0, ln x ≥ x/e
+- l'équation ln x = x/e a deux solutions
+- h(x) > 0 pour tout x > e
+- ln x < x/e pour tout x > 0
+E: h atteint son maximum en e, et ce maximum vaut 0 : donc h(x) ≤ 0, soit ln x ≤ x/e, avec égalité seulement en x = e (une seule solution). L'inégalité n'est donc pas stricte partout.
+
+T: Intégrale et aire | P: 1.5 | CH: Intégrales | TY: piège
+Q: L'aire (en unités d'aire) du domaine limité par la courbe de cos, l'axe des abscisses et les droites x = 0 et x = π vaut :
++ 2
+- 0
+- 1
+- π
+- −2
+E: ∫₀^π cos x dx = 0, car la partie négative (sur [π/2 ; π]) compense la partie positive. Mais une aire est positive : A = ∫₀^(π/2) cos x dx − ∫_(π/2)^π cos x dx = 1 + 1 = 2.
+
+T: Suite arithmético-géométrique | P: 2 | CH: Suites | TY: raisonnement
+Q: Soit u₀ = 1 et u_(n+1) = 2u_n + 3. En posant v_n = u_n + 3, on obtient pour tout n :
++ u_n = 2^(n+2) − 3
+- u_n = 4·2ⁿ + 3
+- u_n = 2^(n+1) − 1
+- u_n = 3·2ⁿ − 2
+- u_n = 2ⁿ + 3n
+E: v_(n+1) = u_(n+1) + 3 = 2u_n + 6 = 2v_n : (v_n) est géométrique de raison 2, avec v₀ = 4. v_n = 4·2ⁿ = 2^(n+2), donc u_n = 2^(n+2) − 3. Vérification : u₁ = 2×1 + 3 = 5 = 2³ − 3.

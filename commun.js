@@ -81,6 +81,33 @@ function tableauChapitres(bilan, avecNonTestes) {
   }).join("")}</div>`;
 }
 
+// ---------- bilan par type de question (tests de niveau) ----------
+const TYPES_Q = { cours: "Connaissance du cours", application: "Application directe (calcul, formule)", document: "Exploitation d'un document (tableau, courbe, expérience)",
+  "piège": "Pièges et erreurs classiques", raisonnement: "Raisonnement en plusieurs étapes" };
+function bilanTypes(tentatives) {
+  const b = {};
+  for (const t of tentatives) {
+    if (!t.termine) continue;
+    const c = concoursParId(t.concours); if (!c || !c.questions) continue;
+    for (const m of questionsDuMode(c, t.mode)) for (let q = m.de; q <= m.a; q++) {
+      const ty = c.questions[q - 1].type; if (!ty) continue;
+      const x = b[ty] = b[ty] || { type: ty, n: 0, justes: 0, parMat: {} };
+      const pm = x.parMat[m.nom] = x.parMat[m.nom] || { n: 0, justes: 0 };
+      const ok = t.reponses[q] === c.reponses[q - 1];
+      x.n++; pm.n++; if (ok) { x.justes++; pm.justes++; }
+    }
+  }
+  return Object.keys(TYPES_Q).filter(k => b[k]).map(k => ({ ...b[k], pct: Math.round(b[k].justes / b[k].n * 100) }));
+}
+function tableauTypes(bil) {
+  const coul = p => p >= 75 ? "vert" : p >= 50 ? "orange" : "rouge";
+  return `<div class="scroll"><table class="tab-chap"><thead><tr><th>Type de question</th><th>Total</th><th></th>${MATIERES.map(m => `<th>${m}</th>`).join("")}</tr></thead><tbody>
+  ${bil.map(x => `<tr><td>${TYPES_Q[x.type]}</td><td class="num">${x.justes}/${x.n} · <b>${x.pct} %</b></td>
+    <td class="jauge"><div class="barre-prog"><span style="width:${Math.max(x.pct, 3)}%;background:var(--${coul(x.pct)})"></span></div></td>
+    ${MATIERES.map(m => { const pm = x.parMat[m]; return `<td class="num">${pm ? `<span style="color:var(--${coul(pm.justes / pm.n * 100)})">${pm.justes}/${pm.n}</span>` : "—"}</td>`; }).join("")}</tr>`).join("")}
+  </tbody></table></div>`;
+}
+
 // ---------- journal d'une épreuve ----------
 function analyseJournal(t) {
   const par = {};

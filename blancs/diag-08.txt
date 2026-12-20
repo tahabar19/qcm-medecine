@@ -1,0 +1,191 @@
+TITRE: Test de niveau n°8
+DUREE: 40
+
+## SVT
+T: PCR | P: 1 | CH: Génie génétique | TY: application
+Q: On amplifie par PCR une seule molécule d'ADN. Après 10 cycles, on obtient théoriquement :
++ 1 024 molécules
+- 20 molécules
+- 100 molécules
+- 512 molécules
+- 10 molécules
+E: Chaque cycle double le nombre de molécules : 2¹⁰ = 1 024. La croissance est exponentielle, pas linéaire.
+
+C: Des mitochondries isolées sont placées avec du pyruvate, de l'ADP et du phosphate. On ajoute du DNP, une molécule qui rend la membrane interne perméable aux protons. La consommation d'O₂ continue, et même augmente, mais la synthèse d'ATP s'arrête.
+T: Couplage respiration-ATP | P: 2 | CH: Énergie | TY: raisonnement
+Q: Cette expérience montre que :
++ la synthèse d'ATP dépend du gradient de protons, et non directement du transfert d'électrons
+- le DNP bloque la chaîne respiratoire
+- l'ATP synthase utilise directement le dioxygène
+- le DNP bloque le cycle de Krebs
+- l'ATP est formé dans la matrice sans gradient de protons
+E: Les électrons circulent toujours jusqu'à O₂, puisque l'O₂ est consommé : la chaîne fonctionne. Mais les protons pompés reviennent dans la matrice à travers la membrane rendue perméable, sans passer par l'ATP synthase. Sans gradient de protons, il n'y a plus d'ATP : c'est le couplage chimio-osmotique.
+
+T: Transcription chez les eucaryotes | P: 1 | CH: Expression | TY: cours
+Q: Chez les eucaryotes, la transcription :
++ a lieu dans le noyau et produit un pré-ARNm, qui est ensuite maturé par épissage des introns
+- a lieu dans le cytoplasme, au niveau des ribosomes
+- est réalisée par l'ADN polymérase
+- produit directement une protéine
+- utilise les deux brins de l'ADN comme matrice
+E: L'ARN polymérase copie un seul brin (le brin transcrit) dans le noyau. Le pré-ARNm est maturé (les introns sont éliminés) avant de sortir dans le cytoplasme, où il est traduit par les ribosomes.
+
+T: Croisement-test (gènes indépendants) | P: 1.5 | CH: Méiose | TY: application
+Q: On croise une drosophile double hétérozygote (deux gènes indépendants) avec une drosophile double récessive. Sur 800 descendants, le nombre attendu de mouches au phénotype [ailes longues, corps noir] (un phénotype recombiné) est :
++ 200
+- 450
+- 150
+- 50
+- 400
+E: Avec des gènes indépendants, un croisement-test donne 4 phénotypes en proportions égales, 1/4 chacun : 800/4 = 200. Les proportions 9/16 et 3/16 sont celles d'un croisement F1 × F1.
+
+C: Arbre généalogique : un homme atteint et une femme saine ont 4 enfants. Leurs 2 filles sont atteintes, leurs 2 garçons sont sains. Les filles atteintes, mariées à des hommes sains, ont des garçons et des filles, atteints et sains.
+T: Analyser un arbre | P: 1.5 | CH: Génétique humaine | TY: document
+Q: L'hypothèse la plus probable est que l'allèle responsable est :
++ dominant et porté par le chromosome X
+- récessif et autosomique
+- porté par le chromosome Y
+- récessif et porté par le chromosome X
+- d'origine mitochondriale
+E: Le père atteint transmet son X à toutes ses filles, qui sont toutes atteintes, et jamais à ses fils, qui sont sains : c'est la signature d'un allèle dominant lié à X. Un allèle porté par Y atteindrait les fils. Une transmission mitochondriale se ferait par la mère seulement.
+
+## Physique
+T: Période et vitesse maximale | P: 1.5 | CH: Oscillateurs | TY: application
+Q: Un pendule élastique horizontal (k = 40 N/m, m = 100 g) oscille avec une amplitude de 5 cm. Sa période propre et sa vitesse maximale sont :
++ T₀ ≈ 0,31 s et v_max = 1 m/s
+- T₀ ≈ 0,31 s et v_max = 2 m/s
+- T₀ ≈ 3,1 s et v_max = 1 m/s
+- T₀ ≈ 0,31 s et v_max = 0,05 m/s
+- T₀ ≈ 0,05 s et v_max = 1 m/s
+E: ω₀ = √(k/m) = √(40/0,1) = 20 rad/s, donc T₀ = 2π/20 ≈ 0,31 s. v_max = ω₀·Xm = 20 × 0,05 = 1 m/s. Attention à convertir les grammes en kilogrammes.
+
+T: Tir horizontal | P: 1.5 | CH: Mécanique | TY: raisonnement
+Q: Une bille est lancée horizontalement à 10 m/s d'une hauteur de 20 m (g = 10 m/s², sans frottement). Elle touche le sol à une distance horizontale de :
++ 20 m
+- 10 m
+- 40 m
+- 28 m
+- 2 m
+E: Verticalement, il s'agit d'une chute libre : h = ½gt², d'où t = √(2 × 20/10) = 2 s. Horizontalement, le mouvement est uniforme : x = v₀·t = 10 × 2 = 20 m. Les deux mouvements sont indépendants.
+
+T: Énergie d'un condensateur | P: 1 | CH: Dipôle RC | TY: cours
+Q: L'énergie emmagasinée dans un condensateur de capacité C soumis à une tension u vaut :
++ ½Cu²
+- C·u
+- ½C·u
+- C·u²
+- ½C²·u
+E: E = ½Cu², ce qui peut aussi s'écrire q²/(2C). C·u est la charge q, pas une énergie.
+
+T: Famille radioactive | P: 1.5 | CH: Radioactivité | TY: application
+Q: L'uranium 238 (Z = 92) se transforme, par une suite de désintégrations α et β⁻, en plomb 206 (Z = 82). Cette transformation comporte :
++ 8 désintégrations α et 6 désintégrations β⁻
+- 6 désintégrations α et 8 désintégrations β⁻
+- 8 désintégrations α et 10 désintégrations β⁻
+- 32 désintégrations α
+- 8 désintégrations α et aucune β⁻
+E: Seules les désintégrations α changent A (−4 chacune) : (238 − 206)/4 = 8 α. Elles font baisser Z de 16 : 92 − 16 = 76. Pour arriver à 82, il faut 6 β⁻ (+1 chacune).
+
+C: Un vibreur crée une onde sinusoïdale le long d'une corde. Sur une photo de la corde, on mesure 40 cm entre 5 crêtes consécutives. La fréquence du vibreur est de 25 Hz.
+T: Longueur d'onde sur une photo | P: 1.5 | CH: Ondes mécaniques | TY: document
+Q: La longueur d'onde et la célérité sont :
++ λ = 10 cm et v = 2,5 m/s
+- λ = 8 cm et v = 2,0 m/s
+- λ = 40 cm et v = 10 m/s
+- λ = 10 cm et v = 250 m/s
+- λ = 10 cm et v = 0,4 m/s
+E: 5 crêtes consécutives délimitent 4 intervalles, donc 4λ = 40 cm et λ = 10 cm. v = λ·f = 0,10 × 25 = 2,5 m/s. Diviser par 5 au lieu de 4 donne 8 cm.
+
+## Chimie
+T: Calcul de ΔG | P: 1.5 | CH: Thermochimie | TY: application
+Q: Pour N₂ + 3H₂ → 2NH₃ à 298 K : ΔH = −92 kJ/mol et ΔS = −199 J·mol⁻¹·K⁻¹. ΔG vaut environ :
++ −33 kJ/mol
+- −151 kJ/mol
+- +59 kJ/mol
+- −92 kJ/mol
+- +5,9×10⁴ kJ/mol
+E: ΔG = ΔH − TΔS = −92 − 298 × (−0,199) = −92 + 59,3 ≈ −33 kJ/mol. Il faut convertir ΔS en kJ et faire attention au double signe moins.
+
+T: Solution tampon | P: 1.5 | CH: Acide-base | TY: raisonnement
+Q: On dissout 0,01 mol d'acide éthanoïque et 0,1 mol d'éthanoate de sodium dans le même volume d'eau (pKa = 4,8). Le pH vaut environ :
++ 5,8
+- 3,8
+- 4,8
+- 7,0
+- 8,8
+E: pH = pKa + log([A⁻]/[AH]) = 4,8 + log(0,1/0,01) = 4,8 + 1 = 5,8. La base conjuguée est majoritaire, donc pH > pKa.
+
+T: Temps de demi-réaction | P: 1 | CH: Cinétique | TY: cours
+Q: Le temps de demi-réaction t½ est :
++ la durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale
+- la moitié de la durée totale de la réaction
+- la date à laquelle la vitesse est divisée par deux
+- la durée nécessaire pour consommer la moitié de tous les réactifs présents
+- la durée de vie d'une molécule de réactif
+E: Par définition, x(t½) = x_f/2. Comme la réaction ralentit, t½ est bien plus court que la moitié de la durée totale.
+
+T: pKa à partir du pH | P: 2 | CH: Équilibre | TY: application
+Q: Une solution d'acide faible HA à 0,10 mol/L a un pH de 2,9 (10⁻²·⁹ ≈ 1,26×10⁻³). Le pKa du couple HA/A⁻ vaut environ :
++ 4,8
+- 2,9
+- 5,8
+- 3,8
+- 1,0
+E: [H₃O⁺] = [A⁻] = 1,26×10⁻³ mol/L et [HA] ≈ 0,10 − 0,00126 ≈ 0,0987 mol/L. Ka = (1,26×10⁻³)²/0,0987 ≈ 1,6×10⁻⁵, d'où pKa ≈ 4,8. C'est l'acide éthanoïque.
+
+C: Estérification à 60 °C avec 1 mol d'acide éthanoïque. Expérience 1 : 1 mol d'éthanol → 0,67 mol d'ester à l'équilibre. Expérience 2 : 3 mol d'éthanol → 0,90 mol d'ester à l'équilibre.
+T: Effet d'un excès de réactif | P: 1.5 | CH: Esters | TY: document
+Q: On en déduit que :
++ l'excès d'éthanol augmente le rendement (de 67 % à 90 %) sans changer la constante K
+- l'excès d'éthanol accélère la réaction sans changer le rendement
+- l'excès d'éthanol augmente la constante K
+- le rendement reste de 67 % dans les deux cas
+- la réaction devient totale
+E: Avec K = 4 : x²/((1 − x)(3 − x)) = 4 donne x ≈ 0,90. K n'a pas changé : c'est l'excès d'un réactif qui déplace l'équilibre dans le sens direct. Le rendement se calcule par rapport au réactif limitant, l'acide (1 mol).
+
+## Maths
+T: y′ = ay + b avec condition initiale | P: 1.5 | CH: Équations différentielles | TY: application
+Q: La solution de y′ = 3y − 6 qui vérifie y(0) = 5 est :
++ y = 3e^(3x) + 2
+- y = 5e^(3x)
+- y = 3e^(3x) − 2
+- y = 7e^(3x) − 2
+- y = 3e^(−3x) + 2
+E: y = Ce^(3x) − (−6)/3 = Ce^(3x) + 2. Puis y(0) = C + 2 = 5 donne C = 3.
+
+T: Équation du second degré dans ℂ | P: 1.5 | CH: Nombres complexes | TY: raisonnement
+Q: Les solutions dans ℂ de z² − 2z + 5 = 0 sont :
++ 1 + 2i et 1 − 2i
+- 1 + 2 et 1 − 2
+- −1 + 2i et −1 − 2i
+- 2 + i et 2 − i
+- 1 + 4i et 1 − 4i
+E: Δ = 4 − 20 = −16 = (4i)². z = (2 ± 4i)/2 = 1 ± 2i. Vérification : la somme des racines vaut 2 et leur produit 1 + 4 = 5.
+
+T: Combinaisons | P: 1 | CH: Probabilités | TY: cours
+Q: Le nombre de façons de choisir 3 élèves parmi 10, sans tenir compte de l'ordre, est :
++ 120
+- 720
+- 30
+- 1 000
+- 3 628 800
+E: C(10,3) = 10 × 9 × 8 / (3 × 2 × 1) = 120. Le nombre 720 = 10 × 9 × 8 compte les choix ordonnés (arrangements).
+
+T: Équation avec ln | P: 1.5 | CH: Logarithme | TY: application
+Q: Les solutions de l'équation ln(x) + ln(x − 1) = ln 2 sont :
++ x = 2 seulement
+- x = −1 et x = 2
+- x = −1 seulement
+- x = 3
+- aucune solution
+E: L'équation n'a de sens que pour x > 1. Elle s'écrit ln(x(x − 1)) = ln 2, d'où x² − x − 2 = 0 et x = 2 ou x = −1. Comme −1 n'est pas dans le domaine, S = {2}.
+
+C: Sur [0 ; 4], la courbe d'une fonction f est formée de deux segments : de (0 ; 0) à (2 ; 2), puis de (2 ; 2) à (4 ; 0).
+T: Valeur moyenne (lecture graphique) | P: 1.5 | CH: Intégrales | TY: document
+Q: La valeur moyenne de f sur [0 ; 4] est :
++ 1
+- 4
+- 2
+- 0,5
+- 8
+E: ∫₀⁴ f(x) dx est l'aire du triangle de base 4 et de hauteur 2, soit 4. Valeur moyenne = (1/(4 − 0)) × 4 = 1.

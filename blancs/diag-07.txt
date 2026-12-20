@@ -1,0 +1,190 @@
+TITRE: Test de niveau n°7
+DUREE: 40
+
+## SVT
+T: Enfant sain de parents hétérozygotes | P: 1.5 | CH: Génétique humaine | TY: application
+Q: Deux parents sains sont hétérozygotes pour la mucoviscidose (allèle récessif autosomique). Leur premier enfant est sain. La probabilité qu'il soit porteur hétérozygote est :
++ 2/3
+- 1/2
+- 1/4
+- 3/4
+- 1/3
+E: Descendants possibles : 1/4 AA, 1/2 Aa, 1/4 aa. On sait que l'enfant est sain, ce qui exclut aa. Parmi les sains (3/4), les hétérozygotes représentent (1/2)/(3/4) = 2/3. Répondre 1/2, c'est oublier qu'on sait déjà qu'il est sain.
+
+C: Dosage des anticorps anti-X dans le sang. 1re injection de l'antigène X au jour 0 : les anticorps apparaissent au jour 7 et culminent à 10 u.a. vers le jour 12. 2e injection au jour 30 : les anticorps apparaissent dès le jour 32 et culminent à 100 u.a.
+T: Réponse primaire et secondaire | P: 1 | CH: Immunologie | TY: document
+Q: Ces résultats montrent que :
++ la réponse secondaire est plus rapide et plus ample, grâce aux lymphocytes B mémoire
+- les deux réponses sont identiques
+- la réponse secondaire est due aux LT cytotoxiques
+- la réponse secondaire est plus lente
+- la 2e réponse vient des anticorps de la 1re qui sont restés dans le sang
+E: Le délai passe de 7 à 2 jours et la quantité d'anticorps est multipliée par 10. La 1re réponse a formé des LB mémoire, plus nombreux et plus vite activables. C'est le principe de la vaccination.
+
+T: Dérive génétique | P: 1.5 | CH: Génétique des populations | TY: piège
+Q: Dans une petite population isolée, la fréquence d'un allèle sans effet sur la survie change d'une génération à l'autre. Ce phénomène s'explique par :
++ la dérive génétique
+- la sélection naturelle
+- l'équilibre de Hardy-Weinberg
+- la panmixie
+- l'augmentation des mutations
+E: Dans une petite population, le hasard de l'échantillonnage des gamètes fait varier les fréquences alléliques : c'est la dérive génétique. La sélection naturelle exige que l'allèle modifie la survie ou la reproduction, ce qui n'est pas le cas ici.
+
+T: Thymidine radioactive | P: 2 | CH: ADN | TY: raisonnement
+Q: Des cellules répliquent leur ADN en présence de thymidine radioactive, puis se divisent. Elles sont ensuite placées en milieu non radioactif, où elles répliquent à nouveau leur ADN. À la métaphase suivante :
++ chaque chromosome possède une seule chromatide radioactive
+- chaque chromosome possède deux chromatides radioactives
+- aucune chromatide n'est radioactive
+- la moitié des chromosomes est entièrement radioactive, l'autre moitié ne l'est pas
+- un quart des chromatides est radioactif
+E: Après la 1re réplication (milieu radioactif), chaque molécule d'ADN a un brin ancien non marqué et un brin neuf marqué. Lors de la 2e réplication (milieu froid), chacun de ces deux brins sert de matrice à un brin neuf non marqué. On obtient une molécule marquée/froide (chromatide radioactive) et une molécule froide/froide (chromatide non radioactive). C'est la réplication semi-conservative.
+
+T: Jonction neuromusculaire | P: 1 | CH: Muscle | TY: cours
+Q: Au niveau de la plaque motrice, le motoneurone libère :
++ de l'acétylcholine, qui déclenche un potentiel d'action dans la fibre musculaire
+- de l'adrénaline
+- des ions Ca²⁺ qui se fixent directement sur la troponine
+- de l'ATP
+- de l'actine
+E: Le message nerveux provoque la libération d'acétylcholine dans la fente synaptique. Elle se fixe sur des récepteurs de la membrane de la fibre et déclenche un potentiel d'action musculaire. Celui-ci provoque ensuite la libération de Ca²⁺ par le réticulum sarcoplasmique.
+
+## Physique
+T: Écho ultrasonore | P: 1 | CH: Ondes mécaniques | TY: application
+Q: Un sonar émet des ultrasons vers le fond de la mer (célérité 1 500 m/s). L'écho revient 0,40 s après l'émission. La profondeur est :
++ 300 m
+- 600 m
+- 150 m
+- 3 750 m
+- 3 m
+E: L'onde fait l'aller-retour : 2d = v × t, donc d = 1 500 × 0,40 / 2 = 300 m. Oublier le facteur 2 donne 600 m.
+
+C: Oscillogramme uC(t) d'un circuit RLC série en oscillations libres : l'amplitude décroît, et la pseudo-période vaut 4,0 ms. On donne L = 0,40 H et π² ≈ 10.
+T: Capacité à partir d'un oscillogramme | P: 1.5 | CH: Circuits | TY: document
+Q: Le régime et la capacité C (en admettant T ≈ T₀) sont :
++ régime pseudo-périodique, C ≈ 1 µF
+- régime apériodique, C ≈ 1 µF
+- régime pseudo-périodique, C ≈ 10 µF
+- régime périodique, C ≈ 0,1 µF
+- régime pseudo-périodique, C ≈ 1 mF
+E: L'amplitude décroît mais les oscillations persistent : le régime est pseudo-périodique. C = T²/(4π²L) = 16×10⁻⁶ / (40 × 0,40) = 1,0×10⁻⁶ F.
+
+T: Bobine en régime permanent | P: 1 | CH: Dipôle RL | TY: piège
+Q: La tension aux bornes d'une bobine idéale (résistance nulle) parcourue par un courant constant vaut :
++ 0
+- L × I
+- E
+- elle est infinie
+- L / I
+E: u_L = L·di/dt + r·i. Si i est constant, di/dt = 0, et si r = 0, alors u = 0. Une bobine ne s'oppose qu'aux variations du courant.
+
+T: Dispersion par un prisme | P: 1.5 | CH: Ondes lumineuses | TY: raisonnement
+Q: Un prisme de verre décompose la lumière blanche, parce que :
++ l'indice du verre dépend de la longueur d'onde : le violet, d'indice plus grand, est plus dévié que le rouge
+- le rouge est plus dévié que le violet
+- la lumière est diffractée par les arêtes du prisme
+- la fréquence de chaque radiation change dans le verre
+- toutes les radiations ont le même indice
+E: Le verre est un milieu dispersif : n dépend de λ, et n(violet) > n(rouge). D'après la loi de Snell-Descartes, plus n est grand, plus la déviation est forte. La fréquence ne change pas d'un milieu à l'autre.
+
+T: Accélération d'un satellite | P: 1 | CH: Satellites | TY: cours
+Q: Dans le référentiel géocentrique, un satellite en mouvement circulaire uniforme a :
++ une accélération centripète, de valeur GM/r², dirigée vers le centre de la Terre
+- une accélération nulle, puisque son mouvement est uniforme
+- une accélération tangente à la trajectoire
+- une vitesse qui dépend de sa masse
+- une force exercée par la Terre dirigée selon sa vitesse
+E: Le mouvement est uniforme (valeur de la vitesse constante) mais circulaire : la direction de la vitesse change, donc l'accélération n'est pas nulle. a = v²/r = GM/r², dirigée vers le centre.
+
+## Chimie
+T: Nom d'un ester | P: 1 | CH: Esters | TY: application
+Q: L'ester obtenu à partir de l'acide propanoïque et du méthanol s'appelle :
++ propanoate de méthyle
+- méthanoate de propyle
+- éthanoate de méthyle
+- propanoate d'éthyle
+- butanoate de méthyle
+E: Le nom de l'ester vient de l'acide (propanoïque → propanoate), puis de l'alcool (méthanol → méthyle) : CH₃CH₂COOCH₃, le propanoate de méthyle. Inverser les deux donne le méthanoate de propyle, qui est un autre ester.
+
+C: Une pile zinc-cuivre a une f.é.m. de 1,10 V. Pendant son fonctionnement, l'électrode de cuivre grossit et la solution de sulfate de cuivre se décolore.
+T: Fonctionnement d'une pile | P: 1 | CH: Piles | TY: document
+Q: On en déduit que :
++ Cu²⁺ est réduit à la cathode (pôle +) et le zinc est oxydé à l'anode
+- le cuivre est oxydé
+- le zinc est le pôle +
+- dans le circuit extérieur, les électrons vont du cuivre vers le zinc
+- les ions Zn²⁺ sont réduits
+E: Le cuivre se dépose (Cu²⁺ + 2e⁻ → Cu) et la solution, qui perd ses Cu²⁺, se décolore : il y a réduction à l'électrode de cuivre, qui est la cathode, pôle +. Le zinc s'oxyde (pôle −). Les électrons vont du zinc vers le cuivre dans les fils.
+
+T: Nombre d'oxydation | P: 1.5 | CH: Oxydoréduction | TY: piège
+Q: Dans la demi-équation MnO₄⁻ + 8H⁺ + 5e⁻ = Mn²⁺ + 4H₂O, le nombre d'oxydation du manganèse passe de :
++ +VII à +II
+- +VIII à +II
+- −I à +II
+- +VII à 0
+- +V à +II
+E: Dans MnO₄⁻ : x + 4 × (−2) = −1, donc x = +7. Dans Mn²⁺ : +2. La variation, 5, correspond bien aux 5 électrons captés. Le −1 est la charge de l'ion, pas le nombre d'oxydation du manganèse.
+
+T: Durée d'une électrolyse | P: 1.5 | CH: Électrolyse | TY: raisonnement
+Q: On veut déposer 0,635 g de cuivre (M = 63,5 g/mol) par électrolyse d'une solution de Cu²⁺ avec I = 1,0 A (F = 96 500 C/mol). La durée nécessaire est :
++ 1 930 s (environ 32 min)
+- 965 s
+- 3 860 s
+- 193 s
+- 19 300 s
+E: n(Cu) = 0,010 mol. Il faut 2 électrons par Cu : n(e⁻) = 0,020 mol, d'où Q = 0,020 × 96 500 = 1 930 C et Δt = Q/I = 1 930 s. Oublier le 2 donne 965 s.
+
+T: Concentrations massique et molaire | P: 1 | CH: Calculs de base | TY: cours
+Q: La concentration massique t et la concentration molaire c d'une espèce de masse molaire M sont liées par :
++ t = c × M
+- c = t × M
+- t = c / M
+- t = c × V
+- c = n × V
+E: t s'exprime en g/L, c en mol/L et M en g/mol : (mol/L) × (g/mol) = g/L, donc t = c·M. Une analyse des unités permet de vérifier ce genre de formule.
+
+## Maths
+T: Calcul d'intégrale | P: 1.5 | CH: Intégrales | TY: application
+Q: ∫₁^e (1/x + 2x) dx vaut :
++ e²
+- e² + 1
+- e² − 1
+- e
+- 2e
+E: Une primitive est ln x + x². [ln x + x²]₁^e = (1 + e²) − (0 + 1) = e².
+
+C: Les premiers termes d'une suite, calculés au tableur : u₀ = 2 ; u₁ = 6 ; u₂ = 18 ; u₃ = 54.
+T: Reconnaître une suite | P: 1 | CH: Suites | TY: document
+Q: Ces valeurs suggèrent que (u_n) est :
++ géométrique de raison 3, avec u_n = 2 × 3ⁿ
+- arithmétique de raison 4
+- géométrique de raison 3, avec u_n = 3 × 2ⁿ
+- géométrique de raison 2
+- définie par u_n = 2 + 4n
+E: Chaque terme est le triple du précédent (6/2 = 18/6 = 54/18 = 3) : suite géométrique de raison 3 et de premier terme 2, donc u_n = 2·3ⁿ. Les écarts (4, 12, 36) ne sont pas constants : elle n'est pas arithmétique.
+
+T: Dérivée de e^u | P: 1.5 | CH: Dérivation | TY: piège
+Q: La dérivée de f(x) = e^(−x²) est :
++ −2x e^(−x²)
+- e^(−x²)
+- −e^(−x²)
+- −2x e^(−2x)
+- −x² e^(−x² − 1)
+E: (e^u)′ = u′·e^u avec u = −x² et u′ = −2x, donc f′(x) = −2x·e^(−x²). Le piège est d'oublier la dérivée de l'exposant, ou de dériver e^u comme xⁿ.
+
+T: Limite à l'aide d'un taux d'accroissement | P: 1.5 | CH: Limites | TY: raisonnement
+Q: lim (x → 0) de (e^(2x) − 1)/(3x) vaut :
++ 2/3
+- 0
+- 1
+- 3/2
+- +∞
+E: (e^(2x) − 1)/(3x) = (2/3) × (e^(2x) − 1)/(2x). Avec X = 2x → 0, (e^X − 1)/X → 1 (dérivée de exp en 0). La limite vaut donc 2/3.
+
+T: Plan défini par un point et un vecteur normal | P: 1 | CH: Géométrie | TY: cours
+Q: Le plan passant par A(1 ; −1 ; 2) et de vecteur normal n(2 ; 1 ; −3) a pour équation :
++ 2x + y − 3z + 5 = 0
+- 2x + y − 3z − 5 = 0
+- 2x + y − 3z = 0
+- x − y + 2z − 5 = 0
+- 2x − y − 3z + 3 = 0
+E: L'équation est de la forme 2x + y − 3z + d = 0, et A donne 2 − 1 − 6 + d = 0, soit d = 5. Les coefficients de x, y, z sont ceux du vecteur normal, pas les coordonnées de A.

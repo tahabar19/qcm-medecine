@@ -1,0 +1,190 @@
+TITRE: Test de niveau n°2
+DUREE: 40
+
+## SVT
+T: Conditions de Hardy-Weinberg | P: 1 | CH: Génétique des populations | TY: cours
+Q: Une population reste à l'équilibre de Hardy-Weinberg si :
++ elle est de grande taille et panmictique, sans mutation, sans sélection et sans migration
+- elle est petite et isolée
+- elle est soumise à la sélection naturelle
+- les unions se font surtout entre apparentés
+- les mutations y sont fréquentes
+E: Le modèle de Hardy-Weinberg suppose une population idéale : très grande (pas de dérive), unions au hasard (panmixie), aucune mutation, sélection ou migration. Les fréquences alléliques restent alors constantes de génération en génération.
+
+T: Expérience de Meselson et Stahl | P: 1.5 | CH: ADN | TY: application
+Q: Des bactéries dont l'ADN est entièrement marqué à l'azote lourd (¹⁵N) sont placées dans un milieu à ¹⁴N. Après deux réplications, les molécules d'ADN sont :
++ pour 1/2 hybrides (¹⁵N-¹⁴N) et pour 1/2 légères (¹⁴N-¹⁴N)
+- toutes hybrides
+- pour 1/4 lourdes, 1/2 hybrides et 1/4 légères
+- pour 1/4 hybrides et 3/4 légères
+- toutes légères
+E: Réplication semi-conservative : après la 1re réplication, toutes les molécules sont hybrides. À la 2e, chaque brin ¹⁵N s'associe à un brin neuf ¹⁴N (hybride) et chaque brin ¹⁴N à un brin ¹⁴N (léger) : 1/2 hybrides, 1/2 légères. Le résultat 1/4 – 3/4 correspond à trois réplications.
+
+C: Un muscle isolé, sans glucose ni O₂ et traité à l'iodoacétate (qui bloque la glycolyse), est stimulé. Pendant les premières contractions, sa teneur en ATP reste stable alors que sa teneur en phosphocréatine diminue. Quand la phosphocréatine est épuisée, l'ATP chute et le muscle cesse de se contracter.
+T: Régénération de l'ATP | P: 1.5 | CH: Muscle | TY: document
+Q: Ces résultats montrent que :
++ la phosphocréatine régénère l'ATP consommé tant qu'elle est disponible
+- l'ATP n'est pas utilisé pendant la contraction
+- la glycolyse est la seule voie de régénération de l'ATP
+- la respiration fournit l'ATP dans ces conditions
+- la myosine utilise directement la phosphocréatine comme source d'énergie
+E: Glycolyse et respiration sont bloquées (iodoacétate, pas d'O₂). L'ATP, qui est consommé, reste pourtant constant : il est régénéré par la phosphocréatine (PCr + ADP → créatine + ATP, réaction catalysée par la créatine kinase). C'est bien l'ATP, et non la PCr, que la myosine hydrolyse.
+
+T: ADNc et introns | P: 1.5 | CH: Génie génétique | TY: piège
+Q: Pour faire produire l'insuline humaine par une bactérie, on insère dans un plasmide :
++ l'ADNc obtenu par transcription inverse de l'ARNm de l'insuline, car la bactérie ne sait pas éliminer les introns
+- le gène humain de l'insuline tel qu'il est dans le génome, avec ses introns
+- l'ARNm de l'insuline directement
+- un fragment coupé par une enzyme de restriction différente de celle utilisée pour ouvrir le plasmide
+- un fragment découpé par la ligase
+E: Les gènes eucaryotes contiennent des introns que les bactéries ne savent pas épisser. On utilise donc l'ADNc, copie sans introns de l'ARNm mature. Le gène et le plasmide sont coupés par la même enzyme de restriction (extrémités compatibles), puis la ligase les relie.
+
+T: Rendement comparé en ATP | P: 1 | CH: Énergie | TY: application
+Q: Une levure obtient 36 ATP en oxydant complètement un glucose par respiration, et 2 ATP par fermentation alcoolique. Pour obtenir 36 ATP par fermentation, elle doit consommer :
++ 18 glucoses
+- 2 glucoses
+- 9 glucoses
+- 36 glucoses
+- 72 glucoses
+E: 36 / 2 = 18 glucoses. C'est pourquoi un organisme qui fermente consomme beaucoup plus de glucose qu'un organisme qui respire.
+
+## Physique
+T: Établissement du courant (RL) | P: 1 | CH: Dipôle RL | TY: cours
+Q: Un circuit série (résistance R totale, bobine d'inductance L) est soumis à un échelon de tension E. Alors :
++ l'intensité varie de façon continue et tend vers E/R avec la constante de temps τ = L/R
+- l'intensité prend instantanément sa valeur maximale E/R
+- c'est la tension aux bornes de la bobine qui varie toujours de façon continue
+- la constante de temps vaut τ = R·L
+- la constante de temps vaut τ = R/L
+E: La bobine s'oppose aux variations du courant : i(t) est continue et s'établit selon i = (E/R)(1 − e^(−t/τ)) avec τ = L/R. La tension aux bornes de la bobine, elle, peut sauter brusquement.
+
+T: Largeur de la tache centrale | P: 1.5 | CH: Ondes lumineuses | TY: application
+Q: Un laser (λ = 600 nm) éclaire une fente de largeur a = 0,1 mm. L'écran est à D = 2 m. La largeur de la tache centrale de diffraction vaut :
++ 2,4 cm
+- 1,2 cm
+- 4,8 cm
+- 2,4 mm
+- 12 cm
+E: θ = λ/a = 6×10⁻⁷ / 10⁻⁴ = 6×10⁻³ rad. L = 2D·θ = 2 × 2 × 6×10⁻³ = 2,4×10⁻² m = 2,4 cm. Oublier le facteur 2 donne 1,2 cm.
+
+C: Pour plusieurs satellites d'une même planète, on calcule T²/r³ (T : période, r : rayon de l'orbite). On trouve toujours 1,0×10⁻¹³ s²·m⁻³. On donne G = 6,67×10⁻¹¹ SI et 4π² ≈ 39,5.
+T: Troisième loi de Kepler | P: 2 | CH: Satellites | TY: document
+Q: La masse de la planète vaut environ :
++ 6×10²⁴ kg
+- 1,5×10²³ kg
+- 9,4×10²³ kg
+- 6×10²² kg
+- 6×10²⁶ kg
+E: Kepler : T²/r³ = 4π²/(GM), d'où M = 4π² / (G × T²/r³) = 39,5 / (6,67×10⁻¹¹ × 10⁻¹³) ≈ 5,9×10²⁴ kg (c'est la masse de la Terre). Oublier 4π² donne 1,5×10²³ kg.
+
+T: Amplitude et période | P: 1.5 | CH: Oscillateurs | TY: piège
+Q: On double l'amplitude des oscillations d'un pendule élastique horizontal sans frottement. Alors :
++ la période ne change pas et l'énergie mécanique est multipliée par 4
+- la période double
+- l'énergie mécanique double
+- la période est multipliée par √2
+- la vitesse maximale ne change pas
+E: T₀ = 2π√(m/k) ne dépend pas de l'amplitude (isochronisme). Em = ½kXm² : si Xm double, Em est multipliée par 4. La vitesse maximale (ω₀Xm) double.
+
+T: Plan incliné sans frottement | P: 1.5 | CH: Mécanique | TY: application
+Q: Un solide part du repos et glisse sans frottement sur 10 m le long d'un plan incliné de 30° (g = 10 m/s²). Sa vitesse en bas vaut :
++ 10 m/s
+- 14 m/s
+- 5 m/s
+- 7,1 m/s
+- 20 m/s
+E: Sur l'axe du plan, a = g·sin α = 10 × 0,5 = 5 m/s². v² = 2a·d = 2 × 5 × 10 = 100, donc v = 10 m/s. Oublier sin α donne √200 ≈ 14 m/s.
+
+## Chimie
+T: Oxydant et réducteur | P: 1 | CH: Oxydoréduction | TY: cours
+Q: Dans la réaction Fe + Cu²⁺ → Fe²⁺ + Cu :
++ Cu²⁺ est réduit et Fe est oxydé
+- Fe est réduit et Cu²⁺ est oxydé
+- Cu²⁺ est l'oxydant et il cède des électrons
+- Fe²⁺ est l'oxydant consommé par la réaction
+- aucun électron n'est échangé
+E: Fe → Fe²⁺ + 2e⁻ : le fer perd des électrons, il est oxydé (c'est le réducteur). Cu²⁺ + 2e⁻ → Cu : l'ion cuivre gagne des électrons, il est réduit (c'est l'oxydant). Un oxydant capte des électrons.
+
+T: Masse déposée par électrolyse | P: 1.5 | CH: Électrolyse | TY: application
+Q: On électrolyse une solution de sulfate de cuivre avec I = 2,0 A pendant 30 min. M(Cu) = 63,5 g/mol ; F = 96 500 C/mol. On obtient :
++ environ 1,2 g de cuivre déposé à la cathode
+- environ 2,4 g de cuivre déposé à la cathode
+- environ 1,2 g de cuivre déposé à l'anode
+- environ 0,6 g de cuivre déposé à la cathode
+- environ 2,4 g de cuivre déposé à l'anode
+E: Q = 2,0 × 1 800 = 3 600 C, donc n(e⁻) = 3 600/96 500 ≈ 3,73×10⁻² mol. Cu²⁺ + 2e⁻ → Cu : n(Cu) ≈ 1,87×10⁻² mol, soit m ≈ 1,18 g. La réduction a lieu à la cathode.
+
+C: Étiquette d'un flacon d'acide chlorhydrique commercial : « 37 % en masse ; densité 1,19 ». M(HCl) = 36,5 g/mol.
+T: Concentration d'une solution commerciale | P: 1.5 | CH: Calculs de base | TY: document
+Q: La concentration molaire de cette solution vaut environ :
++ 12 mol/L
+- 10 mol/L
+- 1,2 mol/L
+- 33 mol/L
+- 0,012 mol/L
+E: 1 L de solution a une masse de 1 190 g, dont 37 % de HCl : 440 g. n = 440/36,5 ≈ 12 mol, donc c ≈ 12 mol/L. Oublier la densité (370/36,5) donne 10 mol/L.
+
+T: Signe de ΔG et température | P: 1.5 | CH: Thermochimie | TY: piège
+Q: Une réaction a ΔH = −100 kJ/mol et ΔS = −200 J·mol⁻¹·K⁻¹ (supposés constants). Elle est spontanée :
++ seulement pour T < 500 K
+- à toute température, puisque ΔH < 0
+- à aucune température
+- seulement pour T > 500 K
+- seulement pour T < 0,5 K
+E: ΔG = ΔH − TΔS = −100 000 + 200T, en J/mol. ΔG < 0 si T < 500 K. ΔH < 0 ne suffit pas : ici ΔS < 0 défavorise la réaction à haute température. Ne pas convertir les kJ en J donne 0,5 K.
+
+T: Dosage d'un acide faible | P: 1.5 | CH: Acide-base | TY: application
+Q: On dose 20 mL d'acide éthanoïque (pKa = 4,8) par la soude à 0,10 mol/L ; l'équivalence est obtenue pour 15 mL. La concentration de l'acide et le pH à la demi-équivalence sont :
++ c = 7,5×10⁻² mol/L et pH = 4,8
+- c = 0,13 mol/L et pH = 4,8
+- c = 7,5×10⁻² mol/L et pH = 7
+- c = 7,5×10⁻² mol/L et pH = 2,4
+- c = 0,15 mol/L et pH = 4,8
+E: À l'équivalence, c·20 = 0,10 × 15, donc c = 7,5×10⁻² mol/L. À la demi-équivalence, [AH] = [A⁻] et pH = pKa = 4,8. Inverser les volumes donne 0,13 mol/L.
+
+## Maths
+T: Dérivée d'une composée avec ln | P: 1 | CH: Dérivation | TY: cours
+Q: La dérivée de f(x) = ln(x² + 1) est :
++ 2x/(x² + 1)
+- 1/(x² + 1)
+- 2x·ln(x² + 1)
+- 2x/(x² + 1)²
+- 1/(2x)
+E: (ln u)′ = u′/u avec u = x² + 1 et u′ = 2x, donc f′(x) = 2x/(x² + 1).
+
+T: Limite d'une fraction rationnelle | P: 1 | CH: Limites | TY: application
+Q: lim (x → +∞) de (2x² − x + 1)/(1 − 3x²) vaut :
++ −2/3
+- 2/3
+- 0
+- −∞
+- −1/3
+E: En +∞, une fraction rationnelle a la même limite que le quotient de ses termes de plus haut degré : 2x²/(−3x²) = −2/3.
+
+C: Dans un repère orthonormé de l'espace : A(1 ; 0 ; 2), B(3 ; 1 ; 0) et C(0 ; 2 ; 1).
+T: Équation d'un plan | P: 2 | CH: Géométrie | TY: document
+Q: Une équation du plan (ABC) est :
++ 3x + 4y + 5z − 13 = 0
+- 3x + 4y + 5z + 13 = 0
+- 3x − 4y + 5z − 13 = 0
+- 3x + 4y + 5z − 11 = 0
+- 2x + y − 2z + 2 = 0
+E: AB(2 ; 1 ; −2) et AC(−1 ; 2 ; −1). Le vecteur n(3 ; 4 ; 5) leur est orthogonal : 6 + 4 − 10 = 0 et −3 + 8 − 5 = 0. Le plan a donc une équation 3x + 4y + 5z + d = 0, et A donne 3 + 10 + d = 0, soit d = −13. Vérification avec B : 9 + 4 + 0 = 13, et avec C : 0 + 8 + 5 = 13.
+
+T: y′ = ay + b | P: 1.5 | CH: Équations différentielles | TY: piège
+Q: Les solutions de l'équation y′ = 2y + 4 sont les fonctions :
++ y = Ce^(2x) − 2 (C réel)
+- y = Ce^(2x) + 2
+- y = Ce^(−2x) − 2
+- y = Ce^(2x) + 4
+- y = 4e^(2x) + C
+E: Les solutions de y′ = ay + b sont y = Ce^(ax) − b/a. Ici a = 2 et b = 4, donc y = Ce^(2x) − 2. Vérification : la constante −2 donne y′ = 0 = 2 × (−2) + 4. L'erreur classique est le signe de −b/a.
+
+T: Puissance d'un complexe | P: 1.5 | CH: Nombres complexes | TY: application
+Q: (1 + i)⁸ est égal à :
++ 16
+- 16i
+- −16
+- 256
+- 8
+E: (1 + i)² = 1 + 2i − 1 = 2i, donc (1 + i)⁸ = (2i)⁴ = 16·i⁴ = 16. On peut aussi écrire 1 + i = √2·e^(iπ/4) : (√2)⁸·e^(2iπ) = 16.

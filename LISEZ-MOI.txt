@@ -19,6 +19,10 @@ Bilan des lacunes :
   Sur le PC : python3 blancs/bilan.py  (lit donnees/etat.json, liste les chapitres faibles et les questions ratées)
   → sert à préparer des concours blancs ciblés.
 
+Tests de niveau : blancs/diag-01.txt à diag-10.txt (20 QCM, 40 min, 5 par matière). Chaque question porte un chapitre (CH)
+  et un type (TY : cours, application, document, piège, raisonnement). Sur les 10 tests, chaque chapitre est testé 5 à 6 fois,
+  et la page admin montre en plus « d'où viennent ses erreurs » (réussite par type de question et par matière).
+
 En ligne :
   Site de Mohamed : https://tahabar19.github.io/qcm-medecine/  → il ne voit que les épreuves ouvertes et sa note.
                     Ses copies partent dans la base Supabase (projet « rafiq », tables qcm_*, voir supabase.sql).

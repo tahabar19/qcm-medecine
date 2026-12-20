@@ -1,0 +1,190 @@
+TITRE: Test de niveau n°9
+DUREE: 40
+
+## SVT
+T: VIH et LT4 | P: 1.5 | CH: Immunologie | TY: piège
+Q: Le VIH détruit principalement les lymphocytes T4. Conséquence :
++ la réponse humorale et la réponse cellulaire sont toutes deux affaiblies
+- seule la réponse à médiation cellulaire est affaiblie
+- seule la réponse à médiation humorale est affaiblie
+- la production d'anticorps n'est pas touchée
+- les LT8 détruisent le virus libre dans le sang
+E: Les LT4 sécrètent l'interleukine 2, qui est nécessaire à l'activation des LB (réponse humorale) comme des LT8 (réponse cellulaire). Leur disparition affaiblit donc les deux réponses : c'est le sida. Le piège est de croire que les anticorps ne dépendent pas des LT.
+
+T: Daltonisme dans une population | P: 1.5 | CH: Génétique des populations | TY: raisonnement
+Q: Le daltonisme est récessif et lié à X. Dans une population à l'équilibre, 8 % des hommes sont daltoniens. La proportion attendue de femmes daltoniennes est :
++ 0,64 %
+- 8 %
+- 4 %
+- 16 %
+- 0,08 %
+E: Un homme n'a qu'un X : la fréquence des hommes atteints est égale à la fréquence de l'allèle, q = 0,08. Une femme doit avoir deux allèles : q² = 0,0064, soit 0,64 %. C'est pourquoi les maladies récessives liées à X touchent surtout les hommes.
+
+T: Réplication semi-conservative | P: 1 | CH: ADN | TY: cours
+Q: La réplication de l'ADN est dite semi-conservative, car :
++ chaque molécule fille contient un brin ancien et un brin nouvellement synthétisé
+- une molécule fille est entièrement ancienne, l'autre entièrement nouvelle
+- chaque brin est fait d'un mélange de fragments anciens et nouveaux
+- seule la moitié des gènes est copiée
+- seule la moitié de l'ADN est répliquée
+E: Les deux brins se séparent et chacun sert de matrice : chaque molécule fille conserve un brin parental. Ce modèle a été démontré par Meselson et Stahl.
+
+T: Voies de régénération de l'ATP | P: 1 | CH: Muscle | TY: application
+Q: Au tout début d'un sprint de 10 secondes, la voie qui régénère le plus rapidement l'ATP est :
++ l'hydrolyse de la phosphocréatine (voie anaérobie alactique)
+- la respiration cellulaire
+- la fermentation lactique
+- l'oxydation des lipides
+- la glycogénogenèse
+E: La phosphocréatine transfère immédiatement son phosphate à l'ADP. Elle est très rapide, mais ses réserves sont faibles (quelques secondes). Vient ensuite la fermentation lactique (de quelques secondes à environ une minute), puis la respiration, plus lente à démarrer mais très rendante.
+
+C: Électrophorèse après digestion d'un fragment d'ADN par EcoRI. Repères de taille : 1 000, 2 000, 3 000 et 5 000 pb. Individu 1 : deux bandes, à 3 000 et à 2 000 pb. Individu 2 : une seule bande, à 5 000 pb.
+T: Analyser une électrophorèse | P: 1.5 | CH: Génie génétique | TY: document
+Q: L'interprétation la plus probable est :
++ chez l'individu 2, une mutation a fait disparaître un site EcoRI : les deux fragments restent liés
+- l'individu 2 possède un site EcoRI supplémentaire
+- l'individu 2 a perdu un fragment de 5 000 pb
+- c'est l'individu 1 qui porte la mutation, avec un site en moins
+- les deux individus ont exactement la même séquence
+E: 3 000 + 2 000 = 5 000 pb : chez l'individu 2, la région n'est plus coupée en son milieu, il manque un site. C'est un polymorphisme de longueur des fragments de restriction (RFLP), utilisé pour le diagnostic.
+
+## Physique
+T: Effet de C sur la période | P: 1 | CH: Circuits | TY: piège
+Q: Dans un circuit LC idéal, on multiplie la capacité C par 4. La période propre est :
++ multipliée par 2
+- multipliée par 4
+- divisée par 2
+- multipliée par 16
+- inchangée
+E: T₀ = 2π√(LC) : si C est multipliée par 4, √C est multipliée par 2. Le piège est d'oublier la racine carrée.
+
+T: Surtension à l'ouverture | P: 1.5 | CH: Dipôle RL | TY: raisonnement
+Q: Une bobine (L = 0,2 H) est parcourue par un courant de 0,5 A, qui est annulé en 1 ms à l'ouverture de l'interrupteur. La tension à ses bornes atteint en valeur absolue :
++ environ 100 V
+- 0,1 V
+- 10 V
+- 1 000 V
+- 0,2 V
+E: |u| = L·|di/dt| = 0,2 × 0,5 / 10⁻³ = 100 V. Une variation rapide du courant crée une forte surtension : c'est l'origine des étincelles à l'ouverture.
+
+T: Condition de diffraction | P: 1 | CH: Ondes lumineuses | TY: cours
+Q: Le phénomène de diffraction de la lumière est d'autant plus marqué que :
++ l'ouverture est petite, de taille comparable à la longueur d'onde
+- l'ouverture est grande
+- la longueur d'onde est petite
+- la source est intense
+- l'écran est proche
+E: θ = λ/a : l'écart angulaire augmente quand a diminue ou quand λ augmente. La diffraction devient visible quand a est de l'ordre de λ, ou quelques centaines de fois λ.
+
+T: Vitesse d'un satellite | P: 1.5 | CH: Satellites | TY: application
+Q: Un satellite tourne autour de la Terre à 1 600 km d'altitude (R_Terre = 6 400 km ; G·M = 4,0×10¹⁴ m³·s⁻²). Sa vitesse vaut environ :
++ 7,1 km/s
+- 7,9 km/s
+- 5,0 km/s
+- 224 m/s
+- 50 km/s
+E: r = R + h = 8 000 km = 8,0×10⁶ m. v = √(GM/r) = √(5,0×10⁷) ≈ 7,1×10³ m/s. Oublier l'altitude (r = R) donne 7,9 km/s, et oublier de convertir les km donne 224 m/s.
+
+C: Enregistrement x(t) d'un pendule élastique : amplitude 4 cm ; 10 oscillations complètes en 2 s ; à t = 0, x = 0 et le mobile part vers les x négatifs.
+T: Équation horaire à partir d'un enregistrement | P: 2 | CH: Oscillateurs | TY: document
+Q: L'équation horaire, en cm et en s, est :
++ x(t) = 4 cos(10πt + π/2)
+- x(t) = 4 cos(10πt − π/2)
+- x(t) = 4 cos(5πt + π/2)
+- x(t) = 4 cos(10πt)
+- x(t) = 4 cos(20πt + π/2)
+E: T₀ = 2/10 = 0,2 s, donc ω₀ = 2π/T₀ = 10π rad/s. x(0) = 4 cos φ = 0 donne φ = ±π/2. v(0) = −4ω₀ sin φ < 0 exige sin φ > 0, d'où φ = +π/2. Avec −π/2, le mobile partirait vers les x positifs.
+
+## Chimie
+T: Pile usée | P: 1.5 | CH: Piles | TY: piège
+Q: Une pile est « usée » lorsque :
++ le système chimique a atteint l'équilibre (Qr = K) : la pile ne débite plus
+- Qr = 0
+- K = 0
+- les deux électrodes ont totalement disparu
+- le pont salin est vide
+E: Une pile débite tant que le système évolue spontanément vers l'équilibre. Quand Qr = K, il n'y a plus d'évolution : plus de courant, f.é.m. nulle. Il reste souvent beaucoup de métal sur les électrodes.
+
+T: Dosage par le dichromate | P: 1.5 | CH: Oxydoréduction | TY: raisonnement
+Q: Cr₂O₇²⁻ + 6Fe²⁺ + 14H⁺ → 2Cr³⁺ + 6Fe³⁺ + 7H₂O. La quantité d'ions Fe²⁺ oxydés par 0,010 mol d'ions dichromate est :
++ 0,060 mol
+- 0,010 mol
+- 0,020 mol
+- 0,030 mol
+- 0,12 mol
+E: D'après les coefficients, 1 Cr₂O₇²⁻ réagit avec 6 Fe²⁺ : 6 × 0,010 = 0,060 mol. Chaque Cr passe de +VI à +III, soit 2 × 3 = 6 électrons captés par ion dichromate, ce qui correspond à 6 Fe²⁺ → Fe³⁺.
+
+T: Quantité d'électricité | P: 1 | CH: Électrolyse | TY: cours
+Q: Pendant une électrolyse à intensité constante I, de durée Δt, la quantité d'électricité Q et la quantité d'électrons n(e⁻) sont :
++ Q = I·Δt et n(e⁻) = Q/F
+- Q = I/Δt et n(e⁻) = Q/F
+- Q = I·Δt et n(e⁻) = Q·F
+- Q = I·Δt et n(e⁻) = F/Q
+- Q = Δt/I et n(e⁻) = Q·F
+E: Q (en C) = I (en A) × Δt (en s). F = 96 500 C/mol est la charge d'une mole d'électrons, donc n(e⁻) = Q/F.
+
+T: Masse à peser (hydrate) | P: 1.5 | CH: Calculs de base | TY: application
+Q: Pour préparer 250 mL d'une solution de sulfate de cuivre à 0,10 mol/L, on dispose de sulfate de cuivre pentahydraté CuSO₄·5H₂O (M = 249,7 g/mol ; M(CuSO₄) = 159,6 g/mol). Il faut peser environ :
++ 6,2 g
+- 4,0 g
+- 25 g
+- 62 g
+- 0,62 g
+E: n = 0,10 × 0,250 = 0,025 mol. On pèse le solide hydraté : m = 0,025 × 249,7 ≈ 6,2 g. Avec la masse molaire du sel anhydre, on trouverait 4,0 g, ce qui est faux puisque le solide pesé contient de l'eau.
+
+C: Enthalpies standard de formation, en kJ/mol : CH₄(g) : −75 ; CO₂(g) : −393 ; H₂O(l) : −286 ; O₂(g) : 0.
+T: Enthalpie de combustion | P: 1.5 | CH: Thermochimie | TY: document
+Q: L'enthalpie de combustion du méthane, CH₄ + 2O₂ → CO₂ + 2H₂O(l), vaut :
++ −890 kJ/mol
+- −604 kJ/mol
+- −1 040 kJ/mol
+- +890 kJ/mol
+- −754 kJ/mol
+E: ΔH = Σ ΔfH(produits) − Σ ΔfH(réactifs) = [−393 + 2 × (−286)] − [−75 + 0] = −965 + 75 = −890 kJ/mol. Oublier le 2 de H₂O donne −604, et se tromper de signe pour CH₄ donne −1 040.
+
+## Maths
+T: Suites bornées | P: 1.5 | CH: Suites | TY: piège
+Q: Laquelle de ces affirmations est vraie ?
++ Une suite bornée n'est pas forcément convergente
+- Toute suite bornée converge
+- Toute suite divergente tend vers +∞ ou −∞
+- Toute suite décroissante converge
+- Une suite géométrique de raison −2 converge
+E: La suite u_n = (−1)ⁿ est bornée mais ne converge pas. Elle diverge sans tendre vers l'infini. Une suite décroissante ne converge que si elle est minorée (contre-exemple : u_n = −n). (−2)ⁿ ne converge pas.
+
+T: Étude de x·e^(−x) | P: 1.5 | CH: Dérivation | TY: raisonnement
+Q: La fonction f(x) = x·e^(−x), définie sur ℝ, admet :
++ un maximum égal à 1/e, atteint en x = 1
+- un minimum égal à 1/e, atteint en x = 1
+- un maximum égal à e, atteint en x = 1
+- un maximum égal à 1, atteint en x = 0
+- un maximum égal à 1/e, atteint en x = −1
+E: f′(x) = e^(−x) − x·e^(−x) = (1 − x)e^(−x). f′ est positive avant 1 et négative après : f admet un maximum en 1, qui vaut f(1) = e⁻¹ = 1/e.
+
+T: Limites de référence avec exp | P: 1 | CH: Limites | TY: cours
+Q: lim (x→+∞) eˣ/x³ et lim (x→−∞) x·eˣ valent respectivement :
++ +∞ et 0
+- 0 et 0
+- +∞ et −∞
+- 1 et 0
+- 0 et −∞
+E: Croissances comparées : l'exponentielle l'emporte sur toute puissance de x. En +∞, eˣ/xⁿ → +∞ ; en −∞, xⁿ·eˣ → 0.
+
+T: Intersection d'une droite et d'un plan | P: 1.5 | CH: Géométrie | TY: application
+Q: La droite D (x = 1 + t ; y = 2 − t ; z = 3 + 2t, avec t réel) coupe le plan P : x + y + z = 10 au point :
++ (3 ; 0 ; 7)
+- (2 ; 1 ; 5)
+- (1 ; 2 ; 3)
+- (4 ; −1 ; 9)
+- (3 ; 0 ; 6)
+E: En remplaçant dans P : (1 + t) + (2 − t) + (3 + 2t) = 6 + 2t = 10, donc t = 2. Le point est (3 ; 0 ; 7). Vérification : 3 + 0 + 7 = 10.
+
+C: La température θ d'un café (en °C, t en minutes) vérifie θ′ = −0,1(θ − 20), avec θ(0) = 90. On donne ln 2 ≈ 0,69.
+T: Modèle de refroidissement | P: 2 | CH: Équations différentielles | TY: document
+Q: Le café atteint 55 °C au bout de :
++ environ 6,9 min
+- 10 min
+- environ 3,5 min
+- environ 69 min
+- environ 0,69 min
+E: θ(t) = 20 + 70e^(−0,1t). θ = 55 donne e^(−0,1t) = 35/70 = 1/2, d'où t = ln 2 / 0,1 = 10 ln 2 ≈ 6,9 min.

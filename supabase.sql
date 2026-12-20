@@ -34,7 +34,7 @@ end $$;
 -- Épreuves ouvertes pour l'élève (réglées depuis la page admin).
 create or replace function public.qcm_acces() returns jsonb
 language sql stable security definer set search_path = public as $$
-  select coalesce((select valeur from qcm_config where cle = 'acces'), '{"ouverts": ["blanc-00"], "maj": 0}'::jsonb)
+  select coalesce((select valeur from qcm_config where cle = 'acces'), '{"ouverts": ["blanc-00", "diag-01", "diag-02", "diag-03", "diag-04", "diag-05", "diag-06", "diag-07", "diag-08", "diag-09", "diag-10"], "maj": 0}'::jsonb)
 $$;
 
 revoke all on function public.qcm_enregistrer(jsonb), public.qcm_acces() from public;

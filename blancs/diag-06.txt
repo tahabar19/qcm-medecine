@@ -1,0 +1,187 @@
+TITRE: Test de niveau n°6
+DUREE: 40
+
+## SVT
+T: Bandes du sarcomère | P: 2 | CH: Muscle | TY: raisonnement
+Q: Au repos, un sarcomère mesure 2,4 µm et sa bande A 1,6 µm. Après contraction, il mesure 2,0 µm. La bande A et chaque demi-bande I mesurent alors :
++ bande A = 1,6 µm et demi-bande I = 0,2 µm
+- bande A = 1,6 µm et demi-bande I = 0,4 µm
+- bande A = 1,2 µm et demi-bande I = 0,4 µm
+- bande A = 1,4 µm et demi-bande I = 0,3 µm
+- bande A = 1,6 µm et demi-bande I = 0
+E: La bande A (longueur des filaments de myosine) ne change pas : 1,6 µm. Sarcomère = bande A + 2 demi-bandes I. Après contraction : 2,0 − 1,6 = 0,4 µm, soit 0,2 µm par demi-bande (contre 0,4 µm au repos). Ce sont les bandes I et H qui raccourcissent, parce que les filaments glissent.
+
+T: Enzymes de restriction | P: 1 | CH: Génie génétique | TY: cours
+Q: Une enzyme de restriction :
++ coupe l'ADN double brin au niveau d'une courte séquence spécifique, souvent palindromique
+- relie deux fragments d'ADN
+- copie un ARN en ADN
+- coupe l'ADN au hasard
+- synthétise un brin d'ADN complémentaire
+E: Chaque enzyme de restriction (EcoRI, par exemple) reconnaît une séquence précise (GAATTC) et coupe à cet endroit. La ligase relie les fragments, la transcriptase inverse copie un ARN en ADN et l'ADN polymérase synthétise de l'ADN.
+
+T: Devenir du dioxygène | P: 1.5 | CH: Énergie | TY: piège
+Q: Les atomes d'oxygène du dioxygène respiré se retrouvent :
++ dans l'eau formée à la fin de la chaîne respiratoire
+- dans le CO₂ rejeté
+- dans le glucose
+- dans l'ATP
+- dans le pyruvate
+E: O₂ est l'accepteur final des électrons de la chaîne respiratoire : ½O₂ + 2H⁺ + 2e⁻ → H₂O. Le CO₂ rejeté provient de la décarboxylation du pyruvate et du cycle de Krebs, c'est-à-dire des molécules organiques. Le piège est d'associer « O₂ inspiré » et « CO₂ expiré ».
+
+C: Brin transcrit d'un fragment de gène : 3′-TAC GGA ATA ACT-5′. Code génétique : AUG = Met ; CCU = Pro ; UAU = Tyr ; UGA = stop ; UAC = Tyr ; GGA = Gly ; AUA = Ile ; ACU = Thr.
+T: De l'ADN à la protéine | P: 1.5 | CH: Expression | TY: raisonnement
+Q: Le peptide codé par ce fragment est :
++ Met–Pro–Tyr
+- Tyr–Gly–Ile–Thr
+- Met–Pro–Tyr–Thr
+- Met–Pro–Tyr–stop–Thr
+- Tyr–Pro–Met
+E: L'ARNm est complémentaire du brin transcrit : 5′-AUG CCU UAU UGA-3′, soit Met–Pro–Tyr, puis stop. Lire directement le brin transcrit (TAC = Tyr…) est l'erreur classique.
+
+T: Brassage interchromosomique | P: 1 | CH: Méiose | TY: cours
+Q: Au cours de la méiose, le brassage interchromosomique résulte :
++ de la répartition au hasard des chromosomes homologues de chaque paire lors de l'anaphase I
+- des crossing-over de la prophase I
+- de la séparation des chromatides à l'anaphase II
+- de la fécondation
+- de la réplication de l'ADN
+E: À l'anaphase I, chaque paire d'homologues se sépare indépendamment des autres : 2ⁿ combinaisons possibles de chromosomes. Les crossing-over (prophase I) réalisent le brassage intrachromosomique.
+
+## Physique
+T: Altitude géostationnaire | P: 2 | CH: Satellites | TY: raisonnement
+Q: Un satellite géostationnaire a une période T = 86 400 s. On donne G·M_Terre = 4,0×10¹⁴ m³·s⁻² et R_Terre = 6 400 km. Son altitude est d'environ :
++ 36 000 km
+- 42 000 km
+- 6 400 km
+- 3 600 km
+- 360 000 km
+E: r³ = GM·T²/(4π²) = 4,0×10¹⁴ × 7,46×10⁹ / 39,5 ≈ 7,6×10²² m³, donc r ≈ 4,2×10⁷ m = 42 000 km. Il s'agit du rayon de l'orbite, mesuré depuis le centre de la Terre. L'altitude vaut r − R ≈ 36 000 km.
+
+T: Énergie d'un pendule élastique | P: 1 | CH: Oscillateurs | TY: cours
+Q: L'énergie mécanique d'un pendule élastique horizontal non amorti :
++ se conserve : elle se transforme sans cesse d'énergie cinétique en énergie potentielle élastique, et inversement
+- diminue au cours du temps
+- est maximale à la position d'équilibre
+- est égale à l'énergie potentielle élastique, qui est maximale à l'équilibre
+- est égale à l'énergie cinétique, qui est constante
+E: Sans frottement, Em = ½mv² + ½kx² = ½kXm² reste constante. À l'équilibre (x = 0), l'énergie est entièrement cinétique ; aux positions extrêmes, elle est entièrement potentielle.
+
+T: Sommet de la trajectoire | P: 1.5 | CH: Mécanique | TY: piège
+Q: Un projectile est lancé avec une vitesse oblique, sans frottement. Au sommet de sa trajectoire :
++ sa vitesse est horizontale et non nulle, et son accélération vaut g
+- sa vitesse est nulle
+- son accélération est nulle
+- sa vitesse est nulle et son accélération vaut g
+- sa vitesse est verticale
+E: La composante horizontale de la vitesse, v₀·cos α, est constante : elle n'est jamais nulle. Au sommet, seule la composante verticale s'annule. L'accélération vaut g en tout point.
+
+T: Temps pour atteindre E/2 | P: 1.5 | CH: Dipôle RC | TY: raisonnement
+Q: Lors de la charge d'un condensateur (τ = 10 ms), la date à laquelle uC atteint E/2 est :
++ t = τ·ln 2 ≈ 6,9 ms
+- t = τ/2 = 5 ms
+- t = τ = 10 ms
+- t = 5τ = 50 ms
+- t ≈ 3,5 ms
+E: uC = E(1 − e^(−t/τ)) = E/2 donne e^(−t/τ) = 1/2, donc t = τ ln 2 ≈ 0,69 × 10 = 6,9 ms. La courbe n'est pas une droite : on ne peut pas prendre τ/2.
+
+T: Désintégration β⁻ | P: 1 | CH: Radioactivité | TY: cours
+Q: Lors d'une désintégration β⁻ :
++ un neutron se transforme en proton : Z augmente de 1 et A ne change pas
+- un proton se transforme en neutron
+- A diminue de 4
+- Z diminue de 1
+- un noyau d'hélium est émis
+E: β⁻ : n → p + e⁻ + antineutrino. Le noyau fils a pour numéro atomique Z + 1 et garde le même nombre de masse A. C'est en β⁺ que le proton se transforme en neutron ; en α, un noyau d'hélium est émis et A diminue de 4.
+
+## Chimie
+T: Réactif limitant et volume de gaz | P: 2 | CH: Calculs de base | TY: raisonnement
+Q: On fait réagir 2,4 g de magnésium (M = 24 g/mol) avec 100 mL d'acide chlorhydrique à 1,0 mol/L : Mg + 2H⁺ → Mg²⁺ + H₂ (Vm = 24 L/mol). On obtient :
++ 1,2 L de H₂, et H⁺ est le réactif limitant
+- 2,4 L de H₂, et Mg est le réactif limitant
+- 1,2 L de H₂, et Mg est le réactif limitant
+- 0,6 L de H₂
+- 2,4 L de H₂, et H⁺ est le réactif limitant
+E: n(Mg) = 0,10 mol et n(H⁺) = 0,10 mol. Mg exige 2 H⁺ : 0,10 − x = 0 donne x = 0,10 et 0,10 − 2x = 0 donne x = 0,05. Donc x_max = 0,05 mol et H⁺ est limitant. V(H₂) = 0,05 × 24 = 1,2 L.
+
+T: Critère de spontanéité | P: 1 | CH: Thermochimie | TY: cours
+Q: À température et pression constantes, une réaction est spontanée si :
++ ΔG < 0
+- ΔH > 0
+- ΔS < 0
+- ΔG > 0
+- ΔG = 0
+E: L'enthalpie libre ΔG = ΔH − TΔS doit être négative. ΔG = 0 correspond à l'équilibre. Le signe de ΔH ou de ΔS seul ne suffit pas.
+
+T: pH d'une base forte | P: 1 | CH: Acide-base | TY: piège
+Q: Le pH d'une solution d'hydroxyde de sodium à 1,0×10⁻² mol/L (à 25 °C) vaut :
++ 12
+- 2
+- 10
+- 7
+- 14
+E: Base forte : [HO⁻] = 10⁻² mol/L. [H₃O⁺] = 10⁻¹⁴/10⁻² = 10⁻¹² mol/L, donc pH = 12. Répondre 2, c'est calculer −log[HO⁻], c'est-à-dire le pOH.
+
+T: Volume de dioxygène | P: 1.5 | CH: Cinétique | TY: raisonnement
+Q: La décomposition totale de 10 mL d'eau oxygénée, 2H₂O₂ → 2H₂O + O₂, libère au final 24 mL de O₂ (Vm = 24 L/mol). La concentration initiale en H₂O₂ et le volume de O₂ à t½ sont :
++ 0,20 mol/L et 12 mL
+- 0,10 mol/L et 12 mL
+- 0,40 mol/L et 12 mL
+- 0,20 mol/L et 6 mL
+- 0,10 mol/L et 24 mL
+E: n(O₂) = 0,024/24 = 1,0×10⁻³ mol, donc n(H₂O₂) = 2 × 10⁻³ mol et c = 2×10⁻³/0,010 = 0,20 mol/L. À t½, x = x_max/2 : V(O₂) = 12 mL.
+
+T: Quotient de réaction | P: 1 | CH: Équilibre | TY: cours
+Q: Pour CH₃COOH(aq) + H₂O(l) ⇌ CH₃COO⁻(aq) + H₃O⁺(aq), le quotient de réaction s'écrit :
++ Qr = [CH₃COO⁻][H₃O⁺] / [CH₃COOH]
+- Qr = [CH₃COO⁻][H₃O⁺] / ([CH₃COOH][H₂O])
+- Qr = [CH₃COOH] / ([CH₃COO⁻][H₃O⁺])
+- Qr = [CH₃COO⁻] + [H₃O⁺] − [CH₃COOH]
+- Qr = [CH₃COO⁻] / [CH₃COOH]
+E: Produits au numérateur, réactifs au dénominateur, chacun avec son coefficient en exposant. L'eau, qui est le solvant, n'apparaît pas.
+
+## Maths
+T: Distance d'un point à un plan | P: 1.5 | CH: Géométrie | TY: raisonnement
+Q: La distance du point A(1 ; 2 ; 3) au plan P : 2x − y + 2z + 1 = 0 vaut :
++ 7/3
+- 2
+- 7/9
+- 7
+- 1/3
+E: d = |2×1 − 2 + 2×3 + 1| / √(4 + 1 + 4) = 7/3.
+
+T: y′ = ay + b | P: 1 | CH: Équations différentielles | TY: cours
+Q: Soient a ≠ 0 et b deux réels. Les solutions de l'équation y′ = ay + b sont les fonctions :
++ x ↦ Ce^(ax) − b/a, C réel
+- x ↦ Ce^(ax) + b/a
+- x ↦ Ce^(−ax) − b/a
+- x ↦ Ce^(ax) + b
+- x ↦ ae^(Cx) − b
+E: La solution constante vérifie 0 = ay + b, soit y = −b/a. On lui ajoute les solutions de y′ = ay, qui sont les Ce^(ax).
+
+T: Argument d'un complexe | P: 1.5 | CH: Nombres complexes | TY: piège
+Q: Un argument de z = −1 − i est :
++ −3π/4
+- π/4
+- −π/4
+- 3π/4
+- −π/2
+E: |z| = √2, cos θ = −1/√2 et sin θ = −1/√2 : θ = −3π/4 (à 2π près). Le piège est de calculer arctan(−1/−1) = arctan 1 = π/4 sans tenir compte des signes : le point est dans le 3e quadrant.
+
+T: Loi binomiale | P: 2 | CH: Probabilités | TY: raisonnement
+Q: On répète 5 fois, de façon indépendante, une épreuve dont la probabilité de succès est 1/3. La probabilité d'obtenir exactement 2 succès est :
++ 80/243
+- 8/243
+- 40/243
+- 1/9
+- 2/5
+E: P(X = 2) = C(5,2)·(1/3)²·(2/3)³ = 10 × 1/9 × 8/27 = 80/243. Oublier le coefficient C(5,2) = 10 donne 8/243.
+
+T: Croissances comparées | P: 1 | CH: Logarithme | TY: cours
+Q: Les limites lim (x→+∞) ln(x)/x et lim (x→0⁺) x·ln x valent respectivement :
++ 0 et 0
+- +∞ et 0
+- 0 et −∞
+- 1 et 0
+- 0 et 1
+E: Ce sont des croissances comparées : x l'emporte sur ln x. ln(x)/x → 0 en +∞ et x·ln x → 0 en 0⁺.

@@ -15,7 +15,7 @@ DONNEES = os.path.join(ICI, "donnees")
 ETAT = os.path.join(DONNEES, "etat.json")
 PORT = int(os.environ.get("QCM_PORT", "8790"))
 CONF = pathlib.Path.home() / ".config/achat-revente"
-ACCES_DEFAUT = {"ouverts": ["blanc-00"], "maj": 0}
+ACCES_DEFAUT = {"ouverts": ["blanc-00", "diag-01", "diag-02", "diag-03", "diag-04", "diag-05", "diag-06", "diag-07", "diag-08", "diag-09", "diag-10"], "maj": 0}
 verrou = threading.Lock()
 
 

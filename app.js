@@ -58,9 +58,9 @@ window.addEventListener("hashchange", route);
 // ---------- accueil (élève) ----------
 function pageAccueil() {
   const mesT = etat.tentatives;
-  const groupes = [["Test de niveau", window.CONCOURS.filter(c => c.id === "blanc-00")],
+  const groupes = [["Tests de niveau", window.CONCOURS.filter(c => c.id === "blanc-00" || c.diag)],
     ["Vrais concours (sujets officiels)", window.CONCOURS.filter(c => !c.blanc)],
-    ["Concours blancs", window.CONCOURS.filter(c => c.blanc && c.id !== "blanc-00")]];
+    ["Concours blancs", window.CONCOURS.filter(c => c.blanc && !c.diag && c.id !== "blanc-00")]];
   vue.className = "";
   vue.innerHTML = `<h1>Bonjour ${echap(ELEVE.nom.split(" ")[0])}</h1>
   <p class="sous">Concours d'accès Médecine · Pharmacie · Dentaire. Le chrono tourne comme le jour J. À la fin, tu vois ta note.</p>
@@ -72,7 +72,7 @@ function pageAccueil() {
     const dernier = faits[0] ? (faits[0].resultat || noter(faits[0])) : null;
     return `<div class="carte${ouvert ? "" : " verrouille"}"${ouvert ? "" : ' aria-disabled="true"'}>
       <h3>${echap(c.titre)}</h3>
-      <div class="meta">${c.reponses.length} QCM · ${c.dureeMin / 60}h · ${c.langue}</div>
+      <div class="meta">${c.reponses.length} QCM · ${c.dureeMin < 60 ? c.dureeMin + " min" : c.dureeMin / 60 + "h"} · ${c.langue}</div>
       <div style="margin-top:8px">${!ouvert ? `<span class="pastille">pas encore ouvert</span>` :
         dernier ? `<span class="pastille ok">dernière note : ${dernier.sur20}/20</span>` : `<span class="pastille att">à faire</span>`}
         ${ouvert && enCours ? ` <span class="pastille att">en cours</span>` : ""}</div>

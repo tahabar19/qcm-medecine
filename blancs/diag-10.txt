@@ -1,0 +1,190 @@
+TITRE: Test de niveau n°10
+DUREE: 40
+
+## SVT
+C: L'oxydation complète d'une mole de glucose libère 2 860 kJ, et sa fermentation alcoolique 234 kJ. L'hydrolyse d'une mole d'ATP libère 30,5 kJ. La respiration produit 36 ATP par glucose, la fermentation 2 ATP.
+T: Rendement énergétique | P: 2 | CH: Énergie | TY: document
+Q: Les rendements énergétiques de la respiration et de la fermentation sont environ :
++ respiration ≈ 38 % ; fermentation ≈ 26 %
+- respiration ≈ 38 % ; fermentation ≈ 2 %
+- respiration ≈ 100 % ; fermentation ≈ 26 %
+- respiration ≈ 62 % ; fermentation ≈ 74 %
+- respiration ≈ 26 % ; fermentation ≈ 38 %
+E: Respiration : 36 × 30,5 / 2 860 = 1 098 / 2 860 ≈ 38 %. Fermentation : 2 × 30,5 / 234 = 61 / 234 ≈ 26 %. Le rendement de la fermentation se calcule sur l'énergie libérée par la fermentation (234 kJ), et non sur les 2 860 kJ du glucose, ce qui donnerait 2 %. Le reste est perdu en chaleur, ou encore stocké dans l'éthanol.
+
+T: Codon et anticodon | P: 1.5 | CH: Expression | TY: piège
+Q: L'anticodon de l'ARNt qui reconnaît le codon 5′-AUG-3′ est :
++ 3′-UAC-5′
+- 3′-TAC-5′
+- 5′-UAC-3′
+- 3′-AUG-5′
+- 5′-ATG-3′
+E: L'anticodon est complémentaire et antiparallèle au codon : en face de 5′-AUG-3′ se trouve 3′-UAC-5′. C'est un ARN, il ne contient pas de T. Écrite dans le sens 5′→3′, la même séquence se lit 5′-CAU-3′, et non 5′-UAC-3′.
+
+T: Trihybridisme | P: 1.5 | CH: Méiose | TY: raisonnement
+Q: Dans le croisement AaBbCc × AaBbCc (trois gènes indépendants, dominance complète), la proportion de descendants de phénotype [ABC] est :
++ 27/64
+- 9/16
+- 1/64
+- 3/4
+- 9/64
+E: Pour chaque gène, P(phénotype dominant) = 3/4. Les gènes étant indépendants : (3/4)³ = 27/64.
+
+T: Origine de la trisomie 21 | P: 1 | CH: Génétique humaine | TY: cours
+Q: La trisomie 21 résulte le plus souvent :
++ d'une non-disjonction des chromosomes 21 lors de la méiose, le plus souvent chez la mère
+- d'une mutation ponctuelle d'un gène du chromosome 21
+- d'un crossing-over inégal
+- d'une anomalie du chromosome X
+- d'une mutation transmise par le père seulement
+E: Lorsque les chromosomes 21 ne se séparent pas en méiose (anaphase I ou II), un gamète reçoit deux chromosomes 21. La fécondation donne alors 47 chromosomes. Le risque augmente avec l'âge de la mère.
+
+T: Transfusion sanguine | P: 1 | CH: Immunologie | TY: application
+Q: Une personne de groupe AB peut recevoir des globules rouges :
++ de tous les groupes du système ABO
+- du groupe AB seulement
+- du groupe O seulement
+- des groupes A et B seulement
+- d'aucun autre groupe que le sien
+E: Une personne du groupe AB porte les antigènes A et B sur ses hématies et n'a donc ni anticorps anti-A ni anti-B dans son plasma. Elle peut recevoir des globules rouges A, B, AB ou O : c'est le receveur universel du système ABO.
+
+## Physique
+C: Une bille lâchée dans un liquide visqueux accélère d'abord, puis sa vitesse se stabilise à v_lim = 0,5 m/s au bout de 1 s environ.
+T: Vitesse limite | P: 1 | CH: Mécanique | TY: document
+Q: Lorsque la vitesse limite est atteinte :
++ la somme des forces (poids, poussée d'Archimède, frottement) est nulle et le mouvement est rectiligne uniforme
+- l'accélération vaut g
+- la force de frottement est nulle
+- le poids est nul
+- la vitesse continue d'augmenter lentement
+E: Vitesse constante en ligne droite signifie accélération nulle. D'après la deuxième loi de Newton, la somme des forces est alors nulle : le frottement, qui augmente avec la vitesse, compense le poids diminué de la poussée d'Archimède.
+
+T: Condensateurs en série | P: 1.5 | CH: Dipôle RC | TY: piège
+Q: Deux condensateurs identiques de 10 µF associés en série sont équivalents à un condensateur de capacité :
++ 5 µF
+- 20 µF
+- 10 µF
+- 100 µF
+- 2,5 µF
+E: En série, ce sont les inverses qui s'ajoutent : 1/C_éq = 1/10 + 1/10, donc C_éq = 5 µF. En parallèle, les capacités s'ajoutent (20 µF). C'est l'inverse des résistances.
+
+T: Activité d'un échantillon | P: 2 | CH: Radioactivité | TY: raisonnement
+Q: Un échantillon contient 1,0×10¹⁸ noyaux d'iode 131 (t½ = 8,0 jours ; ln 2 ≈ 0,69). Son activité est d'environ :
++ 1,0×10¹² Bq
+- 8,7×10¹⁶ Bq
+- 1,25×10¹⁷ Bq
+- 1,0×10⁶ Bq
+- 6,9×10¹⁷ Bq
+E: A = λN avec λ = ln 2/t½, où t½ doit être en secondes : 8 × 86 400 = 6,9×10⁵ s. λ ≈ 0,69/6,9×10⁵ ≈ 1,0×10⁻⁶ s⁻¹, d'où A ≈ 1,0×10¹² Bq. Garder t½ en jours donne 8,7×10¹⁶, ce qui n'est pas une activité en becquerels.
+
+T: Nature du son | P: 1 | CH: Ondes mécaniques | TY: cours
+Q: Le son :
++ est une onde mécanique longitudinale, qui ne se propage pas dans le vide
+- est une onde transversale
+- se propage dans le vide
+- est une onde électromagnétique
+- se propage à 3×10⁸ m/s dans l'air
+E: Le son est une suite de compressions et de dilatations du milieu, dans la direction de propagation : c'est une onde longitudinale. Il lui faut un milieu matériel. Sa célérité est d'environ 340 m/s dans l'air.
+
+T: Énergie dans un circuit LC | P: 2 | CH: Circuits | TY: application
+Q: Dans un circuit LC idéal (L = 50 mH, C = 20 µF), la tension maximale aux bornes du condensateur est 10 V. Quand uC = 6 V, l'intensité vaut :
++ 0,16 A
+- 0,20 A
+- 0,12 A
+- 0,04 A
+- 0,026 A
+E: Conservation de l'énergie : ½C·Um² = ½C·u² + ½L·i². D'où i² = C(Um² − u²)/L = 20×10⁻⁶ × 64 / 0,05 = 0,0256, et i = 0,16 A. 0,20 A est l'intensité maximale (atteinte quand uC = 0).
+
+## Chimie
+C: pH mesurés pour des solutions de même concentration, c = 1,0×10⁻² mol/L : acide chlorhydrique 2,0 ; acide éthanoïque 3,4 ; acide méthanoïque 2,9.
+T: Comparer des acides | P: 1 | CH: Acide-base | TY: document
+Q: On en déduit que :
++ l'acide méthanoïque est plus fort que l'acide éthanoïque, et tous deux sont des acides faibles
+- l'acide éthanoïque est plus fort que l'acide méthanoïque
+- les trois acides sont des acides forts
+- l'acide méthanoïque est un acide fort
+- l'acide chlorhydrique est un acide faible
+E: À concentration égale, l'acide le plus fort donne le pH le plus bas. HCl : pH = −log c = 2, il est totalement dissocié (acide fort). Les deux autres ont un pH supérieur à 2 : ce sont des acides faibles, et l'acide méthanoïque (2,9) est plus dissocié que l'acide éthanoïque (3,4).
+
+T: Pourquoi la vitesse diminue | P: 1 | CH: Cinétique | TY: piège
+Q: Au cours d'une réaction à température constante, la vitesse volumique diminue généralement, parce que :
++ la concentration des réactifs diminue
+- la température diminue
+- le catalyseur est consommé
+- le temps de demi-réaction augmente
+- les produits formés bloquent toujours la réaction
+E: La concentration des réactifs est un facteur cinétique : plus ils sont consommés, moins les chocs efficaces sont fréquents. Un catalyseur est régénéré à la fin de la réaction, il n'est pas consommé.
+
+T: pH d'un acide faible | P: 1.5 | CH: Équilibre | TY: raisonnement
+Q: Une solution d'acide éthanoïque a une concentration de 0,10 mol/L et Ka = 1,6×10⁻⁵ (acide peu dissocié). Son pH vaut environ :
++ 2,9
+- 1,0
+- 4,8
+- 5,8
+- 3,9
+E: L'acide étant peu dissocié, [H₃O⁺]² ≈ Ka·c = 1,6×10⁻⁶, d'où [H₃O⁺] ≈ 1,26×10⁻³ mol/L et pH ≈ 2,9. pH = 1 serait le pH d'un acide fort à la même concentration.
+
+T: Anhydride d'acide | P: 1 | CH: Esters | TY: cours
+Q: Pour obtenir un ester avec un rendement proche de 100 %, on peut remplacer l'acide carboxylique par :
++ son anhydride d'acide
+- un alcool tertiaire
+- de l'eau
+- une base forte
+- une solution plus diluée
+E: L'anhydride d'acide réagit avec l'alcool de façon rapide et totale : (RCO)₂O + R′OH → RCOOR′ + RCOOH. Il ne se forme pas d'eau, donc pas d'hydrolyse de l'ester. Un alcool tertiaire donnerait au contraire un très mauvais rendement.
+
+T: Durée de fonctionnement d'une pile | P: 2 | CH: Piles | TY: application
+Q: Dans une pile, 0,65 g de zinc (M = 65 g/mol, Zn → Zn²⁺ + 2e⁻) est le réactif limitant. La pile débite 50 mA (F = 96 500 C/mol). Elle peut fonctionner pendant environ :
++ 10,7 h
+- 5,4 h
+- 21,4 h
+- 1,1 h
+- 107 h
+E: n(Zn) = 0,010 mol, donc n(e⁻) = 0,020 mol et Q_max = 0,020 × 96 500 = 1 930 C. Δt = Q/I = 1 930/0,050 = 38 600 s ≈ 10,7 h. Oublier le facteur 2 donne 5,4 h.
+
+## Maths
+C: Dans le plan complexe, la rotation r de centre O transforme le point A d'affixe 2 en le point B d'affixe 2i.
+T: Rotation dans ℂ | P: 1.5 | CH: Nombres complexes | TY: document
+Q: L'image par r du point C d'affixe 1 + i a pour affixe :
++ −1 + i
+- 1 − i
+- −1 − i
+- i
+- 2 + 2i
+E: 2i = e^(iθ) × 2 donne e^(iθ) = i : c'est la rotation d'angle π/2, z′ = iz. L'image de C est i(1 + i) = i + i² = −1 + i.
+
+T: Somme de deux dés | P: 1.5 | CH: Probabilités | TY: piège
+Q: On lance deux dés équilibrés. La probabilité que la somme des deux faces soit 7 est :
++ 1/6
+- 1/11
+- 1/12
+- 7/36
+- 1/36
+E: Il y a 36 couples équiprobables, dont 6 donnent 7 : (1,6), (2,5), (3,4), (4,3), (5,2), (6,1). P = 6/36 = 1/6. Le piège est de penser que les 11 sommes possibles (de 2 à 12) sont équiprobables, ce qui donnerait 1/11.
+
+T: Seuil avec ln | P: 1.5 | CH: Logarithme | TY: raisonnement
+Q: Le plus petit entier n tel que (1/2)ⁿ < 10⁻³ est :
++ n = 10
+- n = 3
+- n = 9
+- n = 11
+- n = 1 000
+E: (1/2)ⁿ < 10⁻³ équivaut à 2ⁿ > 1 000, soit n > 3 ln 10 / ln 2 ≈ 9,97. Le plus petit entier est donc n = 10. Vérification : 2⁹ = 512 < 1 000 < 1 024 = 2¹⁰.
+
+T: Intégrale et aire | P: 1 | CH: Intégrales | TY: cours
+Q: Si f est continue et positive sur [a ; b], avec a < b, alors ∫ₐᵇ f(x) dx :
++ est l'aire, en unités d'aire, du domaine limité par la courbe, l'axe des abscisses et les droites x = a et x = b
+- est toujours nulle
+- est négative
+- est égale à f(b) − f(a)
+- est égale à la valeur moyenne de f sur [a ; b]
+E: C'est l'interprétation géométrique de l'intégrale d'une fonction positive. F(b) − F(a) fait intervenir une primitive F, pas f. La valeur moyenne vaut (1/(b − a)) × ∫ₐᵇ f.
+
+T: Somme d'une suite géométrique | P: 1.5 | CH: Suites | TY: application
+Q: (u_n) est géométrique, avec u₀ = 100 et une raison de 0,9 (on donne 0,9¹⁰ ≈ 0,349). La somme S = u₀ + u₁ + … + u₉ vaut environ :
++ 651
+- 1 000
+- 349
+- 586
+- 900
+E: S = u₀ × (1 − q¹⁰)/(1 − q) = 100 × (1 − 0,349)/0,1 = 1 000 × 0,651 ≈ 651. La somme comporte 10 termes (de u₀ à u₉), d'où q¹⁰. 1 000 est la limite de la somme quand le nombre de termes tend vers l'infini.
