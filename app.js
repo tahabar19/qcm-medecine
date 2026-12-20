@@ -13,6 +13,7 @@ function charger() {
 let etat = charger();
 etat.tentatives = etat.tentatives || [];
 etat.envoye = etat.envoye || {};
+if (CFG.depuis) etat.tentatives = etat.tentatives.filter(t => t.debut >= CFG.depuis);  // remise à zéro
 let acces = etat.acces || { ouverts: OUVERTS_DEFAUT, maj: 0 };
 function ecrireLocal() { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch {} }
 function sauver() { ecrireLocal(); planifierEnvoi(); }
@@ -63,7 +64,7 @@ function pageAccueil() {
     ["Concours blancs", window.CONCOURS.filter(c => c.blanc && !c.diag && c.id !== "blanc-00")]];
   vue.className = "";
   vue.innerHTML = `<h1>Bonjour ${echap(ELEVE.nom.split(" ")[0])}</h1>
-  <p class="sous">Concours d'accès Médecine · Pharmacie · Dentaire. Le chrono tourne comme le jour J. À la fin, tu vois ta note.</p>
+  <p class="sous">Concours d'accès Médecine · Pharmacie · Dentaire. Le temps est limité comme le jour J. À la fin, tu vois ta note et le temps passé.</p>
   ${groupes.filter(g => g[1].length).map(([titreG, liste]) => `<h2>${titreG}</h2>
   <div class="grille">${liste.map(c => {
     const ouvert = estOuvert(c.id);
@@ -87,6 +88,13 @@ function pageAccueil() {
 
 // ---------- passage ----------
 let tCourante = null;
+// Temps de travail réel : page visible, fenêtre active, et une action (clic, défilement, touche…) dans les 3 dernières minutes.
+const INACTIF_MS = 3 * 60 * 1000;
+let derniereAction = Date.now();
+["click", "keydown", "scroll", "wheel", "touchstart", "mousemove"].forEach(ev =>
+  document.addEventListener(ev, () => { derniereAction = Date.now(); }, { passive: true, capture: true }));
+window.addEventListener("blur", () => { if (tCourante && !document.hidden) { journal(tCourante, "fenetre-quittee"); sauver(); } });
+window.addEventListener("focus", () => { derniereAction = Date.now(); if (tCourante) { journal(tCourante, "fenetre-revenue"); sauver(); } });
 function journal(t, type, extra = {}) { t.journal.push({ t: Date.now(), actif: Math.round(t.actifS), type, ...extra }); t.maj = Date.now(); }
 function surVisibilite() {
   if (!tCourante) return;
@@ -110,7 +118,6 @@ function pagePasser(id, mode) {
   vue.innerHTML = `
   <div class="haut-epreuve">
     <b>${echap(c.titre)}</b> <span class="pastille">${nomMode(mode)}</span>
-    <span class="chrono" id="chrono">--:--</span>
     ${mode === "complet" ? `<div class="sauts">${c.matieres.map(m => `<button class="btn" data-saut="${m.page}">${m.nom}</button>`).join("")}</div>` : ""}
     <div class="onglets-mobile"><button class="btn" id="voirSujet">Sujet</button><button class="btn" id="voirFeuille">Feuille réponse</button></div>
     <button class="btn principal" id="rendre" style="margin-left:auto">Rendre la copie</button>
@@ -160,15 +167,20 @@ function pagePasser(id, mode) {
     if (confirm(`Rendre la copie ? (${rep}/${n} questions répondues)`)) terminer(t, "rendue");
   };
 
-  const chrono = $("#chrono");
-  let dernier = Date.now();
+  // Le chrono tourne (sans être affiché) quand la page est ouverte ; le travail réel exclut aussi l'inactivité.
+  let dernier = Date.now(), inactif = false;
+  derniereAction = Date.now();
   const tic = () => {
-    const now = Date.now();
-    if (!document.hidden) t.actifS += (now - dernier) / 1000; // le chrono ne compte que quand la page est ouverte
+    const now = Date.now(), dt = (now - dernier) / 1000;
     dernier = now;
+    if (!document.hidden) t.actifS += dt;
+    const focus = typeof document.hasFocus === "function" ? document.hasFocus() : true;
+    const calme = now - derniereAction >= INACTIF_MS;
+    if (!document.hidden && focus && !calme) {
+      t.travailS = (t.travailS || 0) + dt;
+      if (inactif) { inactif = false; journal(t, "reprise-activite"); }
+    } else if (!document.hidden && calme && !inactif) { inactif = true; journal(t, "inactif"); sauver(); }
     const reste = t.dureeS - t.actifS;
-    chrono.textContent = fmtChrono(reste);
-    chrono.className = "chrono" + (reste <= 0 ? " fini" : reste < 600 ? " bientot" : "");
     if (Math.round(t.actifS) % 15 === 0) { t.maj = Date.now(); sauver(); }
     if (reste <= 0) { alert("Temps écoulé ! La copie est ramassée."); terminer(t, "temps-ecoule"); }
   };
@@ -197,7 +209,7 @@ function pageScore(id) {
   vue.innerHTML = `<h1>Ta note — ${echap(c.titre)}</h1>
   <p class="sous">${fmtDate(t.debut)} · ${nomMode(t.mode)}</p>
   <div class="carte"><div class="score-grand">${r.sur20} / 20</div>
-    <div class="meta">soit ${r.total} / ${r.totalSur} points</div>
+    <div class="meta">soit ${r.total} / ${r.totalSur} points · temps passé : ${fmtDuree(t.actifS)}</div>
     ${t.mode === "complet" && r.elimine ? `<p><span class="pastille ko">Note éliminatoire</span> une matière est sous ${c.eliminatoire}/20</p>` : ""}
     <div class="matieres">${r.matieres.map(m => `<div class="carte matiere"><div class="meta">${m.nom}</div><div class="note">${m.sur20}/20</div>
       <div class="barre-prog"><span style="width:${m.sur20 * 5}%;background:${m.elimine ? "var(--rouge)" : "var(--vert)"}"></span></div></div>`).join("")}</div>

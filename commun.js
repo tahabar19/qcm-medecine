@@ -42,6 +42,7 @@ const fmtChrono = s => { s = Math.max(0, Math.ceil(s)); const h = Math.floor(s /
   return (h ? h + ":" : "") + String(m).padStart(2, "0") + ":" + String(x).padStart(2, "0"); };
 const fmtDate = ms => new Date(ms).toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
 const nomMode = m => m === "complet" ? "Épreuve complète" : "Entraînement " + m;
+const tempsReel = t => t.travailS !== undefined ? t.travailS : (t.actifS || 0);  // travail réel (anciennes copies : chrono)
 const jourDe = ms => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 
 // ---------- bilan par chapitre (concours blancs : chaque question porte son chapitre) ----------
@@ -122,7 +123,8 @@ function texteJournal(t) {
     const h = new Date(e.t).toLocaleTimeString("fr-FR"), ch = "[" + fmtChrono(e.actif) + "]";
     const txt = { debut: "Début de l'épreuve", reprise: "Reprise de l'épreuve", "page-quittee": "A quitté la page", "page-revenue": "Est revenu sur la page",
       choix: `Q${e.q} : ${e.de ? e.de + " → " : ""}${e.a}`, efface: `Q${e.q} : réponse ${e.de} effacée`, drapeau: `Q${e.q} : ${e.on ? "marquée à revoir" : "plus à revoir"}`,
-      saut: `Aller à ${e.vers}`, fin: e.raison === "temps-ecoule" ? "Fin : temps écoulé" : "Fin : copie rendue" }[e.type] || e.type;
+      saut: `Aller à ${e.vers}`, inactif: "Plus aucune action depuis 3 min (inactif)", "reprise-activite": "Reprise de l'activité",
+      "fenetre-quittee": "A changé de fenêtre ou d'application", "fenetre-revenue": "Est revenu sur la fenêtre", fin: e.raison === "temps-ecoule" ? "Fin : temps écoulé" : "Fin : copie rendue" }[e.type] || e.type;
     return `${h} ${ch} ${txt}`;
   }).join("\n");
 }
