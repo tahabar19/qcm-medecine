@@ -1,0 +1,514 @@
+TITRE: Concours blanc n°5 — traduction, muscle, RC, ondes, datation, cinétique, équilibres, ln
+## SVT
+T: Traduction | P: 1
+Q: Au cours de la traduction, le ribosome se déplace sur l'ARNm :
++ dans le sens 5' → 3', d'un codon à la fois
+- dans le sens 3' → 5', d'un codon à la fois
+- dans le sens 5' → 3', d'un nucléotide à la fois
+- dans les deux sens, au hasard
+- uniquement entre deux codons stop
+E: Le ribosome lit l'ARNm de 5' vers 3', codon par codon, du codon initiateur AUG jusqu'à un codon stop.
+
+T: Code génétique | P: 1.5
+Q: Une partie d'ARNm comporte 300 nucléotides, du codon AUG au codon stop inclus. Le polypeptide formé (méthionine comprise) contient :
++ 99 acides aminés
+- 100 acides aminés
+- 300 acides aminés
+- 150 acides aminés
+- 98 acides aminés
+E: 300/3 = 100 codons, dont le dernier est un codon stop qui ne code aucun acide aminé : 99 acides aminés.
+
+T: Traduction | P: 1
+Q: Un polysome (polyribosome) est :
++ un ensemble de ribosomes qui traduisent en même temps un même ARNm
+- un ribosome qui traduit plusieurs ARNm différents
+- un ensemble d'ARNt chargés d'acides aminés
+- une association de plusieurs chromosomes
+- une protéine formée de plusieurs chaînes
+E: Plusieurs ribosomes lisent le même ARNm l'un derrière l'autre : de nombreuses copies de la protéine sont produites rapidement.
+
+T: Maturation de l'ARN | P: 1
+Q: Chez les eucaryotes, la maturation de l'ARN pré-messager consiste notamment à :
++ éliminer les introns et rabouter les exons
+- éliminer les exons et rabouter les introns
+- remplacer les U par des T
+- ajouter le codon initiateur AUG
+- dupliquer l'ARN avant sa sortie du noyau
+E: Épissage : les introns (non codants) sont retirés dans le noyau ; l'ARNm mature ne contient que les exons.
+
+T: Mutations | P: 1.5
+Q: La délétion d'un seul nucléotide au début de la séquence codante d'un gène entraîne en général :
++ un décalage du cadre de lecture qui modifie tous les acides aminés suivants
+- le remplacement d'un seul acide aminé
+- aucune modification de la protéine
+- la perte d'un seul acide aminé
+- la duplication du gène
+E: Le cadre de lecture (lecture par 3) est décalé ; on obtient souvent un codon stop prématuré et une protéine non fonctionnelle.
+
+T: Hérédité autosomique dominante | P: 1.5
+Q: Une maladie est autosomique dominante. Un parent malade hétérozygote a un enfant avec une personne saine. La probabilité que l'enfant soit malade est :
++ 1/2
+- 1/4
+- 3/4
+- 1
+- 0
+E: Mm × mm : enfants Mm (malades) 1/2 et mm (sains) 1/2.
+
+T: Arbre généalogique | P: 1
+Q: Deux parents sains ont un enfant malade. On peut affirmer que l'allèle de la maladie est :
++ récessif
+- dominant
+- forcément lié au chromosome X
+- forcément lié au chromosome Y
+- codominant
+E: Les parents portent l'allèle sans l'exprimer : il est masqué, donc récessif. Pour la localisation (autosome ou X), il faut d'autres indices.
+
+T: Anomalies chromosomiques | P: 1
+Q: La trisomie 21 libre résulte le plus souvent :
++ d'une non-disjonction des chromosomes 21 au cours de la méiose
+- d'une mutation ponctuelle d'un gène du chromosome 21
+- de la perte d'un chromosome 21
+- d'une translocation entre les chromosomes X et Y
+- d'une erreur de la réplication de l'ADN
+E: Les deux chromosomes 21 (ou les chromatides) ne se séparent pas : un gamète porte 2 chromosomes 21, et l'embryon en a 3.
+
+T: Contraction musculaire | P: 1
+Q: Lors de l'excitation d'une fibre musculaire, les ions Ca²⁺ :
++ sont libérés par le réticulum sarcoplasmique et se fixent sur la troponine
+- sont libérés par les mitochondries et se fixent sur la myosine
+- sont pompés vers le réticulum sarcoplasmique
+- se fixent sur l'ATP pour l'hydrolyser
+- entrent dans le noyau de la fibre
+E: Le Ca²⁺ fixé sur la troponine déplace la tropomyosine et démasque les sites de fixation de la myosine sur l'actine.
+
+T: Contraction musculaire | P: 1.5
+Q: La rigidité cadavérique s'explique par :
++ l'absence d'ATP, qui empêche le détachement des têtes de myosine de l'actine
+- un excès d'ATP, qui bloque les têtes de myosine
+- l'absence de Ca²⁺ dans le cytoplasme
+- la destruction des filaments d'actine
+- la fermentation lactique dans le muscle
+E: C'est la fixation d'une nouvelle molécule d'ATP qui libère la tête de myosine. Sans ATP, les ponts actine-myosine restent fixés.
+
+T: Régénération de l'ATP | P: 1
+Q: La phosphocréatine permet de régénérer l'ATP :
++ très rapidement, par transfert de son phosphate à l'ADP
+- lentement, grâce à la chaîne respiratoire
+- à partir du glycogène, par la glycolyse
+- en consommant du dioxygène
+- en produisant de l'acide lactique
+E: Phosphocréatine + ADP → créatine + ATP : la voie la plus rapide, mais les réserves sont épuisées en quelques secondes.
+
+T: Mémoire immunitaire | P: 1
+Q: Par rapport à la réponse primaire, la réponse immunitaire secondaire (après un rappel de vaccin) est :
++ plus rapide, plus intense et plus durable, grâce aux cellules mémoire
+- plus lente et moins intense
+- identique à la réponse primaire
+- non spécifique
+- réalisée sans lymphocytes
+E: Les lymphocytes B et T mémoire formés lors du premier contact se réactivent vite et en grand nombre.
+
+T: Anticorps | P: 1
+Q: Une molécule d'anticorps (immunoglobuline G) est formée de :
++ deux chaînes lourdes et deux chaînes légères, avec deux sites de fixation de l'antigène
+- une chaîne lourde et une chaîne légère, avec un seul site de fixation
+- quatre chaînes identiques
+- deux chaînes lourdes seulement
+- une seule chaîne repliée
+E: Structure en Y : 2 chaînes H et 2 chaînes L reliées par des ponts disulfure ; les régions variables forment 2 sites anticorps identiques.
+
+T: Phagocytose | P: 1
+Q: Les étapes de la phagocytose sont, dans l'ordre :
++ adhésion, ingestion, digestion, rejet des déchets
+- ingestion, adhésion, digestion, rejet des déchets
+- digestion, adhésion, ingestion, rejet des déchets
+- adhésion, digestion, ingestion, rejet des déchets
+- ingestion, digestion, adhésion, rejet des déchets
+E: Le phagocyte adhère au microbe, l'englobe (phagosome), le digère grâce aux lysosomes, puis rejette les débris (exocytose).
+
+## Physique
+C: Un condensateur de capacité C = 5 µF, initialement déchargé, se charge à travers un conducteur ohmique R = 2 kΩ sous une tension E = 10 V. On donne e⁻¹ ≈ 0,37 et ln 100 ≈ 4,6.
+T: Dipôle RC | P: 1
+Q: La constante de temps du circuit vaut :
++ 10 ms
+- 1 ms
+- 0,4 s
+- 2,5 ms
+- 100 ms
+E: τ = RC = 2·10³ × 5·10⁻⁶ = 10⁻² s = 10 ms.
+
+T: Dipôle RC | P: 1
+Q: À la date t = τ, la tension aux bornes du condensateur est environ :
++ 6,3 V
+- 3,7 V
+- 10 V
+- 5 V
+- 0 V
+E: u_C = E(1 − e^(−t/τ)) ; à t = τ : 10 × (1 − 0,37) = 6,3 V (63 % de E).
+
+T: Dipôle RC | P: 1.5
+Q: L'énergie stockée dans le condensateur en fin de charge est :
++ 0,25 mJ
+- 0,5 mJ
+- 25 mJ
+- 50 µJ
+- 2,5 J
+E: E_e = ½·C·E² = 0,5 × 5·10⁻⁶ × 100 = 2,5·10⁻⁴ J = 0,25 mJ.
+
+T: Dipôle RC | P: 1.5
+Q: La durée nécessaire pour que le condensateur soit chargé à 99 % est environ :
++ 46 ms
+- 10 ms
+- 50 ms
+- 99 ms
+- 4,6 ms
+E: 1 − e^(−t/τ) = 0,99 ⇒ e^(−t/τ) = 0,01 ⇒ t = τ·ln100 ≈ 4,6τ = 46 ms (on dit en pratique « 5τ »).
+
+C: La demi-vie du carbone 14 est t½ = 5 730 ans.
+T: Datation | P: 1
+Q: Un os ne contient plus que le quart du carbone 14 d'un os actuel. Son âge est environ :
++ 11 460 ans
+- 5 730 ans
+- 22 920 ans
+- 1 432 ans
+- 17 190 ans
+E: 1/4 = (1/2)² : 2 demi-vies, soit 2 × 5 730 = 11 460 ans.
+
+T: Datation | P: 1.5
+Q: Un charbon de bois a une activité en carbone 14 égale à 1/8 de celle d'un bois vivant. Son âge est environ :
++ 17 190 ans
+- 11 460 ans
+- 45 840 ans
+- 716 ans
+- 5 730 ans
+E: 1/8 = (1/2)³ : 3 demi-vies, soit 3 × 5 730 = 17 190 ans.
+
+C: Une onde progressive sinusoïdale de fréquence N = 50 Hz se propage le long d'une corde à la célérité v = 10 m/s.
+T: Ondes mécaniques | P: 1
+Q: La longueur d'onde est :
++ 0,2 m
+- 5 m
+- 500 m
+- 2 m
+- 0,02 m
+E: λ = v/N = 10/50 = 0,2 m.
+
+T: Ondes mécaniques | P: 1.5
+Q: Deux points de la corde séparés de 0,3 m dans le sens de propagation vibrent :
++ en opposition de phase
+- en phase
+- en quadrature de phase
+- avec des fréquences différentes
+- avec des amplitudes de signes opposés et des périodes différentes
+E: d/λ = 0,3/0,2 = 1,5 : un nombre impair de demi-longueurs d'onde, donc opposition de phase.
+
+T: Ondes mécaniques | P: 1
+Q: Le retard du second point par rapport au premier est :
++ 30 ms
+- 3 ms
+- 0,3 s
+- 1,5 s
+- 20 ms
+E: τ = d/v = 0,3/10 = 0,03 s = 30 ms (c'est aussi 1,5 période, avec T = 20 ms).
+
+C: Un solide de masse m = 2 kg, au repos sur un plan horizontal, est tiré par une force horizontale F = 10 N. Il subit une force de frottement constante f = 2 N.
+T: Deuxième loi de Newton | P: 1
+Q: L'accélération du solide est :
++ 4 m/s²
+- 5 m/s²
+- 6 m/s²
+- 1 m/s²
+- 8 m/s²
+E: m·a = F − f ⇒ a = (10 − 2)/2 = 4 m/s².
+
+T: Deuxième loi de Newton | P: 1
+Q: La vitesse du solide au bout de 3 s est :
++ 12 m/s
+- 18 m/s
+- 4 m/s
+- 36 m/s
+- 15 m/s
+E: Mouvement rectiligne uniformément accéléré depuis le repos : v = a·t = 4 × 3 = 12 m/s.
+
+C: Un pendule simple a une longueur ℓ = 0,4 m ; g = 10 m/s².
+T: Pendule simple | P: 1
+Q: La période des petites oscillations est environ :
++ 1,26 s
+- 0,4 s
+- 2,5 s
+- 0,63 s
+- 12,6 s
+E: T = 2π√(ℓ/g) = 2π√0,04 = 2π × 0,2 ≈ 1,26 s.
+
+T: Pendule simple | P: 1
+Q: Si la longueur du pendule est multipliée par 4, sa période est :
++ multipliée par 2
+- multipliée par 4
+- divisée par 2
+- multipliée par 16
+- inchangée
+E: T est proportionnelle à √ℓ : √4 = 2.
+
+T: Énergie de liaison | P: 2
+Q: Le défaut de masse du noyau d'hélium 4 est Δm = 0,0304 u (1 u ≈ 931,5 MeV/c²). Son énergie de liaison par nucléon est environ :
++ 7,1 MeV/nucléon
+- 28,3 MeV/nucléon
+- 14,2 MeV/nucléon
+- 3,5 MeV/nucléon
+- 0,0076 MeV/nucléon
+E: E_l = Δm·c² = 0,0304 × 931,5 ≈ 28,3 MeV, divisée par A = 4 nucléons : ≈ 7,1 MeV/nucléon.
+
+## Chimie
+T: Cinétique | P: 1.5
+Q: Un réactif disparaît selon une loi exponentielle (ordre 1) avec t½ = 10 min. Sa concentration initiale est 0,1 mol/L. Au bout de 30 min, elle vaut :
++ 0,0125 mol/L
+- 0,025 mol/L
+- 0,033 mol/L
+- 0,05 mol/L
+- 0 mol/L
+E: 30 min = 3 demi-vies (pour l'ordre 1, t½ ne dépend pas de la concentration) : 0,1/2³ = 0,0125 mol/L.
+
+T: Vitesse de réaction | P: 1
+Q: Au cours d'une réaction à température constante, la vitesse volumique de réaction en général :
++ diminue, car la concentration des réactifs diminue
+- augmente, car la concentration des produits augmente
+- reste constante
+- s'annule dès le temps de demi-réaction
+- augmente puis diminue toujours
+E: La concentration des réactifs est un facteur cinétique : quand elle baisse, la vitesse (pente de x(t)/V) diminue.
+
+T: Conductimétrie | P: 1.5
+Q: Une solution de chlorure de sodium a une concentration c = 1,0·10⁻³ mol/L. Données : λ(Na⁺) = 5,0 mS·m²/mol et λ(Cl⁻) = 7,6 mS·m²/mol. La conductivité de cette solution est :
++ 12,6 mS/m
+- 12,6 S/m
+- 1,26 mS/m
+- 126 mS/m
+- 2,6 mS/m
+E: c = 10⁻³ mol/L = 1 mol/m³. σ = (λ_Na⁺ + λ_Cl⁻)·c = 12,6·10⁻³ × 1 = 12,6·10⁻³ S/m.
+
+C: Synthèse de l'ammoniac : N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), réaction exothermique.
+T: Déplacement d'équilibre | P: 1
+Q: Une augmentation de la pression (à température constante) :
++ déplace l'équilibre dans le sens de formation de NH₃
+- déplace l'équilibre dans le sens de décomposition de NH₃
+- ne modifie pas l'équilibre
+- augmente la constante d'équilibre
+- arrête la réaction
+E: Le Chatelier : l'équilibre se déplace vers le côté qui a le moins de moles de gaz (4 → 2), donc vers NH₃. K ne dépend que de la température.
+
+T: Déplacement d'équilibre | P: 1.5
+Q: Une augmentation de la température :
++ déplace l'équilibre dans le sens inverse (décomposition de NH₃) et diminue K
+- déplace l'équilibre dans le sens direct et augmente K
+- ne change ni l'équilibre ni K
+- augmente K sans déplacer l'équilibre
+- rend la réaction totale
+E: Le système s'oppose à l'élévation de température en favorisant le sens endothermique, ici le sens inverse : K diminue.
+
+T: Constante d'équilibre acide-base | P: 2
+Q: La constante d'équilibre de la réaction CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺ (pKₐ₁ = 4,8 ; pKₐ₂ = 9,2) vaut :
++ 10⁴·⁴
+- 10⁻⁴·⁴
+- 10¹⁴
+- 10⁻¹⁴
+- 10⁹·²
+E: K = Kₐ₁/Kₐ₂ = 10^(pKₐ₂ − pKₐ₁) = 10^(9,2 − 4,8) = 10⁴·⁴ ≈ 2,5·10⁴ : la réaction est pratiquement totale.
+
+T: Diagramme de prédominance | P: 1
+Q: Dans une solution de pH = 6, pour le couple CH₃COOH/CH₃COO⁻ (pKₐ = 4,8), l'espèce prédominante est :
++ CH₃COO⁻
+- CH₃COOH
+- les deux en quantités égales
+- H₃O⁺
+- on ne peut pas savoir
+E: pH > pKₐ : la base conjuguée prédomine.
+
+T: Mélange acide fort / base forte | P: 2
+Q: On mélange 10 mL d'acide chlorhydrique à 0,1 mol/L et 5 mL de soude à 0,1 mol/L. Le pH du mélange est environ (log 3 ≈ 0,48) :
++ 1,5
+- 1,0
+- 7
+- 2,0
+- 12,5
+E: n(H₃O⁺) restant = 10⁻³ − 5·10⁻⁴ = 5·10⁻⁴ mol dans 15 mL : [H₃O⁺] = 1/30 mol/L, donc pH = log 30 = 1 + log 3 ≈ 1,48.
+
+T: Dilution | P: 1
+Q: On dilue 10 fois une solution d'acide chlorhydrique de pH = 2. Le pH devient :
++ 3
+- 1
+- 2
+- 20
+- 0,2
+E: Acide fort : [H₃O⁺] passe de 10⁻² à 10⁻³ mol/L, donc pH = 3.
+
+T: Estérification | P: 2
+Q: On fait réagir 1 mol d'acide éthanoïque avec 3 mol d'éthanol (K = 4). La quantité d'ester obtenue à l'équilibre est environ :
++ 0,90 mol
+- 0,67 mol
+- 1 mol
+- 3 mol
+- 0,33 mol
+E: x²/((1 − x)(3 − x)) = 4 ⇒ 3x² − 16x + 12 = 0 ⇒ x ≈ 0,90 mol. Un excès d'alcool augmente le rendement (67 % → 90 %).
+
+T: Anhydride d'acide | P: 1
+Q: Remplacer l'acide carboxylique par son anhydride dans la synthèse d'un ester permet :
++ d'obtenir une réaction rapide et totale
+- d'obtenir une réaction limitée avec K = 4
+- de fabriquer un acide carboxylique
+- d'éviter la formation d'ester
+- de réaliser une saponification
+E: Anhydride + alcool → ester + acide carboxylique : réaction totale (pas d'eau formée, donc pas d'hydrolyse).
+
+T: Nomenclature | P: 1
+Q: Le nom de l'ester CH₃–COO–CH₂–CH₃ est :
++ éthanoate d'éthyle
+- propanoate de méthyle
+- éthanoate de méthyle
+- méthanoate de propyle
+- butanoate d'éthyle
+E: La partie acide CH₃–COO– (2 C) donne « éthanoate » ; la partie alcool –CH₂–CH₃ donne « d'éthyle ».
+
+T: Électrolyse | P: 1
+Q: Au cours d'une électrolyse :
++ une oxydation se produit à l'anode, reliée au pôle + du générateur
+- une réduction se produit à l'anode
+- la réaction est spontanée
+- l'anode est reliée au pôle − du générateur
+- aucun générateur n'est nécessaire
+E: L'électrolyse est une transformation forcée, imposée par un générateur. L'anode (+) est le siège d'une oxydation et la cathode (−) celui d'une réduction.
+
+T: Électrolyse | P: 1.5
+Q: Une électrolyse de 2 heures avec I = 0,5 A (F = 96 500 C/mol) fait circuler une quantité d'électrons d'environ :
++ 3,7·10⁻² mol
+- 1,0·10⁻² mol
+- 3600 mol
+- 3,7 mol
+- 1,9·10⁻² mol
+E: Q = I·Δt = 0,5 × 7 200 = 3 600 C ; n(e⁻) = Q/F = 3 600/96 500 ≈ 3,7·10⁻² mol.
+
+## Maths
+T: Complexes | P: 1
+Q: Le nombre complexe (1 + i)/(1 − i) est égal à :
++ i
+- −i
+- 1
+- 1 + i
+- 2i
+E: On multiplie par le conjugué : (1 + i)²/((1 − i)(1 + i)) = 2i/2 = i.
+
+T: Puissance d'un complexe | P: 1.5
+Q: i²⁰²³ est égal à :
++ −i
+- i
+- 1
+- −1
+- 2023i
+E: Les puissances de i se répètent tous les 4 : 2023 = 4 × 505 + 3, donc i²⁰²³ = i³ = −i.
+
+T: Ensemble de points | P: 1.5
+Q: L'ensemble des points M d'affixe z tels que |z − 2| = |z + 2i| est :
++ une droite (la médiatrice du segment [AB] avec A(2) et B(−2i))
+- un cercle de centre A(2)
+- un cercle de centre B(−2i)
+- un point
+- l'ensemble vide
+E: |z − 2| = AM et |z + 2i| = BM ; AM = BM : M est sur la médiatrice de [AB], c'est la droite y = −x.
+
+T: Limites | P: 1.5
+Q: lim (x → +∞) (1 + 2/x)ˣ est égale à :
++ e²
+- 1
+- e
+- 2
+- +∞
+E: (1 + 2/x)ˣ = e^(x·ln(1 + 2/x)) et x·ln(1 + 2/x) → 2, donc la limite est e².
+
+T: Limites | P: 1
+Q: lim (x → 0) sin(3x)/x est égale à :
++ 3
+- 1
+- 0
+- 1/3
+- +∞
+E: sin(3x)/x = 3·sin(3x)/(3x) → 3 × 1 = 3.
+
+T: Étude de fonction | P: 1.5
+Q: Sur ]0 ; +∞[, la fonction f(x) = x·ln x admet un minimum égal à :
++ −1/e
+- 0
+- −e
+- 1/e
+- −1
+E: f'(x) = ln x + 1 = 0 ⇔ x = 1/e ; f(1/e) = (1/e)·(−1) = −1/e.
+
+T: Intégrales | P: 1
+Q: L'intégrale de 1 à e de (ln x)/x dx vaut :
++ 1/2
+- 1
+- e
+- 0
+- 2
+E: Primitive : (ln x)²/2 ; de 1 à e : 1/2 − 0 = 1/2.
+
+T: Intégrales | P: 1
+Q: L'intégrale de 0 à 1 de 1/(1 + x) dx vaut :
++ ln 2
+- 1
+- 1/2
+- ln 3
+- e − 1
+E: Primitive ln(1 + x) : ln 2 − ln 1 = ln 2.
+
+T: Suites arithmétiques | P: 1.5
+Q: (uₙ) est arithmétique de premier terme u₀ = 3 et de raison 2. La somme u₀ + u₁ + … + u₁₀ vaut :
++ 143
+- 130
+- 23
+- 253
+- 120
+E: u₁₀ = 3 + 20 = 23 ; 11 termes : S = 11 × (3 + 23)/2 = 143.
+
+T: Loi binomiale | P: 1.5
+Q: On lance 4 fois une pièce équilibrée. La probabilité d'obtenir au moins une fois « pile » est :
++ 15/16
+- 1/16
+- 1/2
+- 3/4
+- 1/4
+E: Événement contraire « aucun pile » : (1/2)⁴ = 1/16. Donc 1 − 1/16 = 15/16.
+
+T: Dénombrement | P: 1
+Q: Le nombre de codes de 3 chiffres différents formés avec les chiffres 1, 2, 3, 4, 5 est :
++ 60
+- 125
+- 10
+- 15
+- 120
+E: Arrangements : 5 × 4 × 3 = 60 (l'ordre compte, sans répétition).
+
+T: Droite et plan | P: 2
+Q: La droite passant par A(1, 0, 2) et de vecteur directeur u(1, −1, 1) coupe le plan x + y + z = 6 au point :
++ (4, −3, 5)
+- (2, −1, 3)
+- (1, 0, 2)
+- (3, −2, 4)
+- (6, 0, 0)
+E: Point courant (1 + t, −t, 2 + t) ; (1 + t) − t + (2 + t) = 6 ⇒ 3 + t = 6 ⇒ t = 3 ⇒ (4, −3, 5).
+
+T: Plans perpendiculaires | P: 1
+Q: Les plans (P) : 2x − y + 2z = 0 et (Q) : x + 2y + 5 = 0 sont :
++ perpendiculaires
+- parallèles
+- confondus
+- sécants mais non perpendiculaires
+- on ne peut pas savoir
+E: n(2, −1, 2)·n'(1, 2, 0) = 2 − 2 + 0 = 0 : vecteurs normaux orthogonaux, donc plans perpendiculaires.
+
+T: Équations différentielles | P: 1.5
+Q: Les solutions de l'équation différentielle y'' + 4y = 0 sont les fonctions :
++ y = A·cos(2x) + B·sin(2x)
+- y = A·e^(2x) + B·e^(−2x)
+- y = A·cos(4x) + B·sin(4x)
+- y = A·e^(−4x)
+- y = A·cos(x/2) + B·sin(x/2)
+E: y'' + ω²y = 0 avec ω² = 4, donc ω = 2 : y = A·cos(2x) + B·sin(2x).

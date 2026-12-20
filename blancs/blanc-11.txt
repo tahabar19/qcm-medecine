@@ -1,0 +1,508 @@
+TITRE: Concours blanc n°11 — SANS CALCULATRICE (calcul mental, ordres de grandeur, π² ≈ 10, log 2 ≈ 0,3)
+## SVT
+T: Bilan de la respiration | P: 1
+Q: L'équation globale de la respiration cellulaire d'une molécule de glucose est :
++ C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O (+ énergie)
+- C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂
+- C₆H₁₂O₆ → 2 CH₃–CHOH–COOH
+- 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂
+- C₆H₁₂O₆ + 3 O₂ → 3 CO₂ + 3 H₂O
+E: Oxydation complète du glucose. La 2ᵉ équation est la fermentation alcoolique, la 3ᵉ la fermentation lactique, la 4ᵉ la photosynthèse.
+
+T: Quotient respiratoire | P: 1.5
+Q: Le quotient respiratoire QR = volume de CO₂ rejeté / volume de O₂ absorbé, pour l'oxydation du glucose, vaut :
++ 1
+- 0,7
+- 0,8
+- 2
+- 0
+E: 6 CO₂ pour 6 O₂ : QR = 1. Pour les lipides QR ≈ 0,7 ; pour les protides ≈ 0,8.
+
+T: Code génétique | P: 1
+Q: Avec 4 nucléotides différents lus par groupes de 3, le nombre de codons possibles est :
++ 64
+- 12
+- 20
+- 16
+- 81
+E: 4³ = 64 codons : 61 codent les 20 acides aminés (code redondant) et 3 sont des codons stop.
+
+T: Taille d'un gène | P: 1.5
+Q: Une protéine de 150 acides aminés est codée par une séquence codante d'ARNm d'au moins (codon stop compris) :
++ 453 nucléotides
+- 450 nucléotides
+- 150 nucléotides
+- 300 nucléotides
+- 50 nucléotides
+E: 150 codons × 3 = 450 nucléotides, plus 3 pour le codon stop = 453.
+
+T: Composition de l'ADN | P: 1.5
+Q: Un ADN double brin contient 30 % de bases A. Le pourcentage de bases G est :
++ 20 %
+- 30 %
+- 70 %
+- 40 %
+- 10 %
+E: Complémentarité : A = T = 30 %, donc G + C = 40 %, et G = C = 20 %.
+
+T: Méiose | P: 1
+Q: À partir d'une cellule mère de spermatocyte I, la méiose produit :
++ 4 spermatides haploïdes
+- 2 spermatides diploïdes
+- 4 cellules diploïdes
+- 1 ovule et 3 globules polaires
+- 2 cellules haploïdes
+E: Deux divisions successives (méiose I et II) donnent 4 cellules à n chromosomes. Chez la femme : 1 ovocyte et des globules polaires.
+
+T: Hardy-Weinberg | P: 2
+Q: Dans une population en équilibre, la fréquence de l'allèle récessif a est q = 0,1. La fréquence des individus hétérozygotes est :
++ 0,18
+- 0,01
+- 0,81
+- 0,1
+- 0,09
+E: p = 0,9 ; 2pq = 2 × 0,9 × 0,1 = 0,18 (q² = 0,01 de malades ; p² = 0,81 de AA).
+
+T: Probabilités génétiques | P: 1.5
+Q: Deux parents hétérozygotes Aa (maladie autosomique récessive) ont 2 enfants. La probabilité que les deux soient malades est :
++ 1/16
+- 1/4
+- 1/2
+- 1/8
+- 0
+E: Les naissances sont indépendantes : 1/4 × 1/4 = 1/16.
+
+T: Groupes sanguins | P: 1
+Q: Un enfant de groupe O peut-il avoir un parent de groupe AB ?
++ non, car le parent AB transmet forcément A ou B
+- oui, toujours
+- oui, si l'autre parent est O
+- oui, si les deux parents sont AB
+- seulement si l'enfant est une fille
+E: L'enfant O est OO : il a reçu un O de chaque parent. Un parent AB ne possède pas l'allèle O.
+
+T: Immunité | P: 1
+Q: Les cellules qui présentent l'antigène aux lymphocytes T4 sont principalement :
++ les macrophages (et les cellules dendritiques)
+- les hématies
+- les plaquettes
+- les plasmocytes
+- les LTc
+E: Les CPA phagocytent l'antigène, le fragmentent et exposent des peptides associés au CMH II.
+
+T: Réponse primaire | P: 1
+Q: Lors d'un premier contact avec un antigène, la quantité d'anticorps dans le sang :
++ augmente seulement après une phase de latence de plusieurs jours
+- augmente immédiatement
+- reste nulle
+- est maximale dès le premier jour
+- diminue
+E: Le temps de latence correspond à la sélection, la prolifération et la différenciation des lymphocytes.
+
+T: Énergie musculaire | P: 1
+Q: Un muscle de sprinteur, après 10 s d'effort intense, a surtout consommé :
++ sa phosphocréatine
+- ses lipides
+- ses protéines
+- son ADN
+- uniquement son dioxygène
+E: La phosphocréatine fournit l'ATP le plus vite, pendant 5 à 10 s environ. Les lipides sont utilisés lors d'efforts longs et modérés.
+
+T: Fatigue musculaire | P: 1
+Q: Lors d'un effort intense et prolongé, l'acide lactique s'accumule parce que :
++ l'apport de O₂ devient insuffisant et une partie du pyruvate est réduite en lactate
+- la respiration s'accélère trop
+- le muscle produit trop de O₂
+- la phosphocréatine se transforme en lactate
+- le glycogène est absent
+E: La fermentation lactique complète la respiration quand l'apport de O₂ est limitant ; elle régénère le NAD⁺ pour la glycolyse.
+
+T: Mitochondrie | P: 1
+Q: Une cellule très active (fibre cardiaque, par exemple) se caractérise par :
++ un grand nombre de mitochondries riches en crêtes
+- l'absence de mitochondries
+- une absence de réticulum
+- l'absence de glycolyse
+- un noyau très petit
+E: Les besoins en ATP sont élevés : beaucoup de mitochondries, avec de nombreuses crêtes (grande surface de membrane interne).
+
+## Physique
+T: Calcul mental — radioactivité | P: 1
+Q: Un échantillon a une demi-vie de 10 jours. Au bout de 30 jours, son activité est divisée par :
++ 8
+- 3
+- 6
+- 9
+- 30
+E: 30 jours = 3 demi-vies : 2³ = 8.
+
+T: Calcul mental — nombre de noyaux | P: 1.5
+Q: Le nombre de noyaux contenus dans 1 µg de cobalt 60 (M = 60 g/mol ; N_A = 6·10²³ mol⁻¹) est :
++ 1·10¹⁶
+- 1·10¹⁰
+- 6·10¹⁷
+- 3,6·10²⁵
+- 1·10²²
+E: n = 10⁻⁶/60 mol ; N = n·N_A = 10⁻⁶ × 6·10²³/60 = 10¹⁶.
+
+T: Calcul mental — énergie | P: 1
+Q: Une réaction nucléaire a une perte de masse de 0,002 u (1 u ≈ 931,5 MeV/c²). L'énergie libérée est environ :
++ 1,86 MeV
+- 18,6 MeV
+- 0,186 MeV
+- 931,5 MeV
+- 465 MeV
+E: 0,002 × 931,5 = 1,863 MeV.
+
+T: Calcul mental — RC | P: 1
+Q: La constante de temps d'un circuit RC avec R = 4 kΩ et C = 25 µF est :
++ 0,1 s
+- 0,01 s
+- 1 s
+- 100 s
+- 10 ms
+E: τ = 4·10³ × 25·10⁻⁶ = 100·10⁻³ = 0,1 s.
+
+T: Calcul mental — LC | P: 1.5
+Q: Un circuit LC oscille avec T₀ = 2 ms et L = 0,1 H. Avec π² ≈ 10, la capacité vaut :
++ 1 µF
+- 10 µF
+- 0,1 µF
+- 1 mF
+- 4 µF
+E: C = T₀²/(4π²L) = 4·10⁻⁶/(4 × 10 × 0,1) = 10⁻⁶ F.
+
+T: Calcul mental — ressort | P: 1.5
+Q: Un pendule élastique de masse 0,4 kg a une période de 0,4 s. Avec π² ≈ 10, la raideur du ressort est :
++ 100 N/m
+- 10 N/m
+- 40 N/m
+- 1 000 N/m
+- 4 N/m
+E: k = 4π²m/T₀² = 40 × 0,4/0,16 = 100 N/m.
+
+T: Calcul mental — diffraction | P: 1
+Q: λ = 0,5 µm, D = 3 m et a = 0,3 mm. La largeur de la tache centrale est :
++ 1 cm
+- 1 mm
+- 10 cm
+- 0,5 cm
+- 3 cm
+E: L = 2λD/a = 2 × 0,5·10⁻⁶ × 3/(0,3·10⁻³) = 10⁻² m.
+
+T: Calcul mental — onde | P: 1
+Q: Une onde a une longueur d'onde de 2 cm et une période de 0,05 s. Sa célérité est :
++ 0,4 m/s
+- 0,1 m/s
+- 40 m/s
+- 4 m/s
+- 1 m/s
+E: v = λ/T = 0,02/0,05 = 0,4 m/s.
+
+T: Chute verticale | P: 1.5
+Q: Une pierre est lancée vers le bas avec v₀ = 5 m/s (g = 10 m/s², sans frottement). Au bout de 1 s, sa vitesse et la distance parcourue sont :
++ 15 m/s et 10 m
+- 10 m/s et 5 m
+- 15 m/s et 15 m
+- 5 m/s et 5 m
+- 10 m/s et 10 m
+E: v = v₀ + gt = 5 + 10 = 15 m/s ; d = v₀t + ½gt² = 5 + 5 = 10 m.
+
+T: Tir horizontal | P: 1.5
+Q: Une bille est lancée horizontalement à 10 m/s depuis une hauteur de 5 m (g = 10 m/s²). Elle touche le sol à une distance horizontale de :
++ 10 m
+- 5 m
+- 20 m
+- 50 m
+- 1 m
+E: Durée de chute : 5 = ½ × 10 × t² ⇒ t = 1 s ; x = v₀·t = 10 m.
+
+T: Gravitation | P: 1.5
+Q: À une altitude égale au rayon terrestre (h = R), l'intensité de la pesanteur vaut environ (g₀ = 10 m/s² au sol) :
++ 2,5 m/s²
+- 5 m/s²
+- 10 m/s²
+- 1,25 m/s²
+- 0 m/s²
+E: g = g₀·R²/(R + h)² = g₀/4 (la distance au centre double).
+
+T: Énergie magnétique | P: 1
+Q: Une bobine L = 40 mH est traversée par I = 0,5 A. Son énergie magnétique est :
++ 5 mJ
+- 10 mJ
+- 20 mJ
+- 2,5 mJ
+- 0,5 J
+E: Eₘ = ½LI² = 0,5 × 0,04 × 0,25 = 5·10⁻³ J.
+
+T: Énergie cinétique | P: 1
+Q: L'énergie cinétique d'un solide de 2 kg qui se déplace à 3 m/s est :
++ 9 J
+- 6 J
+- 18 J
+- 3 J
+- 36 J
+E: Ec = ½mv² = 0,5 × 2 × 9 = 9 J.
+
+T: Travail du poids | P: 1
+Q: Le travail du poids d'un objet de 2 kg qui descend de 3 m (g = 10 m/s²) est :
++ +60 J
+- −60 J
+- +6 J
+- +20 J
+- 0 J
+E: W = m·g·h = 2 × 10 × 3 = 60 J, positif (travail moteur) quand l'objet descend.
+
+## Chimie
+T: Calcul mental — quantité de matière | P: 1
+Q: 4,6 g d'éthanol (M = 46 g/mol) correspondent à :
++ 0,1 mol
+- 1 mol
+- 0,01 mol
+- 10 mol
+- 0,46 mol
+E: n = m/M = 4,6/46 = 0,1 mol.
+
+T: Calcul mental — dilution | P: 1
+Q: On veut préparer une solution à 0,05 mol/L à partir de 10 mL d'une solution à 1 mol/L. Le volume final doit être :
++ 200 mL
+- 20 mL
+- 50 mL
+- 500 mL
+- 100 mL
+E: C₁V₁ = C₂V₂ ⇒ V₂ = 1 × 10/0,05 = 200 mL (facteur de dilution 20).
+
+T: Calcul mental — pH | P: 1.5
+Q: Le pH d'une solution d'acide fort à 2·10⁻³ mol/L est (log 2 ≈ 0,3) :
++ 2,7
+- 3,3
+- 2,3
+- 3
+- 0,7
+E: pH = −log(2·10⁻³) = 3 − log 2 = 3 − 0,3 = 2,7.
+
+T: Calcul mental — concentration | P: 1.5
+Q: Une solution a un pH de 4,7. Sa concentration en ions H₃O⁺ est (10⁰·³ ≈ 2) :
++ 2·10⁻⁵ mol/L
+- 5·10⁻⁵ mol/L
+- 4,7·10⁻⁵ mol/L
+- 2·10⁻⁴ mol/L
+- 10⁻⁴·⁷ = 0,47 mol/L
+E: 10⁻⁴·⁷ = 10⁰·³ × 10⁻⁵ = 2·10⁻⁵ mol/L.
+
+T: Rapport des formes | P: 1.5
+Q: Pour un couple de pKₐ = 4,8, à pH = 5,8 le rapport [A⁻]/[AH] vaut :
++ 10
+- 1
+- 0,1
+- 1,2
+- 100
+E: pH = pKₐ + log([A⁻]/[AH]) ⇒ log(rapport) = 1 ⇒ rapport = 10.
+
+T: Estérification avec excès | P: 2
+Q: On fait réagir 2 mol d'acide et 1 mol d'alcool primaire (K = 4). Le rendement (par rapport à l'alcool) est environ (√48 ≈ 6,9) :
++ 85 %
+- 67 %
+- 100 %
+- 50 %
+- 95 %
+E: x²/((2 − x)(1 − x)) = 4 ⇒ 3x² − 12x + 8 = 0 ⇒ x = (12 − √48)/6 ≈ 0,85 mol.
+
+T: Électrolyse de l'argent | P: 1.5
+Q: Une quantité d'électricité de 965 C traverse une solution de nitrate d'argent. La masse d'argent déposée est (M(Ag) = 108 g/mol ; F = 96 500 C/mol) :
++ 1,08 g
+- 0,54 g
+- 10,8 g
+- 2,16 g
+- 108 mg
+E: n(e⁻) = 965/96 500 = 0,01 mol ; Ag⁺ + e⁻ → Ag : n(Ag) = 0,01 mol ; m = 1,08 g.
+
+T: Volume molaire | P: 1
+Q: Le volume occupé par 0,5 mol de gaz dans des conditions où V_m = 24 L/mol est :
++ 12 L
+- 48 L
+- 24 L
+- 0,5 L
+- 2,4 L
+E: V = n·V_m = 0,5 × 24 = 12 L.
+
+T: Conductivité | P: 1.5
+Q: Une solution ionique a une concentration c = 0,01 mol/L et une somme des conductivités molaires ioniques Σλ = 15 mS·m²/mol. Sa conductivité est :
++ 0,15 S/m
+- 1,5·10⁻⁴ S/m
+- 15 S/m
+- 1,5 S/m
+- 0,015 S/m
+E: Attention à l'unité : c = 0,01 mol/L = 10 mol/m³. σ = 15·10⁻³ × 10 = 0,15 S/m.
+
+T: Vitesse volumique | P: 1
+Q: Dans 200 mL de mélange, dx/dt = 4·10⁻⁴ mol/min. La vitesse volumique de réaction est :
++ 2·10⁻³ mol·L⁻¹·min⁻¹
+- 8·10⁻⁵ mol·L⁻¹·min⁻¹
+- 2·10⁻⁶ mol·L⁻¹·min⁻¹
+- 0,08 mol·L⁻¹·min⁻¹
+- 4·10⁻⁴ mol·L⁻¹·min⁻¹
+E: v = (1/V)·dx/dt = 4·10⁻⁴/0,2 = 2·10⁻³.
+
+T: Sens d'évolution | P: 1.5
+Q: Pour A + B ⇌ C (K = 10), on a initialement [A] = 0,1 ; [B] = 0,2 ; [C] = 0,01 mol/L. Le système évolue :
++ dans le sens direct, car Qr,i = 0,5 < K
+- dans le sens inverse, car Qr,i = 20 > K
+- dans le sens inverse, car Qr,i = 0,5 < K
+- il est à l'équilibre
+- dans le sens direct, car Qr,i = 2 > K
+E: Qr,i = [C]/([A][B]) = 0,01/0,02 = 0,5 < 10 : sens direct.
+
+T: Pourcentage massique | P: 1
+Q: On dissout 10 g de sel dans 90 g d'eau. Le pourcentage massique de sel dans la solution est :
++ 10 %
+- 11,1 %
+- 9 %
+- 90 %
+- 1 %
+E: 10/(10 + 90) = 10 % (on divise par la masse de la SOLUTION, pas par celle de l'eau).
+
+T: Taux d'avancement | P: 1
+Q: Un acide faible à 0,1 mol/L donne une solution de pH = 3. Son taux d'avancement final est :
++ 1 %
+- 10 %
+- 3 %
+- 0,1 %
+- 30 %
+E: τ = 10⁻³/10⁻¹ = 10⁻² = 1 %.
+
+T: Masse molaire | P: 1
+Q: La masse molaire de l'acide éthanoïque CH₃COOH (C = 12 ; H = 1 ; O = 16 g/mol) est :
++ 60 g/mol
+- 46 g/mol
+- 44 g/mol
+- 58 g/mol
+- 74 g/mol
+E: C₂H₄O₂ : 2 × 12 + 4 × 1 + 2 × 16 = 24 + 4 + 32 = 60 g/mol.
+
+## Maths
+T: Calcul complexe | P: 1
+Q: (1 + i)² est égal à :
++ 2i
+- 2
+- 0
+- 1 + 2i
+- −2i
+E: 1 + 2i + i² = 1 + 2i − 1 = 2i.
+
+T: Module d'une puissance | P: 1
+Q: |(1 + i√3)³| est égal à :
++ 8
+- 2
+- 6
+- 3√3
+- 4
+E: |z³| = |z|³ = 2³ = 8.
+
+T: Exponentielle et logarithme | P: 1
+Q: e^(2 ln 3) est égal à :
++ 9
+- 6
+- 3
+- e⁶
+- 2 + e³
+E: e^(2 ln 3) = e^(ln 9) = 9.
+
+T: Logarithme | P: 1
+Q: ln 8 / ln 2 est égal à :
++ 3
+- 4
+- ln 4
+- 6
+- 2
+E: ln 8 = ln 2³ = 3 ln 2.
+
+T: Limite de suite | P: 1
+Q: lim (n → +∞) 3ⁿ/4ⁿ est égale à :
++ 0
+- +∞
+- 3/4
+- 1
+- 4/3
+E: (3/4)ⁿ avec 0 < 3/4 < 1 : tend vers 0.
+
+T: Limite | P: 1
+Q: lim (x → +∞) (eˣ − x) est égale à :
++ +∞
+- 0
+- −∞
+- 1
+- forme indéterminée sans limite
+E: eˣ − x = x(eˣ/x − 1) et eˣ/x → +∞.
+
+T: Minimum | P: 1
+Q: La fonction f(x) = x² − 4x + 3 a pour minimum :
++ −1, atteint en x = 2
+- 3, atteint en x = 0
+- 0, atteint en x = 1
+- −4, atteint en x = 2
+- −1, atteint en x = −2
+E: f(x) = (x − 2)² − 1.
+
+T: Intégrale | P: 1
+Q: L'intégrale de 1 à 2 de (2x + 1) dx vaut :
++ 4
+- 3
+- 6
+- 5
+- 2
+E: [x² + x] de 1 à 2 = 6 − 2 = 4.
+
+T: Intégrale exponentielle | P: 1.5
+Q: L'intégrale de 0 à 1 de e^(2x) dx vaut :
++ (e² − 1)/2
+- e² − 1
+- 2(e² − 1)
+- e²/2
+- (e − 1)/2
+E: Primitive : e^(2x)/2 ; (e² − 1)/2.
+
+T: Somme | P: 1.5
+Q: 1 + 3 + 5 + … + 19 (somme des 10 premiers nombres impairs) vaut :
++ 100
+- 90
+- 110
+- 55
+- 190
+E: Somme arithmétique : 10 × (1 + 19)/2 = 100 (la somme des n premiers impairs vaut n²).
+
+T: Probabilités | P: 1.5
+Q: On lance deux fois un dé équilibré. La probabilité d'obtenir au moins un 6 est :
++ 11/36
+- 1/3
+- 1/36
+- 12/36
+- 25/36
+E: Contraire « aucun 6 » : (5/6)² = 25/36 ; donc 1 − 25/36 = 11/36.
+
+T: Dénombrement | P: 1
+Q: Le nombre d'anagrammes (avec ou sans signification) du mot MAROC est :
++ 120
+- 25
+- 60
+- 5
+- 3 125
+E: 5 lettres toutes différentes : 5! = 120.
+
+T: Distance | P: 1
+Q: La distance entre A(1, 2, 3) et B(3, 4, 4) est :
++ 3
+- 9
+- √5
+- 5
+- √3
+E: AB = √(2² + 2² + 1²) = √9 = 3.
+
+T: Dérivée | P: 1
+Q: Si f(x) = √x, alors f'(4) vaut :
++ 1/4
+- 1/2
+- 2
+- 4
+- 1/8
+E: f'(x) = 1/(2√x) ; f'(4) = 1/(2 × 2) = 1/4.

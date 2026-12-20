@@ -1,0 +1,27 @@
+QCM Médecine — site d'entraînement (vrais concours : national 2025 et 2021 ; 15 épreuves blanches)
+
+Ouvrir : double-clic sur index.html (ou glisser dans le navigateur).
+Tout est enregistré dans le navigateur, par profil. Bouton « Exporter » dans Historique pour sauvegarder.
+
+Ajouter un concours : mettre les pages dans sujets/<id>/page-01.jpg ... et ajouter un bloc dans donnees.js
+(grille de réponses, points, numéros de questions par matière).
+
+Concours blancs (dossier blancs/) :
+  blanc-00.txt          TEST DE NIVEAU : tous les chapitres du programme, à passer en premier.
+  blanc-01 … blanc-11   blancs thématiques (pièges, documents, sans calculatrice…).
+  blanc-12, blanc-13    dans l'esprit des sujets 2024 et 2026.
+  blanc-14              chapitres peu vus dans les autres blancs.
+  Chaque question est rangée dans un chapitre du programme (blancs/chapitres.py).
+  Après modification d'un blanc : python3 blancs/construire.py  (régénère donnees-blancs.js).
+
+Bilan des lacunes :
+  Dans l'appli : résultat d'une épreuve → « Bilan par chapitre » ; Historique → « Niveau par chapitre ».
+  Sur le PC : python3 blancs/bilan.py  (lit donnees/etat.json, liste les chapitres faibles et les questions ratées)
+  → sert à préparer des concours blancs ciblés.
+
+En ligne (GitHub Pages + Firebase) :
+  Site de l'élève : https://tahabar19.github.io/qcm-medecine/      → il ne voit que les épreuves ouvertes et sa note.
+  Page admin      : https://tahabar19.github.io/qcm-medecine/#/admin → connexion Google ; résultats détaillés, temps,
+                    progression, erreurs, lacunes par chapitre, ouverture des épreuves, export des résultats.
+  config.js        : nom de l'élève, épreuves ouvertes par défaut, configuration Firebase.
+  firestore.rules  : règles de sécurité à coller dans Firebase (fichier gardé sur le PC, pas publié).

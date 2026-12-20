@@ -1,0 +1,511 @@
+TITRE: TEST DE NIVEAU — tous les chapitres du programme (à faire en premier : il repère les acquis et les lacunes)
+// Une à trois questions par chapitre, de la question de cours au calcul type concours.
+// Le bilan par chapitre s'affiche dans le résultat et dans l'historique.
+
+## SVT
+T: Glycolyse | P: 1
+Q: La glycolyse :
++ se déroule dans le hyaloplasme et donne, par glucose, 2 pyruvates, 2 ATP nets et 2 NADH,H⁺
+- se déroule dans la matrice mitochondriale et nécessite du dioxygène
+- produit 36 ATP par molécule de glucose
+- libère 6 CO₂ par molécule de glucose
+- n'a lieu qu'en absence de dioxygène
+E: La glycolyse a lieu dans le hyaloplasme, avec ou sans O₂ : glucose → 2 pyruvates + 2 ATP (bilan net) + 2 NADH,H⁺. Elle ne libère aucun CO₂ : les 6 CO₂ viennent de la décarboxylation du pyruvate (2) et du cycle de Krebs (4).
+
+T: Chaîne respiratoire | P: 1.5
+Q: Dans la mitochondrie, la chaîne respiratoire :
++ réoxyde NADH,H⁺ et FADH₂ et crée un gradient de protons utilisé par l'ATP synthase
+- se situe dans la matrice et libère le CO₂
+- pompe les protons de l'espace intermembranaire vers la matrice
+- a pour accepteur final d'électrons le NAD⁺
+- produit l'acétyl-CoA
+E: La chaîne est dans la membrane interne. Les électrons de NADH,H⁺ et FADH₂ passent jusqu'à l'accepteur final O₂ (qui donne H₂O). L'énergie libérée sert à pomper les protons de la matrice vers l'espace intermembranaire ; leur retour par l'ATP synthase fabrique l'ATP.
+
+T: Contraction musculaire | P: 1
+Q: Lors de la contraction d'une fibre musculaire striée, les ions Ca²⁺ :
++ sont libérés par le réticulum sarcoplasmique et se fixent sur la troponine, ce qui démasque les sites de fixation de la myosine sur l'actine
+- se fixent sur la myosine et hydrolysent la phosphocréatine
+- sont pompés dans le réticulum sarcoplasmique pour déclencher la contraction
+- raccourcissent les filaments d'actine et de myosine
+- sont produits par les mitochondries
+E: Le potentiel d'action fait sortir le Ca²⁺ du réticulum sarcoplasmique. Sa fixation sur la troponine déplace la tropomyosine : les têtes de myosine s'accrochent à l'actine et la font glisser. Les filaments ne raccourcissent pas, c'est le sarcomère qui raccourcit. Le repompage du Ca²⁺ (qui consomme de l'ATP) provoque le relâchement.
+
+T: Cycle cellulaire | P: 1.5
+Q: Une cellule (2n = 8) contient une quantité d'ADN Q en phase G1. En métaphase de mitose, elle possède :
++ 8 chromosomes à deux chromatides et une quantité d'ADN 2Q
+- 16 chromosomes à une chromatide et une quantité d'ADN Q
+- 4 chromosomes à deux chromatides et une quantité d'ADN Q
+- 8 chromosomes à une chromatide et une quantité d'ADN Q
+- 16 chromosomes à deux chromatides et une quantité d'ADN 4Q
+E: La réplication (phase S) double la quantité d'ADN : 2Q. Chaque chromosome a alors deux chromatides. Le nombre de chromosomes (8) ne change pas avant l'anaphase, où les chromatides se séparent.
+
+T: Transcription | P: 1.5
+Q: Un fragment du brin transcrit d'un gène est 3'-TAC GGA CTT-5'. L'ARNm correspondant est :
++ 5'-AUG CCU GAA-3'
+- 5'-ATG CCT GAA-3'
+- 3'-AUG CCU GAA-5'
+- 5'-UAC GGA CUU-3'
+- 5'-UUC AGG CAU-3'
+E: L'ARNm est complémentaire et antiparallèle au brin transcrit, avec U à la place de T : T→A, A→U, C→G, G→C. Face à 3'-TAC GGA CTT-5', on obtient 5'-AUG CCU GAA-3' (qui commence par le codon initiateur AUG).
+
+T: Mutations | P: 2
+Q: La délétion d'un seul nucléotide au milieu de la séquence codante d'un gène entraîne le plus souvent :
++ un décalage du cadre de lecture qui change les acides aminés situés en aval et fait souvent apparaître un codon stop prématuré
+- le remplacement d'un seul acide aminé
+- aucune modification, grâce à la redondance du code génétique
+- la perte d'un seul acide aminé, sans autre changement
+- l'allongement de la protéine d'un acide aminé
+E: Les codons sont lus 3 par 3 sans chevauchement. Retirer 1 nucléotide décale toute la lecture en aval : la séquence d'acides aminés change à partir de la mutation et un codon stop apparaît souvent plus tôt (protéine tronquée). La perte d'un seul acide aminé correspond à une délétion de 3 nucléotides.
+
+T: Génie génétique | P: 1.5
+Q: Pour faire produire de l'insuline humaine par une bactérie, on coupe le plasmide et le fragment d'ADN portant le gène :
++ avec la même enzyme de restriction, ce qui donne des extrémités cohésives complémentaires, puis on les relie avec une ligase
+- avec deux enzymes de restriction quelconques, puis on les relie avec l'ADN polymérase
+- avec une ligase, puis on les relie avec une enzyme de restriction
+- avec l'ARN polymérase, puis on les relie avec la transcriptase inverse
+- avec une hélicase, puis on les relie avec des ribosomes
+E: L'enzyme de restriction coupe au niveau d'une séquence précise (palindromique). Avec la même enzyme, les bouts « collants » du plasmide et du fragment s'apparient ; l'ADN ligase les soude. Le plasmide recombinant est ensuite introduit dans la bactérie.
+
+T: Méiose | P: 1
+Q: Le brassage interchromosomique a lieu :
++ en anaphase I, par la répartition au hasard des chromosomes de chaque paire d'homologues
+- en prophase I, par crossing-over entre chromatides homologues
+- en anaphase II, par la séparation des chromatides sœurs
+- uniquement au moment de la fécondation
+- en métaphase de mitose
+E: En anaphase I, chaque paire d'homologues se sépare indépendamment des autres : c'est le brassage interchromosomique (2ⁿ combinaisons). Le crossing-over de prophase I est le brassage intrachromosomique.
+
+T: Test-cross (gènes liés) | P: 2
+Q: Le test-cross d'une F1 double hétérozygote donne : [AB] 41 % ; [ab] 41 % ; [Ab] 9 % ; [aB] 9 %. On en déduit que :
++ les deux gènes sont liés et distants de 18 cM
+- les deux gènes sont indépendants
+- les deux gènes sont liés et distants de 9 cM
+- les deux gènes sont liés et distants de 82 cM
+- la liaison entre les deux gènes est totale
+E: Des gènes indépendants donneraient 4 × 25 %. Ici deux phénotypes parentaux majoritaires et deux recombinés minoritaires : gènes liés avec crossing-over. Distance = % de recombinés = 9 + 9 = 18 % = 18 cM.
+
+T: Hérédité liée à l'X | P: 1.5
+Q: Le daltonisme est récessif et lié au chromosome X. Une femme conductrice et un homme non daltonien ont un enfant. La probabilité que cet enfant soit un garçon daltonien est :
++ 1/4
+- 1/2
+- 1/8
+- 0
+- 1
+E: XᴰXᵈ × XᴰY donne XᴰXᴰ, XᴰXᵈ, XᴰY, XᵈY avec la même probabilité : 1/4 pour un garçon daltonien (XᵈY). Attention : parmi les garçons seulement, la probabilité serait 1/2.
+
+T: Anomalies chromosomiques | P: 1
+Q: La trisomie 21 :
++ peut venir d'une non-disjonction des chromosomes 21 lors de la méiose d'un parent, et se diagnostique par le caryotype
+- est une maladie monogénique récessive liée à l'X
+- se traduit par un caryotype 45,X
+- est due à une mutation ponctuelle du gène de la β-globine
+- ne touche que les garçons
+E: Un gamète à deux chromosomes 21 (non-disjonction en méiose I ou II) fécondé par un gamète normal donne 47,+21. Le caryotype fœtal (amniocentèse, choriocentèse) donne le diagnostic. 45,X correspond au syndrome de Turner.
+
+T: Hardy-Weinberg | P: 2
+Q: Dans une population à l'équilibre de Hardy-Weinberg, une personne sur 2 500 est atteinte d'une maladie autosomique récessive. La fréquence des hétérozygotes est environ :
++ 1/25 (environ 4 %)
+- 1/50 (2 %)
+- 1/2 500
+- 1/1 250
+- 1/100
+E: q² = 1/2 500 donc q = 1/50 et p = 49/50. Fréquence des hétérozygotes : 2pq = 2 × 49/50 × 1/50 = 98/2 500 ≈ 1/25.
+
+T: Immunité humorale | P: 1
+Q: Les anticorps sont produits par :
++ les plasmocytes, issus de la différenciation des lymphocytes B
+- les lymphocytes T4
+- les lymphocytes T cytotoxiques
+- les macrophages
+- les granulocytes (polynucléaires)
+E: Le LB activé (reconnaissance de l'antigène + interleukines des LT4) prolifère et se différencie en plasmocytes, qui sécrètent les anticorps, et en LB mémoire.
+
+T: VIH / SIDA | P: 1.5
+Q: Le VIH fait s'effondrer à la fois la réponse humorale et la réponse cellulaire, car il détruit :
++ les lymphocytes T4, dont les interleukines sont nécessaires à l'activation des LB et des LT8
+- les lymphocytes B, qui produisent les interleukines
+- uniquement les plasmocytes
+- les globules rouges
+- les lymphocytes T8, qui activent les LT4
+E: Le VIH infecte les cellules portant CD4, surtout les LT4. Sans LT4, plus d'interleukines (IL-2…) : ni les LB ni les LT8 ne sont activés. Les maladies opportunistes apparaissent quand les LT4 chutent.
+
+## Physique
+T: Ondes mécaniques | P: 1
+Q: Une onde progressive se propage le long d'une corde à la célérité v = 5 m/s. Un point M situé à 1,5 m de la source reproduit le mouvement de la source avec un retard de :
++ 0,3 s
+- 3 s
+- 7,5 s
+- 0,03 s
+- 3,3 s
+E: τ = d/v = 1,5/5 = 0,3 s.
+
+T: Diffraction | P: 1.5
+Q: Un laser (λ = 600 nm) éclaire une fente de largeur a = 0,1 mm. L'écran est à D = 2 m. La largeur de la tache centrale vaut :
++ 24 mm
+- 12 mm
+- 2,4 mm
+- 6 mm
+- 48 mm
+E: L = 2λD/a = 2 × 600·10⁻⁹ × 2 / 10⁻⁴ = 2,4·10⁻² m = 24 mm. (12 mm, c'est la demi-largeur λD/a.)
+
+T: Indice de réfraction | P: 1.5
+Q: Cette lumière (λ₀ = 600 nm dans le vide) entre dans un verre d'indice n = 1,5. Dans le verre :
++ sa fréquence ne change pas et sa longueur d'onde vaut 400 nm
+- sa fréquence est divisée par 1,5 et sa longueur d'onde reste 600 nm
+- sa longueur d'onde vaut 900 nm
+- sa vitesse vaut 4,5·10⁸ m/s
+- sa fréquence et sa longueur d'onde sont divisées par 1,5
+E: La fréquence est fixée par la source et ne change jamais. v = c/n = 2·10⁸ m/s et λ = λ₀/n = 600/1,5 = 400 nm.
+
+T: Désintégration β⁻ | P: 1
+Q: Le cobalt ⁶⁰₂₇Co est radioactif β⁻. Le noyau fils est :
++ ⁶⁰₂₈Ni
+- ⁶⁰₂₆Fe
+- ⁵⁶₂₅Mn
+- ⁶¹₂₇Co
+- ⁶⁰₂₇Co*
+E: β⁻ : ⁶⁰₂₇Co → ⁶⁰₂₈Ni + ⁰₋₁e. Conservation de A (60) et de Z (27 = 28 − 1). Un neutron s'est transformé en proton.
+
+T: Loi de décroissance | P: 1.5
+Q: L'activité d'un échantillon d'iode 131 (t½ = 8 jours) vaut 800 MBq. 32 jours plus tard, elle vaut :
++ 50 MBq
+- 200 MBq
+- 100 MBq
+- 25 MBq
+- 0 MBq
+E: 32 jours = 4 demi-vies : 800 / 2⁴ = 800/16 = 50 MBq.
+
+T: Période effective | P: 2
+Q: En médecine nucléaire, un traceur a une période physique de 6 h et une période biologique de 3 h. Sa période effective vaut :
++ 2 h
+- 4,5 h
+- 9 h
+- 3 h
+- 18 h
+E: Les deux éliminations s'ajoutent : λ_eff = λ_p + λ_b, soit 1/T_eff = 1/T_p + 1/T_b = 1/6 + 1/3 = 1/2, d'où T_eff = 2 h. La période effective est toujours plus courte que chacune des deux.
+
+T: Dipôle RC | P: 1
+Q: Un condensateur C = 2 µF se charge à travers R = 5 kΩ sous E = 10 V. La constante de temps et la charge finale valent :
++ τ = 10 ms et Q = 20 µC
+- τ = 10 s et Q = 20 µC
+- τ = 10 ms et Q = 5 µC
+- τ = 2,5 ms et Q = 20 µC
+- τ = 1 ms et Q = 2 µC
+E: τ = RC = 5·10³ × 2·10⁻⁶ = 10⁻² s = 10 ms. Q = C·E = 2·10⁻⁶ × 10 = 2·10⁻⁵ C = 20 µC.
+
+T: Décharge RC | P: 2
+Q: Ce condensateur chargé sous 10 V se décharge dans R. À t = τ, l'énergie qu'il stocke encore vaut (e⁻² ≈ 0,135) :
++ 13,5 µJ
+- 37 µJ
+- 63 µJ
+- 100 µJ
+- 50 µJ
+E: Au départ E₀ = ½CU² = ½ × 2·10⁻⁶ × 100 = 100 µJ. À t = τ, u = U·e⁻¹ ; l'énergie dépend du carré de u : E = E₀·e⁻² ≈ 13,5 µJ. Le piège : 37 µJ (on oublie le carré).
+
+T: Dipôle RL | P: 1.5
+Q: Une bobine (L = 0,2 H ; r = 10 Ω) est en série avec R = 30 Ω sous E = 8 V. En régime permanent, l'intensité et la constante de temps valent :
++ I = 0,2 A et τ = 5 ms
+- I = 0,27 A et τ = 6,7 ms
+- I = 0,2 A et τ = 8 s
+- I = 0,8 A et τ = 20 ms
+- I = 0,2 A et τ = 50 ms
+E: La résistance totale est R + r = 40 Ω. I = E/(R + r) = 8/40 = 0,2 A ; τ = L/(R + r) = 0,2/40 = 5·10⁻³ s. Oublier r donne 0,27 A et 6,7 ms.
+
+T: Circuit LC | P: 1.5
+Q: Un circuit LC idéal a L = 0,1 H et C = 10 µF. Sa période propre vaut :
++ environ 6,3 ms
+- environ 1 ms
+- environ 2 ms
+- environ 63 ms
+- environ 0,63 ms
+E: T₀ = 2π√(LC) = 2π√(10⁻⁶) = 2π·10⁻³ s ≈ 6,3 ms.
+
+T: Plan incliné | P: 1.5
+Q: Un solide glisse sans frottement sur un plan incliné de 30° par rapport à l'horizontale (g = 10 m/s²). Son accélération vaut :
++ 5 m/s²
+- 10 m/s²
+- 8,7 m/s²
+- 0 m/s² (il va à vitesse constante)
+- 2,5 m/s²
+E: Deuxième loi de Newton projetée sur la ligne de plus grande pente : m·a = m·g·sin α, donc a = 10 × 0,5 = 5 m/s². La réaction du plan, perpendiculaire, ne travaille pas.
+
+T: Chute libre | P: 2
+Q: Une bille est lâchée sans vitesse d'une hauteur de 20 m (g = 10 m/s², frottements négligés). Elle touche le sol au bout de :
++ 2 s, avec une vitesse de 20 m/s
+- 4 s, avec une vitesse de 40 m/s
+- 2 s, avec une vitesse de 10 m/s
+- 1,4 s, avec une vitesse de 14 m/s
+- 1 s, avec une vitesse de 20 m/s
+E: h = ½gt² donne t = √(2h/g) = √4 = 2 s, puis v = g·t = 20 m/s (ou v² = 2gh = 400).
+
+T: Satellites | P: 1.5
+Q: Un satellite décrit autour de la Terre une orbite circulaire de rayon r. Sa vitesse :
++ vaut √(GM/r) et diminue quand r augmente
+- vaut √(GM/r) et augmente quand r augmente
+- dépend de la masse du satellite
+- vaut GM/r²
+- est nulle, car le satellite est en équilibre
+E: La seule force est l'attraction de la Terre, centripète : GMm/r² = m·v²/r, d'où v = √(GM/r). La masse du satellite s'élimine. Plus il est loin, plus il est lent. GM/r², c'est l'intensité de la pesanteur à la distance r.
+
+T: Oscillateur mécanique | P: 1.5
+Q: Un pendule élastique horizontal (k = 40 N/m ; m = 100 g) oscille sans frottement. Sa période propre vaut :
++ environ 0,31 s
+- environ 3,1 s
+- environ 0,05 s
+- environ 0,1 s
+- environ 0,63 s
+E: T₀ = 2π√(m/k) = 2π√(0,1/40) = 2π√(0,0025) = 2π × 0,05 ≈ 0,31 s. Attention à mettre m en kg.
+
+## Chimie
+T: Temps de demi-réaction | P: 1
+Q: Le temps de demi-réaction t½ est :
++ la durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale
+- la moitié de la durée totale de la réaction
+- la durée au bout de laquelle la vitesse volumique est maximale
+- la durée au bout de laquelle le réactif limitant a entièrement disparu
+- la durée au bout de laquelle la vitesse volumique est divisée par deux
+E: Par définition, x(t½) = x_f/2. Il se lit sur la courbe x(t) et sert à comparer des vitesses de réaction. La vitesse est maximale au début (t = 0) dans les cas usuels.
+
+T: Vitesse volumique | P: 2
+Q: Dans un volume V = 0,5 L, l'avancement passe de 2 mmol à 6 mmol entre t = 0 et t = 4 min. La vitesse volumique moyenne sur cet intervalle vaut :
++ 2 mmol·L⁻¹·min⁻¹
+- 1 mmol·L⁻¹·min⁻¹
+- 0,5 mmol·L⁻¹·min⁻¹
+- 8 mmol·L⁻¹·min⁻¹
+- 3 mmol·L⁻¹·min⁻¹
+E: v = (1/V)·Δx/Δt = (6 − 2) / (0,5 × 4) = 4/2 = 2 mmol·L⁻¹·min⁻¹. Le piège 3 vient de x = 6 au lieu de Δx = 4.
+
+T: pH d'un acide fort | P: 1
+Q: Une solution d'acide chlorhydrique de concentration 1,0·10⁻³ mol/L a un pH de :
++ 3
+- 1
+- 11
+- 7
+- −3
+E: Acide fort : [H₃O⁺] = C = 10⁻³ mol/L, donc pH = −log C = 3.
+
+T: Acide faible | P: 2
+Q: Une solution d'acide éthanoïque de concentration C = 1,0·10⁻² mol/L a un pH de 3,4. Son taux d'avancement final vaut (10⁻³·⁴ ≈ 4·10⁻⁴) :
++ 4 %
+- 34 %
+- 0,4 %
+- 40 %
+- 100 %
+E: τ = [H₃O⁺]/C = 4·10⁻⁴ / 10⁻² = 4·10⁻² = 4 %. Un τ très inférieur à 1 confirme que l'acide est faible (réaction limitée).
+
+T: Dosage acide-base | P: 1.5
+Q: Lors du dosage d'un acide faible AH par la soude, à la demi-équivalence :
++ pH = pKa du couple AH/A⁻
+- pH = 7
+- pH = 14 − pKa
+- il ne reste plus d'acide AH
+- la quantité de soude versée est égale à la quantité initiale d'acide
+E: À la demi-équivalence, la moitié de AH a été transformée en A⁻ : [AH] = [A⁻], donc pH = pKa + log([A⁻]/[AH]) = pKa. À l'équivalence (et non à la demi-équivalence), n(HO⁻) versé = n(AH) initial.
+
+T: Sens d'évolution | P: 1.5
+Q: Pour la réaction A + B ⇌ C + D, la constante d'équilibre vaut K = 4. On mélange 1 mol de chacune des espèces A, B, C et D dans le même volume. Le système :
++ évolue dans le sens direct, car Qr,i = 1 < K
+- évolue dans le sens inverse, car Qr,i = 1 < K
+- est déjà à l'équilibre
+- évolue dans le sens direct, car Qr,i > K
+- n'évolue pas, car toutes les quantités sont égales
+E: Qr,i = [C][D]/([A][B]) = 1. Comme Qr,i < K, le système évolue dans le sens direct (Qr augmente jusqu'à K).
+
+T: Déplacement d'équilibre | P: 1
+Q: On ajoute un des produits à un équilibre chimique en solution. D'après le principe de Le Chatelier, le système :
++ évolue dans le sens inverse, ce qui consomme une partie du produit ajouté
+- évolue dans le sens direct
+- ne bouge pas, car K est constant
+- voit sa constante d'équilibre K augmenter
+- voit sa constante d'équilibre K diminuer
+E: Ajouter un produit augmente Qr au-dessus de K : le système évolue dans le sens inverse jusqu'à ce que Qr = K de nouveau. K ne dépend que de la température.
+
+T: Nomenclature des esters | P: 1
+Q: L'ester CH₃–COO–CH₂–CH₃ s'appelle :
++ éthanoate d'éthyle
+- propanoate de méthyle
+- éthanoate de méthyle
+- méthanoate de propyle
+- acide butanoïque
+E: La partie acide CH₃–COO– (2 C) donne « éthanoate », la partie alcool –CH₂–CH₃ donne « d'éthyle ». C'est l'ester de l'acide éthanoïque et de l'éthanol.
+
+T: Estérification | P: 2
+Q: On mélange 2 mol d'acide éthanoïque et 2 mol d'éthanol. À l'équilibre (K = 4), on obtient :
++ environ 1,33 mol d'ester (rendement 67 %)
+- 2 mol d'ester (rendement 100 %)
+- 1 mol d'ester (rendement 50 %)
+- 0,67 mol d'ester (rendement 33 %)
+- 1,6 mol d'ester (rendement 80 %)
+E: K = x²/(2 − x)² = 4, donc x/(2 − x) = 2, soit x = 4/3 ≈ 1,33 mol. Rendement = 1,33/2 = 67 %, la valeur classique d'un mélange équimolaire avec un alcool primaire.
+
+T: Piles | P: 1.5
+Q: Dans la pile Zn | Zn²⁺ || Cu²⁺ | Cu qui débite :
++ le zinc est oxydé à l'anode (pôle −) et les ions Cu²⁺ sont réduits à la cathode (pôle +)
+- le cuivre est oxydé au pôle −
+- les électrons vont du cuivre vers le zinc dans le circuit extérieur
+- le pont salin transporte les électrons
+- la masse de l'électrode de zinc augmente
+E: Zn → Zn²⁺ + 2e⁻ (anode, pôle −, la lame s'use) ; Cu²⁺ + 2e⁻ → Cu (cathode, pôle +, la lame grossit). Les électrons vont du zinc vers le cuivre dans les fils ; le pont salin fait circuler des ions, jamais des électrons.
+
+T: Électrolyse | P: 2
+Q: On électrolyse une solution de nitrate d'argent pendant 965 s avec I = 2 A (F = 96 500 C/mol ; M(Ag) = 108 g/mol). La masse d'argent déposée à la cathode vaut :
++ 2,16 g
+- 1,08 g
+- 4,32 g
+- 0,216 g
+- 21,6 g
+E: Q = I·Δt = 1 930 C, donc n(e⁻) = Q/F = 0,02 mol. Ag⁺ + e⁻ → Ag : n(Ag) = 0,02 mol, m = 0,02 × 108 = 2,16 g.
+
+T: Thermochimie | P: 1.5
+Q: Une réaction a ΔH = −100 kJ/mol et ΔS = −0,2 kJ·mol⁻¹·K⁻¹. Elle est spontanée (ΔG < 0) :
++ seulement pour T < 500 K
+- seulement pour T > 500 K
+- à toute température
+- à aucune température
+- seulement pour T = 500 K
+E: ΔG = ΔH − TΔS = −100 + 0,2·T. ΔG < 0 si 0,2·T < 100, soit T < 500 K. Avec ΔH < 0 et ΔS < 0, la réaction est spontanée seulement à basse température.
+
+T: Thermochimie (enthalpie) | P: 1
+Q: Une réaction est exothermique lorsque :
++ ΔH < 0 : elle cède de la chaleur au milieu extérieur
+- ΔH > 0 : elle cède de la chaleur au milieu extérieur
+- ΔS > 0
+- ΔG > 0
+- elle absorbe de la chaleur du milieu extérieur
+E: Exothermique : ΔH < 0, chaleur libérée. Endothermique : ΔH > 0, chaleur absorbée. Le signe de ΔS mesure le désordre, celui de ΔG la spontanéité.
+
+T: Dosage d'oxydoréduction | P: 2
+Q: On dose 20 mL d'une solution d'ions Fe²⁺ par du permanganate de potassium à 0,02 mol/L (MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O). L'équivalence est atteinte pour 10 mL versés. La concentration en Fe²⁺ vaut :
++ 0,05 mol/L
+- 0,01 mol/L
+- 0,002 mol/L
+- 0,25 mol/L
+- 0,1 mol/L
+E: n(MnO₄⁻) = 0,02 × 10·10⁻³ = 2·10⁻⁴ mol. À l'équivalence n(Fe²⁺) = 5 × n(MnO₄⁻) = 10⁻³ mol, d'où C = 10⁻³ / 0,020 = 0,05 mol/L. Oublier le coefficient 5 donne 0,01 mol/L.
+
+## Maths
+T: Limites | P: 1
+Q: lim (x → +∞) (2x² − x + 1)/(x² + 3) vaut :
++ 2
+- 0
+- +∞
+- 1/3
+- −1/3
+E: En +∞, une fraction rationnelle a la même limite que le quotient de ses termes de plus haut degré : 2x²/x² = 2.
+
+T: Limites (croissances comparées) | P: 1.5
+Q: lim (x → +∞) (ln x)/x et lim (x → 0⁺) x·ln x valent respectivement :
++ 0 et 0
+- +∞ et 0
+- 0 et −∞
+- 1 et 0
+- 0 et 1
+E: Croissances comparées : x l'emporte sur ln x en +∞, donc (ln x)/x → 0 ; et en 0⁺, x·ln x → 0.
+
+T: Dérivation | P: 1
+Q: La dérivée de f(x) = x·eˣ est :
++ f'(x) = (x + 1)eˣ
+- f'(x) = eˣ
+- f'(x) = x·eˣ
+- f'(x) = (x − 1)eˣ
+- f'(x) = x·eˣ⁻¹
+E: Produit u·v avec u = x et v = eˣ : f' = 1·eˣ + x·eˣ = (x + 1)eˣ.
+
+T: Tangente | P: 1.5
+Q: La tangente à la courbe de f(x) = ln x au point d'abscisse 1 a pour équation :
++ y = x − 1
+- y = x
+- y = x + 1
+- y = 1
+- y = −x + 1
+E: y = f'(1)(x − 1) + f(1), avec f(1) = ln 1 = 0 et f'(1) = 1/1 = 1 : y = x − 1.
+
+T: Intégrales | P: 1.5
+Q: ∫₀¹ 2x·e^(x²) dx vaut :
++ e − 1
+- e
+- 2e − 2
+- (e − 1)/2
+- 1
+E: 2x·e^(x²) est de la forme u'·eᵘ avec u = x², de primitive e^(x²). Donc l'intégrale vaut e¹ − e⁰ = e − 1.
+
+T: Suites géométriques | P: 1
+Q: (uₙ) est une suite géométrique de raison 3 avec u₀ = 2. Alors u₄ vaut :
++ 162
+- 54
+- 486
+- 14
+- 24
+E: uₙ = u₀·qⁿ, donc u₄ = 2 × 3⁴ = 2 × 81 = 162.
+
+T: Suites récurrentes | P: 2
+Q: On pose u₀ = 0 et uₙ₊₁ = ½uₙ + 3. On admet que vₙ = uₙ − 6 est géométrique. La limite de (uₙ) vaut :
++ 6
+- 3
+- +∞
+- 0
+- −6
+E: vₙ₊₁ = uₙ₊₁ − 6 = ½uₙ − 3 = ½(uₙ − 6) = ½vₙ : raison ½, donc vₙ → 0 et uₙ = vₙ + 6 → 6. Vérification : la limite ℓ vérifie ℓ = ℓ/2 + 3, soit ℓ = 6.
+
+T: Forme exponentielle | P: 1.5
+Q: Le nombre complexe z = 1 + i√3 s'écrit sous forme exponentielle :
++ 2e^(iπ/3)
+- 2e^(iπ/6)
+- 4e^(iπ/3)
+- √3·e^(iπ/3)
+- 2e^(−iπ/3)
+E: |z| = √(1 + 3) = 2, puis z = 2(1/2 + i√3/2) : cos θ = 1/2 et sin θ = √3/2, donc θ = π/3.
+
+T: Puissance d'un complexe | P: 2
+Q: (1 + i)⁸ vaut :
++ 16
+- −16
+- 16i
+- 8
+- 256
+E: (1 + i)² = 1 + 2i − 1 = 2i, donc (1 + i)⁸ = (2i)⁴ = 16·i⁴ = 16. Autre méthode : 1 + i = √2·e^(iπ/4), donc (1 + i)⁸ = (√2)⁸·e^(2iπ) = 16.
+
+T: Équation avec ln | P: 1.5
+Q: L'équation ln(x − 1) + ln(x + 1) = ln 3 a pour ensemble de solutions :
++ {2}
+- {−2 ; 2}
+- {−2}
+- ∅
+- {4}
+E: Domaine : x > 1. Sur ce domaine, l'équation équivaut à ln(x² − 1) = ln 3, soit x² = 4, donc x = 2 ou x = −2. Seul 2 est dans le domaine.
+
+T: Distance point-plan | P: 1.5
+Q: La distance du point A(1 ; 2 ; 3) au plan (P) : 2x − y + 2z + 3 = 0 vaut :
++ 3
+- 9
+- 1
+- √3
+- 5
+E: d = |2×1 − 2 + 2×3 + 3| / √(2² + (−1)² + 2²) = |9| / √9 = 9/3 = 3.
+
+T: Sphère | P: 2
+Q: La sphère (S) : x² + y² + z² − 2x + 4y − 4 = 0 a pour centre Ω et pour rayon R :
++ Ω(1 ; −2 ; 0) et R = 3
+- Ω(−1 ; 2 ; 0) et R = 3
+- Ω(1 ; −2 ; 0) et R = 9
+- Ω(2 ; −4 ; 0) et R = 2
+- Ω(1 ; −2 ; 0) et R = 2
+E: On complète les carrés : (x − 1)² − 1 + (y + 2)² − 4 + z² − 4 = 0, soit (x − 1)² + (y + 2)² + z² = 9. Centre (1 ; −2 ; 0), rayon √9 = 3.
+
+T: Dénombrement et probabilités | P: 2
+Q: Une urne contient 4 boules rouges et 2 boules vertes. On tire simultanément 2 boules. La probabilité d'obtenir deux boules de la même couleur vaut :
++ 7/15
+- 2/5
+- 1/2
+- 8/15
+- 1/15
+E: Nombre de tirages : C(6,2) = 15. Deux rouges : C(4,2) = 6 ; deux vertes : C(2,2) = 1. P = (6 + 1)/15 = 7/15. (8/15, c'est la probabilité de deux couleurs différentes.)
+
+T: Équations différentielles | P: 1.5
+Q: La solution de l'équation y' = −2y + 4 qui vérifie y(0) = 0 est :
++ y(x) = 2(1 − e^(−2x))
+- y(x) = 4(1 − e^(−2x))
+- y(x) = 2e^(−2x)
+- y(x) = 2(1 − e^(2x))
+- y(x) = −2 + 2e^(−2x)
+E: Les solutions de y' = ay + b sont y = C·e^(ax) − b/a, ici y = C·e^(−2x) + 2. y(0) = C + 2 = 0 donne C = −2, d'où y = 2 − 2e^(−2x).

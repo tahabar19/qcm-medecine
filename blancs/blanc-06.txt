@@ -1,0 +1,515 @@
+TITRE: Concours blanc n°6 — brassages, groupes sanguins, LC, ressort, iodure/peroxodisulfate, pile, fonctions
+## SVT
+T: Test-cross | P: 1
+Q: Le croisement-test d'un dihybride F1 dont les deux gènes sont indépendants donne :
++ 4 phénotypes en proportions égales (25 % chacun)
+- 2 phénotypes parentaux seulement
+- 4 phénotypes : 9/16, 3/16, 3/16, 1/16
+- 4 phénotypes, dont 80 % de parentaux
+- 3 phénotypes : 1/4, 1/2, 1/4
+E: Le F1 produit 4 types de gamètes équiprobables (brassage interchromosomique) ; le parent récessif ne fournit que des gamètes ab, donc on observe 4 phénotypes à 25 %.
+
+T: Carte factorielle | P: 1.5
+Q: Le croisement-test d'un dihybride donne 40 % [AB], 40 % [ab], 10 % [Ab] et 10 % [aB]. La distance entre les deux gènes est :
++ 20 cM
+- 10 cM
+- 40 cM
+- 80 cM
+- 50 cM
+E: Recombinés = 10 + 10 = 20 % ; distance = 20 centimorgans (1 % de recombinés = 1 cM).
+
+T: Méiose | P: 1
+Q: Le crossing-over (enjambement) se produit :
++ en prophase I, entre chromatides non sœurs de chromosomes homologues
+- en anaphase I, entre chromosomes non homologues
+- en prophase II, entre chromatides sœurs
+- en métaphase de mitose
+- pendant la fécondation
+E: Les homologues appariés (tétrades) échangent des segments de chromatides : c'est le brassage intrachromosomique.
+
+T: Méiose | P: 1
+Q: Une cellule 2n = 46 subit la méiose. Chaque cellule fille obtenue en fin de méiose possède :
++ 23 chromosomes à une chromatide
+- 46 chromosomes à une chromatide
+- 23 chromosomes à deux chromatides
+- 46 chromosomes à deux chromatides
+- 92 chromosomes
+E: La méiose I sépare les homologues (passage de 2n à n) ; la méiose II sépare les chromatides : 4 cellules à n = 23 chromosomes simples.
+
+T: Mitose | P: 1
+Q: La mitose produit :
++ deux cellules génétiquement identiques à la cellule mère
+- quatre cellules haploïdes génétiquement différentes
+- deux cellules haploïdes
+- des gamètes
+- deux cellules ayant deux fois plus de chromosomes
+E: La mitose conserve le caryotype et l'information génétique (reproduction conforme), grâce à la réplication qui la précède.
+
+T: Réplication | P: 2
+Q: Des bactéries cultivées longtemps sur ¹⁵N (azote lourd) sont transférées sur ¹⁴N. Après 2 divisions, l'ADN extrait contient :
++ 50 % d'ADN hybride (¹⁵N/¹⁴N) et 50 % d'ADN léger (¹⁴N/¹⁴N)
+- 100 % d'ADN hybride
+- 25 % d'ADN lourd et 75 % d'ADN léger
+- 100 % d'ADN léger
+- 50 % d'ADN lourd et 50 % d'ADN léger
+E: Réplication semi-conservative (Meselson et Stahl) : génération 1 = 100 % hybride ; génération 2 = 2 hybrides et 2 légers sur 4 molécules.
+
+T: Glycolyse | P: 1
+Q: Le bilan net de la glycolyse d'une molécule de glucose est :
++ 2 pyruvates, 2 ATP et 2 NADH,H⁺
+- 2 pyruvates, 4 ATP et 2 NADH,H⁺
+- 6 CO₂, 38 ATP
+- 2 lactates et 2 ATP
+- 2 acétyl-CoA et 2 CO₂
+E: 4 ATP formés − 2 ATP consommés = 2 ATP nets ; 2 NAD⁺ sont réduits. La glycolyse se fait dans le hyaloplasme, sans O₂.
+
+T: Fermentation | P: 1
+Q: La fermentation alcoolique produit :
++ de l'éthanol et du CO₂
+- de l'acide lactique seulement
+- du CO₂ et de l'eau
+- de l'éthanol et du O₂
+- de l'acide pyruvique et de l'eau
+E: Pyruvate → éthanal + CO₂, puis éthanal + NADH,H⁺ → éthanol + NAD⁺ (levures, en anaérobiose).
+
+T: Respiration et fermentation | P: 1.5
+Q: Des levures cultivées en présence de dioxygène, par rapport à des levures privées de dioxygène :
++ se multiplient davantage, car la respiration fournit beaucoup plus d'ATP
+- se multiplient moins, car le dioxygène est toxique
+- produisent plus d'éthanol
+- consomment plus de glucose pour la même croissance
+- ne dégradent pas le glucose
+E: Respiration : 36 à 38 ATP par glucose, contre 2 pour la fermentation ; plus d'énergie, donc plus de croissance et moins de glucose consommé pour la même biomasse.
+
+T: Codominance | P: 1
+Q: Une personne de groupe sanguin AB illustre :
++ la codominance des allèles A et B
+- la dominance de A sur B
+- la dominance de B sur A
+- l'hérédité liée au sexe
+- un allèle létal
+E: Les deux allèles s'expriment ensemble : les antigènes A et B sont présents sur les hématies.
+
+T: Groupes sanguins | P: 1.5
+Q: Un père de groupe A (hétérozygote) et une mère de groupe B (hétérozygote) ont un enfant. La probabilité qu'il soit de groupe O est :
++ 1/4
+- 0
+- 1/2
+- 3/4
+- 1/8
+E: AO × BO : AB, AO, BO, OO, chacun 1/4. Groupe O = OO = 1/4.
+
+T: Lymphocytes B | P: 1
+Q: Les lymphocytes B reconnaissent l'antigène :
++ directement, grâce à des anticorps membranaires (BCR)
+- seulement s'il est présenté par une molécule du CMH I
+- seulement après sa digestion par un macrophage
+- grâce au récepteur CD4
+- par l'intermédiaire de la perforine
+E: Le BCR (immunoglobuline membranaire) reconnaît l'antigène natif, sans présentation. Ce sont les LT qui ont besoin du CMH.
+
+T: VIH / SIDA | P: 1
+Q: Une personne est dite séropositive pour le VIH lorsque :
++ son sérum contient des anticorps anti-VIH
+- son nombre de LT4 est nul
+- elle présente des maladies opportunistes
+- elle ne produit plus d'anticorps
+- elle a été vaccinée contre le VIH
+E: La séropositivité est la présence d'anticorps spécifiques (tests ELISA puis Western Blot). Le stade SIDA vient plus tard, avec la chute des LT4.
+
+T: Greffe | P: 1.5
+Q: Le rejet d'une greffe d'organe entre deux personnes non apparentées est surtout dû :
++ à la différence des molécules du CMH (HLA) entre donneur et receveur
+- à la différence des groupes sanguins Rhésus seulement
+- à l'absence de lymphocytes chez le receveur
+- à une infection bactérienne du greffon
+- à la production d'histamine par le greffon
+E: Les LT du receveur reconnaissent les molécules HLA du donneur comme étrangères (non-soi). On cherche des donneurs compatibles et on utilise des immunosuppresseurs.
+
+## Physique
+C: Le cobalt 60 (t½ = 5,3 ans) d'une source médicale a une activité initiale A₀ = 4·10¹⁰ Bq.
+T: Radioactivité | P: 1
+Q: L'activité de la source au bout de 10,6 ans est :
++ 1·10¹⁰ Bq
+- 2·10¹⁰ Bq
+- 0,5·10¹⁰ Bq
+- 4·10⁹ Bq
+- 3·10¹⁰ Bq
+E: 10,6 ans = 2 demi-vies : A = A₀/4 = 10¹⁰ Bq.
+
+T: Activité | P: 2
+Q: Une dose de technétium 99m (t½ = 6 h) a une activité de 3,6·10⁸ Bq (ln 2 ≈ 0,69). Elle contient environ :
++ 1,1·10¹³ noyaux
+- 3,6·10⁸ noyaux
+- 2,2·10⁹ noyaux
+- 1,1·10¹¹ noyaux
+- 6,0·10¹⁰ noyaux
+E: λ = 0,69/(6 × 3 600) ≈ 3,2·10⁻⁵ s⁻¹ ; N = A/λ = 3,6·10⁸/3,2·10⁻⁵ ≈ 1,1·10¹³.
+
+T: Désintégration α | P: 1
+Q: Le radium ²²⁶₈₈Ra subit une désintégration α. Le noyau fils est :
++ ²²²₈₆Rn
+- ²²²₈₈Ra
+- ²²⁶₈₉Ac
+- ²²⁴₈₆Rn
+- ²³⁰₉₀Th
+E: Émission de ⁴₂He : A − 4 = 222 et Z − 2 = 86 (radon).
+
+T: Énergie nucléaire | P: 1.5
+Q: Au cours de cette désintégration, la perte de masse est de 0,005 u (1 u ≈ 931,5 MeV/c²). L'énergie libérée est environ :
++ 4,7 MeV
+- 0,47 MeV
+- 47 MeV
+- 931,5 MeV
+- 4,7 J
+E: E = |Δm|·c² = 0,005 × 931,5 ≈ 4,66 MeV.
+
+C: Une fente de largeur a = 0,05 mm, éclairée par un laser, donne sur un écran situé à D = 1,5 m une tache centrale de largeur L = 3 cm.
+T: Diffraction | P: 1.5
+Q: La longueur d'onde du laser est :
++ 500 nm
+- 1 000 nm
+- 250 nm
+- 50 nm
+- 5 µm
+E: L = 2λD/a ⇒ λ = L·a/(2D) = 0,03 × 5·10⁻⁵ / 3 = 5·10⁻⁷ m = 500 nm.
+
+T: Diffraction | P: 1
+Q: Éclairée en lumière blanche, cette fente donne une tache centrale blanche bordée de couleurs, car :
++ la largeur de la tache dépend de la longueur d'onde : le rouge est plus diffracté que le bleu
+- le bleu est plus diffracté que le rouge
+- la fente absorbe certaines couleurs
+- la vitesse de la lumière dépend de la couleur dans l'air
+- la fréquence change à la traversée de la fente
+E: θ = λ/a : plus λ est grande (rouge ≈ 800 nm), plus la tache est large. Les bords sont donc irisés, rougeâtres à l'extérieur.
+
+C: Une bobine d'inductance L = 0,2 H et de résistance négligeable est placée en série avec un conducteur ohmique R. On ferme l'interrupteur à t = 0 ; le générateur fournit E = 12 V.
+T: Dipôle RL | P: 1.5
+Q: Juste après la fermeture (t = 0⁺), la vitesse de variation di/dt du courant vaut :
++ 60 A/s
+- 0 A/s
+- 2,4 A/s
+- 6 A/s
+- elle est infinie
+E: À t = 0⁺, i = 0 (la bobine s'oppose à la variation), donc u_R = 0 et L·di/dt = E ⇒ di/dt = 12/0,2 = 60 A/s.
+
+T: Dipôle RL | P: 1
+Q: En régime permanent, la tension aux bornes de cette bobine (de résistance négligeable) est :
++ nulle
+- égale à E
+- égale à E/2
+- négative
+- de plus en plus grande
+E: u_L = L·di/dt + r·i ; en régime permanent di/dt = 0 et r = 0, donc u_L = 0.
+
+C: Un circuit LC idéal comporte L = 0,1 H et C = 10 µF ; le condensateur est initialement chargé.
+T: Circuit LC | P: 1.5
+Q: La période propre des oscillations est environ :
++ 6,3 ms
+- 1 ms
+- 0,63 ms
+- 63 ms
+- 6,3 s
+E: T₀ = 2π√(LC) = 2π√(10⁻⁶) = 2π·10⁻³ s ≈ 6,3 ms.
+
+T: Circuit LC | P: 1
+Q: Dans ce circuit idéal (sans résistance) :
++ l'énergie totale se conserve, échangée entre le condensateur et la bobine
+- l'énergie diminue exponentiellement
+- l'énergie est entièrement dissipée par effet Joule
+- l'énergie électrique et l'énergie magnétique sont toujours égales
+- les oscillations sont amorties
+E: E = ½Cu² + ½Li² = constante. Avec une résistance, on aurait des oscillations amorties (régime pseudo-périodique).
+
+T: Chute libre | P: 1.5
+Q: Une bille est lâchée sans vitesse d'une hauteur de 20 m (g = 10 m/s², frottements négligés). Elle atteint le sol au bout de :
++ 2 s, avec une vitesse de 20 m/s
+- 4 s, avec une vitesse de 40 m/s
+- 2 s, avec une vitesse de 10 m/s
+- 1,4 s, avec une vitesse de 14 m/s
+- 20 s, avec une vitesse de 200 m/s
+E: h = ½gt² ⇒ t = √(2h/g) = √4 = 2 s ; v = g·t = 20 m/s.
+
+C: Un oscillateur horizontal est formé d'un ressort (k = 20 N/m) et d'un solide (m = 200 g). On l'écarte de 5 cm puis on le lâche sans vitesse (π ≈ 3,14).
+T: Oscillateur mécanique | P: 1
+Q: La période propre est environ :
++ 0,63 s
+- 6,3 s
+- 0,1 s
+- 0,2 s
+- 1,26 s
+E: T₀ = 2π√(m/k) = 2π√(0,01) = 2π × 0,1 ≈ 0,63 s.
+
+T: Oscillateur mécanique | P: 1
+Q: L'énergie mécanique de l'oscillateur (sans frottement) est :
++ 25 mJ
+- 50 mJ
+- 0,5 J
+- 2,5 mJ
+- 250 mJ
+E: E_m = ½·k·Xₘ² = 0,5 × 20 × 0,05² = 0,025 J.
+
+T: Oscillateur mécanique | P: 1.5
+Q: La vitesse maximale du solide est :
++ 0,5 m/s
+- 1 m/s
+- 0,25 m/s
+- 5 m/s
+- 0,05 m/s
+E: Vₘ = Xₘ·ω₀ avec ω₀ = √(k/m) = 10 rad/s ; Vₘ = 0,05 × 10 = 0,5 m/s (ou ½mV² = E_m).
+
+## Chimie
+C: On mélange une solution contenant n(I⁻) = 1,0·10⁻² mol avec une solution contenant n(S₂O₈²⁻) = 4,0·10⁻³ mol. Réaction lente et totale : 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻.
+T: Avancement | P: 1.5
+Q: Le réactif limitant et l'avancement maximal sont :
++ S₂O₈²⁻ ; x_max = 4,0·10⁻³ mol
+- I⁻ ; x_max = 5,0·10⁻³ mol
+- I⁻ ; x_max = 1,0·10⁻² mol
+- S₂O₈²⁻ ; x_max = 2,0·10⁻³ mol
+- les deux ; x_max = 4,0·10⁻³ mol
+E: I⁻ : 10⁻² − 2x = 0 ⇒ x = 5·10⁻³ ; S₂O₈²⁻ : 4·10⁻³ − x = 0 ⇒ x = 4·10⁻³ mol, plus petit : c'est S₂O₈²⁻ qui limite.
+
+T: Temps de demi-réaction | P: 1
+Q: Le temps de demi-réaction t½ est la durée au bout de laquelle :
++ l'avancement atteint la moitié de sa valeur finale
+- la moitié du temps total de réaction est écoulée
+- la vitesse de réaction est maximale
+- tout le réactif limitant a disparu
+- la concentration de I₂ est égale à celle de I⁻
+E: x(t½) = x_f/2. On le lit sur la courbe x = f(t) ; il permet de choisir une méthode de suivi adaptée.
+
+T: Facteurs cinétiques | P: 1
+Q: Si l'on réalise la même expérience à une température plus élevée :
++ t½ diminue et l'avancement final reste le même
+- t½ augmente
+- l'avancement final augmente
+- l'avancement final diminue
+- la réaction devient instantanée et limitée
+E: La température est un facteur cinétique (chocs plus nombreux et plus efficaces) ; pour une réaction totale, l'état final ne change pas.
+
+T: Acide fort | P: 1
+Q: Le pH d'une solution d'acide chlorhydrique à 5,0·10⁻³ mol/L est (log 5 ≈ 0,7) :
++ 2,3
+- 3,0
+- 2,7
+- 5,0
+- 1,7
+E: Acide fort : [H₃O⁺] = C ; pH = −log(5·10⁻³) = 3 − 0,7 = 2,3.
+
+T: Constante d'acidité | P: 2
+Q: Une solution d'acide faible AH à 0,10 mol/L a un pH = 2,9 (10⁻²·⁹ ≈ 1,26·10⁻³). Le pKₐ du couple est environ :
++ 4,8
+- 2,9
+- 5,8
+- 1,0
+- 3,8
+E: [A⁻] = [H₃O⁺] = 1,26·10⁻³ ; Kₐ = (1,26·10⁻³)²/(0,1 − 0,00126) ≈ 1,6·10⁻⁵ ; pKₐ = 4,8 (acide éthanoïque).
+
+T: Produit ionique de l'eau | P: 1.5
+Q: À 60 °C, Kₑ = 1,0·10⁻¹³. Le pH de l'eau pure à cette température est :
++ 6,5
+- 7,0
+- 13
+- 7,5
+- 6,0
+E: Eau pure : [H₃O⁺] = [HO⁻] = √Kₑ = 10⁻⁶·⁵, donc pH = 6,5. L'eau reste neutre ([H₃O⁺] = [HO⁻]) même si pH ≠ 7.
+
+T: Dosage acide-base | P: 1
+Q: Lors du dosage de l'acide chlorhydrique par la soude à 25 °C, le pH à l'équivalence vaut :
++ 7
+- 4,8
+- 9
+- 14
+- il dépend du volume versé
+E: À l'équivalence on n'a que Na⁺ + Cl⁻ dans l'eau, des ions sans propriétés acido-basiques : la solution est neutre.
+
+T: Indicateur coloré | P: 1
+Q: Pour doser l'acide éthanoïque par la soude (pH à l'équivalence ≈ 8,7), l'indicateur le plus adapté est :
++ la phénolphtaléine (zone de virage 8,2 – 10)
+- l'hélianthine (zone de virage 3,1 – 4,4)
+- le vert de bromocrésol (zone de virage 3,8 – 5,4)
+- le rouge de méthyle (zone de virage 4,2 – 6,2)
+- aucun indicateur ne convient
+E: La zone de virage doit contenir le pH à l'équivalence. Acide faible + base forte : l'équivalence est basique.
+
+C: Pile cuivre-zinc ; la solution de Cu²⁺ contient 1,0·10⁻² mol d'ions Cu²⁺ (réactif limitant) ; F = 96 500 C/mol.
+T: Piles | P: 1
+Q: La pile cesse de débiter (pile « usée ») lorsque :
++ le quotient de réaction atteint la constante d'équilibre (Qr = K)
+- Qr devient nul
+- l'électrode de zinc devient positive
+- la force électromotrice devient maximale
+- le pont salin est plein d'électrons
+E: La pile est un système hors équilibre qui évolue spontanément (Qr < K) ; à l'équilibre, la f.é.m. s'annule.
+
+T: Capacité d'une pile | P: 1.5
+Q: La quantité maximale d'électricité que peut débiter cette pile est :
++ 1 930 C
+- 965 C
+- 96 500 C
+- 3 860 C
+- 193 C
+E: Cu²⁺ + 2e⁻ → Cu : n(e⁻) = 2 × 10⁻² mol ; Q_max = n(e⁻)·F = 0,02 × 96 500 = 1 930 C.
+
+T: Catalyse de l'estérification | P: 1
+Q: Quelques gouttes d'acide sulfurique concentré ajoutées au mélange acide + alcool :
++ accélèrent la réaction sans modifier le rendement
+- augmentent le rendement jusqu'à 100 %
+- rendent la réaction totale
+- déplacent l'équilibre vers l'hydrolyse
+- diminuent la constante d'équilibre
+E: H⁺ est un catalyseur : l'équilibre est atteint plus vite, mais la composition finale (K) ne change pas.
+
+T: Classe de l'alcool | P: 1
+Q: Pour un mélange équimolaire acide + alcool tertiaire, le rendement de l'estérification est environ :
++ 5 %
+- 67 %
+- 60 %
+- 90 %
+- 100 %
+E: Rendements usuels : alcool primaire 67 %, secondaire 60 %, tertiaire 5 %.
+
+T: Nomenclature | P: 1
+Q: Le nom de CH₃–CH₂–COOH est :
++ acide propanoïque
+- acide éthanoïque
+- acide butanoïque
+- propanal
+- propan-1-ol
+E: 3 atomes de carbone (C du groupe carboxyle compris) : « propan- », fonction acide : « acide …oïque ».
+
+T: Thermochimie | P: 1.5
+Q: À 298 K, une réaction a ΔH = −50 kJ/mol et ΔS = +100 J/(mol·K). Son ΔG vaut environ :
++ −79,8 kJ/mol
+- −20,2 kJ/mol
+- +79,8 kJ/mol
+- −29 850 kJ/mol
+- −50 kJ/mol
+E: ΔG = ΔH − TΔS = −50 − 298 × 0,100 = −79,8 kJ/mol < 0 : spontanée à toute température (ΔH < 0 et ΔS > 0).
+
+## Maths
+T: Forme algébrique | P: 1
+Q: La forme algébrique de z = 2e^(iπ/4) est :
++ √2 + i√2
+- 1 + i
+- 2 + 2i
+- √2 − i√2
+- 2i
+E: 2(cos π/4 + i sin π/4) = 2(√2/2 + i√2/2) = √2 + i√2.
+
+T: Module | P: 1
+Q: Le module de (3 + 4i)(1 − i) est :
++ 5√2
+- 7
+- 5
+- 10
+- √50 + 1
+E: |zz'| = |z|·|z'| = 5 × √2.
+
+T: Racines de l'unité | P: 1.5
+Q: Les solutions dans ℂ de z³ = 1 :
++ sont au nombre de 3 et leur somme est nulle
+- sont au nombre de 1, c'est z = 1
+- sont au nombre de 3 et leur somme vaut 3
+- sont au nombre de 2 : 1 et −1
+- sont toutes réelles
+E: 1, e^(2iπ/3), e^(4iπ/3) : 1 + j + j² = 0. Leurs images forment un triangle équilatéral.
+
+T: Rotation | P: 1.5
+Q: L'image du point d'affixe 1 + i par la rotation de centre O et d'angle π/2 a pour affixe :
++ −1 + i
+- 1 − i
+- −1 − i
+- i
+- 2i
+E: z' = e^(iπ/2)·z = i(1 + i) = i − 1.
+
+T: Limites | P: 1
+Q: lim (x → +∞) x·e^(−x) est égale à :
++ 0
+- +∞
+- 1
+- −∞
+- e
+E: x·e^(−x) = x/eˣ → 0 (croissances comparées).
+
+T: Limites | P: 1
+Q: lim (x → 0⁺) x·ln x est égale à :
++ 0
+- −∞
+- +∞
+- 1
+- −1
+E: Limite usuelle : x·ln x → 0 quand x → 0⁺.
+
+T: Limites | P: 1
+Q: lim (x → 2) (x² − 4)/(x − 2) est égale à :
++ 4
+- 0
+- 2
+- +∞
+- elle n'existe pas
+E: (x² − 4)/(x − 2) = x + 2 pour x ≠ 2, qui tend vers 4.
+
+T: Dérivation | P: 1
+Q: La dérivée de f(x) = e^(x²) est :
++ 2x·e^(x²)
+- e^(x²)
+- x²·e^(x² − 1)
+- 2e^(x²)
+- e^(2x)
+E: (e^u)' = u'·e^u avec u = x², u' = 2x.
+
+T: Tangente | P: 1.5
+Q: L'équation de la tangente à la courbe de y = ln x au point d'abscisse 1 est :
++ y = x − 1
+- y = x
+- y = x + 1
+- y = 1
+- y = −x + 1
+E: y = f'(1)(x − 1) + f(1) = 1·(x − 1) + 0.
+
+T: Intégrales | P: 1
+Q: L'intégrale de 0 à ln 2 de eˣ dx vaut :
++ 1
+- 2
+- ln 2
+- e² − 1
+- 1/2
+E: [eˣ] de 0 à ln 2 = 2 − 1 = 1.
+
+T: Valeur moyenne | P: 1.5
+Q: La valeur moyenne de f(x) = x² sur [0 ; 3] est :
++ 3
+- 9
+- 4,5
+- 1
+- 27
+E: (1/3) × intégrale de 0 à 3 de x² dx = (1/3) × 27/3 = 3.
+
+T: Suites géométriques | P: 1
+Q: Si uₙ = 3 × 2ⁿ, alors u₅ vaut :
++ 96
+- 30
+- 48
+- 192
+- 243
+E: 3 × 2⁵ = 3 × 32 = 96.
+
+T: Probabilités | P: 1.5
+Q: On lance deux dés équilibrés. La probabilité que la somme des faces soit égale à 7 est :
++ 1/6
+- 7/36
+- 1/12
+- 1/36
+- 5/36
+E: 6 couples favorables sur 36 : (1,6), (2,5), (3,4), (4,3), (5,2), (6,1).
+
+T: Plan dans l'espace | P: 1.5
+Q: Le plan passant par A(1, 1, 1) et de vecteur normal n(1, −1, 2) a pour équation :
++ x − y + 2z − 2 = 0
+- x − y + 2z = 0
+- x + y + z − 3 = 0
+- x − y + 2z + 2 = 0
+- 2x − y + z − 2 = 0
+E: x − y + 2z + d = 0 ; A ∈ P : 1 − 1 + 2 + d = 0 ⇒ d = −2.

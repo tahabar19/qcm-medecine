@@ -1,0 +1,515 @@
+TITRE: Concours blanc n°2 — énergie, hérédité, RL, piles, complexes
+## SVT
+T: Respiration cellulaire | P: 1
+Q: Le cycle de Krebs se déroule :
++ dans la matrice mitochondriale
+- dans le hyaloplasme
+- dans l'espace intermembranaire de la mitochondrie
+- sur la membrane externe de la mitochondrie
+- dans le noyau
+E: Pyruvate → acétyl-CoA puis cycle de Krebs : dans la matrice. La chaîne respiratoire est dans la membrane interne, la glycolyse dans le hyaloplasme.
+
+T: ATP synthase | P: 1.5
+Q: Dans la mitochondrie, l'ATP synthase produit de l'ATP grâce :
++ au retour des protons H⁺ de l'espace intermembranaire vers la matrice
+- à l'oxydation directe du glucose
+- à la réduction du dioxygène sans transport d'électrons
+- au passage des électrons à travers l'ATP synthase
+- à l'hydrolyse de la phosphocréatine
+E: La chaîne respiratoire pompe des H⁺ vers l'espace intermembranaire ; leur retour vers la matrice à travers l'ATP synthase fournit l'énergie de la phosphorylation ADP + Pi → ATP.
+
+T: Voies de régénération de l'ATP | P: 1
+Q: Lors d'un sprint de 5 secondes, l'ATP musculaire est régénéré surtout par :
++ la phosphocréatine (voie anaérobie alactique)
+- la respiration cellulaire
+- la fermentation alcoolique
+- l'oxydation des acides gras
+- la synthèse de glycogène
+E: Effort très bref et intense : phosphocréatine + ADP → créatine + ATP, la voie la plus rapide. Puis fermentation lactique, puis respiration pour les efforts longs.
+
+T: Muscle, tétanos | P: 1.5
+Q: Des stimulations efficaces répétées donnent un tétanos parfait lorsque :
++ chaque stimulation arrive pendant la phase de contraction de la secousse précédente
+- chaque stimulation arrive après la fin du relâchement
+- chaque stimulation arrive pendant la phase de relâchement
+- les stimulations sont d'intensité inférieure au seuil
+- le muscle n'a plus d'ATP
+E: Fusion complète des secousses = tétanos parfait (plateau). Si les stimulations tombent pendant le relâchement : tétanos imparfait (plateau dentelé).
+
+T: Réplication | P: 1
+Q: La réplication de l'ADN :
++ est semi-conservative : chaque molécule fille contient un brin ancien et un brin nouveau
+- a lieu pendant la métaphase
+- est assurée par l'ARN polymérase
+- conserve intacte la molécule mère et en fabrique une entièrement nouvelle
+- allonge le nouveau brin dans le sens 3'→5'
+E: Réplication en phase S de l'interphase, par l'ADN polymérase, qui allonge le brin nouveau de 5' vers 3' ; elle est semi-conservative (expérience de Meselson et Stahl).
+
+T: Cycle cellulaire | P: 1
+Q: Une cellule contient une quantité d'ADN Q en phase G1. En métaphase de la mitose qui suit, elle contient :
++ 2Q
+- Q
+- Q/2
+- 4Q
+- 3Q/2
+E: L'ADN est répliqué en phase S (Q → 2Q) ; il redevient Q dans chaque cellule fille après l'anaphase et la cytodiérèse.
+
+T: Traduction | P: 1
+Q: La traduction de l'ARNm :
++ commence au codon AUG et s'arrête à un codon non-sens (UAA, UAG ou UGA)
+- se déroule dans le noyau
+- commence au codon stop
+- nécessite l'ADN polymérase
+- associe un acide aminé à chaque nucléotide
+E: Elle a lieu dans le cytoplasme (ribosomes) ; chaque codon de 3 nucléotides correspond à un acide aminé, du codon AUG jusqu'à un codon stop.
+
+T: Mutation et maladie | P: 1.5
+Q: Dans la drépanocytose, l'hémoglobine S diffère de l'hémoglobine A par :
++ le remplacement d'un seul acide aminé (Glu → Val), dû à la substitution d'un nucléotide
+- l'absence totale de chaîne β
+- un décalage du cadre de lecture
+- l'ajout de plusieurs acides aminés
+- une trisomie
+E: Substitution A → T dans le 6ᵉ codon du gène β (GAG → GTG) : acide glutamique remplacé par la valine, l'hémoglobine polymérise et les hématies se déforment en faucille.
+
+T: Hérédité autosomique | P: 1
+Q: Deux parents sains ont un enfant atteint d'une maladie autosomique récessive. La probabilité que leur prochain enfant soit atteint est :
++ 1/4
+- 1/2
+- 0
+- 3/4
+- 1
+E: Les deux parents sont forcément hétérozygotes A//a : A//a × A//a donne 1/4 a//a.
+
+T: Hérédité autosomique | P: 2
+Q: Dans la même famille, un enfant est sain. La probabilité qu'il soit hétérozygote est :
++ 2/3
+- 1/2
+- 1/4
+- 3/4
+- 1/3
+E: Parmi les enfants sains (A//A, A//a, a//A), 2 sur 3 sont hétérozygotes. Piège classique : on sait déjà que l'enfant est sain, donc on ne divise pas par 4.
+
+T: Diagnostic prénatal | P: 1.5
+Q: La choriocentèse (prélèvement de villosités choriales) permet :
++ d'établir le caryotype du fœtus dès 10 à 12 semaines de grossesse
+- de mesurer la clarté nucale
+- d'analyser uniquement le sang de la mère
+- de dépister les anomalies chromosomiques sans aucun risque de fausse couche
+- de visualiser le fœtus par ultrasons
+E: C'est un prélèvement invasif (léger risque de fausse couche) qui fournit des cellules fœtales pour le caryotype. La clarté nucale se mesure par échographie.
+
+T: Immunité humorale | P: 1
+Q: Les anticorps :
++ sont sécrétés par les plasmocytes et neutralisent l'antigène en formant des complexes immuns
+- sont produits par les lymphocytes T4
+- détruisent les cellules infectées grâce à la perforine
+- sont des glucides
+- ne sont pas spécifiques
+E: Immunoglobulines (protéines) spécifiques, sécrétées par les plasmocytes (LB différenciés). Les complexes immuns sont ensuite éliminés par phagocytose.
+
+T: Coopération cellulaire | P: 1.5
+Q: L'interleukine 2 (IL-2) :
++ est sécrétée par les LT4 activés et stimule la prolifération des lymphocytes sélectionnés
+- est sécrétée par les plasmocytes
+- est un anticorps
+- détruit directement les virus
+- est produite par les globules rouges
+E: Les LT4 (auxiliaires) activés sécrètent des interleukines (IL-2) qui déclenchent la multiplication (amplification) et la différenciation des LB et des LT8.
+
+T: Vaccin et sérum | P: 1
+Q: Un blessé non vacciné contre le tétanos reçoit en urgence :
++ un sérum antitétanique, qui apporte des anticorps tout prêts
+- un vaccin, qui le protège immédiatement
+- des antibiotiques qui neutralisent la toxine
+- des lymphocytes mémoires
+- de l'interleukine 2 seule
+E: Sérothérapie : immunité passive, immédiate mais temporaire (curative). Le vaccin (immunité active, durable) met plusieurs semaines à agir : c'est une prévention.
+
+## Physique
+C: Dipôle RL. Une bobine d'inductance L = 0,5 H et de résistance r = 10 Ω est montée en série avec un conducteur ohmique R = 40 Ω et un générateur idéal E = 6 V. On ferme l'interrupteur à t = 0.
+T: Dipôle RL | P: 1
+Q: L'intensité du courant en régime permanent vaut :
++ 0,12 A
+- 0,15 A
+- 0,6 A
+- 12 A
+- 0,1 A
+E: En régime permanent di/dt = 0 : E = (R + r)·I_p ⇒ I_p = 6/50 = 0,12 A. Piège : oublier la résistance r de la bobine (6/40 = 0,15 A).
+
+T: Dipôle RL | P: 1
+Q: La constante de temps du circuit vaut :
++ 10 ms
+- 12,5 ms
+- 25 ms
+- 100 ms
+- 50 ms
+E: τ = L/(R + r) = 0,5/50 = 0,01 s.
+
+T: Dipôle RL | P: 1.5
+Q: L'énergie emmagasinée dans la bobine en régime permanent vaut :
++ 3,6 mJ
+- 7,2 mJ
+- 36 mJ
+- 0,36 mJ
+- 1,8 mJ
+E: E_m = ½·L·I_p² = 0,5 × 0,5 × 0,12² = 3,6·10⁻³ J.
+
+T: Dipôle RL | P: 1.5
+Q: L'équation différentielle vérifiée par l'intensité i(t) est :
++ di/dt + ((R + r)/L)·i = E/L
+- di/dt + (L/(R + r))·i = E/L
+- di/dt − ((R + r)/L)·i = E/L
+- L·di/dt + R·i = 0
+- di/dt + ((R + r)/L)·i = 0
+E: Loi des mailles : E = R·i + r·i + L·di/dt, puis on divise par L.
+
+C: Projectile. Une balle est lancée depuis le sol avec une vitesse v₀ = 10 m/s faisant un angle α = 30° avec l'horizontale. On néglige l'air ; g = 10 m/s² ; √3 ≈ 1,73.
+T: Mouvement plan | P: 1
+Q: La balle atteint le sommet de sa trajectoire à la date :
++ 0,5 s
+- 1 s
+- 0,87 s
+- 2 s
+- 0,25 s
+E: Au sommet v_y = 0 : v₀·sin α − g·t = 0 ⇒ t = 10 × 0,5 / 10 = 0,5 s.
+
+T: Mouvement plan | P: 1
+Q: La hauteur maximale atteinte (flèche) vaut :
++ 1,25 m
+- 2,5 m
+- 5 m
+- 0,625 m
+- 3,75 m
+E: h = (v₀·sin α)²/(2g) = 5²/20 = 1,25 m.
+
+T: Mouvement plan | P: 1.5
+Q: La portée (distance horizontale au retour au sol) vaut environ :
++ 8,66 m
+- 10 m
+- 5 m
+- 17,3 m
+- 4,33 m
+E: Portée = v₀²·sin(2α)/g = 100 × sin 60° / 10 = 10 × 0,866 ≈ 8,66 m.
+
+T: Mouvement plan | P: 1.5
+Q: Au sommet de la trajectoire, la vitesse de la balle est :
++ horizontale, de valeur 8,66 m/s
+- nulle
+- verticale, de valeur 5 m/s
+- de valeur 10 m/s
+- horizontale, de valeur 5 m/s
+E: La composante horizontale v₀·cos α = 10 × 0,866 reste constante ; au sommet v_y = 0, la vitesse est donc horizontale. Piège : « la vitesse est nulle au sommet ».
+
+C: Datation. Le carbone 14 (¹⁴₆C) est radioactif β⁻ de demi-vie t½ = 5 730 ans.
+T: Radioactivité | P: 1
+Q: Le noyau fils de la désintégration du carbone 14 est :
++ ¹⁴₇N
+- ¹⁴₅B
+- ¹⁰₄Be
+- ¹³₆C
+- ¹⁴₆C
+E: β⁻ : ¹⁴₆C → ¹⁴₇N + ⁰₋₁e (A conservé, Z augmente de 1).
+
+T: Datation | P: 1
+Q: Un os contient 4 fois moins de carbone 14 qu'un être vivant. Son âge est d'environ :
++ 11 460 ans
+- 5 730 ans
+- 22 920 ans
+- 1 432 ans
+- 17 190 ans
+E: N = N₀/4 = N₀/2² : 2 demi-vies, soit 2 × 5 730 = 11 460 ans.
+
+T: Loi de décroissance | P: 1
+Q: La constante radioactive λ et la demi-vie t½ sont liées par :
++ λ = ln 2 / t½
+- λ = t½ / ln 2
+- λ = t½ · ln 2
+- λ = 1 / t½
+- λ = 2·t½
+E: N(t½) = N₀/2 ⇒ e^(−λt½) = 1/2 ⇒ λ·t½ = ln 2.
+
+T: Activité | P: 1.5
+Q: Un échantillon contient N = 6·10²⁰ noyaux radioactifs de constante λ = 2·10⁻¹⁰ s⁻¹. Son activité vaut :
++ 1,2·10¹¹ Bq
+- 3·10³⁰ Bq
+- 1,2·10¹⁰ Bq
+- 3·10⁻³¹ Bq
+- 6·10¹⁰ Bq
+E: a = λ·N = 2·10⁻¹⁰ × 6·10²⁰ = 12·10¹⁰ = 1,2·10¹¹ Bq.
+
+C: Onde le long d'une corde. Un vibreur de fréquence f = 50 Hz crée une onde progressive sinusoïdale de longueur d'onde λ = 20 cm.
+T: Ondes mécaniques | P: 1
+Q: La célérité de l'onde vaut :
++ 10 m/s
+- 2,5 m/s
+- 1 000 m/s
+- 0,4 m/s
+- 250 m/s
+E: v = λ·f = 0,20 × 50 = 10 m/s.
+
+T: Ondes mécaniques | P: 1.5
+Q: Deux points M et N de la corde sont distants de 50 cm. Ils :
++ vibrent en opposition de phase
+- vibrent en phase
+- vibrent en quadrature de phase
+- sont immobiles
+- présentent un retard de 0,5 s l'un par rapport à l'autre
+E: MN = 50 cm = 2,5 λ (nombre impair de demi-longueurs d'onde) : opposition de phase. Le retard vaut MN/v = 0,05 s.
+
+## Chimie
+C: On mélange n(I⁻) = 10 mmol d'ions iodure et n(S₂O₈²⁻) = 4 mmol d'ions peroxodisulfate dans V = 100 mL. Réaction lente et totale : 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻.
+T: Avancement | P: 1
+Q: L'avancement maximal vaut :
++ 4 mmol
+- 5 mmol
+- 10 mmol
+- 2 mmol
+- 8 mmol
+E: I⁻ : 10 − 2x = 0 ⇒ x = 5 mmol ; S₂O₈²⁻ : 4 − x = 0 ⇒ x = 4 mmol. Le réactif limitant est S₂O₈²⁻.
+
+T: Avancement | P: 1
+Q: La concentration finale en diiode vaut :
++ 0,04 mol/L
+- 0,4 mol/L
+- 0,05 mol/L
+- 4 mol/L
+- 0,02 mol/L
+E: [I₂]f = x_max / V = 4·10⁻³ / 0,100 = 4·10⁻² mol/L.
+
+T: Vitesse volumique | P: 1
+Q: La vitesse volumique de la réaction est définie par :
++ v = (1/V)·dx/dt
+- v = V·dx/dt
+- v = dx/dt
+- v = −(1/V)·dx/dt
+- v = (1/V)·dt/dx
+E: v = (1/V)·dx/dt ; graphiquement, c'est la pente de la tangente à x(t) divisée par V.
+
+T: Facteurs cinétiques | P: 1
+Q: On refait la même expérience à une température plus élevée. Le temps de demi-réaction :
++ diminue
+- augmente
+- ne change pas
+- double
+- devient nul
+E: La température est un facteur cinétique : la réaction est plus rapide, t½ diminue ; l'état final reste le même.
+
+C: Pile Zn | Zn²⁺ ‖ Cu²⁺ | Cu. Chaque bécher contient 100 mL de solution à 0,1 mol/L ; le zinc est en excès. F = 96 500 C/mol ; M(Cu) = 63,5 g/mol.
+T: Piles | P: 1
+Q: Pendant le fonctionnement de la pile :
++ le zinc est oxydé : l'électrode de zinc est l'anode (pôle −)
+- le cuivre métallique est oxydé
+- les électrons circulent dans le pont salin
+- la masse de l'électrode de cuivre diminue
+- la concentration en ions Zn²⁺ diminue
+E: Zn → Zn²⁺ + 2e⁻ (anode, pôle −) ; Cu²⁺ + 2e⁻ → Cu (cathode, la masse de Cu augmente). Les électrons passent par le circuit extérieur, les ions par le pont salin.
+
+T: Quantité d'électricité | P: 2
+Q: La quantité d'électricité maximale que peut débiter la pile vaut :
++ 1 930 C
+- 965 C
+- 9 650 C
+- 193 C
+- 3 860 C
+E: Cu²⁺ limitant : n = 0,1 × 0,1 = 10⁻² mol ⇒ n(e⁻) = 2 × 10⁻² mol ⇒ Q = n(e⁻)·F = 0,02 × 96 500 = 1 930 C.
+
+T: Piles | P: 2
+Q: La pile débite I = 0,1 A pendant 965 s. La masse de cuivre déposée vaut environ :
++ 31,8 mg
+- 63,5 mg
+- 15,9 mg
+- 3,18 mg
+- 0,32 g
+E: n(e⁻) = I·Δt/F = 96,5/96 500 = 10⁻³ mol ; n(Cu) = n(e⁻)/2 = 5·10⁻⁴ mol ; m = 5·10⁻⁴ × 63,5 ≈ 3,18·10⁻² g.
+
+T: Électrolyse | P: 1
+Q: Lors d'une électrolyse :
++ le générateur impose une transformation forcée, en sens inverse de l'évolution spontanée
+- la transformation est spontanée
+- l'oxydation a lieu à la cathode
+- aucun courant ne circule
+- le quotient de réaction évolue vers K
+E: Électrolyse = transformation forcée (Qr s'éloigne de K). Comme dans une pile, l'oxydation a lieu à l'anode et la réduction à la cathode.
+
+C: Données : pKₐ(NH₄⁺/NH₃) = 9,2 ; log 3 ≈ 0,48 ; à 25 °C, Ke = 10⁻¹⁴.
+T: Diagramme de prédominance | P: 1
+Q: Dans une solution d'ammoniac de pH = 11, l'espèce prédominante est :
++ NH₃
+- NH₄⁺
+- aucune : [NH₃] = [NH₄⁺]
+- H₃O⁺
+- cela dépend de la concentration
+E: pH > pKₐ : la forme basique NH₃ prédomine.
+
+T: Acide-base | P: 1.5
+Q: À pH = 10,2, le rapport [NH₃]/[NH₄⁺] vaut :
++ 10
+- 0,1
+- 1
+- 100
+- 9,2
+E: pH = pKₐ + log([NH₃]/[NH₄⁺]) ⇒ log(rapport) = 10,2 − 9,2 = 1 ⇒ rapport = 10.
+
+T: pH d'un acide fort | P: 1
+Q: Le pH d'une solution d'acide chlorhydrique de concentration 10⁻³ mol/L vaut :
++ 3
+- 11
+- 10⁻³
+- 0,3
+- 7
+E: Acide fort totalement dissocié : [H₃O⁺] = C ⇒ pH = −log 10⁻³ = 3.
+
+T: Dilution | P: 1
+Q: On dilue 10 fois une solution d'acide chlorhydrique de pH = 2. Le nouveau pH vaut :
++ 3
+- 1
+- 2
+- 20
+- 12
+E: [H₃O⁺] est divisée par 10 : le pH d'un acide fort augmente d'une unité.
+
+T: Mélange acide fort / base forte | P: 2
+Q: On mélange 20 mL d'acide chlorhydrique à 0,1 mol/L et 10 mL d'hydroxyde de sodium à 0,1 mol/L. Le pH du mélange vaut environ :
++ 1,5
+- 1
+- 7
+- 12,5
+- 2
+E: H₃O⁺ : 2 mmol, HO⁻ : 1 mmol ; il reste 1 mmol de H₃O⁺ dans 30 mL ⇒ [H₃O⁺] = 1/30 mol/L ⇒ pH = log 30 = 1 + 0,48 ≈ 1,5.
+
+T: Thermochimie | P: 1.5
+Q: Une réaction endothermique (ΔH > 0) qui s'accompagne d'une augmentation d'entropie (ΔS > 0) :
++ devient spontanée aux températures suffisamment élevées
+- est toujours spontanée
+- n'est jamais spontanée
+- n'est spontanée qu'aux basses températures
+- a toujours ΔG = 0
+E: ΔG = ΔH − T·ΔS devient négatif quand T > ΔH/ΔS.
+
+## Maths
+T: Équation du second degré dans ℂ | P: 1
+Q: Les solutions dans ℂ de z² + 2z + 5 = 0 sont :
++ −1 + 2i et −1 − 2i
+- 1 + 2i et 1 − 2i
+- −1 + i et −1 − i
+- −2 + i et −2 − i
+- 2 + i et 2 − i
+E: Δ = 4 − 20 = −16 = (4i)² ⇒ z = (−2 ± 4i)/2 = −1 ± 2i.
+
+T: Puissance d'un complexe | P: 1.5
+Q: (√3 + i)⁶ est égal à :
++ −64
+- 64
+- 64i
+- −64i
+- 32
+E: √3 + i = 2e^(iπ/6) ⇒ (√3 + i)⁶ = 2⁶·e^(iπ) = −64.
+
+T: Forme exponentielle | P: 1
+Q: La forme exponentielle de z = 1 − i est :
++ √2·e^(−iπ/4)
+- √2·e^(iπ/4)
+- 2·e^(−iπ/4)
+- √2·e^(3iπ/4)
+- e^(−iπ/4)
+E: |z| = √2, cos θ = 1/√2 et sin θ = −1/√2 ⇒ θ = −π/4.
+
+T: Limites | P: 1
+Q: lim (x → +∞) (x² − 3x)/(2x² + 1) est égale à :
++ 1/2
+- 0
+- −3
+- +∞
+- 2
+E: Limite en l'infini d'une fraction rationnelle = rapport des termes de plus haut degré : x²/(2x²) = 1/2.
+
+T: Limites | P: 1
+Q: lim (x → 0⁺) x·ln x est égale à :
++ 0
+- −∞
+- 1
+- +∞
+- −1
+E: Croissances comparées : x·ln x → 0 quand x → 0⁺.
+
+T: Limites | P: 1
+Q: lim (x → 0) sin(2x)/x est égale à :
++ 2
+- 1
+- 0
+- 1/2
+- +∞
+E: sin(2x)/x = 2 × sin(2x)/(2x) → 2 × 1.
+
+T: Logarithme | P: 1
+Q: Le domaine de définition de f(x) = ln(x² − 4) est :
++ ]−∞ ; −2[ ∪ ]2 ; +∞[
+- ]2 ; +∞[
+- ]−2 ; 2[
+- ℝ \ {−2 ; 2}
+- [2 ; +∞[
+E: Il faut x² − 4 > 0 ⇔ |x| > 2.
+
+T: Exponentielle | P: 1.5
+Q: L'ensemble des solutions de e^(2x) − 3eˣ + 2 = 0 est :
++ {0 ; ln 2}
+- {1 ; 2}
+- {ln 2}
+- {0}
+- l'ensemble vide
+E: On pose X = eˣ > 0 : X² − 3X + 2 = 0 ⇔ X = 1 ou X = 2 ⇔ x = 0 ou x = ln 2.
+
+T: Primitives | P: 1
+Q: Une primitive de f(x) = cos x · e^(sin x) est :
++ e^(sin x)
+- sin x · e^(sin x)
+- −e^(cos x)
+- cos x · e^(cos x)
+- e^(cos x)
+E: Forme u'·eᵘ avec u = sin x : une primitive est eᵘ.
+
+T: Intégrales | P: 1
+Q: ∫₀^(π/2) sin x · cos x dx est égale à :
++ 1/2
+- 1
+- 0
+- π/4
+- −1/2
+E: Forme u'·u avec u = sin x : [sin²x / 2] de 0 à π/2 = 1/2.
+
+T: Suites arithmétiques | P: 1
+Q: (uₙ) est arithmétique avec u₃ = 7 et u₇ = 19. Alors u₀ vaut :
++ −2
+- 1
+- 4
+- −5
+- 2
+E: 4r = u₇ − u₃ = 12 ⇒ r = 3 ; u₀ = u₃ − 3r = 7 − 9 = −2.
+
+T: Sommes | P: 1
+Q: La somme 1 + 3 + 5 + … + 99 est égale à :
++ 2 500
+- 2 450
+- 5 000
+- 2 550
+- 4 950
+E: 50 nombres impairs : somme = nombre de termes × (premier + dernier)/2 = 50 × 100/2 = 2 500 (= 50²).
+
+T: Probabilités | P: 1.5
+Q: On lance 3 fois une pièce équilibrée. La probabilité d'obtenir exactement 2 fois « pile » est :
++ 3/8
+- 1/4
+- 1/2
+- 1/8
+- 2/3
+E: Loi binomiale B(3 ; 1/2) : C(3,2) × (1/2)² × (1/2) = 3/8.
+
+T: Géométrie dans l'espace | P: 1.5
+Q: Une équation du plan passant par A(1 ; 0 ; 2) et de vecteur normal n(2 ; −1 ; 1) est :
++ 2x − y + z − 4 = 0
+- 2x − y + z + 4 = 0
+- 2x − y + z = 0
+- x − y + 2z − 5 = 0
+- x + 2z − 4 = 0
+E: 2x − y + z + d = 0 et A appartient au plan : 2 − 0 + 2 + d = 0 ⇒ d = −4. (x − y + 2z − 5 = 0 passe aussi par A mais n'a pas le bon vecteur normal.)

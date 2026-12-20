@@ -1,0 +1,4 @@
+donnees/
+firestore.rules
+__pycache__/
+*.pyc

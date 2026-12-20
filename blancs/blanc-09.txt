@@ -1,0 +1,508 @@
+TITRE: Concours blanc n°9 — spécial PIÈGES (unités, facteur 2, mots absolus, signes)
+## SVT
+T: Piège — anaérobiose | P: 1
+Q: En absence totale de dioxygène, une cellule musculaire produit son ATP :
++ uniquement par la glycolyse (suivie de la fermentation lactique) et la phosphocréatine
+- grâce à la chaîne respiratoire qui fonctionne plus lentement
+- grâce au cycle de Krebs seul
+- en oxydant les acides gras dans la mitochondrie
+- elle ne produit plus du tout d'ATP
+E: Sans O₂ (accepteur final), la chaîne respiratoire s'arrête, ce qui bloque aussi le cycle de Krebs (NAD⁺ non régénéré). Restent les voies anaérobies.
+
+T: Piège — rendement | P: 1.5
+Q: Le rendement énergétique de la fermentation (par rapport à l'énergie contenue dans le glucose) est d'environ :
++ 2 %
+- 40 %
+- 20 %
+- 0 %
+- 98 %
+E: 2 ATP × 30,5 kJ / 2 860 kJ ≈ 2 %. Celui de la respiration est d'environ 40 %. Le reste de l'énergie reste dans l'éthanol ou le lactate (ou part en chaleur).
+
+T: Piège — codons stop | P: 1
+Q: Les codons UAA, UAG et UGA :
++ ne codent aucun acide aminé et marquent la fin de la traduction
+- codent la méthionine
+- marquent le début de la traduction
+- codent chacun un acide aminé rare
+- sont reconnus par des ARNt spécifiques
+E: Ce sont des codons stop (non-sens) : aucun ARNt ne les reconnaît. AUG est le codon d'initiation (méthionine).
+
+T: Piège — mutation | P: 1
+Q: Parmi ces affirmations sur les mutations, laquelle est exacte ?
++ une mutation peut être neutre, sans effet sur le phénotype
+- une mutation est toujours nuisible
+- une mutation modifie toujours la protéine
+- une mutation n'est transmise à la descendance que si elle touche une cellule somatique
+- une mutation est toujours provoquée par un agent extérieur
+E: Les mots « toujours » rendent les autres propositions fausses. Seules les mutations des cellules germinales sont transmises ; beaucoup de mutations sont spontanées (erreurs de réplication).
+
+T: Piège — puissance de 2 | P: 1.5
+Q: Sans crossing-over, le nombre de gamètes génétiquement différents que peut produire un être humain (2n = 46) est :
++ 2²³, soit environ 8,4 millions
+- 2⁴⁶
+- 23²
+- 46
+- 2 × 23 = 46
+E: Brassage interchromosomique : chaque paire se répartit indépendamment, 2 possibilités par paire : 2ⁿ avec n = 23 paires.
+
+T: Piège — lié à l'X | P: 1.5
+Q: Une fille est atteinte d'une maladie récessive liée au chromosome X. On peut affirmer que :
++ son père est forcément atteint
+- sa mère est forcément atteinte
+- son père est forcément sain
+- tous ses frères sont forcément atteints
+- la maladie ne peut pas toucher les filles
+E: La fille est XᵃXᵃ : elle a reçu un Xᵃ de son père, qui est donc XᵃY (atteint). La mère est au moins conductrice.
+
+T: Piège — probabilité conditionnelle | P: 2
+Q: Deux parents sains, tous deux hétérozygotes pour une maladie autosomique récessive, ont un enfant SAIN. La probabilité que cet enfant soit hétérozygote (porteur) est :
++ 2/3
+- 1/2
+- 1/4
+- 3/4
+- 1/3
+E: Parmi les enfants sains (AA, Aa, aA), 2 sur 3 sont hétérozygotes. Le piège est de répondre 1/2 (probabilité calculée sur tous les enfants).
+
+T: Piège — recombinaison | P: 1
+Q: Pour deux gènes liés, le pourcentage de gamètes recombinés est :
++ toujours inférieur à 50 %
+- toujours égal à 50 %
+- toujours supérieur à 50 %
+- égal à 25 %
+- égal à 100 %
+E: Les recombinés viennent seulement des crossing-over, qui ne touchent pas toutes les méioses ; 50 % correspondrait à des gènes indépendants.
+
+T: Piège — qui produit les anticorps ? | P: 1
+Q: Les anticorps circulants sont sécrétés par :
++ les plasmocytes
+- les lymphocytes B non activés
+- les lymphocytes T4
+- les macrophages
+- les lymphocytes T8
+E: Le LB porte des anticorps membranaires ; une fois activé, il se différencie en plasmocyte, qui sécrète les anticorps circulants.
+
+T: Piège — CMH | P: 1
+Q: Un lymphocyte T cytotoxique reconnaît une cellule infectée grâce :
++ au complexe peptide viral – CMH I présent à sa surface
+- au complexe peptide viral – CMH II présent à sa surface
+- aux anticorps fixés sur cette cellule
+- à l'interleukine 1
+- à la seule présence du virus libre
+E: LT8 et LTc → CMH I (toutes les cellules nucléées) ; LT4 → CMH II (cellules présentatrices de l'antigène).
+
+T: Piège — vaccin et sérum | P: 1
+Q: Une personne mordue par un animal suspect de rage, jamais vaccinée, reçoit en urgence :
++ un sérum (anticorps) pour une protection immédiate, puis un vaccin pour une protection durable
+- seulement un vaccin, qui protège immédiatement
+- seulement un sérum, qui protège toute la vie
+- des antibiotiques
+- de l'histamine
+E: Le sérum agit tout de suite mais ne dure pas (pas de mémoire) ; le vaccin met du temps mais protège durablement. Les deux se complètent.
+
+T: Piège — test VIH | P: 1.5
+Q: Un test de dépistage du VIH par recherche d'anticorps, fait une semaine après une contamination, peut être négatif car :
++ les anticorps anti-VIH n'apparaissent qu'après quelques semaines (fenêtre sérologique)
+- le VIH ne provoque jamais la production d'anticorps
+- le virus est détruit en une semaine
+- le test ne détecte que les antigènes bactériens
+- les LT4 détruisent les anticorps
+E: La séroconversion demande plusieurs semaines (réponse primaire). Il faut refaire le test plus tard.
+
+T: Piège — contraction | P: 1
+Q: Pendant la contraction musculaire :
++ le sarcomère raccourcit mais les filaments d'actine et de myosine gardent leur longueur
+- les filaments de myosine raccourcissent
+- les filaments d'actine raccourcissent
+- la bande A raccourcit
+- le sarcomère s'allonge
+E: Modèle du glissement des filaments : seules la bande I, la zone H et la distance entre les stries Z diminuent.
+
+T: Piège — ATP et réserves | P: 1
+Q: Concernant l'ATP du muscle :
++ sa quantité reste presque constante, car il est régénéré au fur et à mesure qu'il est consommé
+- il est stocké en grande quantité, ce qui permet des efforts de plusieurs heures
+- il est la principale réserve d'énergie de l'organisme
+- il n'est utilisé que pendant le repos
+- il se transforme en glycogène pendant l'effort
+E: La réserve d'ATP ne permet que quelques secondes de contraction. Les vraies réserves sont la phosphocréatine, le glycogène et les lipides.
+
+## Physique
+T: Piège — unités | P: 1
+Q: Une radiation a une fréquence ν = 5·10¹⁴ Hz (c = 3·10⁸ m/s). Sa longueur d'onde dans le vide est :
++ 600 nm
+- 600 pm
+- 6 000 nm
+- 60 nm
+- 600 µm
+E: λ = c/ν = 3·10⁸/5·10¹⁴ = 6·10⁻⁷ m = 600 nm. Lis bien l'unité de chaque proposition : nm (10⁻⁹), pm (10⁻¹²), µm (10⁻⁶).
+
+T: Énergie d'un photon | P: 1.5
+Q: L'énergie d'un photon de longueur d'onde 600 nm est environ (h = 6,63·10⁻³⁴ J·s ; 1 eV = 1,6·10⁻¹⁹ J) :
++ 2,07 eV
+- 3,3 eV
+- 3,3·10⁻¹⁹ eV
+- 2,07 J
+- 0,2 eV
+E: E = hc/λ = 6,63·10⁻³⁴ × 3·10⁸ / 6·10⁻⁷ ≈ 3,3·10⁻¹⁹ J ≈ 2,07 eV. Le piège : 3,3·10⁻¹⁹ est en J, pas en eV.
+
+T: Piège — désintégrés ou restants | P: 1
+Q: Au bout de 3 demi-vies, le pourcentage de noyaux DÉSINTÉGRÉS est :
++ 87,5 %
+- 12,5 %
+- 33 %
+- 75 %
+- 100 %
+E: Il RESTE (1/2)³ = 12,5 % des noyaux ; il s'en est donc désintégré 87,5 %. Lis bien le mot clé de la question.
+
+T: Piège — constante radioactive | P: 1.5
+Q: Un nucléide a une demi-vie de 10 min (ln 2 ≈ 0,69). Sa constante radioactive est :
++ 1,15·10⁻³ s⁻¹
+- 0,069 s⁻¹
+- 6,9 s⁻¹
+- 14,5 s⁻¹
+- 1,15·10⁻³ min⁻¹
+E: λ = ln2/t½ = 0,69/600 s = 1,15·10⁻³ s⁻¹ (ou 0,069 min⁻¹). Deux propositions ont la bonne valeur avec la mauvaise unité.
+
+T: Activité | P: 1
+Q: Le becquerel (Bq) correspond à :
++ une désintégration par seconde
+- une désintégration par minute
+- un noyau radioactif
+- l'énergie d'une désintégration
+- la dose absorbée par 1 kg de tissu
+E: L'activité A = λN est un nombre de désintégrations par seconde. La dose absorbée se mesure en gray (Gy).
+
+T: Piège — préfixes | P: 1
+Q: La constante de temps d'un circuit RC avec R = 10 kΩ et C = 100 nF est :
++ 1 ms
+- 1 s
+- 1 µs
+- 1 000 s
+- 10 ms
+E: τ = 10⁴ × 10⁻⁷ = 10⁻³ s. Rappel : k = 10³, m = 10⁻³, µ = 10⁻⁶, n = 10⁻⁹, p = 10⁻¹².
+
+T: Piège — énergie et carré | P: 1.5
+Q: Quand la tension aux bornes d'un condensateur vaut la moitié de sa valeur maximale, l'énergie qu'il stocke vaut :
++ le quart de l'énergie maximale
+- la moitié de l'énergie maximale
+- l'énergie maximale
+- le double de l'énergie maximale
+- zéro
+E: E = ½Cu² : si u est divisée par 2, E est divisée par 2² = 4.
+
+T: Dipôle RL | P: 1
+Q: Si l'on double l'inductance L d'un circuit RL (R inchangée), la constante de temps :
++ double
+- est divisée par 2
+- est multipliée par 4
+- reste la même
+- est multipliée par √2
+E: τ = L/R : proportionnelle à L.
+
+T: Piège — racine carrée | P: 1.5
+Q: Dans un circuit LC, si l'on multiplie la capacité C par 4, la période propre est :
++ multipliée par 2
+- multipliée par 4
+- divisée par 2
+- multipliée par 16
+- inchangée
+E: T₀ = 2π√(LC) : √4 = 2.
+
+T: Piège — au sommet | P: 1
+Q: Une balle lancée verticalement vers le haut atteint son point le plus haut. À cet instant :
++ sa vitesse est nulle mais son accélération vaut g, vers le bas
+- sa vitesse et son accélération sont nulles
+- son accélération est nulle et sa vitesse maximale
+- elle n'est soumise à aucune force
+- son accélération est dirigée vers le haut
+E: Le poids agit en permanence : a = g, vers le bas, à tout instant (frottements négligés).
+
+T: Projectile | P: 1
+Q: Pendant le mouvement d'un projectile dans le champ de pesanteur (sans frottement), la composante horizontale de la vitesse :
++ reste constante
+- diminue jusqu'au sommet
+- est nulle au sommet
+- augmente jusqu'au sommet
+- est toujours égale à la composante verticale
+E: a_x = 0, donc v_x = v₀·cos α constante. Au sommet, c'est v_y qui est nulle (la vitesse vaut alors v₀·cos α, pas 0).
+
+T: Piège — changement de milieu | P: 1
+Q: Quand une onde passe d'un milieu à un autre, la grandeur qui ne change pas est :
++ la fréquence
+- la longueur d'onde
+- la célérité
+- la direction de propagation
+- l'amplitude, toujours
+E: La fréquence est imposée par la source. v et λ = v/ν changent ; la direction peut changer (réfraction).
+
+T: Diffraction | P: 1
+Q: Pour une fente éclairée par un laser, la largeur L de la tache centrale est :
++ inversement proportionnelle à la largeur a de la fente
+- proportionnelle à la largeur a de la fente
+- indépendante de la longueur d'onde
+- inversement proportionnelle à la distance D de l'écran
+- indépendante de D
+E: L = 2λD/a : proportionnelle à λ et à D, inversement proportionnelle à a.
+
+T: Piège — période et amplitude | P: 1.5
+Q: On double l'amplitude des oscillations d'un pendule élastique (ressort, sans frottement). Sa période propre :
++ ne change pas
+- double
+- est divisée par 2
+- est multipliée par 4
+- est multipliée par √2
+E: T₀ = 2π√(m/k) ne dépend pas de l'amplitude (isochronisme). Ce qui change, c'est l'énergie (multipliée par 4) et la vitesse maximale (doublée).
+
+## Chimie
+T: Piège — acide fort très dilué | P: 2
+Q: Le pH d'une solution d'acide chlorhydrique à 1,0·10⁻⁸ mol/L, à 25 °C, est environ :
++ un peu inférieur à 7 (≈ 6,98)
+- 8
+- 1·10⁻⁸
+- 14
+- exactement 8,0
+E: Un acide ne peut pas donner un pH basique ! Ici les ions H₃O⁺ de l'eau (10⁻⁷ mol/L) ne sont plus négligeables devant ceux de l'acide.
+
+T: Piège — dilution | P: 1.5
+Q: On dilue 100 fois une solution d'acide FORT de pH = 3. Le nouveau pH est :
++ 5
+- 3
+- 300
+- 4
+- 1
+E: [H₃O⁺] est divisée par 100 = 10², donc le pH augmente de 2. (Pour un acide faible, l'augmentation serait d'environ 1.)
+
+T: Piège — demi-équivalence | P: 1
+Q: Lors du dosage d'un acide faible AH par la soude, pH = pKₐ :
++ à la demi-équivalence
+- à l'équivalence
+- au début du dosage
+- quand le pH vaut 7
+- après l'équivalence
+E: À V_E/2, la moitié de AH est transformée : [AH] = [A⁻], donc pH = pKₐ + log 1 = pKₐ.
+
+T: Piège — mmol et mol | P: 1
+Q: 20 mL d'une solution à 0,10 mol/L contiennent une quantité de soluté de :
++ 2,0·10⁻³ mol
+- 2,0 mol
+- 0,2 mol
+- 2,0·10⁻² mol
+- 5,0·10⁻³ mol
+E: n = C·V = 0,10 × 0,020 = 2·10⁻³ mol = 2 mmol. Le volume doit être en litres.
+
+T: Quotient de réaction | P: 1
+Q: Pour la réaction CH₃COOH(aq) + H₂O(ℓ) ⇌ CH₃COO⁻(aq) + H₃O⁺(aq), l'expression du quotient de réaction est :
++ Qr = [CH₃COO⁻][H₃O⁺] / [CH₃COOH]
+- Qr = [CH₃COO⁻][H₃O⁺] / ([CH₃COOH][H₂O])
+- Qr = [CH₃COOH] / ([CH₃COO⁻][H₃O⁺])
+- Qr = [CH₃COO⁻] + [H₃O⁺] − [CH₃COOH]
+- Qr = [H₃O⁺]
+E: L'eau, solvant, n'apparaît pas dans Qr (ni les solides).
+
+T: Piège — catalyseur | P: 1
+Q: Un catalyseur :
++ ne modifie pas la constante d'équilibre K
+- augmente la constante d'équilibre K
+- augmente le rendement final
+- est consommé par la réaction
+- rend une réaction impossible possible
+E: Il accélère les deux sens de la réaction de la même façon : l'équilibre est atteint plus vite, mais au même état final.
+
+T: Piège — données de l'énoncé | P: 1.5
+Q: L'énoncé donne Kₐ(HA) = 1·10⁻³ et Kₐ(HB) = 1·10⁻⁵ (à utiliser telles quelles). L'acide le plus fort est :
++ HA, car son Kₐ est le plus grand (pKₐ = 3)
+- HB, car son Kₐ est le plus petit
+- HB, car son pKₐ est le plus grand
+- les deux ont la même force
+- on ne peut pas comparer sans les concentrations
+E: Plus Kₐ est grand (pKₐ petit), plus l'acide est fort. Utilise toujours les valeurs données par l'énoncé.
+
+T: Piège — pont salin | P: 1
+Q: Dans une pile, le pont salin :
++ assure la neutralité électrique des solutions par un déplacement d'ions
+- est traversé par les électrons
+- est le pôle positif de la pile
+- fournit les électrons de la réaction
+- est inutile
+E: Les électrons circulent seulement dans les fils et les électrodes ; dans les solutions et le pont salin, ce sont les ions qui se déplacent.
+
+T: Électrolyse | P: 1
+Q: Au cours d'une électrolyse, le système chimique :
++ évolue dans le sens inverse de son sens d'évolution spontanée
+- évolue spontanément vers l'équilibre
+- n'a pas besoin de générateur
+- atteint toujours l'état d'équilibre
+- produit un courant électrique
+E: C'est une transformation forcée : le générateur fournit l'énergie et le système s'éloigne de l'équilibre.
+
+T: Piège — classe de l'alcool | P: 1
+Q: Un mélange équimolaire d'acide éthanoïque et de propan-2-ol (alcool secondaire) donne un rendement d'environ :
++ 60 %
+- 67 %
+- 5 %
+- 100 %
+- 33 %
+E: Primaire ≈ 67 %, secondaire ≈ 60 %, tertiaire ≈ 5 %. Le propan-2-ol est secondaire (OH sur un carbone lié à 2 carbones).
+
+T: Taux d'avancement | P: 1
+Q: Une réaction dont le taux d'avancement final vaut τ = 1 est :
++ totale
+- limitée
+- impossible
+- à l'équilibre avec Qr = 1
+- infiniment lente
+E: τ = x_f/x_max = 1 ⇒ x_f = x_max : le réactif limitant est entièrement consommé.
+
+T: Piège — neutralité | P: 1.5
+Q: Une solution aqueuse est neutre lorsque :
++ [H₃O⁺] = [HO⁻], quelle que soit la température
+- son pH vaut 7, quelle que soit la température
+- elle ne contient aucun ion
+- [H₃O⁺] = 0
+- son pH vaut 14
+E: pH = 7 ne correspond à la neutralité qu'à 25 °C (Kₑ = 10⁻¹⁴). À 60 °C, l'eau pure a un pH d'environ 6,5 et reste neutre.
+
+T: Conductimétrie | P: 1
+Q: Dans le Système international, la conductivité σ d'une solution s'exprime en :
++ S/m (siemens par mètre)
+- S (siemens)
+- Ω (ohm)
+- S·m²/mol
+- mol/m³
+E: G (conductance) en S ; σ en S/m ; λ (conductivité molaire ionique) en S·m²/mol ; concentration en mol/m³ dans la formule σ = Σλᵢ[Xᵢ].
+
+T: Piège — réaction inverse | P: 1.5
+Q: La constante d'équilibre d'une réaction vaut K = 4. La constante de la réaction inverse vaut :
++ 0,25
+- 4
+- −4
+- 16
+- 2
+E: K(inverse) = 1/K = 1/4. Exemple : estérification K = 4, hydrolyse K = 0,25.
+
+## Maths
+T: Piège — module | P: 1
+Q: Le module et un argument de z = −3 sont :
++ 3 et π
+- −3 et 0
+- 3 et 0
+- −3 et π
+- 3 et π/2
+E: Un module est toujours positif. −3 est un réel négatif : son point est sur le demi-axe des réels négatifs, donc arg = π.
+
+T: Piège — argument | P: 1.5
+Q: Un argument de z = −1 − i est :
++ −3π/4
+- π/4
+- 3π/4
+- −π/4
+- −π/2
+E: Le point (−1 ; −1) est dans le 3ᵉ quadrant : arg = −3π/4 (≡ 5π/4 [2π], c'est le même angle). π/4 correspond à 1 + i.
+
+T: Piège — logarithme | P: 1
+Q: Parmi ces égalités, laquelle est toujours vraie (a, b > 0) ?
++ ln(ab) = ln a + ln b
+- ln(a + b) = ln a + ln b
+- ln(a + b) = ln a × ln b
+- ln(a/b) = ln a / ln b
+- ln(a²) = (ln a)²
+E: ln transforme les produits en sommes. ln(a²) = 2 ln a, ce qui est différent de (ln a)².
+
+T: Dérivation | P: 1
+Q: La dérivée de f(x) = e^(−x) est :
++ −e^(−x)
+- e^(−x)
+- e^x
+- −e^x
+- −x·e^(−x−1)
+E: (e^u)' = u'·e^u avec u' = −1.
+
+T: Piège — limite à gauche | P: 1
+Q: lim (x → 0, x < 0) 1/x est égale à :
++ −∞
+- +∞
+- 0
+- 1
+- elle n'existe pas, même à gauche
+E: Pour x négatif proche de 0, 1/x est négatif et très grand en valeur absolue.
+
+T: Piège — intégrale et aire | P: 1.5
+Q: L'intégrale de 0 à π de sin x dx vaut :
++ 2
+- 0
+- 1
+- π
+- −2
+E: [−cos x] de 0 à π = −cos π + cos 0 = 1 + 1 = 2. Sur [0 ; 2π] elle vaudrait 0.
+
+T: Piège — aire sous l'axe | P: 1.5
+Q: L'aire du domaine compris entre la droite y = x − 1, l'axe des abscisses, x = 0 et x = 1 est :
++ 1/2 unité d'aire
+- −1/2 unité d'aire
+- 0
+- 1
+- 2
+E: L'intégrale vaut −1/2 (la droite est sous l'axe), mais une aire est toujours positive : 1/2 u.a.
+
+T: Piège — exponentielle | P: 1
+Q: L'équation eˣ = −1 a, dans ℝ :
++ aucune solution
+- une solution x = 0
+- une solution x = −1
+- une solution x = ln(−1)
+- deux solutions
+E: eˣ > 0 pour tout réel x.
+
+T: Piège — suite divergente | P: 1
+Q: La suite uₙ = (−1)ⁿ :
++ n'a pas de limite (elle diverge)
+- converge vers 0
+- converge vers 1
+- converge vers −1
+- tend vers +∞
+E: Elle prend alternativement les valeurs 1 et −1 : elle est bornée mais n'a pas de limite.
+
+T: Somme géométrique | P: 1.5
+Q: lim (n → +∞) (1 + 1/2 + 1/4 + … + 1/2ⁿ) est égale à :
++ 2
+- 1
+- +∞
+- 3/2
+- 1/2
+E: Sₙ = (1 − (1/2)ⁿ⁺¹)/(1 − 1/2) = 2(1 − (1/2)ⁿ⁺¹) → 2.
+
+T: Piège — indépendance | P: 1.5
+Q: A et B sont indépendants, P(A) = 0,5 et P(B) = 0,4. Alors P(A ∪ B) vaut :
++ 0,7
+- 0,9
+- 0,2
+- 0,1
+- 1
+E: P(A ∩ B) = 0,5 × 0,4 = 0,2 ; P(A ∪ B) = 0,5 + 0,4 − 0,2 = 0,7. On n'additionne directement que si A et B sont incompatibles.
+
+T: Piège — combinaisons | P: 1
+Q: Le nombre de façons de choisir 3 élèves parmi 10 (sans tenir compte de l'ordre) est :
++ 120
+- 720
+- 30
+- 1000
+- 13
+E: C(10,3) = (10 × 9 × 8)/(3 × 2 × 1) = 120. Avec l'ordre (arrangements), on trouverait 720.
+
+T: Piège — vecteur normal | P: 1
+Q: Un vecteur normal au plan d'équation 2x − y + 3 = 0 est :
++ n(2, −1, 0)
+- n(2, −1, 3)
+- n(2, −1, 1)
+- n(1, 2, 0)
+- n(0, 0, 1)
+E: Le plan ax + by + cz + d = 0 a pour vecteur normal (a, b, c). Ici c = 0 ; le 3 est la constante d.
+
+T: Piège — rayon | P: 1
+Q: L'ensemble des points M d'affixe z tels que |z − 1| = 2 est :
++ le cercle de centre A(1) et de rayon 2
+- le cercle de centre A(1) et de rayon 4
+- le cercle de centre A(−1) et de rayon 2
+- le disque de centre A(1) et de rayon 2
+- la droite x = 1
+E: |z − z_A| = AM = 2. (Le rayon 4 viendrait de la confusion avec l'équation (x − 1)² + y² = 4.)

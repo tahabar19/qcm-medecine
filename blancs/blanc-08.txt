@@ -1,0 +1,512 @@
+TITRE: Concours blanc n°8 — populations, allergie, satellites, fusion, RL avec r, Beer-Lambert, oxydoréduction
+## SVT
+T: Allèle létal | P: 1.5
+Q: Chez la souris, le croisement de deux souris jaunes donne toujours 2/3 de jaunes et 1/3 de grises. On en déduit que :
++ l'allèle « jaune » est dominant et létal à l'état homozygote
+- l'allèle « jaune » est récessif
+- les deux allèles sont codominants
+- le gène est lié au chromosome X
+- les souris jaunes sont homozygotes
+E: Jaune × jaune donne des grises : jaune est dominant et les parents sont hétérozygotes (J/g). On attend 1/4 JJ, 1/2 Jg, 1/4 gg ; les JJ meurent, d'où 2/3 jaunes et 1/3 grises.
+
+T: Liaison totale | P: 1.5
+Q: Le croisement-test d'un dihybride AB//ab dont les gènes sont totalement liés donne :
++ deux phénotypes parentaux, à 50 % chacun
+- quatre phénotypes à 25 % chacun
+- quatre phénotypes, dont 10 % de recombinés
+- un seul phénotype
+- trois phénotypes : 1/4, 1/2, 1/4
+E: Sans crossing-over, le dihybride ne produit que deux types de gamètes (AB et ab), donc deux phénotypes [AB] et [ab].
+
+T: Polyallélie | P: 1.5
+Q: Le gène du système ABO possède 3 allèles (A, B, O). Le nombre de génotypes possibles est :
++ 6
+- 3
+- 4
+- 9
+- 8
+E: Homozygotes : AA, BB, OO (3) ; hétérozygotes : AB, AO, BO (3). Total 6, pour 4 phénotypes.
+
+T: Hardy-Weinberg | P: 1
+Q: La loi de Hardy-Weinberg s'applique à une population :
++ de grand effectif, panmictique, sans mutation, sans sélection et sans migration
+- de petit effectif, soumise à la sélection
+- où les individus choisissent leur partenaire selon leur phénotype
+- soumise à de fortes migrations
+- dans laquelle apparaissent de nombreuses mutations
+E: C'est une population théorique idéale : les fréquences alléliques et génotypiques restent constantes d'une génération à l'autre.
+
+T: Dérive génétique | P: 1
+Q: La dérive génétique :
++ modifie au hasard les fréquences alléliques, surtout dans les petites populations
+- favorise toujours les allèles avantageux
+- n'agit que dans les très grandes populations
+- crée de nouveaux allèles
+- maintient les fréquences alléliques constantes
+E: Elle est due au hasard de l'échantillonnage des gamètes ; elle peut fixer ou faire disparaître un allèle, sans lien avec son intérêt adaptatif.
+
+T: Mutation | P: 1
+Q: Le facteur de l'évolution qui crée de nouveaux allèles est :
++ la mutation
+- la sélection naturelle
+- la dérive génétique
+- la migration
+- la panmixie
+E: Seules les mutations créent de la nouveauté génétique. Les autres facteurs modifient les fréquences d'allèles déjà existants.
+
+T: Métabolisme musculaire | P: 1.5
+Q: Lors d'un sprint de 30 secondes, l'ATP du muscle est surtout régénéré par :
++ la phosphocréatine puis la fermentation lactique
+- la respiration seule
+- l'oxydation des acides gras
+- la photosynthèse
+- la synthèse de glycogène
+E: Les voies anaérobies sont rapides : la phosphocréatine (quelques secondes), puis la glycolyse et la fermentation lactique. La respiration domine dans les efforts longs.
+
+T: Sarcomère | P: 1.5
+Q: Lors de la contraction d'un sarcomère :
++ la bande H et la bande I raccourcissent, la bande A garde la même longueur
+- la bande A raccourcit
+- les filaments d'actine raccourcissent
+- les filaments de myosine raccourcissent
+- toutes les bandes gardent la même longueur
+E: Les filaments ne changent pas de longueur : l'actine glisse entre les myosines, ce qui rapproche les stries Z.
+
+T: Immunodéficience | P: 1
+Q: Au stade SIDA, les maladies opportunistes apparaissent principalement parce que :
++ le nombre de LT4 s'effondre, ce qui affaiblit toutes les réponses spécifiques
+- les hématies sont détruites
+- le patient produit trop d'anticorps
+- les plaquettes sont absentes
+- le virus devient bactérien
+E: Les LT4 sont au centre de la coopération (IL2) : sans eux, ni les LB ni les LT8 ne sont efficacement activés.
+
+T: Allergie | P: 1.5
+Q: Lors d'une réaction allergique immédiate (deuxième contact avec l'allergène) :
++ l'allergène se fixe sur des IgE portées par les mastocytes, qui libèrent de l'histamine
+- les LTc détruisent l'allergène
+- les IgG neutralisent l'allergène sans symptôme
+- les macrophages libèrent de l'interleukine 2
+- aucun anticorps n'intervient
+E: Premier contact : sensibilisation (production d'IgE qui se fixent sur les mastocytes). Deuxième contact : dégranulation (histamine) → vasodilatation, œdème, bronchoconstriction.
+
+T: Sérothérapie | P: 1
+Q: La sérothérapie consiste à injecter :
++ des anticorps, pour une protection immédiate mais de courte durée
+- un antigène atténué, pour une protection durable
+- des lymphocytes mémoire
+- des antibiotiques
+- de l'interleukine 2
+E: Immunité passive : pas de cellules mémoire. Exemple : sérum antitétanique ou antivenimeux en urgence.
+
+T: Vaccination | P: 1
+Q: La vaccination provoque :
++ une immunité active et durable, grâce à la formation de cellules mémoire
+- une immunité passive et immédiate
+- la production d'anticorps par le vaccin lui-même
+- une réaction allergique
+- la destruction des lymphocytes
+E: Le vaccin (antigène inoffensif) déclenche une réponse primaire ; une infection ultérieure déclenche une réponse secondaire rapide.
+
+T: Soi et non-soi | P: 1
+Q: Les marqueurs du soi présents sur toutes les cellules nucléées sont :
++ les molécules du CMH I (HLA)
+- les anticorps
+- les molécules du CMH II uniquement
+- les antigènes des groupes sanguins uniquement
+- les interleukines
+E: Le CMH I est présent sur toutes les cellules nucléées ; le CMH II seulement sur les cellules présentatrices de l'antigène (macrophages, LB…).
+
+T: Immunité innée | P: 1
+Q: La réaction inflammatoire et la phagocytose sont des réponses :
++ innées, non spécifiques et rapides
+- adaptatives et spécifiques
+- assurées uniquement par les lymphocytes B
+- qui nécessitent des cellules mémoire
+- qui apparaissent seulement après une vaccination
+E: Elles font intervenir des cellules qui reconnaissent des motifs communs aux microbes (macrophages, granulocytes) et ne s'améliorent pas d'une exposition à l'autre.
+
+## Physique
+C: Données : G = 6,67·10⁻¹¹ N·m²·kg⁻² ; masse de la Terre M = 6·10²⁴ kg ; rayon de la Terre R = 6 400 km.
+T: Satellites | P: 1
+Q: Un satellite géostationnaire :
++ tourne dans le plan de l'équateur, dans le même sens que la Terre, avec une période de 24 h environ
+- tourne autour des pôles avec une période de 24 h
+- est immobile dans le référentiel géocentrique
+- a une altitude d'environ 400 km
+- a une période de 12 h
+E: Il paraît immobile pour un observateur terrestre ; son altitude est d'environ 36 000 km.
+
+T: Satellites | P: 2
+Q: La vitesse d'un satellite en orbite circulaire de rayon r = 7 000 km est environ :
++ 7,6 km/s
+- 3,1 km/s
+- 11,2 km/s
+- 76 km/s
+- 0,76 km/s
+E: v = √(GM/r) = √(6,67·10⁻¹¹ × 6·10²⁴ / 7·10⁶) ≈ 7,6·10³ m/s.
+
+T: Troisième loi de Kepler | P: 1.5
+Q: Si le rayon de l'orbite d'un satellite est multiplié par 4, sa période de révolution est :
++ multipliée par 8
+- multipliée par 4
+- multipliée par 16
+- multipliée par 2
+- inchangée
+E: T²/r³ = constante ⇒ T ∝ r^(3/2) = 4^(3/2) = 8.
+
+T: Fusion nucléaire | P: 1
+Q: Dans la réaction ²₁H + ³₁H → ⁴₂He + X, la particule X est :
++ un neutron
+- un proton
+- un électron
+- un positon
+- une particule α
+E: Conservation de A : 2 + 3 = 4 + A ⇒ A = 1 ; conservation de Z : 1 + 1 = 2 + Z ⇒ Z = 0. C'est ¹₀n.
+
+T: Fusion nucléaire | P: 1
+Q: La fusion nucléaire est :
++ la réunion de deux noyaux légers en un noyau plus lourd, qui libère de l'énergie
+- la cassure d'un noyau lourd sous l'impact d'un neutron
+- une désintégration spontanée
+- la transformation d'un neutron en proton
+- possible à température ambiante
+E: Elle demande des températures très élevées (plusieurs millions de K, comme dans les étoiles) pour vaincre la répulsion entre les noyaux.
+
+C: Une bobine (L = 0,1 H ; résistance interne r = 10 Ω) est en série avec un conducteur ohmique R = 40 Ω et un générateur E = 5 V.
+T: Dipôle RL | P: 1
+Q: L'intensité du courant en régime permanent est :
++ 0,1 A
+- 0,125 A
+- 0,5 A
+- 50 mA
+- 0 A
+E: I = E/(R + r) = 5/50 = 0,1 A.
+
+T: Dipôle RL | P: 1
+Q: La constante de temps du circuit est :
++ 2 ms
+- 2,5 ms
+- 10 ms
+- 0,5 s
+- 5 ms
+E: τ = L/(R + r) = 0,1/50 = 2·10⁻³ s.
+
+T: Dipôle RL | P: 1.5
+Q: En régime permanent, la tension aux bornes de la bobine vaut :
++ 1 V
+- 0 V
+- 4 V
+- 5 V
+- 0,1 V
+E: u_L = L·di/dt + r·i = 0 + 10 × 0,1 = 1 V (la bobine se comporte comme une résistance r).
+
+T: Dispersion | P: 1
+Q: Un prisme décompose la lumière blanche parce que :
++ l'indice du verre dépend de la fréquence de la radiation (le violet est le plus dévié)
+- le rouge est plus dévié que le violet
+- la fréquence change dans le verre
+- le verre absorbe le blanc
+- la lumière se diffracte sur l'arête du prisme
+E: Le verre est dispersif : n est plus grand pour le violet que pour le rouge, donc la réfraction est plus forte pour le violet.
+
+T: Ondes lumineuses | P: 1
+Q: Parmi ces radiations visibles, celle qui a la plus grande fréquence est :
++ le violet
+- le rouge
+- le jaune
+- le vert
+- elles ont toutes la même fréquence
+E: Domaine visible : 400 nm (violet) à 800 nm (rouge). ν = c/λ : la plus petite λ a la plus grande fréquence.
+
+T: Ondes à la surface de l'eau | P: 1
+Q: Une onde à la surface de l'eau a une fréquence de 10 Hz et une longueur d'onde de 1,5 cm. Sa célérité est :
++ 0,15 m/s
+- 1,5 m/s
+- 15 m/s
+- 0,015 m/s
+- 6,7 m/s
+E: v = λ·N = 0,015 × 10 = 0,15 m/s.
+
+T: Diffraction des ondes mécaniques | P: 1
+Q: Cette onde traverse une ouverture de largeur 1 cm. On observe :
++ une diffraction nette, car la largeur est de l'ordre de la longueur d'onde
+- aucune diffraction, car l'ouverture est trop grande
+- un changement de fréquence
+- un changement de longueur d'onde
+- une onde qui s'arrête
+E: Quand a ≤ λ (ou du même ordre), l'onde se propage dans toutes les directions après l'ouverture. La fréquence et λ ne changent pas.
+
+T: Deuxième loi de Newton | P: 1.5
+Q: Une personne de 60 kg est dans un ascenseur qui monte avec une accélération de 2 m/s² (g = 10 m/s²). Le plancher exerce sur elle une force de :
++ 720 N
+- 600 N
+- 480 N
+- 120 N
+- 60 N
+E: R − mg = m·a ⇒ R = m(g + a) = 60 × 12 = 720 N : la personne se sent plus lourde.
+
+T: Mouvement circulaire uniforme | P: 1
+Q: Une voiture prend un virage de rayon 50 m à la vitesse constante de 10 m/s. Son accélération est :
++ 2 m/s², dirigée vers le centre du virage
+- 0 m/s², car la vitesse est constante
+- 5 m/s², tangente à la trajectoire
+- 0,2 m/s², vers l'extérieur
+- 500 m/s²
+E: Mouvement circulaire uniforme : accélération normale (centripète) a = v²/r = 100/50 = 2 m/s².
+
+## Chimie
+C: Une solution de diiode de concentration 2,0·10⁻³ mol/L a une absorbance A = 0,60 (loi de Beer-Lambert : A = k·c).
+T: Spectrophotométrie | P: 1.5
+Q: Une solution de diiode d'absorbance 0,45 (mêmes conditions) a une concentration de :
++ 1,5·10⁻³ mol/L
+- 2,7·10⁻³ mol/L
+- 1,5·10⁻² mol/L
+- 0,75·10⁻³ mol/L
+- 3,0·10⁻³ mol/L
+E: k = 0,60/2·10⁻³ = 300 L/mol ; c = A/k = 0,45/300 = 1,5·10⁻³ mol/L.
+
+T: Spectrophotométrie | P: 1
+Q: Le suivi d'une réaction par spectrophotométrie est possible si :
++ une des espèces de la réaction est colorée (absorbe la lumière)
+- la réaction produit des ions
+- la réaction produit un gaz
+- toutes les espèces sont incolores
+- la réaction est totale
+E: L'absorbance est proportionnelle à la concentration de l'espèce colorée (par exemple I₂, jaune-brun).
+
+C: On dose 20 mL d'une solution d'ions Fe²⁺ par une solution de permanganate de potassium à 0,02 mol/L. Réaction : MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. L'équivalence est obtenue pour V_E = 10 mL.
+T: Dosage d'oxydoréduction | P: 1
+Q: L'équivalence est repérée par :
++ la persistance de la couleur violette du permanganate
+- la disparition de la couleur violette
+- un changement de pH
+- l'apparition d'un précipité
+- un dégagement gazeux
+E: Avant l'équivalence, MnO₄⁻ (violet) est consommé et se décolore (Mn²⁺ est quasi incolore). Après, il est en excès et la solution reste rose-violette.
+
+T: Dosage d'oxydoréduction | P: 2
+Q: La concentration des ions Fe²⁺ est :
++ 0,05 mol/L
+- 0,01 mol/L
+- 0,02 mol/L
+- 0,002 mol/L
+- 0,1 mol/L
+E: À l'équivalence : n(Fe²⁺)/5 = n(MnO₄⁻) ⇒ C·20 = 5 × 0,02 × 10 ⇒ C = 0,05 mol/L.
+
+T: Oxydoréduction | P: 1
+Q: Un oxydant est une espèce chimique capable de :
++ capter un ou plusieurs électrons
+- céder un ou plusieurs électrons
+- céder un proton H⁺
+- capter un proton H⁺
+- s'oxyder
+E: Oxydant + n e⁻ = réducteur. L'oxydant est réduit (il subit une réduction).
+
+T: Électrolyse | P: 2
+Q: On réalise une électrolyse d'une solution de sulfate de cuivre avec I = 2 A pendant 965 s. La masse de cuivre déposée sur la cathode est (M(Cu) = 63,5 g/mol ; F = 96 500 C/mol) :
++ 0,635 g
+- 1,27 g
+- 0,318 g
+- 6,35 g
+- 63,5 mg
+E: Q = 2 × 965 = 1 930 C ⇒ n(e⁻) = 0,02 mol ; Cu²⁺ + 2e⁻ → Cu ⇒ n(Cu) = 0,01 mol ⇒ m = 0,635 g.
+
+T: Électrolyse de l'eau | P: 1
+Q: Lors de l'électrolyse de l'eau (légèrement acidifiée), on obtient :
++ du dihydrogène à la cathode et du dioxygène à l'anode
+- du dioxygène à la cathode et du dihydrogène à l'anode
+- du dihydrogène aux deux électrodes
+- du dichlore à l'anode
+- aucun gaz
+E: Cathode (réduction) : 2H⁺ + 2e⁻ → H₂. Anode (oxydation) : 2H₂O → O₂ + 4H⁺ + 4e⁻. Le volume de H₂ est double de celui de O₂.
+
+T: Catalyse enzymatique | P: 1
+Q: Les enzymes sont :
++ des catalyseurs biologiques, très spécifiques de leur substrat
+- des réactifs consommés par la réaction
+- des catalyseurs qui modifient l'état final
+- des produits de la réaction
+- actives à n'importe quelle température
+E: Ce sont des protéines ; chacune n'accélère qu'une réaction donnée, et elles ont une température et un pH optimaux.
+
+T: Autoprotolyse de l'eau | P: 1
+Q: L'équation de l'autoprotolyse de l'eau est :
++ 2 H₂O ⇌ H₃O⁺ + HO⁻
+- H₂O ⇌ H₂ + ½O₂
+- H₂O + H⁺ ⇌ H₃O⁺
+- H₃O⁺ + HO⁻ → 2H₂ + O₂
+- 2 H₂O → 2 H₂ + O₂
+E: L'eau est ampholyte : une molécule cède un proton à une autre. Kₑ = [H₃O⁺][HO⁻] = 10⁻¹⁴ à 25 °C.
+
+T: pH d'une base forte | P: 1.5
+Q: On dissout 4 g de soude NaOH (M = 40 g/mol) dans 1 L d'eau. Le pH de la solution est :
++ 13
+- 1
+- 12
+- 14
+- 10
+E: C = 0,1 mol/L ; [HO⁻] = 0,1 ; [H₃O⁺] = 10⁻¹⁴/10⁻¹ = 10⁻¹³ ⇒ pH = 13.
+
+T: Concentration en ions hydroxyde | P: 1
+Q: Dans une solution de pH = 12 à 25 °C, la concentration en ions HO⁻ est :
++ 10⁻² mol/L
+- 10⁻¹² mol/L
+- 12 mol/L
+- 10⁻⁷ mol/L
+- 2 mol/L
+E: [HO⁻] = Kₑ/[H₃O⁺] = 10⁻¹⁴/10⁻¹² = 10⁻² mol/L (pOH = 14 − 12 = 2).
+
+T: Saponification | P: 1
+Q: La saponification d'un triglycéride (corps gras) par la soude donne :
++ du glycérol et un savon (ions carboxylate)
+- de l'éthanol et un acide gras
+- un ester et de l'eau
+- du glycérol et un acide gras
+- un anhydride d'acide
+E: Triester + 3 HO⁻ → glycérol (propane-1,2,3-triol) + 3 RCOO⁻ (savon). Réaction totale.
+
+T: Estérification | P: 1
+Q: La réaction entre un acide carboxylique et un alcool est :
++ lente, limitée et pratiquement athermique
+- rapide et totale
+- lente, totale et très exothermique
+- rapide et limitée
+- impossible sans base forte
+E: Caractéristiques classiques à connaître. Les seuls moyens d'agir sont la température et le catalyseur (vitesse) ; l'excès d'un réactif et l'élimination d'un produit (rendement).
+
+T: Produit ionique de l'eau | P: 1
+Q: Le produit ionique de l'eau Kₑ :
++ ne dépend que de la température
+- dépend du pH de la solution
+- vaut toujours 10⁻¹⁴
+- dépend des espèces dissoutes
+- vaut 14 à 25 °C
+E: Kₑ = 10⁻¹⁴ à 25 °C ; il augmente avec la température (l'autoprotolyse est endothermique).
+
+## Maths
+T: Équation dans ℂ | P: 1.5
+Q: L'équation z³ = −8 admet dans ℂ :
++ trois solutions, toutes de module 2, dont une seule réelle (−2)
+- une seule solution, −2
+- trois solutions réelles
+- deux solutions : 2 et −2
+- aucune solution
+E: z = 2e^(i(π + 2kπ)/3), k = 0, 1, 2 : 1 + i√3, −2 et 1 − i√3.
+
+T: Argument | P: 1
+Q: Si arg(z₁) = π/3 et arg(z₂) = π/6 (modulo 2π), alors un argument de z₁·z₂ est :
++ π/2
+- π/18
+- π/6
+- 2
+- π
+E: arg(z₁z₂) = arg z₁ + arg z₂ = π/3 + π/6 = π/2 : z₁z₂ est un imaginaire pur.
+
+T: Ensemble de points | P: 1
+Q: L'ensemble des points M d'affixe z tels que |z| = 1 est :
++ le cercle de centre O et de rayon 1
+- la droite d'équation y = x
+- le disque de centre O et de rayon 1
+- le point d'affixe 1
+- l'axe des réels
+E: |z| = OM = 1. (Le disque correspondrait à |z| ≤ 1.)
+
+T: Étude de fonction | P: 1.5
+Q: La fonction f(x) = (ln x)/x, définie sur ]0 ; +∞[, admet un maximum égal à :
++ 1/e, atteint en x = e
+- e, atteint en x = 1
+- 1, atteint en x = e
+- 0, atteint en x = 1
+- elle n'a pas de maximum
+E: f'(x) = (1 − ln x)/x² : positive pour x < e et négative pour x > e. f(e) = 1/e.
+
+T: Inégalité | P: 1.5
+Q: Pour tout réel x, la fonction g(x) = eˣ − x − 1 :
++ est positive ou nulle, avec un minimum 0 en x = 0
+- est toujours strictement négative
+- s'annule deux fois
+- est décroissante sur ℝ
+- a un maximum en x = 0
+E: g'(x) = eˣ − 1 s'annule en 0 (négative avant, positive après) ; g(0) = 0. D'où eˣ ≥ 1 + x.
+
+T: Limites | P: 1
+Q: lim (x → −∞) x·eˣ est égale à :
++ 0
+- −∞
+- +∞
+- 1
+- −1
+E: Limite usuelle (croissances comparées) : l'exponentielle tend vers 0 plus vite que x ne tend vers −∞.
+
+T: Intégration par parties | P: 2
+Q: L'intégrale de 1 à e de x·ln x dx vaut :
++ (e² + 1)/4
+- (e² − 1)/4
+- e²/2
+- 1/4
+- (e² + 1)/2
+E: u = ln x, v' = x : [x²/2 · ln x] de 1 à e − ∫ x/2 dx = e²/2 − (e² − 1)/4 = (e² + 1)/4.
+
+T: Dérivation | P: 1
+Q: Sur ]1 ; +∞[, la dérivée de f(x) = ln(ln x) est :
++ 1/(x·ln x)
+- 1/ln x
+- ln x / x
+- 1/x
+- x·ln x
+E: (ln u)' = u'/u avec u = ln x et u' = 1/x.
+
+T: Domaine de définition | P: 1
+Q: Le domaine de définition de f(x) = ln(x² − 1) est :
++ ]−∞ ; −1[ ∪ ]1 ; +∞[
+- ]1 ; +∞[
+- ]−1 ; 1[
+- ℝ
+- ]0 ; +∞[
+E: Il faut x² − 1 > 0 ⇔ |x| > 1.
+
+T: Suites récurrentes | P: 1.5
+Q: Soit u₀ = 0 et uₙ₊₁ = √(2 + uₙ). La suite (uₙ), croissante et majorée par 2, converge vers :
++ 2
+- √2
+- 1
+- 4
+- −1
+E: La limite ℓ ≥ 0 vérifie ℓ = √(2 + ℓ) ⇒ ℓ² − ℓ − 2 = 0 ⇒ ℓ = 2 (on rejette −1).
+
+T: Espérance | P: 1
+Q: Une variable aléatoire X prend les valeurs 0, 1 et 2 avec les probabilités 1/4, 1/2 et 1/4. Son espérance est :
++ 1
+- 1/2
+- 3/4
+- 2
+- 1/4
+E: E(X) = 0 × 1/4 + 1 × 1/2 + 2 × 1/4 = 1.
+
+T: Loi binomiale | P: 1.5
+Q: On lance 5 fois une pièce équilibrée. La probabilité d'obtenir exactement 2 fois « pile » est :
++ 5/16
+- 1/4
+- 2/5
+- 1/32
+- 10/16
+E: C(5,2) × (1/2)⁵ = 10/32 = 5/16.
+
+T: Sphère et plan | P: 1.5
+Q: La sphère de centre O(0, 0, 0) et de rayon 3, et le plan d'équation z = 3 :
++ sont tangents au point (0, 0, 3)
+- se coupent selon un cercle de rayon 3
+- ne se coupent pas
+- se coupent selon un cercle de rayon √3
+- sont confondus
+E: La distance de O au plan est 3, égale au rayon : le plan est tangent à la sphère.
+
+T: Droites de l'espace | P: 1
+Q: La droite (AB), avec A(1, 2, 3) et B(2, 4, 6) :
++ passe par l'origine O
+- est parallèle à l'axe des x
+- est perpendiculaire au vecteur (1, 2, 3)
+- est contenue dans le plan z = 0
+- ne passe pas par O
+E: Vecteur AB(1, 2, 3) = vecteur OA : O, A et B sont alignés. Représentation : (t, 2t, 3t).

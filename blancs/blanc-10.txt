@@ -1,0 +1,528 @@
+TITRE: Concours blanc n°10 — exercices à documents (expériences, contextes longs)
+## SVT
+C: Expérience : des fibres musculaires « démembranées » sont placées dans différents milieux. Milieu 1 : ATP + Ca²⁺ → contraction. Milieu 2 : ATP sans Ca²⁺ → pas de contraction (fibre relâchée). Milieu 3 : Ca²⁺ + un analogue de l'ATP non hydrolysable → fibre rigide, bloquée.
+T: Contraction (document) | P: 1.5
+Q: La comparaison des milieux 1 et 2 montre que :
++ les ions Ca²⁺ sont indispensables au déclenchement de la contraction
+- l'ATP seul suffit à déclencher la contraction
+- les ions Ca²⁺ fournissent l'énergie de la contraction
+- l'ATP empêche la contraction
+- la contraction ne dépend d'aucun ion
+E: Seul le Ca²⁺ diffère entre les deux milieux : sans lui, les sites de fixation de la myosine sur l'actine restent masqués par la tropomyosine.
+
+T: Contraction (document) | P: 1.5
+Q: Le résultat du milieu 3 s'explique par le fait que :
++ l'hydrolyse de l'ATP fournit l'énergie du pivotement des têtes, et la fixation d'un ATP permet leur détachement
+- la fixation de l'ATP suffit pour faire pivoter les têtes de myosine
+- le calcium empêche le détachement des têtes
+- l'analogue de l'ATP détruit les filaments d'actine
+- la fibre manque de calcium
+E: Avec un ATP non hydrolysable, le cycle des ponts actine-myosine est bloqué : il ressemble à la rigidité cadavérique.
+
+T: Contraction (document) | P: 1
+Q: Dans la fibre vivante, les ions Ca²⁺ qui déclenchent la contraction proviennent :
++ du réticulum sarcoplasmique, après l'arrivée d'un potentiel d'action
+- des mitochondries
+- du noyau
+- des filaments de myosine
+- du sang, directement sur la myosine
+E: Le message nerveux → potentiel d'action musculaire → libération du Ca²⁺ stocké dans le réticulum sarcoplasmique.
+
+C: Chez la drosophile, on croise une lignée pure aux ailes vestigiales et au corps ébène [vg e] avec une lignée pure sauvage [vg⁺ e⁺]. Tous les F1 sont sauvages. Le croisement-test des femelles F1 donne 251 [vg⁺ e⁺], 249 [vg e], 248 [vg⁺ e] et 252 [vg e⁺].
+T: Dihybridisme (document) | P: 1
+Q: Les résultats de F1 montrent que :
++ les allèles sauvages vg⁺ et e⁺ sont dominants
+- les allèles vg et e sont dominants
+- il y a codominance
+- les gènes sont liés au sexe
+- les parents étaient hétérozygotes
+E: Les F1, hétérozygotes, expriment le phénotype sauvage : vg⁺ > vg et e⁺ > e.
+
+T: Dihybridisme (document) | P: 1.5
+Q: Les résultats du croisement-test montrent que :
++ les deux gènes sont indépendants (4 phénotypes équiprobables)
+- les deux gènes sont totalement liés
+- les deux gènes sont liés et distants de 25 cM
+- les gènes sont sur le chromosome X
+- il y a eu une mutation
+E: Environ 25 % pour chaque phénotype, soit 50 % de recombinés : brassage interchromosomique, les gènes sont sur des chromosomes différents.
+
+T: Dihybridisme (document) | P: 1
+Q: Si l'on croisait les F1 entre eux, la proportion attendue de drosophiles [vg e] en F2 serait :
++ 1/16
+- 1/4
+- 9/16
+- 3/16
+- 0
+E: Deux gènes indépendants : 1/4 (vg vg) × 1/4 (e e) = 1/16.
+
+C: Chez la drosophile, le gène de la couleur des yeux (rouge dominant, blanc récessif) est porté par le chromosome X. Croisement A : femelle rouge (lignée pure) × mâle blanc. Croisement B : femelle blanche × mâle rouge.
+T: Hérédité liée au sexe (document) | P: 1.5
+Q: En F1 du croisement B, on obtient :
++ des femelles toutes rouges et des mâles tous blancs
+- 100 % de drosophiles rouges
+- 100 % de drosophiles blanches
+- 50 % de rouges et 50 % de blanches dans chaque sexe
+- des femelles toutes blanches et des mâles tous rouges
+E: XᵇXᵇ × XᴿY : filles XᴿXᵇ (rouges), fils XᵇY (blancs). Le croisement A donne 100 % de rouges.
+
+T: Hérédité liée au sexe (document) | P: 1
+Q: La différence entre les résultats des croisements A et B (croisements réciproques) indique :
++ que le gène est porté par un chromosome sexuel (X)
+- que le gène est autosomique
+- que l'allèle blanc est dominant
+- que les gènes sont liés sur un autosome
+- une erreur expérimentale
+E: Pour un gène autosomique, les croisements réciproques donnent les mêmes résultats. Ici ils diffèrent selon le sexe du parent : le gène est lié à X.
+
+C: L'actinomycine D bloque la transcription. On cultive des cellules avec des acides aminés radioactifs : en présence d'actinomycine D, la synthèse de protéines continue un moment puis s'arrête.
+T: Expression génétique (document) | P: 1.5
+Q: L'arrêt progressif (et non immédiat) de la synthèse des protéines s'explique par le fait que :
++ les ARNm déjà formés avant le traitement sont encore traduits jusqu'à leur dégradation
+- l'actinomycine D bloque directement les ribosomes
+- les protéines sont fabriquées sans ARNm
+- l'ADN est traduit directement
+- l'actinomycine D détruit les acides aminés
+E: La traduction utilise des ARNm, qui ont une durée de vie limitée. Sans nouvelle transcription, ils ne sont plus remplacés.
+
+T: Expression génétique (document) | P: 1
+Q: Cette expérience montre que :
++ la synthèse des protéines dépend d'une transcription préalable de l'ADN en ARN
+- les protéines sont synthétisées dans le noyau
+- la réplication précède la traduction
+- les acides aminés sont synthétisés par l'ADN
+- l'ARN est inutile
+E: ADN → (transcription) ARNm → (traduction) protéine.
+
+C: Expériences sur des souris de même lignée. Exp. 1 : une souris thymectomisée à la naissance ne rejette pas une greffe de peau étrangère. Exp. 2 : on injecte à une souris neuve le sérum d'une souris immunisée contre la toxine tétanique, puis la toxine : elle survit. Exp. 3 : avec le sérum d'une souris non immunisée, elle meurt.
+T: Immunologie (document) | P: 1.5
+Q: L'expérience 1 montre que le rejet de greffe :
++ fait intervenir des lymphocytes T, qui mûrissent dans le thymus
+- est assuré par les anticorps seuls
+- ne fait intervenir aucune cellule
+- dépend uniquement des lymphocytes B
+- est indépendant du système immunitaire
+E: Sans thymus, pas de LT matures : le rejet de greffe est une réponse à médiation cellulaire (LT).
+
+T: Immunologie (document) | P: 1.5
+Q: Les expériences 2 et 3 montrent que la protection contre la toxine :
++ est transférable par le sérum, donc assurée par des anticorps (immunité humorale)
+- est assurée par des lymphocytes T cytotoxiques
+- n'est pas spécifique
+- existe chez toutes les souris
+- est due au thymus
+E: Le sérum contient des anticorps anti-toxine, qui la neutralisent. Il n'y a pas de cellules dans le sérum.
+
+T: Immunologie (document) | P: 1
+Q: Le complexe formé par la toxine et l'anticorps :
++ neutralise la toxine, puis il est éliminé par phagocytose
+- est détruit par les lymphocytes T8
+- devient plus toxique
+- active la transcription de la toxine
+- reste indéfiniment dans le sang
+E: Neutralisation par l'anticorps, puis élimination du complexe immun par les phagocytes.
+
+T: Immunologie (document) | P: 1
+Q: La protection obtenue dans l'expérience 2 est :
++ passive, immédiate et temporaire
+- active et durable
+- due à des cellules mémoire de la souris receveuse
+- définitive
+- non spécifique
+E: C'est le principe de la sérothérapie : les anticorps reçus finissent par disparaître, sans mémoire.
+
+## Physique
+C: Le radon 222 (²²²₈₆Rn, t½ = 3,8 jours) est un gaz radioactif α. Dans une cave, l'activité est de 4 000 Bq par m³. On prend ln 2 ≈ 0,69 et 1 jour = 86 400 s.
+T: Radioactivité (contexte) | P: 1
+Q: Le noyau fils de cette désintégration est :
++ ²¹⁸₈₄Po
+- ²²²₈₄Po
+- ²¹⁸₈₆Rn
+- ²²⁶₈₈Ra
+- ²²²₈₇Fr
+E: Émission α (⁴₂He) : A = 222 − 4 = 218 ; Z = 86 − 2 = 84 (polonium).
+
+T: Radioactivité (contexte) | P: 1
+Q: Si la cave est fermée sans renouvellement de radon, l'activité au bout de 11,4 jours est :
++ 500 Bq/m³
+- 1 000 Bq/m³
+- 1 333 Bq/m³
+- 2 000 Bq/m³
+- 0 Bq/m³
+E: 11,4 = 3 × 3,8 : 3 demi-vies, A = 4 000/8 = 500 Bq/m³.
+
+T: Radioactivité (contexte) | P: 2
+Q: Le nombre de noyaux de radon par m³ correspondant à 4 000 Bq est environ :
++ 1,9·10⁹
+- 4 000
+- 2,1·10⁻⁶
+- 8,4·10¹²
+- 1,9·10⁶
+E: λ = 0,69/(3,8 × 86 400) ≈ 2,1·10⁻⁶ s⁻¹ ; N = A/λ ≈ 4 000/2,1·10⁻⁶ ≈ 1,9·10⁹.
+
+C: Un faisceau laser (λ = 500 nm) traverse une fente. L'écart angulaire mesuré de la tache centrale est θ = 5·10⁻³ rad.
+T: Diffraction (contexte) | P: 1.5
+Q: La largeur de la fente est :
++ 0,1 mm
+- 1 mm
+- 10 µm
+- 0,01 mm
+- 2,5 µm
+E: θ = λ/a ⇒ a = λ/θ = 5·10⁻⁷/5·10⁻³ = 10⁻⁴ m = 0,1 mm.
+
+T: Diffraction (contexte) | P: 1
+Q: On remplace le laser par un laser rouge (λ = 700 nm). L'écart angulaire :
++ augmente
+- diminue
+- ne change pas
+- s'annule
+- devient négatif
+E: θ = λ/a augmente avec λ.
+
+C: Un condensateur (C = 1 µF), initialement déchargé, est chargé par un générateur de courant d'intensité constante I = 10 µA.
+T: Charge à courant constant | P: 1.5
+Q: La tension aux bornes du condensateur au bout de 2 s est :
++ 20 V
+- 2 V
+- 5 V
+- 200 V
+- 0,2 V
+E: q = I·t = 10⁻⁵ × 2 = 2·10⁻⁵ C ; u = q/C = 2·10⁻⁵/10⁻⁶ = 20 V. La tension croît linéairement.
+
+T: Charge à courant constant | P: 1
+Q: La durée nécessaire pour que la tension atteigne 5 V est :
++ 0,5 s
+- 5 s
+- 2 s
+- 50 ms
+- 0,05 s
+E: t = C·u/I = 10⁻⁶ × 5/10⁻⁵ = 0,5 s.
+
+C: Un skieur (m = 80 kg) part sans vitesse du haut d'une piste ; il descend une dénivellation h = 5 m sans frottement, puis arrive sur une piste horizontale où il subit une force de frottement constante f = 160 N (g = 10 m/s²).
+T: Énergie (contexte) | P: 1.5 | CH: Mécanique : lois de Newton, chute, plan incliné
+Q: La vitesse du skieur en bas de la pente est :
++ 10 m/s
+- 5 m/s
+- 100 m/s
+- 7 m/s
+- 50 m/s
+E: Conservation de l'énergie mécanique : ½mv² = mgh ⇒ v = √(2gh) = √100 = 10 m/s (indépendant de la masse).
+
+T: Deuxième loi de Newton (contexte) | P: 1
+Q: Sur la piste horizontale, la décélération du skieur vaut :
++ 2 m/s²
+- 0,5 m/s²
+- 10 m/s²
+- 160 m/s²
+- 20 m/s²
+E: m·a = −f ⇒ |a| = 160/80 = 2 m/s².
+
+T: Mouvement rectiligne (contexte) | P: 1.5
+Q: La distance parcourue sur la piste horizontale avant l'arrêt est :
++ 25 m
+- 50 m
+- 5 m
+- 10 m
+- 100 m
+E: v² = 2·|a|·d ⇒ d = 100/(2 × 2) = 25 m.
+
+C: Deux microphones placés à 0,68 m l'un de l'autre sur la direction de propagation d'un son détectent le même signal avec un décalage de 2 ms.
+T: Ondes sonores (contexte) | P: 1
+Q: La célérité du son est :
++ 340 m/s
+- 1,36 m/s
+- 170 m/s
+- 3 400 m/s
+- 34 m/s
+E: v = d/Δt = 0,68/0,002 = 340 m/s.
+
+T: Ondes sonores (contexte) | P: 1
+Q: Pour un son de fréquence 850 Hz, la longueur d'onde est :
++ 0,4 m
+- 2,5 m
+- 4 m
+- 0,04 m
+- 289 m
+E: λ = v/N = 340/850 = 0,4 m.
+
+C: Un solide de masse m = 100 g est suspendu à un ressort vertical de raideur k = 10 N/m (g = 10 m/s²).
+T: Oscillateur vertical | P: 1
+Q: L'allongement du ressort à l'équilibre est :
++ 10 cm
+- 1 cm
+- 1 m
+- 100 cm
+- 0,1 cm
+E: À l'équilibre : k·Δℓ = mg ⇒ Δℓ = 0,1 × 10/10 = 0,1 m.
+
+T: Oscillateur vertical | P: 1.5
+Q: La période des oscillations verticales autour de l'équilibre est environ :
++ 0,63 s
+- 6,3 s
+- 0,1 s
+- 1 s
+- 0,2 s
+E: T₀ = 2π√(m/k) = 2π√0,01 = 0,63 s (c'est aussi 2π√(Δℓ/g)).
+
+## Chimie
+C: On introduit m = 0,12 g de magnésium (M = 24 g/mol) dans 50 mL d'acide chlorhydrique à 0,50 mol/L. Réaction : Mg + 2H⁺ → Mg²⁺ + H₂. On suit le volume de H₂ dégagé (V_m = 24 L/mol).
+T: Cinétique (contexte) | P: 1.5
+Q: Le réactif limitant et l'avancement maximal sont :
++ Mg ; x_max = 5·10⁻³ mol
+- H⁺ ; x_max = 1,25·10⁻² mol
+- H⁺ ; x_max = 2,5·10⁻² mol
+- Mg ; x_max = 0,12 mol
+- aucun ; le mélange est stœchiométrique
+E: n(Mg) = 0,12/24 = 5·10⁻³ mol ; n(H⁺) = 0,025 mol, donc il faudrait 0,0125 mol de Mg. Mg limite : x_max = 5·10⁻³ mol.
+
+T: Cinétique (contexte) | P: 1
+Q: Le volume final de dihydrogène est :
++ 120 mL
+- 60 mL
+- 240 mL
+- 12 mL
+- 1,2 L
+E: n(H₂) = x_max = 5·10⁻³ mol ; V = 5·10⁻³ × 24 = 0,12 L.
+
+T: Cinétique (contexte) | P: 1
+Q: Le temps de demi-réaction correspond à l'instant où le volume de H₂ dégagé vaut :
++ 60 mL
+- 120 mL
+- 30 mL
+- 240 mL
+- 12 mL
+E: x(t½) = x_max/2, donc V(t½) = 120/2 = 60 mL.
+
+T: Cinétique (contexte) | P: 1
+Q: On refait l'expérience avec la même masse de magnésium en poudre au lieu d'un ruban. La réaction :
++ est plus rapide, avec le même volume final de H₂
+- est plus lente
+- donne plus de H₂
+- donne moins de H₂
+- ne se fait plus
+E: La surface de contact (facteur cinétique) augmente ; l'état final ne change pas.
+
+C: Une solution d'acide benzoïque C₆H₅COOH de concentration C = 1,0·10⁻² mol/L a un pH = 3,1 (10⁻³·¹ ≈ 7,9·10⁻⁴).
+T: Acide faible (contexte) | P: 1.5
+Q: Le taux d'avancement final de la réaction de l'acide avec l'eau est environ :
++ 7,9 %
+- 79 %
+- 0,79 %
+- 31 %
+- 100 %
+E: τ = [H₃O⁺]/C = 7,9·10⁻⁴/10⁻² ≈ 0,079.
+
+T: Acide faible (contexte) | P: 2
+Q: Le pKₐ du couple C₆H₅COOH/C₆H₅COO⁻ est environ :
++ 4,2
+- 3,1
+- 6,2
+- 2,0
+- 5,1
+E: Kₐ = [H₃O⁺]²/(C − [H₃O⁺]) = (7,9·10⁻⁴)²/(9,2·10⁻³) ≈ 6,8·10⁻⁵, donc pKₐ ≈ 4,2.
+
+T: Prédominance (contexte) | P: 1
+Q: Dans cette solution (pH = 3,1 ; pKₐ = 4,2), l'espèce prédominante est :
++ C₆H₅COOH
+- C₆H₅COO⁻
+- les deux en quantités égales
+- HO⁻
+- Na⁺
+E: pH < pKₐ : la forme acide prédomine (ce qui est cohérent avec τ ≈ 8 % seulement).
+
+T: Réaction acide-base (contexte) | P: 1.5
+Q: La constante d'équilibre de la réaction de l'acide benzoïque (pKₐ = 4,2) avec l'ammoniac (pKₐ = 9,2) est :
++ 10⁵
+- 10⁻⁵
+- 10¹³·⁴
+- 5
+- 2,2
+E: K = 10^(pKₐ(NH₄⁺/NH₃) − pKₐ(acide)) = 10^(9,2 − 4,2) = 10⁵ > 10⁴ : la réaction est pratiquement totale.
+
+C: L'acétate d'isoamyle (arôme de banane) est préparé à partir de 0,10 mol d'acide éthanoïque et de 0,10 mol de 3-méthylbutan-1-ol, avec quelques gouttes d'acide sulfurique. On obtient 0,067 mol d'ester.
+T: Estérification (contexte) | P: 1
+Q: Le rendement de la synthèse est :
++ 67 %
+- 33 %
+- 6,7 %
+- 100 %
+- 50 %
+E: r = 0,067/0,10 = 67 %, la valeur classique pour un alcool primaire en mélange équimolaire.
+
+T: Estérification (contexte) | P: 1
+Q: Le rôle de l'acide sulfurique est :
++ de catalyser la réaction (la rendre plus rapide)
+- d'augmenter le rendement
+- de réagir avec l'alcool pour donner l'ester
+- de déplacer l'équilibre en consommant l'ester
+- de neutraliser l'acide éthanoïque
+E: Les ions H⁺ catalysent l'estérification et l'hydrolyse ; l'état d'équilibre n'est pas modifié.
+
+T: Estérification (contexte) | P: 1
+Q: Pour obtenir un rendement proche de 100 %, on peut remplacer l'acide éthanoïque par :
++ l'anhydride éthanoïque
+- l'éthanol
+- l'eau
+- un acide plus dilué
+- le benzoate de sodium
+E: Avec l'anhydride, la réaction est rapide et totale.
+
+C: Une pile zinc-argent débite un courant d'intensité constante I = 50 mA pendant 2 h. F = 96 500 C/mol ; M(Zn) = 65,4 g/mol.
+T: Pile (contexte) | P: 1
+Q: La quantité d'électricité débitée est :
++ 360 C
+- 100 C
+- 6 C
+- 3,6·10⁵ C
+- 0,1 C
+E: Q = I·Δt = 0,05 × 7 200 = 360 C.
+
+T: Pile (contexte) | P: 2
+Q: La diminution de masse de l'électrode de zinc est environ :
++ 0,12 g
+- 0,24 g
+- 0,06 g
+- 1,2 g
+- 12 mg
+E: n(e⁻) = 360/96 500 ≈ 3,7·10⁻³ mol ; n(Zn) = n(e⁻)/2 ≈ 1,87·10⁻³ mol ; m ≈ 0,12 g.
+
+T: Électrolyse (contexte) | P: 1
+Q: Lors de l'électrolyse d'une solution concentrée de chlorure de sodium, on obtient à l'anode :
++ du dichlore Cl₂ (oxydation des ions Cl⁻)
+- du sodium métallique
+- du dihydrogène
+- des ions Na⁺
+- du dioxygène uniquement
+E: Anode : 2Cl⁻ → Cl₂ + 2e⁻. À la cathode, c'est l'eau qui est réduite en H₂ (et il se forme des ions HO⁻).
+
+## Maths
+C: Dans le plan complexe, on considère les points A(a) et B(b) avec a = 1 + i et b = 1 − i.
+T: Complexes (contexte) | P: 1
+Q: Le quotient a/b est égal à :
++ i
+- −i
+- 1
+- 2i
+- (1 + i)²
+E: (1 + i)/(1 − i) = (1 + i)²/2 = 2i/2 = i.
+
+T: Complexes (contexte) | P: 1.5
+Q: Le triangle OAB est :
++ rectangle et isocèle en O
+- équilatéral
+- rectangle en A
+- isocèle en A
+- aplati
+E: a/b = i : |a| = |b| (OA = OB) et (OB, OA) = π/2.
+
+T: Complexes (contexte) | P: 1
+Q: a⁴ est égal à :
++ −4
+- 4
+- 4i
+- −4i
+- 16
+E: a = √2·e^(iπ/4) ⇒ a⁴ = 4·e^(iπ) = −4.
+
+T: Complexes (contexte) | P: 1
+Q: a et b sont les solutions de l'équation :
++ z² − 2z + 2 = 0
+- z² + 2z + 2 = 0
+- z² − 2z − 2 = 0
+- z² + 2 = 0
+- z² − 2 = 0
+E: Somme a + b = 2 et produit ab = 1 + 1 = 2 : z² − 2z + 2 = 0.
+
+C: Soit f la fonction définie sur ℝ par f(x) = (x − 1)·eˣ.
+T: Étude de fonction (contexte) | P: 1
+Q: Pour tout réel x, f'(x) est égale à :
++ x·eˣ
+- (x − 1)·eˣ
+- eˣ
+- (x − 2)·eˣ
+- (x + 1)·eˣ
+E: f' = 1·eˣ + (x − 1)·eˣ = x·eˣ.
+
+T: Étude de fonction (contexte) | P: 1
+Q: La fonction f admet un minimum égal à :
++ −1, en x = 0
+- 0, en x = 1
+- −e, en x = 0
+- 1, en x = 0
+- f n'a pas de minimum
+E: f'(x) = x·eˣ est du signe de x : f décroît puis croît. f(0) = −1.
+
+T: Étude de fonction (contexte) | P: 1
+Q: lim (x → −∞) f(x) est égale à :
++ 0
+- −∞
+- +∞
+- −1
+- 1
+E: x·eˣ → 0 et eˣ → 0 quand x → −∞.
+
+T: Intégrale (contexte) | P: 2
+Q: L'intégrale de 0 à 1 de f(x) dx vaut :
++ 2 − e
+- e − 2
+- −1
+- e
+- 0
+E: Une primitive de (x − 1)eˣ est (x − 2)eˣ (on vérifie : sa dérivée est (x − 1)eˣ). [(x − 2)eˣ] de 0 à 1 = −e − (−2) = 2 − e ≈ −0,72.
+
+C: Soit (uₙ) définie par u₀ = 4 et uₙ₊₁ = 2uₙ − 3. On pose vₙ = uₙ − 3.
+T: Suites (contexte) | P: 1.5
+Q: La suite (vₙ) est :
++ géométrique de raison 2 et de premier terme 1
+- arithmétique de raison −3
+- géométrique de raison 3
+- géométrique de raison 2 et de premier terme 4
+- constante
+E: vₙ₊₁ = uₙ₊₁ − 3 = 2uₙ − 6 = 2vₙ ; v₀ = 4 − 3 = 1.
+
+T: Suites (contexte) | P: 1
+Q: On en déduit que :
++ uₙ = 2ⁿ + 3 et (uₙ) tend vers +∞
+- uₙ = 2ⁿ − 3 et (uₙ) converge
+- uₙ = 4·2ⁿ et (uₙ) tend vers +∞
+- uₙ = 3 pour tout n
+- (uₙ) converge vers 3
+E: vₙ = 2ⁿ ⇒ uₙ = 2ⁿ + 3 → +∞.
+
+C: Une urne contient 4 boules blanches et 6 boules noires. On tire successivement 3 boules AVEC remise. X est le nombre de boules blanches tirées.
+T: Loi binomiale (contexte) | P: 1.5
+Q: P(X = 1) est égale à :
++ 0,432
+- 0,4
+- 0,144
+- 0,064
+- 0,288
+E: X suit la loi binomiale B(3 ; 0,4) : P(X = 1) = 3 × 0,4 × 0,6² = 0,432.
+
+T: Loi binomiale (contexte) | P: 1
+Q: L'espérance de X est :
++ 1,2
+- 0,4
+- 1,5
+- 3
+- 0,72
+E: E(X) = n·p = 3 × 0,4 = 1,2.
+
+C: On considère les points A(1, 0, 0), B(0, 1, 0) et C(0, 0, 1).
+T: Plan (contexte) | P: 1
+Q: Une équation du plan (ABC) est :
++ x + y + z − 1 = 0
+- x + y + z = 0
+- x − y + z − 1 = 0
+- x + y + z + 1 = 0
+- x + y − 1 = 0
+E: Les trois points vérifient x + y + z = 1.
+
+T: Distance (contexte) | P: 1.5
+Q: La distance de l'origine O au plan (ABC) est :
++ 1/√3
+- 1
+- √3
+- 1/3
+- 3
+E: d = |0 + 0 + 0 − 1|/√(1 + 1 + 1) = 1/√3 ≈ 0,58.

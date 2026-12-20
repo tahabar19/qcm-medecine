@@ -1,0 +1,515 @@
+TITRE: Concours blanc n°12 — dernières années (1), esprit 2024 : scintigraphie, plan incliné avec frottement, Le Chatelier, ΔG, sphère, loi binomiale
+
+## SVT
+T: Cycle de Krebs | P: 1
+Q: Pour une molécule de glucose entièrement oxydée, le cycle de Krebs libère :
++ 4 CO₂
+- 6 CO₂
+- 2 CO₂
+- aucun CO₂
+- 38 CO₂
+E: Chaque glucose donne 2 acétyl-CoA, et chaque tour de cycle libère 2 CO₂ : 4 CO₂. Les 2 autres CO₂ (6 au total) viennent de la décarboxylation oxydative des 2 pyruvates. La glycolyse ne libère pas de CO₂.
+
+T: Respiration et fermentation | P: 1.5
+Q: Quelle étape est commune à la respiration et à la fermentation lactique ?
++ la glycolyse, dans le hyaloplasme
+- le cycle de Krebs
+- la chaîne respiratoire
+- la libération de CO₂
+- l'utilisation du dioxygène comme accepteur final d'électrons
+E: Les deux voies commencent par la glycolyse (glucose → 2 pyruvates). Ensuite, en respiration, le pyruvate entre dans la mitochondrie (Krebs, chaîne respiratoire, O₂) ; en fermentation lactique, il est réduit en lactate dans le hyaloplasme, sans CO₂.
+
+T: Bilan énergétique | P: 2
+Q: L'oxydation complète d'une mole de glucose libère 2 860 kJ ; l'hydrolyse d'une mole d'ATP libère 30,5 kJ. Avec 38 ATP par glucose (38 × 30,5 ≈ 1 160), le rendement énergétique de la respiration est d'environ :
++ 40 %
+- 2 %
+- 100 %
+- 60 %
+- 4 %
+E: Rendement = 1 160 / 2 860 ≈ 0,4, soit 40 %. Le reste est perdu en chaleur. La fermentation (2 ATP, soit 61 kJ) a un rendement d'environ 2 %.
+
+T: Phosphocréatine | P: 1
+Q: Au tout début d'un effort musculaire intense, l'ATP est régénéré le plus rapidement par :
++ la phosphocréatine, qui cède directement son groupement phosphate à l'ADP
+- la respiration cellulaire
+- la fermentation alcoolique
+- la dégradation des acides gras
+- la synthèse de glycogène
+E: Phosphocréatine + ADP → créatine + ATP : une seule réaction, très rapide, mais les réserves s'épuisent en quelques secondes. Viennent ensuite la fermentation lactique (rapide) puis la respiration (lente, mais durable).
+
+T: Insuline et ADNc | P: 1.5
+Q: Pour faire fabriquer l'insuline humaine par une bactérie, on insère souvent l'ADNc (obtenu à partir de l'ARNm par la transcriptase inverse) plutôt que le gène lui-même, car :
++ les bactéries ne savent pas éliminer les introns, alors que l'ADNc n'en contient pas
+- l'ADNc est plus long que le gène
+- les bactéries n'ont pas de ribosomes
+- le code génétique des bactéries est différent de celui de l'Homme
+- l'ADNc contient les introns nécessaires à la bactérie
+E: Le gène humain contient des introns, que les cellules eucaryotes retirent lors de la maturation de l'ARN. Les bactéries n'ont pas cette maturation. L'ARNm mature ne contient plus d'introns, donc l'ADNc copié à partir de lui non plus. Le code génétique est universel.
+
+T: Transgenèse chez les plantes | P: 1.5
+Q: Agrobacterium tumefaciens est utilisée pour créer des plantes transgéniques, car :
++ elle transfère naturellement une partie de son plasmide Ti (l'ADN-T) dans le génome des cellules végétales
+- elle détruit les gènes de la plante
+- elle produit des enzymes de restriction dans la plante
+- elle remplace le noyau des cellules végétales
+- elle fabrique les ARN de la plante
+E: Dans la nature, l'ADN-T du plasmide Ti s'intègre au génome de la plante et provoque la galle du collet. En génie génétique, on remplace les gènes tumoraux de l'ADN-T par le gène d'intérêt : la bactérie l'introduit alors dans la plante.
+
+T: Code génétique, mutation | P: 2
+Q: Un ARNm compte 1 200 nucléotides du codon initiateur au codon stop (compris). Une substitution transforme le 151ᵉ codon en codon stop. La protéine obtenue compte :
++ 150 acides aminés
+- 151 acides aminés
+- 399 acides aminés
+- 249 acides aminés
+- 400 acides aminés
+E: 1 200 nucléotides = 400 codons, dont le dernier est un codon stop : la protéine normale a 399 acides aminés. Si le 151ᵉ codon devient stop, la traduction s'arrête après le 150ᵉ : 150 acides aminés.
+
+T: Mucoviscidose | P: 1
+Q: La mucoviscidose est :
++ une maladie autosomique récessive, due à des mutations du gène CFTR (chromosome 7)
+- une maladie récessive liée au chromosome X
+- une anomalie du nombre de chromosomes
+- une maladie autosomique dominante
+- due à une mutation du gène de la β-globine
+E: Le gène CFTR code un canal à ions chlorure. Ses mutations (la plus fréquente : ΔF508) rendent le mucus épais : troubles respiratoires et digestifs (insuffisance pancréatique). Il faut deux allèles mutés pour être malade.
+
+T: Arbre généalogique | P: 2
+Q: Deux parents sains ont une fille atteinte d'une maladie génétique. L'allèle responsable est :
++ récessif et porté par un autosome
+- dominant et porté par un autosome
+- récessif et porté par le chromosome X
+- dominant et porté par le chromosome X
+- porté par le chromosome Y
+E: Parents sains et enfant atteint : l'allèle est récessif (parents hétérozygotes). S'il était lié à l'X, une fille atteinte (XᵐXᵐ) aurait reçu Xᵐ de son père, qui serait donc atteint : impossible ici. L'allèle est donc autosomique.
+
+T: Thalassémie et hémoglobine | P: 1.5
+Q: L'hémoglobine adulte HbA :
++ est formée de deux chaînes α et de deux chaînes β, chacune associée à un hème contenant du fer
+- est formée de quatre chaînes β
+- est codée par un seul gène porté par le chromosome X
+- ne contient pas de fer
+- est un anticorps
+E: HbA = α₂β₂. Le gène α est sur le chromosome 16, le gène β sur le chromosome 11. Un défaut de synthèse des chaînes β donne la β-thalassémie ; la substitution Glu → Val en position 6 de β donne la drépanocytose (HbS).
+
+T: Diagnostic prénatal | P: 1
+Q: Le diagnostic de certitude d'une anomalie chromosomique chez le fœtus repose sur :
++ le caryotype de cellules fœtales, prélevées par amniocentèse ou par choriocentèse
+- l'échographie seule
+- le seul dosage de marqueurs dans le sang de la mère
+- le groupe sanguin de la mère
+- l'arbre généalogique de la famille
+E: L'échographie et les marqueurs sériques (ou le DPNI) sont des dépistages : ils donnent un risque. Seul le caryotype fœtal, après un prélèvement invasif, donne une certitude.
+
+T: Lymphocytes | P: 1
+Q: Les lymphocytes T :
++ naissent dans la moelle osseuse et acquièrent leur maturité dans le thymus
+- naissent et mûrissent dans le thymus
+- naissent et mûrissent dans la moelle osseuse
+- naissent dans la rate et mûrissent dans les ganglions
+- sont produits par les plasmocytes
+E: Tous les lymphocytes naissent dans la moelle osseuse. Les LB y mûrissent ; les LT migrent dans le thymus pour mûrir. Ils gagnent ensuite les organes lymphoïdes périphériques (ganglions, rate).
+
+T: Immunité cellulaire | P: 1.5
+Q: Un lymphocyte T cytotoxique (LTc) détruit une cellule infectée par un virus :
++ après avoir reconnu, à sa surface, le complexe CMH I – peptide viral, en libérant de la perforine
+- en sécrétant des anticorps
+- en la phagocytant
+- après avoir reconnu le virus libre dans le plasma
+- en libérant de l'histamine
+E: Le récepteur du LTc reconnaît un peptide viral présenté par le CMH I de la cellule infectée. Le LTc libère de la perforine (qui perce la membrane) et des granzymes : la cellule meurt.
+
+T: Greffe | P: 1.5
+Q: Le rejet d'une greffe de peau entre deux personnes non apparentées :
++ est surtout dû aux LTc, qui reconnaissent des molécules du CMH différentes de celles du receveur
+- est dû uniquement aux anticorps anti-A et anti-B
+- ne fait pas intervenir le système immunitaire
+- est plus rapide pour une première greffe que pour une seconde greffe du même donneur
+- est empêché par la présence du thymus
+E: Le rejet est une réponse spécifique, surtout cellulaire (LTc), dirigée contre le CMH étranger. Une seconde greffe du même donneur est rejetée plus vite (mémoire immunitaire). Les souris sans thymus ne rejettent pas les greffes.
+
+## Physique
+C: On éclaire une fente de largeur a avec un laser de longueur d'onde λ. Un écran est placé à D = 1,5 m de la fente. On note L la largeur de la tache centrale et θ l'écart angulaire (θ petit : tan θ ≈ θ).
+T: Diffraction (contexte) | P: 1
+Q: θ et L sont liés par la relation :
++ θ = L/(2D)
+- θ = 2L/D
+- θ = L/D
+- θ = D/(2L)
+- θ = 2D/L
+E: Le centre de la tache est à mi-largeur : tan θ = (L/2)/D ≈ θ, donc θ = L/(2D). Avec θ = λ/a, on retrouve L = 2λD/a.
+
+T: Diffraction | P: 1.5
+Q: Pour a = 0,05 mm, on mesure L = 3,6 cm. La longueur d'onde du laser vaut :
++ 600 nm
+- 300 nm
+- 1 200 nm
+- 60 nm
+- 6 µm
+E: λ = a·L/(2D) = 5·10⁻⁵ × 3,6·10⁻² / 3 = 1,8·10⁻⁶ / 3 = 6·10⁻⁷ m = 600 nm.
+
+T: Ondes lumineuses | P: 1.5
+Q: On prend une fente deux fois plus large et un laser de longueur d'onde deux fois plus petite. La nouvelle largeur de la tache centrale vaut :
++ 0,9 cm
+- 3,6 cm
+- 1,8 cm
+- 7,2 cm
+- 14,4 cm
+E: L = 2λD/a : λ divisé par 2 et a multiplié par 2, donc L est divisé par 4 : 3,6/4 = 0,9 cm.
+
+C: Le technétium ⁹⁹ᵐTc, utilisé en scintigraphie, provient de la désintégration β⁻ du molybdène ⁹⁹₄₂Mo. Sa demi-vie est t½ = 6 h. On prend ln 2 ≈ 0,7 et 0,7/21 600 ≈ 3,2·10⁻⁵. Un patient reçoit une activité A₀ = 400 MBq.
+T: Radioactivité (contexte) | P: 1
+Q: Le numéro atomique du technétium est :
++ 43
+- 41
+- 42
+- 44
+- 99
+E: ⁹⁹₄₂Mo → ⁹⁹₄₃Tc + ⁰₋₁e. A se conserve (99), Z augmente de 1 : 43. Le noyau fils, excité (métastable), se désexcite en émettant un rayonnement γ, celui qu'on détecte en scintigraphie.
+
+T: Activité | P: 1.5
+Q: La constante radioactive du ⁹⁹ᵐTc vaut environ :
++ 3,2·10⁻⁵ s⁻¹
+- 0,12 s⁻¹
+- 1,9·10⁻³ s⁻¹
+- 3,2·10⁻⁵ min⁻¹
+- 8,6 h⁻¹
+E: λ = ln 2/t½ = 0,7/(6 × 3 600 s) = 0,7/21 600 ≈ 3,2·10⁻⁵ s⁻¹. 0,12 est la bonne valeur en h⁻¹ (pas en s⁻¹), et 1,9·10⁻³ la valeur en min⁻¹ : attention aux unités.
+
+T: Activité | P: 1.5
+Q: Le nombre de noyaux de ⁹⁹ᵐTc injectés au patient vaut environ :
++ 1,25·10¹³
+- 1,3·10⁴
+- 1,25·10¹¹
+- 1,3·10³
+- 8·10¹³
+E: N₀ = A₀/λ = 4·10⁸ / 3,2·10⁻⁵ = 1,25·10¹³ noyaux. L'activité doit être en Bq (s⁻¹) et λ en s⁻¹.
+
+T: Loi de décroissance | P: 2
+Q: Sans tenir compte de l'élimination biologique, l'activité 24 h après l'injection vaut :
++ 25 MBq
+- 100 MBq
+- 50 MBq
+- 6,25 MBq
+- 0 MBq
+E: 24 h = 4 demi-vies : A = 400 / 2⁴ = 400/16 = 25 MBq.
+
+C: Un solide de masse m = 2 kg est lancé vers le haut d'un plan incliné d'un angle α = 30° sur l'horizontale, avec une vitesse v₀ = 6 m/s. Les frottements équivalent à une force f constante de 2 N, opposée au mouvement. g = 10 m/s².
+T: Deuxième loi de Newton (contexte) | P: 1.5
+Q: Pendant la montée, la valeur de la décélération du solide vaut :
++ 6 m/s²
+- 5 m/s²
+- 4 m/s²
+- 1 m/s²
+- 10 m/s²
+E: En montée, le poids (composante m·g·sin α) et le frottement s'opposent tous deux au mouvement : m·a = m·g·sin α + f, donc a = 5 + 2/2 = 6 m/s². Le piège à 4 m/s² vient d'un frottement compté dans le mauvais sens.
+
+T: Plan incliné | P: 1.5
+Q: Le solide s'arrête au bout de :
++ 1 s
+- 1,2 s
+- 1,5 s
+- 0,6 s
+- 6 s
+E: Mouvement uniformément décéléré : v = v₀ − a·t = 0 donne t = 6/6 = 1 s. (1,2 s si on oublie le frottement.)
+
+T: Plan incliné | P: 2
+Q: La distance parcourue sur le plan avant l'arrêt vaut :
++ 3 m
+- 3,6 m
+- 6 m
+- 18 m
+- 1,5 m
+E: v² − v₀² = −2·a·d donne d = v₀²/(2a) = 36/12 = 3 m. Vérification : d = v₀·t − ½a·t² = 6 − 3 = 3 m.
+
+C: Un condensateur C = 10 µF, initialement déchargé, est chargé à travers R = 1 kΩ par un générateur de tension E = 6 V.
+T: Dipôle RC | P: 1.5
+Q: L'intensité du courant de charge s'écrit (en A, t en s) :
++ i(t) = 6·10⁻³·e^(−100t)
+- i(t) = 6·10⁻³·(1 − e^(−100t))
+- i(t) = 6·e^(−100t)
+- i(t) = 6·10⁻³·e^(−0,01t)
+- i(t) = 6·10⁻³·e^(100t)
+E: i(0) = E/R = 6/1 000 = 6 mA et τ = RC = 10³ × 10⁻⁵ = 10⁻² s, d'où 1/τ = 100 s⁻¹ : i = (E/R)·e^(−t/τ) = 6·10⁻³·e^(−100t). Le courant décroît pendant la charge.
+
+T: Dipôle RC | P: 1.5
+Q: Une fois le condensateur chargé, sa charge Q et son énergie W valent :
++ Q = 60 µC et W = 180 µJ
+- Q = 60 µC et W = 360 µJ
+- Q = 6 µC et W = 18 µJ
+- Q = 0,6 mC et W = 1,8 mJ
+- Q = 60 µC et W = 30 µJ
+E: Q = C·E = 10⁻⁵ × 6 = 6·10⁻⁵ C = 60 µC. W = ½·C·E² = ½ × 10⁻⁵ × 36 = 1,8·10⁻⁴ J = 180 µJ (360 µJ si on oublie le ½).
+
+C: Une bobine d'inductance L = 50 mH et de résistance r = 5 Ω est branchée en série avec un conducteur ohmique R = 20 Ω, sous une tension constante E = 5 V.
+T: Dipôle RL | P: 1.5
+Q: En régime permanent, la tension aux bornes de la bobine vaut :
++ 1 V
+- 0 V
+- 5 V
+- 4 V
+- 0,2 V
+E: I = E/(R + r) = 5/25 = 0,2 A. En régime permanent, di/dt = 0, donc u_bobine = r·I = 5 × 0,2 = 1 V. Elle ne serait nulle que pour une bobine idéale (r = 0).
+
+T: Dipôle RL | P: 2
+Q: En régime permanent, l'énergie emmagasinée dans la bobine et la constante de temps du circuit valent :
++ W = 1 mJ et τ = 2 ms
+- W = 2 mJ et τ = 2 ms
+- W = 1 mJ et τ = 2,5 ms
+- W = 10 mJ et τ = 10 ms
+- W = 0,5 mJ et τ = 0,5 ms
+E: W = ½·L·I² = ½ × 0,05 × 0,04 = 10⁻³ J = 1 mJ. τ = L/(R + r) = 0,05/25 = 2·10⁻³ s = 2 ms (2,5 ms si on oublie r).
+
+## Chimie
+T: Facteurs cinétiques | P: 1
+Q: Parmi les affirmations suivantes, laquelle est FAUSSE ?
++ Une élévation de la température ralentit en général une réaction chimique
+- Un catalyseur accélère une réaction sans modifier son état final
+- Augmenter la concentration des réactifs accélère en général la réaction
+- La trempe (refroidissement brutal et dilution) ralentit fortement l'évolution d'un système
+- Une transformation lente peut durer de quelques minutes à plusieurs jours
+E: La température est un facteur cinétique : quand elle augmente, les chocs efficaces entre réactifs sont plus nombreux, et la réaction s'accélère. Les autres affirmations sont justes.
+
+T: Catalyse | P: 1
+Q: Un catalyseur :
++ augmente la vitesse de la réaction et se retrouve intact à la fin
+- déplace l'équilibre dans le sens direct
+- augmente la constante d'équilibre
+- augmente le rendement de la réaction
+- est consommé par la réaction
+E: Le catalyseur abaisse l'énergie d'activation et accélère les réactions directe et inverse de la même façon : l'équilibre est atteint plus vite, mais K et le rendement ne changent pas.
+
+C: On suit l'oxydation des ions iodure par l'eau oxygénée : H₂O₂ + 2 I⁻ + 2 H⁺ → I₂ + 2 H₂O. Volume V = 100 mL ; n₀(H₂O₂) = 2 mmol ; les ions I⁻ et H⁺ sont en excès. Mesures : x(10 min) = 1 mmol ; x(40 min) = 1,8 mmol ; x(final) = 2 mmol.
+T: Cinétique (contexte) | P: 1.5
+Q: Le temps de demi-réaction vaut :
++ 10 min
+- 20 min
+- 40 min
+- 5 min
+- 25 min
+E: x_final = 2 mmol (H₂O₂ limitant, réaction totale). t½ est la date où x = x_final/2 = 1 mmol, soit 10 min.
+
+T: Avancement | P: 1.5
+Q: À t = 40 min, la concentration du diiode formé et celle de l'eau oxygénée restante valent :
++ [I₂] = 1,8·10⁻² mol/L et [H₂O₂] = 2·10⁻³ mol/L
+- [I₂] = 1,8·10⁻³ mol/L et [H₂O₂] = 2·10⁻⁴ mol/L
+- [I₂] = 1,8·10⁻² mol/L et [H₂O₂] = 0
+- [I₂] = 2·10⁻² mol/L et [H₂O₂] = 0
+- [I₂] = 0,9·10⁻² mol/L et [H₂O₂] = 1,1·10⁻² mol/L
+E: n(I₂) = x = 1,8 mmol et n(H₂O₂) = 2 − 1,8 = 0,2 mmol, dans V = 0,1 L : [I₂] = 1,8·10⁻² mol/L et [H₂O₂] = 2·10⁻³ mol/L. Ne pas oublier de diviser par le volume en litres.
+
+T: Équilibre | P: 1
+Q: Une transformation est dite non totale (limitée) lorsque :
++ son avancement final est inférieur à son avancement maximal
+- son avancement final est égal à son avancement maximal
+- elle est très lente
+- elle n'a pas de réactif limitant
+- sa constante d'équilibre est supérieure à 10⁴
+E: Transformation limitée : x_f < x_max, donc τ = x_f/x_max < 1. Il reste un peu de chaque réactif, même du réactif limitant. La lenteur est une notion de cinétique, pas d'équilibre.
+
+T: Constante d'équilibre | P: 1
+Q: La constante d'équilibre K d'une réaction :
++ ne dépend que de la température
+- dépend des concentrations initiales
+- dépend de la présence d'un catalyseur
+- augmente quand on ajoute un réactif
+- est toujours supérieure à 1
+E: K est une constante, sans unité, qui ne dépend que de la température. Les concentrations initiales changent l'état final, mais pas K. Un catalyseur ne change pas K.
+
+T: Quotient de réaction | P: 2
+Q: Pour la réaction en solution 2 A + B ⇌ C + D (K = 5), on mesure à un instant : [A] = 0,1 ; [B] = 0,2 ; [C] = 0,4 ; [D] = 0,1 mol/L. Alors :
++ Qr = 20 : le système évolue dans le sens inverse
+- Qr = 20 : le système évolue dans le sens direct
+- Qr = 2 : le système évolue dans le sens direct
+- Qr = 0,05 : le système évolue dans le sens direct
+- Qr = 5 : le système est à l'équilibre
+E: Qr = [C][D]/([A]²[B]) = (0,4 × 0,1)/(0,01 × 0,2) = 0,04/0,002 = 20. Qr > K, donc le système évolue dans le sens inverse (Qr diminue vers K). Attention au carré sur [A].
+
+T: Déplacement d'équilibre | P: 1.5
+Q: Pour un équilibre exothermique dans le sens direct, une élévation de la température :
++ déplace l'équilibre dans le sens inverse (le sens endothermique)
+- déplace l'équilibre dans le sens direct
+- n'a aucun effet sur l'équilibre
+- augmente la valeur de K
+- rend la réaction totale
+E: Principe de Le Chatelier : le système s'oppose à la hausse de température en favorisant le sens qui absorbe la chaleur, ici le sens inverse. K diminue (pour une réaction exothermique, K baisse quand T monte).
+
+T: Thermochimie | P: 1
+Q: Pour une réaction, ΔS > 0 signifie que :
++ le désordre du système augmente
+- la réaction est exothermique
+- la réaction est spontanée à toute température
+- le désordre du système diminue
+- la réaction est endothermique
+E: L'entropie mesure le désordre. ΔS > 0 : plus de désordre (par exemple plus de moles de gaz). Le caractère exo/endothermique se lit sur ΔH, la spontanéité sur ΔG = ΔH − TΔS.
+
+T: Thermochimie (enthalpie libre) | P: 1.5
+Q: Une réaction a ΔH = −40 kJ/mol et ΔS = +0,05 kJ·mol⁻¹·K⁻¹. À 300 K :
++ ΔG = −55 kJ/mol : elle est spontanée, et elle l'est à toute température
+- ΔG = −25 kJ/mol : elle n'est spontanée qu'à basse température
+- ΔG = +55 kJ/mol : elle n'est pas spontanée
+- ΔG = −55 kJ/mol : elle n'est spontanée qu'au-dessus de 800 K
+- ΔG = −39,95 kJ/mol : elle est spontanée
+E: ΔG = ΔH − TΔS = −40 − 300 × 0,05 = −40 − 15 = −55 kJ/mol < 0. Avec ΔH < 0 et ΔS > 0, ΔG est négatif quelle que soit T. Garder les mêmes unités (kJ) pour ΔH et ΔS.
+
+T: Thermochimie | P: 2
+Q: Une réaction a ΔH = +90 kJ/mol et ΔS = +0,15 kJ·mol⁻¹·K⁻¹. Elle devient spontanée à partir de :
++ 600 K
+- 60 K
+- 135 K
+- 6 000 K
+- elle n'est jamais spontanée
+E: ΔG < 0 si T·ΔS > ΔH, soit T > ΔH/ΔS = 90/0,15 = 600 K. Une réaction endothermique avec ΔS > 0 n'est spontanée qu'à haute température.
+
+T: pH d'une base forte | P: 1.5
+Q: À 25 °C, une solution de soude de concentration 1,0·10⁻² mol/L a un pH de :
++ 12
+- 2
+- 7
+- 10
+- 14
+E: [HO⁻] = 10⁻² mol/L, donc [H₃O⁺] = Ke/[HO⁻] = 10⁻¹⁴/10⁻² = 10⁻¹² mol/L : pH = 12 (pH = 14 + log C).
+
+T: Constante d'acidité | P: 2
+Q: Une solution d'acide butanoïque C₃H₇COOH de concentration C = 10⁻² mol/L a un pH de 3,4. La constante d'acidité du couple s'écrit :
++ Ka = 10⁻⁶·⁸ / (10⁻² − 10⁻³·⁴)
+- Ka = 10⁻³·⁴ / 10⁻²
+- Ka = 10⁻⁶·⁸ / 10⁻³·⁴
+- Ka = (10⁻² − 10⁻³·⁴) / 10⁻⁶·⁸
+- Ka = 10⁻⁶·⁸ × 10⁻²
+E: [H₃O⁺] = [C₃H₇COO⁻] = 10⁻³·⁴ et [C₃H₇COOH] = C − 10⁻³·⁴. Ka = [H₃O⁺][A⁻]/[AH] = (10⁻³·⁴)² / (10⁻² − 10⁻³·⁴) = 10⁻⁶·⁸ / (10⁻² − 10⁻³·⁴). (Question tombée sous cette forme en 2026.)
+
+T: Électrolyse (volume de gaz) | P: 2
+Q: On électrolyse de l'eau acidifiée pendant 4 800 s avec I = 2 A. Le volume de dioxygène dégagé à l'anode vaut environ (F ≈ 96 000 C/mol ; Vm = 24 L/mol) :
++ 0,6 L
+- 1,2 L
+- 2,4 L
+- 0,3 L
+- 0,15 L
+E: Q = I·Δt = 9 600 C, donc n(e⁻) = 9 600/96 000 = 0,1 mol. À l'anode : 2 H₂O → O₂ + 4 H⁺ + 4 e⁻, donc n(O₂) = 0,1/4 = 0,025 mol et V = 0,025 × 24 = 0,6 L. (1,2 L, c'est le dihydrogène à la cathode, avec 2 e⁻ par H₂.)
+
+## Maths
+T: Dérivée | P: 1.5
+Q: Sur ]0 ; +∞[, la dérivée de f(x) = (ln x)²/x est :
++ f'(x) = ln x·(2 − ln x)/x²
+- f'(x) = 2 ln x/x²
+- f'(x) = 2 ln x/x
+- f'(x) = ((ln x)² − 2 ln x)/x²
+- f'(x) = (2 − ln x)/x²
+E: Quotient u/v avec u = (ln x)², u' = 2 ln x · (1/x), et v = x : f' = (u'v − uv')/v² = (2 ln x − (ln x)²)/x² = ln x·(2 − ln x)/x².
+
+T: Asymptote | P: 2
+Q: En +∞, la courbe de f(x) = ln(1 + eˣ) admet une asymptote d'équation :
++ y = x
+- y = 0
+- y = 1
+- y = x + 1
+- y = ln 2
+E: ln(1 + eˣ) = ln(eˣ(e⁻ˣ + 1)) = x + ln(1 + e⁻ˣ), et ln(1 + e⁻ˣ) → 0 en +∞ : la droite y = x est asymptote. (En −∞, f → 0 : asymptote y = 0.)
+
+T: Continuité | P: 1.5
+Q: f est continue sur [0 ; 2], avec f(0) = −1 et f(2) = 3. On peut affirmer que :
++ l'équation f(x) = 0 admet au moins une solution dans ]0 ; 2[
+- l'équation f(x) = 0 admet exactement une solution dans ]0 ; 2[
+- f est croissante sur [0 ; 2]
+- f(1) = 1
+- f ne s'annule pas sur [0 ; 2]
+E: Théorème des valeurs intermédiaires : f est continue et 0 est compris entre f(0) et f(2), donc 0 est atteint au moins une fois. « Exactement une » demande en plus que f soit strictement monotone.
+
+T: Forme exponentielle | P: 2
+Q: Le nombre complexe z = (1 − i)⁶ / (1 + i√3)³ vaut :
++ −i
+- i
+- 1
+- −1
+- 8i
+E: (1 − i)² = −2i, donc (1 − i)⁶ = (−2i)³ = −8i³ = 8i. 1 + i√3 = 2e^(iπ/3), donc (1 + i√3)³ = 8e^(iπ) = −8. z = 8i/(−8) = −i.
+
+T: Racines de l'unité | P: 1.5
+Q: On pose j = e^(2iπ/3). La somme 1 + j + j² vaut :
++ 0
+- 1
+- 3
+- −1
+- j
+E: j³ = 1 et j ≠ 1, donc 1 + j + j² = (1 − j³)/(1 − j) = 0. Géométriquement, 1, j et j² forment un triangle équilatéral centré en O.
+
+T: Ensemble de points | P: 1.5
+Q: L'ensemble des points M d'affixe z tels que |z − 1 + i| = 2 est :
++ le cercle de centre A(1 ; −1) et de rayon 2
+- le cercle de centre A(−1 ; 1) et de rayon 2
+- le cercle de centre A(1 ; −1) et de rayon 4
+- la médiatrice de [OA], avec A(1 ; −1)
+- la droite d'équation y = x
+E: |z − 1 + i| = |z − (1 − i)| = AM avec A d'affixe 1 − i, soit A(1 ; −1). AM = 2 : cercle de centre A et de rayon 2.
+
+T: Sphère et plan | P: 2
+Q: La sphère (S) a pour centre Ω(1 ; 0 ; −1) et pour rayon 3. Le plan (P) a pour équation x + 2y + 2z + 7 = 0. Alors :
++ (P) coupe (S) selon un cercle de rayon √5
+- (P) est tangent à (S)
+- (P) ne coupe pas (S)
+- (P) coupe (S) selon un cercle de rayon 1
+- (P) coupe (S) selon un cercle de rayon 3
+E: d(Ω, P) = |1 + 0 − 2 + 7| / √(1 + 4 + 4) = 6/3 = 2 < 3 : le plan coupe la sphère. Rayon du cercle : r = √(R² − d²) = √(9 − 4) = √5.
+
+T: Espace : produit vectoriel | P: 1.5
+Q: Dans un repère orthonormé, avec u(1 ; 0 ; 1) et v(0 ; 1 ; 1), le produit vectoriel u ∧ v vaut :
++ (−1 ; −1 ; 1)
+- (1 ; 1 ; −1)
+- (1 ; 1 ; 1)
+- (0 ; 0 ; 1)
+- (−1 ; 1 ; 1)
+E: u ∧ v = (0×1 − 1×1 ; 1×0 − 1×1 ; 1×1 − 0×0) = (−1 ; −1 ; 1). Vérification : il est orthogonal à u (−1 + 0 + 1 = 0) et à v (0 − 1 + 1 = 0).
+
+T: Dénombrement | P: 1
+Q: Le nombre de façons de choisir 3 délégués (sans ordre) parmi 10 élèves est :
++ 120
+- 720
+- 1 000
+- 30
+- 60
+E: Choix sans ordre et sans répétition : C(10,3) = (10 × 9 × 8)/(3 × 2 × 1) = 720/6 = 120. 720 compterait les choix ordonnés (arrangements).
+
+T: Loi binomiale | P: 2
+Q: Un QCM compte 5 questions, chacune avec 4 propositions dont une seule juste. On répond au hasard. La probabilité d'avoir exactement 2 bonnes réponses vaut :
++ 270/1 024
+- 1/16
+- 27/1 024
+- 2/5
+- 90/1 024
+E: X suit la loi binomiale B(5 ; 1/4). P(X = 2) = C(5,2)·(1/4)²·(3/4)³ = 10 × 1/16 × 27/64 = 270/1 024 ≈ 0,26.
+
+T: Suites | P: 2
+Q: La suite définie par uₙ = ln(1 + n·e⁻ⁿ) a pour limite :
++ 0
+- 1
+- +∞
+- ln 2
+- e
+E: Par croissances comparées, n·e⁻ⁿ = n/eⁿ → 0, donc uₙ → ln(1) = 0.
+
+T: Somme d'une suite arithmétique | P: 1.5
+Q: La somme S = 1 + 3 + 5 + … + 99 vaut :
++ 2 500
+- 5 000
+- 2 450
+- 2 550
+- 9 801
+E: Ce sont les 50 premiers nombres impairs (99 = 2 × 50 − 1). S = nombre de termes × (premier + dernier)/2 = 50 × 100/2 = 2 500 = 50².
+
+T: Primitives | P: 1.5
+Q: Sur ℝ, une primitive de f(x) = cos x / (2 + sin x) est :
++ F(x) = ln(2 + sin x)
+- F(x) = −ln(2 + sin x)
+- F(x) = 1/(2 + sin x)²
+- F(x) = sin x · ln(2 + sin x)
+- F(x) = ln(2 + cos x)
+E: f est de la forme u'/u avec u = 2 + sin x > 0 (car sin x ≥ −1). Une primitive est ln(u) = ln(2 + sin x).
+
+T: Équation exponentielle | P: 1.5
+Q: L'équation e^(2x) − 3eˣ + 2 = 0 a pour ensemble de solutions :
++ {0 ; ln 2}
+- {1 ; 2}
+- {0}
+- {ln 2}
+- {0 ; ln 3}
+E: On pose X = eˣ > 0 : X² − 3X + 2 = 0, donc X = 1 ou X = 2, soit eˣ = 1 (x = 0) ou eˣ = 2 (x = ln 2). {1 ; 2} sont les valeurs de X, pas de x.

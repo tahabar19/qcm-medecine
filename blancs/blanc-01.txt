@@ -1,0 +1,514 @@
+TITRE: Concours blanc n°1 — thèmes les plus probables
+## SVT
+T: Glycolyse | P: 1
+Q: La glycolyse :
++ se déroule dans le hyaloplasme et produit 2 ATP nets par molécule de glucose
+- se déroule dans la matrice mitochondriale
+- nécessite obligatoirement la présence de dioxygène
+- produit environ 36 ATP par molécule de glucose
+- transforme directement le glucose en acétyl-CoA
+E: La glycolyse a lieu dans le hyaloplasme, en aérobiose comme en anaérobiose : glucose → 2 pyruvates + 2 ATP nets + 2 NADH,H⁺.
+
+T: Fermentation | P: 1.5
+Q: Lors de la fermentation lactique, la réduction du pyruvate en lactate a pour rôle :
++ de régénérer le NAD⁺ indispensable à la poursuite de la glycolyse
+- de produire de l'ATP supplémentaire
+- de fournir du dioxygène à la cellule
+- d'alimenter le cycle de Krebs
+- de réduire le FAD en FADH₂
+E: Sans O₂, la chaîne respiratoire ne réoxyde plus le NADH,H⁺ ; la réduction du pyruvate en lactate réoxyde le NADH en NAD⁺, ce qui permet à la glycolyse (seule source d'ATP) de continuer.
+
+T: Chaîne respiratoire | P: 1
+Q: Dans la chaîne respiratoire mitochondriale, l'accepteur final des électrons est :
++ le dioxygène, qui est réduit en eau
+- le NAD⁺
+- le pyruvate
+- l'ATP synthase
+- le dioxyde de carbone
+E: Les électrons cédés par NADH,H⁺ et FADH₂ traversent les transporteurs de la membrane interne jusqu'à O₂ : ½O₂ + 2H⁺ + 2e⁻ → H₂O.
+
+T: Bilan énergétique | P: 1
+Q: Par molécule de glucose, le rendement en ATP de la respiration comparé à celui de la fermentation alcoolique est d'environ :
++ 36 ATP contre 2 ATP
+- 2 ATP contre 36 ATP
+- 4 ATP contre 2 ATP
+- 12 ATP contre 2 ATP
+- le même nombre d'ATP dans les deux cas
+E: La fermentation ne produit que les 2 ATP nets de la glycolyse ; la respiration oxyde complètement le glucose (Krebs + chaîne respiratoire) : environ 36 à 38 ATP.
+
+T: Muscle strié | P: 1.5
+Q: Dans la fibre musculaire, la libération des ions Ca²⁺ par le réticulum sarcoplasmique permet :
++ la fixation du Ca²⁺ sur la troponine, qui démasque les sites de fixation de la myosine sur l'actine
+- la fixation du Ca²⁺ sur la myosine, qui se contracte sans actine
+- le détachement définitif des têtes de myosine
+- la synthèse de phosphocréatine
+- la contraction du réticulum sarcoplasmique
+E: Ca²⁺ + troponine → déplacement de la tropomyosine → les têtes de myosine se fixent sur l'actine (pont actomyosine) et pivotent en hydrolysant l'ATP.
+
+T: Transcription | P: 1.5
+Q: Le brin transcrit d'un fragment d'ADN est 3'-TACGGTCAA-5'. L'ARNm correspondant est :
++ 5'-AUGCCAGUU-3'
+- 5'-ATGCCAGTT-3'
+- 5'-UUGACCGUA-3'
+- 5'-UACGGUCAA-3'
+- 3'-UACGGUCAA-5'
+E: L'ARNm est complémentaire et antiparallèle au brin transcrit, avec U à la place de T : 3'-TAC GGT CAA-5' → 5'-AUG CCA GUU-3' (commence par le codon d'initiation AUG).
+
+T: Code génétique, mutation | P: 1.5
+Q: Une substitution remplace, dans l'ARNm, le codon UGG (tryptophane) par UGA. La conséquence est :
++ un arrêt prématuré de la traduction (protéine raccourcie)
+- aucune, grâce à la redondance du code génétique
+- un décalage du cadre de lecture
+- le remplacement du tryptophane par la méthionine
+- un allongement de la protéine
+E: UGA est un codon stop (non-sens) : la traduction s'arrête à cet endroit.
+
+T: Mutations | P: 1
+Q: La délétion d'un seul nucléotide au début de la séquence codante d'un gène provoque en général :
++ un décalage du cadre de lecture qui modifie tous les acides aminés suivants
+- le remplacement d'un seul acide aminé
+- une mutation silencieuse
+- l'ajout d'un acide aminé
+- aucune modification de l'ARNm
+E: Les codons sont lus 3 par 3 sans chevauchement : enlever 1 nucléotide décale toute la lecture en aval (souvent jusqu'à un codon stop précoce).
+
+T: Génie génétique | P: 2
+Q: Pour faire produire de l'insuline humaine par une bactérie, on insère dans un plasmide :
++ l'ADNc obtenu par transcription inverse de l'ARNm de l'insuline
+- le gène humain de l'insuline avec ses introns
+- la protéine insuline
+- l'ARNm de l'insuline
+- un fragment d'ADN humain coupé au hasard, sans enzyme de restriction
+E: Les bactéries ne savent pas épisser les introns : on utilise l'ADNc (sans introns) fabriqué à partir de l'ARNm mature par la transcriptase inverse, puis on l'insère dans le plasmide avec enzymes de restriction et ligase.
+
+T: Enzymes de restriction | P: 1
+Q: L'enzyme EcoRI coupe l'ADN au niveau de la séquence 5'-GAATTC-3'. Une molécule d'ADN linéaire qui contient 3 sites EcoRI donne, après digestion complète :
++ 4 fragments
+- 3 fragments
+- 2 fragments
+- 6 fragments
+- 1 fragment
+E: Pour un ADN linéaire, n coupures donnent n + 1 fragments (pour un ADN circulaire comme un plasmide, n coupures donnent n fragments).
+
+T: Hérédité liée à l'X | P: 1.5
+Q: Une femme conductrice d'une maladie récessive liée à l'X (Xᴬ//Xᵃ) a des enfants avec un homme sain. La probabilité que leur prochain enfant soit un garçon malade est :
++ 1/4
+- 1/2
+- 0
+- 1/8
+- 3/4
+E: P(garçon) = 1/2 et P(il reçoit Xᵃ de sa mère) = 1/2 : 1/2 × 1/2 = 1/4. (Parmi les garçons seulement, la probabilité serait 1/2.)
+
+T: Anomalies chromosomiques | P: 1
+Q: Le caryotype 47,XXY correspond :
++ au syndrome de Klinefelter, dû à une non-disjonction lors de la méiose
+- au syndrome de Turner
+- à la trisomie 21
+- à une femme au caryotype normal
+- à une translocation équilibrée
+E: 47 chromosomes avec XXY : homme atteint du syndrome de Klinefelter. Turner = 45,X ; trisomie 21 = 47 avec trois chromosomes 21.
+
+T: Immunité cellulaire | P: 1.5
+Q: Lors de la réponse immunitaire à médiation cellulaire, les lymphocytes T cytotoxiques (LTc) :
++ détruisent les cellules infectées qui présentent l'antigène associé au CMH I, grâce à la perforine
+- sécrètent des anticorps
+- reconnaissent directement l'antigène libre dans le plasma
+- proviennent de la différenciation des lymphocytes B
+- phagocytent les complexes immuns
+E: Les LT8 activés (grâce à l'interleukine 2 des LT4) deviennent des LTc qui reconnaissent le complexe CMH I-peptide et libèrent de la perforine qui perce la membrane de la cellule cible.
+
+T: VIH / SIDA | P: 1.5
+Q: Le VIH provoque un effondrement des défenses immunitaires car il :
++ détruit les lymphocytes T4, indispensables à l'activation des réponses humorale et cellulaire
+- détruit les globules rouges
+- détruit uniquement les plasmocytes
+- bloque la production des anticorps par le foie
+- est un virus à ADN qui infecte uniquement les macrophages
+E: Le VIH (rétrovirus à ARN) infecte les cellules portant CD4, surtout les LT4. Sans LT4 (et leurs interleukines), ni les LB ni les LT8 ne sont activés : maladies opportunistes.
+
+## Physique
+C: Diffraction. Un laser de longueur d'onde λ = 600 nm éclaire une fente de largeur a = 0,10 mm. On observe la figure sur un écran placé à D = 2,0 m. (c = 3·10⁸ m/s)
+T: Diffraction | P: 1
+Q: L'écart angulaire θ (demi-largeur angulaire de la tache centrale) vaut :
++ 6·10⁻³ rad
+- 6·10⁻² rad
+- 1,67·10² rad
+- 3·10⁻³ rad
+- 1,2·10⁻² rad
+E: θ = λ/a = 6·10⁻⁷ / 1,0·10⁻⁴ = 6·10⁻³ rad.
+
+T: Diffraction | P: 1.5
+Q: La largeur L de la tache centrale vaut :
++ 2,4 cm
+- 1,2 cm
+- 4,8 cm
+- 2,4 mm
+- 24 cm
+E: tan θ ≈ θ = (L/2)/D ⇒ L = 2λD/a = 2 × 6·10⁻⁷ × 2 / 10⁻⁴ = 2,4·10⁻² m.
+
+T: Diffraction | P: 1
+Q: On remplace la fente par une fente de largeur 0,05 mm (même laser, même D). La largeur de la tache centrale :
++ est multipliée par 2
+- est divisée par 2
+- ne change pas
+- est multipliée par 4
+- est divisée par 4
+E: L = 2λD/a est inversement proportionnelle à a : a divisée par 2 ⇒ L multipliée par 2 (4,8 cm).
+
+T: Indice de réfraction | P: 1.5
+Q: Le faisceau pénètre dans un verre d'indice n = 1,5. Dans le verre :
++ la fréquence reste 5·10¹⁴ Hz et la longueur d'onde devient 400 nm
+- la fréquence devient 3,3·10¹⁴ Hz et la longueur d'onde reste 600 nm
+- la fréquence reste 5·10¹⁴ Hz et la longueur d'onde devient 900 nm
+- la fréquence devient 7,5·10¹⁴ Hz et la longueur d'onde devient 400 nm
+- la fréquence et la longueur d'onde ne changent pas
+E: La fréquence ne dépend que de la source : ν = c/λ₀ = 3·10⁸/6·10⁻⁷ = 5·10¹⁴ Hz. Dans le verre λ = λ₀/n = 600/1,5 = 400 nm.
+
+C: Médecine nucléaire. L'iode 131 (¹³¹₅₃I) est radioactif β⁻, de demi-vie t½ = 8 jours. On injecte à un patient une dose d'activité a₀ = 800 MBq. (Données : Z(Te) = 52, Z(Xe) = 54, Z(Sb) = 51)
+T: Radioactivité | P: 1
+Q: L'équation de désintégration de l'iode 131 est :
++ ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e
+- ¹³¹₅₃I → ¹³¹₅₂Te + ⁰₁e
+- ¹³¹₅₃I → ¹²⁷₅₁Sb + ⁴₂He
+- ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₁e
+- ¹³¹₅₃I → ¹³⁰₅₃I + ¹₀n
+E: β⁻ : émission d'un électron ⁰₋₁e. Conservation : A = 131 et Z = 53 + 1 = 54 (xénon).
+
+T: Radioactivité | P: 1
+Q: L'activité de la source (sans élimination par l'organisme) au bout de 24 jours vaut :
++ 100 MBq
+- 200 MBq
+- 266 MBq
+- 50 MBq
+- 400 MBq
+E: 24 jours = 3 demi-vies : a = a₀/2³ = 800/8 = 100 MBq.
+
+T: Radioactivité | P: 1
+Q: La durée nécessaire pour que l'activité soit divisée par 32 est :
++ 40 jours
+- 32 jours
+- 20 jours
+- 160 jours
+- 256 jours
+E: 32 = 2⁵ : il faut 5 demi-vies, soit 5 × 8 = 40 jours.
+
+T: Période effective | P: 2
+Q: L'organisme élimine aussi l'iode avec une période biologique T_b = 24 jours. La période effective T_eff vaut :
++ 6 jours
+- 16 jours
+- 32 jours
+- 3 jours
+- 12 jours
+E: Les constantes s'additionnent : 1/T_eff = 1/T_phys + 1/T_b = 1/8 + 1/24 = 4/24 ⇒ T_eff = 6 jours.
+
+C: Dipôle RC. Un condensateur de capacité C = 50 µF, initialement déchargé, est chargé à travers un conducteur ohmique R = 2 kΩ par un générateur idéal de tension E = 10 V.
+T: Dipôle RC | P: 1
+Q: La constante de temps τ du circuit vaut :
++ 100 ms
+- 10 ms
+- 1 s
+- 40 ms
+- 25 ms
+E: τ = RC = 2·10³ × 50·10⁻⁶ = 0,1 s.
+
+T: Dipôle RC | P: 1
+Q: L'intensité du courant juste après la fermeture du circuit vaut :
++ 5 mA
+- 20 mA
+- 0 mA
+- 0,5 A
+- 50 mA
+E: À t = 0, uC = 0 donc toute la tension est aux bornes de R : i(0) = E/R = 10/2000 = 5·10⁻³ A.
+
+T: Dipôle RC | P: 1.5
+Q: L'énergie emmagasinée dans le condensateur en fin de charge vaut :
++ 2,5 mJ
+- 5 mJ
+- 0,25 mJ
+- 25 mJ
+- 0,5 mJ
+E: E_e = ½ C E² = 0,5 × 50·10⁻⁶ × 100 = 2,5·10⁻³ J.
+
+T: Dipôle RC | P: 1
+Q: À la date t = τ, la tension aux bornes du condensateur vaut environ :
++ 6,3 V
+- 3,7 V
+- 10 V
+- 5 V
+- 0 V
+E: uC(t) = E(1 − e^(−t/τ)) ; à t = τ : uC = E(1 − 0,37) = 0,63 × 10 ≈ 6,3 V.
+
+C: Mécanique. Un solide de masse m = 2 kg, lâché sans vitesse en A, glisse sans frottement sur un plan incliné d'un angle α = 30° sur l'horizontale. AB = 1,6 m ; g = 10 m/s².
+T: Lois de Newton | P: 1
+Q: L'accélération du solide vaut :
++ 5 m/s²
+- 10 m/s²
+- 8,66 m/s²
+- 2,5 m/s²
+- 0 m/s²
+E: 2ᵉ loi de Newton projetée sur la ligne de plus grande pente : a = g·sin α = 10 × 0,5 = 5 m/s² (indépendante de m).
+
+T: Lois de Newton | P: 1.5
+Q: La vitesse du solide en B vaut :
++ 4 m/s
+- 16 m/s
+- 8 m/s
+- 2 m/s
+- 5,6 m/s
+E: Mouvement uniformément accéléré partant du repos : v_B² = 2·a·AB = 2 × 5 × 1,6 = 16 ⇒ v_B = 4 m/s.
+
+## Chimie
+T: Facteurs cinétiques | P: 1
+Q: Un catalyseur :
++ augmente la vitesse d'une réaction sans modifier l'état final
+- augmente le taux d'avancement final
+- est consommé au cours de la réaction
+- modifie la valeur de la constante d'équilibre
+- rend possible une réaction qui n'est pas spontanée
+E: Le catalyseur accélère la réaction (abaisse l'énergie d'activation) et se retrouve intact ; il ne change ni K ni l'état final.
+
+T: Temps de demi-réaction | P: 1
+Q: Le temps de demi-réaction t½ est la durée au bout de laquelle :
++ l'avancement atteint la moitié de sa valeur finale
+- la moitié de la durée totale de la transformation s'est écoulée
+- la vitesse volumique est maximale
+- la moitié des produits a disparu
+- la concentration du catalyseur est divisée par deux
+E: Définition : x(t½) = x_f/2 (pour une réaction totale, x_f = x_max).
+
+C: On introduit n(Zn) = 2,0 mmol de zinc dans une solution contenant n(H₃O⁺) = 6,0 mmol. Réaction totale : Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O. Volume molaire : Vm = 24 L/mol.
+T: Avancement | P: 1
+Q: L'avancement maximal vaut :
++ 2,0 mmol
+- 3,0 mmol
+- 6,0 mmol
+- 4,0 mmol
+- 1,0 mmol
+E: Zn : 2,0 − x = 0 ⇒ x = 2,0 mmol ; H₃O⁺ : 6,0 − 2x = 0 ⇒ x = 3,0 mmol. Le plus petit : Zn est limitant, x_max = 2,0 mmol.
+
+T: Avancement | P: 1.5
+Q: Le volume de dihydrogène dégagé à la date t½ vaut :
++ 24 mL
+- 48 mL
+- 12 mL
+- 72 mL
+- 2,4 mL
+E: À t½, x = x_max/2 = 1,0 mmol ⇒ n(H₂) = 1,0·10⁻³ mol ⇒ V = n·Vm = 24·10⁻³ L.
+
+C: Solution d'acide éthanoïque de concentration C = 1,0·10⁻² mol/L ; pH = 3,4. Données : 10⁻³·⁴ = 4·10⁻⁴ ; 1,6/0,96 ≈ 1,7 ; log 1,7 ≈ 0,23 ; λ(H₃O⁺) = 35 mS·m²·mol⁻¹ ; λ(CH₃COO⁻) = 4,1 mS·m²·mol⁻¹.
+T: Acide-base | P: 1
+Q: Le taux d'avancement final de la réaction de l'acide avec l'eau vaut :
++ 4 %
+- 40 %
+- 0,4 %
+- 100 %
+- 3,4 %
+E: τ = [H₃O⁺]/C = 4·10⁻⁴ / 10⁻² = 0,04.
+
+T: Acide-base | P: 2
+Q: La constante d'acidité Kₐ du couple CH₃COOH/CH₃COO⁻ vaut environ :
++ 1,7·10⁻⁵
+- 1,6·10⁻³
+- 4·10⁻⁴
+- 1,7·10⁻³
+- 6·10⁻⁵
+E: Kₐ = C·τ²/(1 − τ) = 10⁻² × 1,6·10⁻³ / 0,96 ≈ 1,7·10⁻⁵.
+
+T: Dosage acide-base | P: 1.5
+Q: On dose cette solution par une solution d'hydroxyde de sodium. À la demi-équivalence, le pH vaut :
++ 4,8
+- 7,0
+- 3,4
+- 9,2
+- 2,4
+E: À la demi-équivalence [CH₃COOH] = [CH₃COO⁻] donc pH = pKₐ = −log(1,7·10⁻⁵) = 5 − 0,23 ≈ 4,8.
+
+T: Dosage acide-base | P: 1
+Q: À l'équivalence de ce dosage, la solution est :
++ basique (pH > 7), car elle contient la base CH₃COO⁻
+- neutre (pH = 7)
+- acide (pH < 7)
+- de pH égal au pKₐ
+- de pH égal à 14
+E: Acide faible + base forte : à l'équivalence il reste la base conjuguée CH₃COO⁻ (et Na⁺) : la solution est basique.
+
+T: Conductimétrie | P: 2
+Q: La conductivité de la solution d'acide éthanoïque (pH = 3,4) vaut environ :
++ 1,56·10⁻² S/m
+- 1,56·10⁻⁵ S/m
+- 15,6 S/m
+- 1,4·10⁻² S/m
+- 3,9·10⁻² S/m
+E: σ = (λ₁ + λ₂)[H₃O⁺] avec [H₃O⁺] en mol/m³ : 4·10⁻⁴ mol/L = 0,4 mol/m³ ; σ = 39,1·10⁻³ × 0,4 ≈ 1,56·10⁻² S/m. Piège : oublier de convertir mol/L en mol/m³.
+
+T: Estérification | P: 1.5
+Q: On chauffe 1 mol d'acide éthanoïque et 1 mol d'éthanol (K = 4). Le rendement de l'estérification à l'équilibre vaut :
++ 67 %
+- 33 %
+- 100 %
+- 50 %
+- 80 %
+E: K = x²/(1 − x)² = 4 ⇒ x/(1 − x) = 2 ⇒ x = 2/3 mol : rendement 67 % (mélange équimolaire avec alcool primaire).
+
+T: Nomenclature | P: 1
+Q: L'ester obtenu à partir de l'acide propanoïque et du méthanol s'appelle :
++ propanoate de méthyle
+- éthanoate de propyle
+- méthanoate de propyle
+- propanoate d'éthyle
+- butanoate de méthyle
+E: Nom de l'ester = « [acide]-oate de [alkyle de l'alcool] » : CH₃CH₂COOCH₃ = propanoate de méthyle.
+
+T: Déplacement d'équilibre | P: 1
+Q: Pour augmenter le rendement d'une estérification, on peut :
++ utiliser un excès de l'un des réactifs
+- ajouter de l'acide sulfurique concentré comme catalyseur
+- chauffer davantage
+- ajouter de l'eau au mélange
+- diminuer la quantité d'alcool
+E: Un excès de réactif (ou l'élimination d'un produit) déplace l'équilibre dans le sens direct. Le catalyseur et la température ne changent que la vitesse (K ≈ 4 indépendant de T).
+
+T: Quotient de réaction | P: 1.5
+Q: Pour l'équilibre A + B ⇌ C + D de constante K = 4, on mélange 1 mol de chacune des quatre espèces. Le système :
++ évolue dans le sens direct
+- évolue dans le sens inverse
+- est déjà à l'équilibre
+- n'évolue pas car K > 1
+- évolue jusqu'à disparition totale de A
+E: Qr,i = (1 × 1)/(1 × 1) = 1 < K = 4 : le système évolue dans le sens direct jusqu'à Qr = K.
+
+T: Thermochimie | P: 1.5
+Q: Une réaction a, à 298 K, ΔH° = −40 kJ·mol⁻¹ et ΔS° = −0,10 kJ·mol⁻¹·K⁻¹. On peut dire que :
++ ΔG° ≈ −10 kJ·mol⁻¹ : la réaction est spontanée à 298 K
+- ΔG° ≈ +10 kJ·mol⁻¹ : la réaction n'est pas spontanée
+- ΔG° ≈ −70 kJ·mol⁻¹ : la réaction est spontanée
+- ΔG° = −40 kJ·mol⁻¹ car ΔS° n'intervient pas
+- ΔG° ≈ +30 kJ·mol⁻¹ : la réaction est endothermique
+E: ΔG° = ΔH° − T·ΔS° = −40 − 298 × (−0,10) = −40 + 29,8 ≈ −10 kJ/mol < 0 : spontanée.
+
+## Maths
+T: Complexes | P: 1
+Q: (1 + i)⁸ est égal à :
++ 16
+- −16
+- 16i
+- 8
+- −16i
+E: (1 + i)² = 2i ⇒ (1 + i)⁸ = (2i)⁴ = 16·i⁴ = 16.
+
+T: Complexes | P: 1
+Q: Le module et un argument de z = −1 + i√3 sont :
++ |z| = 2 et arg z = 2π/3
+- |z| = 2 et arg z = π/3
+- |z| = 4 et arg z = 2π/3
+- |z| = 2 et arg z = −π/3
+- |z| = √2 et arg z = 5π/6
+E: |z| = √(1 + 3) = 2 ; cos θ = −1/2 et sin θ = √3/2 ⇒ θ = 2π/3.
+
+T: Complexes et géométrie | P: 1.5
+Q: L'ensemble des points M d'affixe z tels que |z − 2i| = |z + 2| est :
++ la droite d'équation y = −x
+- la droite d'équation y = x
+- le cercle de centre A(2i) et de rayon 2
+- l'axe des réels
+- le cercle de centre B(−2) et de rayon 2
+E: MA = MB avec A(2i) et B(−2) : médiatrice de [AB]. Avec z = x + iy : x² + (y − 2)² = (x + 2)² + y² ⇔ −4y = 4x ⇔ y = −x.
+
+T: Limites | P: 1
+Q: lim (x → 0) (e^(3x) − 1)/x est égale à :
++ 3
+- 1
+- 0
+- +∞
+- 1/3
+E: (e^(3x) − 1)/x = 3 × (e^(3x) − 1)/(3x) → 3 × 1.
+
+T: Limites | P: 1
+Q: lim (n → +∞) (1 + 2/n)ⁿ est égale à :
++ e²
+- 1
+- e
+- +∞
+- 2e
+E: (1 + 2/n)ⁿ = exp(n·ln(1 + 2/n)) et n·ln(1 + 2/n) ~ n × 2/n = 2.
+
+T: Limites | P: 1
+Q: lim (x → +∞) (ln x)/√x est égale à :
++ 0
+- +∞
+- 1
+- 1/2
+- −∞
+E: Croissances comparées : toute puissance positive de x l'emporte sur ln x.
+
+T: Dérivation | P: 1
+Q: La dérivée de f(x) = x·e^(−x) est :
++ f'(x) = (1 − x)e^(−x)
+- f'(x) = (1 + x)e^(−x)
+- f'(x) = −e^(−x)
+- f'(x) = (x − 1)e^(−x)
+- f'(x) = e^(−x)
+E: (uv)' = u'v + uv' = e^(−x) + x·(−e^(−x)) = (1 − x)e^(−x).
+
+T: Tangente | P: 1.5
+Q: La tangente à la courbe de f(x) = ln x au point d'abscisse e a pour équation :
++ y = x/e
+- y = x − e + 1
+- y = e·x
+- y = x/e + 1
+- y = 1
+E: f(e) = 1 et f'(e) = 1/e : y = (1/e)(x − e) + 1 = x/e (elle passe par l'origine).
+
+T: Intégrales | P: 1
+Q: ∫₀¹ 2x/(1 + x²) dx est égale à :
++ ln 2
+- 1
+- 2 ln 2
+- (ln 2)/2
+- π/4
+E: Forme u'/u avec u = 1 + x² : [ln(1 + x²)] de 0 à 1 = ln 2 − ln 1.
+
+T: Intégration par parties | P: 1.5
+Q: ∫₀¹ x·eˣ dx est égale à :
++ 1
+- e
+- e − 1
+- 2e − 1
+- 0
+E: IPP (u = x, v' = eˣ) : [x·eˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = 1.
+
+T: Suites géométriques | P: 1
+Q: (uₙ) est géométrique de premier terme u₀ = 3 et de raison 1/2. La limite de Sₙ = u₀ + u₁ + … + uₙ est :
++ 6
+- 3
+- +∞
+- 3/2
+- 4
+E: Sₙ = 3 × (1 − (1/2)ⁿ⁺¹)/(1 − 1/2) → 3/(1/2) = 6.
+
+T: Suites récurrentes | P: 1
+Q: La suite définie par u₀ = 0 et uₙ₊₁ = ½uₙ + 3 converge vers :
++ 6
+- 3
+- 0
+- +∞
+- 2
+E: La limite ℓ vérifie ℓ = ½ℓ + 3 ⇒ ℓ = 6 (la suite est croissante et majorée par 6).
+
+T: Probabilités | P: 1.5
+Q: Une urne contient 4 boules rouges et 6 boules vertes. On tire simultanément 2 boules. La probabilité d'obtenir 2 boules rouges est :
++ 2/15
+- 4/25
+- 1/5
+- 4/15
+- 3/5
+E: Tirage simultané : combinaisons. P = C(4,2)/C(10,2) = 6/45 = 2/15.
+
+T: Géométrie dans l'espace | P: 2
+Q: La distance du point A(1 ; 2 ; 3) au plan (P) : x + 2y + 2z − 3 = 0 est :
++ 8/3
+- 3
+- 8/9
+- 11/3
+- 2
+E: d = |1 + 4 + 6 − 3| / √(1 + 4 + 4) = 8/3.

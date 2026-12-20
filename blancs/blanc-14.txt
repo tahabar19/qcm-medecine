@@ -1,0 +1,511 @@
+TITRE: Concours blanc n°14 — chapitres encore peu travaillés : ADN, génie génétique, ondes, satellites, piles, rédox, intégration par parties, probabilités conditionnelles
+
+## SVT
+T: Mitose | P: 1
+Q: Pendant l'anaphase de la mitose :
++ les chromatides sœurs de chaque chromosome se séparent et migrent vers les pôles opposés
+- les chromosomes homologues se séparent
+- l'ADN se réplique
+- les chromosomes s'alignent sur la plaque équatoriale
+- l'enveloppe nucléaire se reforme
+E: Prophase : condensation. Métaphase : alignement sur la plaque équatoriale. Anaphase : séparation des chromatides sœurs. Télophase : reformation des noyaux. La séparation des homologues a lieu en anaphase I de méiose ; la réplication a lieu en phase S de l'interphase.
+
+T: Chromatine et histones | P: 1
+Q: Les histones :
++ sont des protéines autour desquelles l'ADN s'enroule pour former les nucléosomes (compaction de la chromatine)
+- sont des ARN
+- sont les enzymes de la réplication
+- transportent les acides aminés vers les ribosomes
+- sont des lipides membranaires
+E: L'ADN s'enroule autour d'octamères d'histones (nucléosomes), ce qui compacte la chromatine jusqu'aux chromosomes condensés visibles en mitose. (Question tombée en 2026.)
+
+T: Composition de l'ADN | P: 1.5
+Q: Un ADN double brin contient 30 % de guanine. Son pourcentage d'adénine est :
++ 20 %
+- 30 %
+- 40 %
+- 70 %
+- 10 %
+E: Complémentarité : G = C = 30 %, donc G + C = 60 % et A + T = 40 %. Comme A = T, A = 20 %.
+
+T: Réplication | P: 1.5
+Q: Lors de la réplication de l'ADN :
++ chaque molécule fille contient un brin ancien et un brin nouveau (réplication semi-conservative)
+- l'ADN polymérase synthétise le nouveau brin de 3' vers 5'
+- les deux brins anciens restent ensemble dans la même molécule
+- l'ARN polymérase copie l'ADN en ADN
+- la réplication a lieu pendant l'anaphase
+E: Démontré par Meselson et Stahl (¹⁵N puis ¹⁴N). L'ADN polymérase allonge le nouveau brin de 5' vers 3', en lisant le brin matrice de 3' vers 5'. La réplication a lieu en phase S.
+
+T: Code génétique | P: 1.5
+Q: On dit que le code génétique est redondant (dégénéré), car :
++ plusieurs codons différents peuvent coder le même acide aminé
+- un même codon peut coder plusieurs acides aminés
+- il est différent d'une espèce à l'autre
+- les codons se chevauchent
+- il ne compte que 20 codons
+E: 64 codons : 61 codent 20 acides aminés, et 3 sont des codons stop. Plusieurs codons (synonymes) codent donc souvent le même acide aminé. Le code est aussi universel et non chevauchant, et chaque codon est univoque (il ne code qu'un seul acide aminé).
+
+T: Enzymes de restriction | P: 2
+Q: Un plasmide circulaire de 6 000 paires de bases possède 3 sites de coupure pour l'enzyme EcoRI. Sa digestion complète par EcoRI donne :
++ 3 fragments
+- 4 fragments
+- 2 fragments
+- 6 fragments
+- un seul fragment linéaire
+E: Pour une molécule circulaire, n coupures donnent n fragments. Pour une molécule linéaire, n coupures donnent n + 1 fragments : c'est le piège classique.
+
+T: Transgenèse | P: 1.5
+Q: Le plasmide recombinant porte un gène de résistance à l'ampicilline. Pour garder seulement les bactéries qui l'ont intégré, on les cultive :
++ sur un milieu contenant de l'ampicilline : seules les bactéries transformées survivent
+- sur un milieu sans antibiotique
+- à très haute température
+- sur un milieu contenant des enzymes de restriction
+- en présence de virus
+E: Le gène de résistance sert de marqueur de sélection. Les bactéries sans plasmide meurent sur ampicilline ; celles qui ont le plasmide (et donc le gène d'intérêt) se multiplient.
+
+T: Thalassémie | P: 1
+Q: La β-thalassémie est due :
++ à un défaut de synthèse de la chaîne β de l'hémoglobine (gène porté par le chromosome 11)
+- à la substitution Glu → Val en position 6 de la chaîne β
+- à un excès de chaînes β
+- à une anomalie du chromosome X
+- à une infection virale
+E: Des mutations du gène β diminuent ou suppriment la production de chaînes β : anémie. La substitution Glu → Val en position 6 correspond à la drépanocytose (HbS). (Question tombée en 2024.)
+
+T: Favisme | P: 1.5
+Q: Le favisme (déficit en G6PD) est récessif et lié à l'X. Un garçon atteint a deux parents sains. Son allèle morbide vient :
++ de sa mère, qui est conductrice
+- de son père
+- de ses deux parents
+- forcément d'une mutation nouvelle
+- de son grand-père paternel
+E: Un garçon reçoit son X de sa mère et le Y de son père. Sa mère, saine, est donc conductrice (XᴺXᵐ). Le père ne transmet jamais son X à ses fils.
+
+T: Probabilités génétiques | P: 2
+Q: La mucoviscidose est autosomique récessive. Un couple sain a un premier enfant atteint. La probabilité que leurs deux enfants suivants soient tous les deux sains vaut :
++ 9/16
+- 3/4
+- 1/16
+- 1/2
+- 3/8
+E: L'enfant atteint prouve que les deux parents sont hétérozygotes. Chaque enfant est sain avec la probabilité 3/4, indépendamment des autres : (3/4)² = 9/16.
+
+T: Carte factorielle | P: 2
+Q: Trois gènes liés a, b et c sont tels que : distance a–b = 12 cM, distance b–c = 8 cM, distance a–c = 20 cM. L'ordre des gènes sur le chromosome est :
++ a – b – c (b est entre a et c)
+- b – a – c
+- a – c – b
+- les trois gènes sont sur des chromosomes différents
+- on ne peut pas le déterminer
+E: 12 + 8 = 20 : la plus grande distance (a–c) est la somme des deux autres, donc b est entre a et c. 1 cM correspond à 1 % de recombinés.
+
+T: Génétique des populations | P: 1.5
+Q: Une population de 1 000 individus compte 360 AA, 480 Aa et 160 aa. La fréquence de l'allèle a est :
++ 0,4
+- 0,16
+- 0,6
+- 0,48
+- 0,64
+E: Nombre d'allèles a : 480 + 2 × 160 = 800, sur 2 000 allèles au total : q = 0,4. On vérifie que p² = 0,36, 2pq = 0,48 et q² = 0,16 : la population est à l'équilibre de Hardy-Weinberg.
+
+T: Allergie | P: 1
+Q: Lors d'une réaction allergique immédiate, la libération d'histamine par les mastocytes est déclenchée par :
++ la fixation de l'allergène sur des IgE déjà fixées à la membrane des mastocytes
+- les lymphocytes T cytotoxiques
+- des IgG libres dans le plasma
+- la phagocytose de l'allergène
+- les hématies
+E: Au premier contact (sensibilisation), des IgE spécifiques se fixent sur les mastocytes. Au second contact, l'allergène relie ces IgE, et les mastocytes libèrent de l'histamine (vasodilatation, œdème…).
+
+T: Vaccin et sérum | P: 1.5
+Q: Après une morsure de serpent venimeux, on injecte d'urgence :
++ un sérum (anticorps tout faits), qui protège immédiatement mais pour peu de temps
+- un vaccin, qui protège immédiatement et durablement
+- un sérum, qui protège durablement grâce à la mémoire immunitaire
+- un vaccin, car il contient des anticorps
+- des antibiotiques
+E: Sérothérapie : immunité passive, immédiate, mais sans mémoire, car les anticorps reçus finissent par être éliminés. Vaccination : immunité active, lente à se mettre en place, mais durable (cellules mémoire). Elle est préventive.
+
+## Physique
+C: Une onde progressive sinusoïdale de fréquence N = 50 Hz se propage à la surface de l'eau. Deux points M et P, situés sur la même direction de propagation et distants de 3 cm, vibrent en phase ; aucun point situé entre eux ne vibre en phase avec eux.
+T: Ondes à la surface de l'eau | P: 1.5
+Q: La longueur d'onde et la célérité de l'onde valent :
++ λ = 3 cm et v = 1,5 m/s
+- λ = 1,5 cm et v = 0,75 m/s
+- λ = 6 cm et v = 3 m/s
+- λ = 3 cm et v = 150 m/s
+- λ = 3 cm et v = 0,6 m/s
+E: Deux points consécutifs qui vibrent en phase sont distants d'une longueur d'onde : λ = 3 cm. v = λ·N = 0,03 × 50 = 1,5 m/s.
+
+T: Ondes mécaniques | P: 1.5
+Q: Un point Q, situé à 4,5 cm de M dans le sens de propagation, vibre :
++ en opposition de phase avec M
+- en phase avec M
+- en quadrature de phase avec M
+- sans osciller
+- avec une fréquence de 75 Hz
+E: MQ = 4,5 cm = 1,5 λ, un nombre impair de demi-longueurs d'onde : opposition de phase. La fréquence est la même partout (50 Hz).
+
+T: Ondes mécaniques | P: 1
+Q: Une onde mécanique progressive :
++ transporte de l'énergie sans transport de matière
+- transporte de la matière
+- se propage dans le vide
+- a une célérité qui dépend de son amplitude
+- change de fréquence quand elle change de milieu
+E: Une onde mécanique a besoin d'un milieu matériel : elle ne se propage pas dans le vide. Chaque point du milieu oscille autour de sa position, sans se déplacer avec l'onde. La célérité dépend du milieu, la fréquence de la source.
+
+T: Satellites | P: 1.5
+Q: Un satellite géostationnaire :
++ tourne dans le plan de l'équateur, dans le même sens que la Terre, avec une période égale à celle de la rotation de la Terre (environ 24 h)
+- survole les pôles
+- a une période de 12 h
+- est immobile dans le référentiel géocentrique
+- peut tourner à n'importe quelle altitude
+E: Pour rester au-dessus du même point de l'équateur, il doit tourner avec la Terre : même période, même sens, orbite équatoriale. La 3ᵉ loi de Kepler impose alors une seule altitude, environ 36 000 km. Il est immobile dans le référentiel terrestre, pas dans le référentiel géocentrique.
+
+T: Troisième loi de Kepler | P: 2
+Q: Deux satellites décrivent des orbites circulaires de rayons r₁ et r₂ = 4r₁ autour de la Terre. Le rapport de leurs périodes T₂/T₁ vaut :
++ 8
+- 4
+- 16
+- 2
+- 64
+E: T²/r³ = constante, donc (T₂/T₁)² = (r₂/r₁)³ = 64 et T₂/T₁ = 8.
+
+T: Oscillateur mécanique | P: 1.5
+Q: Un pendule élastique (k, m) a une période propre T₀ = 0,4 s. On remplace la masse par une masse 4 fois plus grande. La nouvelle période propre vaut :
++ 0,8 s
+- 1,6 s
+- 0,2 s
+- 0,4 s
+- 0,1 s
+E: T₀ = 2π√(m/k) : m multipliée par 4, donc T₀ multipliée par √4 = 2, soit 0,8 s.
+
+T: Oscillateur mécanique (énergie) | P: 2
+Q: Un oscillateur horizontal (k = 100 N/m ; m = 1 kg) oscille sans frottement avec une amplitude Xm = 10 cm. Son énergie mécanique et sa vitesse maximale valent :
++ E = 0,5 J et v_max = 1 m/s
+- E = 5 J et v_max = 3,2 m/s
+- E = 0,5 J et v_max = 0,5 m/s
+- E = 1 J et v_max = 1 m/s
+- E = 0,05 J et v_max = 0,3 m/s
+E: E = ½·k·Xm² = ½ × 100 × 0,01 = 0,5 J (Xm en mètres). Au passage par l'équilibre, toute l'énergie est cinétique : ½·m·v² = 0,5, donc v_max = 1 m/s.
+
+T: Circuit LC | P: 1.5
+Q: Dans un circuit LC idéal, l'énergie totale :
++ se conserve et passe alternativement du condensateur à la bobine
+- diminue de façon exponentielle
+- est nulle
+- est uniquement stockée dans la bobine
+- augmente au cours du temps
+E: Sans résistance, aucune perte par effet Joule : E = ½Cu² + ½Li² = constante. Elle oscille entre énergie électrique (condensateur) et énergie magnétique (bobine), deux fois par période.
+
+T: Circuit RLC | P: 1.5
+Q: Dans un circuit RLC série en régime libre, la résistance :
++ amortit les oscillations, en dissipant l'énergie par effet Joule
+- augmente l'amplitude des oscillations
+- ne modifie rien
+- annule la période
+- fournit de l'énergie au circuit
+E: L'énergie diminue au cours du temps (dE/dt = −R·i² < 0). Selon la valeur de R, le régime est pseudo-périodique (oscillations amorties) ou apériodique (pas d'oscillation).
+
+T: Énergie de liaison | P: 1.5
+Q: Le noyau le plus stable est celui qui a :
++ la plus grande énergie de liaison par nucléon
+- la plus grande énergie de liaison totale
+- le plus grand nombre de nucléons
+- le plus petit défaut de masse
+- le plus grand nombre de neutrons
+E: On compare la stabilité avec E_l/A (courbe d'Aston). Les noyaux les plus stables sont autour du fer (A ≈ 56). Les noyaux lourds gagnent en stabilité en fissionnant, les noyaux légers en fusionnant.
+
+T: Énergie de liaison (défaut de masse) | P: 2
+Q: Le défaut de masse du noyau d'hélium ⁴₂He vaut 0,0304 u (1 u = 931,5 MeV/c² ; 0,0304 × 931,5 ≈ 28,3). Son énergie de liaison et son énergie de liaison par nucléon valent environ :
++ 28,3 MeV, soit environ 7,1 MeV par nucléon
+- 28,3 MeV, soit environ 14,2 MeV par nucléon
+- 7,1 MeV, soit environ 1,8 MeV par nucléon
+- 2,83 MeV, soit environ 0,7 MeV par nucléon
+- 28,3 J, soit environ 7,1 J par nucléon
+E: E_l = Δm·c² = 0,0304 × 931,5 ≈ 28,3 MeV. L'hélium a A = 4 nucléons : 28,3/4 ≈ 7,1 MeV par nucléon (diviser par A, pas par Z).
+
+T: Fission nucléaire | P: 1
+Q: Dans la réaction ²³⁵₉₂U + ¹₀n → ⁹⁴₃₈Sr + ¹⁴⁰ₓXe + 2 ¹₀n, le nombre x vaut :
++ 54
+- 52
+- 56
+- 92
+- 140
+E: Conservation de Z : 92 + 0 = 38 + x + 0, donc x = 54. Vérification avec A : 235 + 1 = 94 + 140 + 2 = 236.
+
+T: Projectile | P: 2
+Q: Un ballon est lancé horizontalement depuis une hauteur h = 5 m, avec une vitesse v₀ = 8 m/s (g = 10 m/s², frottements négligés). Il touche le sol à une distance horizontale de :
++ 8 m
+- 4 m
+- 16 m
+- 5 m
+- 40 m
+E: Verticalement, c'est une chute libre sans vitesse initiale : h = ½gt², donc t = √(2 × 5/10) = 1 s. Horizontalement, le mouvement est uniforme : x = v₀·t = 8 m.
+
+T: Projectile | P: 1.5
+Q: Au sommet de sa trajectoire, un projectile lancé avec une vitesse v₀ faisant un angle α avec l'horizontale (frottements négligés) :
++ a une vitesse horizontale égale à v₀·cos α et une accélération égale à g
+- a une vitesse nulle
+- a une accélération nulle
+- a une vitesse verticale égale à v₀·sin α
+- n'est soumis à aucune force
+E: Au sommet, seule la composante verticale de la vitesse est nulle ; la composante horizontale reste v₀·cos α. Le poids agit tout le temps : a = g, vertical vers le bas.
+
+## Chimie
+T: Oxydoréduction | P: 1
+Q: Un oxydant est une espèce chimique capable :
++ de capter un ou plusieurs électrons
+- de céder un ou plusieurs électrons
+- de céder un proton
+- de capter un proton
+- de céder des neutrons
+E: Oxydant + n e⁻ → réducteur. L'oxydant capte des électrons (il est réduit). Le réducteur cède des électrons (il est oxydé). Les échanges de protons concernent les acides et les bases.
+
+T: Dosage d'oxydoréduction (diiode et thiosulfate) | P: 2
+Q: On dose 10 mL d'une solution de diiode par une solution de thiosulfate de sodium à 0,1 mol/L (I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻). L'équivalence est obtenue pour 8 mL. La concentration en diiode vaut :
++ 0,04 mol/L
+- 0,08 mol/L
+- 0,16 mol/L
+- 0,02 mol/L
+- 0,4 mol/L
+E: n(S₂O₃²⁻) = 0,1 × 8·10⁻³ = 8·10⁻⁴ mol. À l'équivalence, n(I₂) = n(S₂O₃²⁻)/2 = 4·10⁻⁴ mol, donc [I₂] = 4·10⁻⁴/0,010 = 0,04 mol/L. (0,08 si on oublie le coefficient 2.)
+
+T: Piles | P: 1
+Q: Dans une pile, le pont salin :
++ maintient la neutralité électrique des solutions et ferme le circuit grâce au déplacement d'ions
+- transporte les électrons
+- fournit les électrons de la pile
+- est la cathode
+- ne sert à rien
+E: Les électrons circulent seulement dans les fils (de l'anode vers la cathode). Dans le pont salin et les solutions, ce sont les ions qui se déplacent.
+
+T: Piles (sens d'évolution) | P: 1.5
+Q: On réalise la pile Cu | Cu²⁺ || Ag⁺ | Ag avec [Cu²⁺] = [Ag⁺] = 0,1 mol/L. Pour Cu + 2 Ag⁺ ⇌ Cu²⁺ + 2 Ag, K = 2·10¹⁵. Alors :
++ la réaction évolue dans le sens direct : le cuivre est oxydé et constitue le pôle −
+- la réaction évolue dans le sens inverse : l'argent est oxydé
+- la réaction évolue dans le sens direct : l'électrode d'argent est le pôle −
+- la pile est à l'équilibre et ne débite pas
+- Qr,i = 1, donc la pile ne débite pas
+E: Qr,i = [Cu²⁺]/[Ag⁺]² = 0,1/0,01 = 10, très inférieur à K : sens direct. Cu → Cu²⁺ + 2e⁻ : le cuivre est oxydé, c'est l'anode (pôle −). Ag⁺ est réduit sur l'électrode d'argent (cathode, pôle +).
+
+T: Capacité d'une pile | P: 2
+Q: Une pile zinc-cuivre débite un courant I = 0,2 A pendant 9 650 s. La masse de zinc consommée vaut (F = 96 500 C/mol ; M(Zn) = 65 g/mol) :
++ 0,65 g
+- 1,3 g
+- 0,325 g
+- 6,5 g
+- 13 g
+E: Q = 0,2 × 9 650 = 1 930 C, donc n(e⁻) = 1 930/96 500 = 0,02 mol. Zn → Zn²⁺ + 2e⁻ : n(Zn) = 0,01 mol, m = 0,01 × 65 = 0,65 g.
+
+T: Thermochimie | P: 1.5
+Q: Pour la réaction N₂O₄(g) ⇌ 2 NO₂(g), on a ΔH > 0 et ΔS > 0. Cette réaction :
++ est spontanée seulement à haute température
+- est spontanée seulement à basse température
+- est spontanée à toute température
+- n'est jamais spontanée
+- a un ΔG qui ne dépend pas de la température
+E: ΔG = ΔH − TΔS : à haute T, le terme −TΔS (négatif) l'emporte sur ΔH > 0 et ΔG devient négatif. ΔS > 0, car 1 mole de gaz en donne 2.
+
+T: Thermochimie (température d'inversion) | P: 2
+Q: Une réaction a ΔH = +20 kJ/mol et ΔS = +0,1 kJ·mol⁻¹·K⁻¹. À 400 K, ΔG vaut, et la réaction est spontanée :
++ ΔG = −20 kJ/mol ; spontanée au-dessus de 200 K
+- ΔG = +60 kJ/mol ; jamais spontanée
+- ΔG = −20 kJ/mol ; spontanée en dessous de 200 K
+- ΔG = +19,96 kJ/mol ; non spontanée
+- ΔG = −20 kJ/mol ; spontanée au-dessus de 2 000 K
+E: ΔG = 20 − 400 × 0,1 = 20 − 40 = −20 kJ/mol. ΔG = 0 pour T = ΔH/ΔS = 20/0,1 = 200 K ; au-dessus, ΔG < 0. (+19,96 vient de ΔS laissé en J alors que ΔH est en kJ.)
+
+T: Anhydride d'acide | P: 1.5
+Q: L'anhydride éthanoïque réagit avec l'éthanol. On obtient :
++ de l'éthanoate d'éthyle et de l'acide éthanoïque, par une réaction rapide et totale
+- de l'éthanoate d'éthyle et de l'eau, par une réaction limitée
+- de l'éthanal
+- de l'éthanoate d'éthyle seul, par une réaction lente
+- de l'acide éthanoïque et du méthanol
+E: (CH₃CO)₂O + CH₃CH₂OH → CH₃COOCH₂CH₃ + CH₃COOH. Avec l'anhydride, il ne se forme pas d'eau : pas d'hydrolyse, la réaction est totale.
+
+T: Classe de l'alcool et rendement | P: 1.5
+Q: Un mélange équimolaire d'acide carboxylique et d'alcool secondaire (propan-2-ol) atteint l'équilibre. Le rendement de l'estérification est d'environ :
++ 60 %
+- 67 %
+- 5 %
+- 100 %
+- 33 %
+E: Rendements classiques en mélange équimolaire : alcool primaire 67 %, secondaire 60 %, tertiaire environ 5 %. Le rendement dépend de la classe de l'alcool, pas de l'acide.
+
+T: Conductimétrie | P: 2
+Q: Une solution d'acide faible HA a une conductivité σ = 4,0·10⁻² S/m. Données : λ(H₃O⁺) = 35·10⁻³ et λ(A⁻) = 5·10⁻³ S·m²/mol. La concentration en ions H₃O⁺ vaut :
++ 1,0·10⁻³ mol/L
+- 1,0 mol/L
+- 1,0·10⁻⁶ mol/L
+- 1,0·10⁻² mol/L
+- 4,0·10⁻² mol/L
+E: σ = (λ(H₃O⁺) + λ(A⁻))·[H₃O⁺], donc [H₃O⁺] = 4·10⁻² / 4·10⁻² = 1 mol/m³ = 10⁻³ mol/L. Le piège : la formule donne des mol/m³ (1 mol/m³ = 10⁻³ mol/L).
+
+T: Diagramme de prédominance | P: 1
+Q: Pour le couple NH₄⁺/NH₃ (pKa = 9,2), dans une solution de pH = 11 :
++ NH₃ prédomine
+- NH₄⁺ prédomine
+- [NH₄⁺] = [NH₃]
+- seul NH₄⁺ est présent
+- on ne peut pas savoir
+E: pH > pKa : la forme basique prédomine. pH = pKa + log([NH₃]/[NH₄⁺]), donc [NH₃]/[NH₄⁺] = 10^1,8 ≈ 63.
+
+T: Calcul mental — quantité de matière | P: 1
+Q: La masse de 0,25 mol de glucose C₆H₁₂O₆ (M = 180 g/mol) est :
++ 45 g
+- 720 g
+- 4,5 g
+- 18 g
+- 1,4 g
+E: m = n·M = 0,25 × 180 = 45 g. (720 g, c'est 180/0,25 : n et M ont été inversés.)
+
+T: Vitesse volumique (tangente) | P: 2
+Q: On trace x(t) pour une réaction en solution de volume V = 200 mL. La tangente à la courbe à t = 0 passe par les points (0 ; 0) et (5 min ; 4 mmol). La vitesse volumique initiale vaut :
++ 4 mmol·L⁻¹·min⁻¹
+- 0,8 mmol·L⁻¹·min⁻¹
+- 0,16 mmol·L⁻¹·min⁻¹
+- 20 mmol·L⁻¹·min⁻¹
+- 1 mmol·L⁻¹·min⁻¹
+E: Pente de la tangente : dx/dt = 4/5 = 0,8 mmol/min. v = (1/V)·dx/dt = 0,8/0,2 = 4 mmol·L⁻¹·min⁻¹. (0,8 si on oublie de diviser par V.)
+
+T: Solution tampon | P: 1.5
+Q: Une solution tampon :
++ a un pH qui varie peu quand on ajoute modérément un acide ou une base, ou quand on la dilue
+- a toujours un pH égal à 7
+- ne contient qu'un acide fort
+- change fortement de pH quand on la dilue
+- s'obtient en mélangeant un acide fort et une base forte en quantités égales
+E: Un mélange d'un acide faible et de sa base conjuguée en quantités voisines a un pH proche du pKa, qui résiste aux ajouts et à la dilution. Le sang est tamponné vers pH 7,4. Acide fort + base forte en quantités égales donne une solution neutre, pas un tampon.
+
+## Maths
+T: Équations différentielles | P: 1
+Q: Les solutions sur ℝ de l'équation y' = 3y sont les fonctions :
++ y(x) = C·e^(3x), avec C réel
+- y(x) = 3eˣ
+- y(x) = C·e^(x/3), avec C réel
+- y(x) = C·e^(−3x), avec C réel
+- y(x) = 3x + C
+E: Les solutions de y' = ay sont y = C·e^(ax). Ici a = 3.
+
+T: Équations différentielles (second ordre) | P: 1.5
+Q: Les solutions sur ℝ de l'équation y'' + 4y = 0 sont les fonctions :
++ y(x) = A·cos(2x) + B·sin(2x)
+- y(x) = A·e^(2x) + B·e^(−2x)
+- y(x) = A·cos(4x) + B·sin(4x)
+- y(x) = A·cos(x/2) + B·sin(x/2)
+- y(x) = (A + Bx)·e^(2x)
+E: L'équation caractéristique r² + 4 = 0 a pour racines ±2i, d'où y = A·cos(2x) + B·sin(2x) (ω² = 4, donc ω = 2). C'est la même équation que celle d'un oscillateur LC ou d'un ressort.
+
+T: Intégration par parties | P: 2
+Q: L'intégrale ∫₀¹ x·eˣ dx vaut :
++ 1
+- e
+- e − 1
+- 2e − 1
+- 0
+E: u = x, v' = eˣ : ∫₀¹ x·eˣ dx = [x·eˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = 1.
+
+T: Intégrale et aire | P: 1.5
+Q: L'aire (en unités d'aire) du domaine limité par la courbe de f(x) = 1/x, l'axe des abscisses et les droites d'équations x = 1 et x = e² vaut :
++ 2
+- e²
+- e² − 1
+- 1/2
+- 4
+E: f > 0 sur [1 ; e²], donc l'aire vaut ∫₁^(e²) dx/x = ln(e²) − ln 1 = 2.
+
+T: Étude de fonction (exponentielle) | P: 1.5
+Q: La fonction f(x) = (x − 1)eˣ admet sur ℝ :
++ un minimum égal à −1, atteint en x = 0
+- un maximum égal à −1, atteint en x = 0
+- un minimum égal à 0, atteint en x = 1
+- un maximum égal à 0, atteint en x = 1
+- aucun extremum
+E: f'(x) = eˣ + (x − 1)eˣ = x·eˣ, du signe de x : f est décroissante puis croissante. Minimum en x = 0 : f(0) = −1.
+
+T: Logarithme (inéquation) | P: 1.5
+Q: L'ensemble des solutions de l'inéquation ln(2x − 1) ≤ 0 est :
++ ]1/2 ; 1]
+- ]−∞ ; 1]
+- [1/2 ; 1]
+- ]1/2 ; +∞[
+- ]0 ; 1]
+E: Il faut 2x − 1 > 0 (x > 1/2) et ln(2x − 1) ≤ ln 1, soit 2x − 1 ≤ 1 (x ≤ 1). Bilan : 1/2 < x ≤ 1. Ne pas oublier le domaine.
+
+T: Droite de l'espace | P: 1.5
+Q: Une représentation paramétrique de la droite passant par A(1 ; −1 ; 2) et de vecteur directeur u(2 ; 0 ; −1) est (t réel) :
++ x = 1 + 2t ; y = −1 ; z = 2 − t
+- x = 2 + t ; y = −t ; z = −1 + 2t
+- x = 1 + 2t ; y = −1 + t ; z = 2 − t
+- x = 2t ; y = 0 ; z = −t
+- x = 1 − 2t ; y = 1 ; z = 2 + t
+E: M = A + t·u : x = 1 + 2t, y = −1 + 0·t, z = 2 − t. La 4ᵉ proposition passe par l'origine, pas par A.
+
+T: Droite et plan | P: 2
+Q: La droite (D) : x = 1 + 2t ; y = −1 ; z = 2 − t (t réel) coupe le plan (P) : x + y + z − 3 = 0 au point :
++ (3 ; −1 ; 1)
+- (1 ; −1 ; 2)
+- (−1 ; −1 ; 3)
+- (3 ; 1 ; 1)
+- (D) est parallèle à (P) et ne le coupe pas
+E: On remplace : (1 + 2t) + (−1) + (2 − t) − 3 = 0, soit t − 1 = 0, donc t = 1, d'où le point (3 ; −1 ; 1). Vérification : 3 − 1 + 1 − 3 = 0.
+
+C: Dans une population, 2 % des personnes sont atteintes d'une maladie. Un test de dépistage est positif chez 90 % des malades et chez 5 % des personnes non malades.
+T: Probabilités conditionnelles | P: 2
+Q: La probabilité qu'une personne prise au hasard ait un test positif vaut :
++ 0,067
+- 0,018
+- 0,95
+- 0,049
+- 0,0018
+E: Formule des probabilités totales : P(T) = P(M)·P_M(T) + P(non M)·P_non M(T) = 0,02 × 0,9 + 0,98 × 0,05 = 0,018 + 0,049 = 0,067.
+
+T: Probabilités conditionnelles | P: 2
+Q: On sait que le test d'une personne est positif. La probabilité qu'elle soit malade vaut environ :
++ 0,27
+- 0,9
+- 0,02
+- 0,018
+- 0,5
+E: P_T(M) = P(M ∩ T)/P(T) = 0,018/0,067 ≈ 0,27. Malgré un bon test, la plupart des positifs ne sont pas malades, car la maladie est rare. Il ne faut pas confondre P_T(M) avec P_M(T) = 0,9.
+
+T: Loi binomiale (espérance) | P: 1.5
+Q: On lance 20 fois un dé équilibré. X est le nombre de « 6 » obtenus. L'espérance et la variance de X valent :
++ E(X) = 10/3 et V(X) = 25/9
+- E(X) = 6 et V(X) = 5
+- E(X) = 10/3 et V(X) = 10/3
+- E(X) = 3 et V(X) = 2
+- E(X) = 1/6 et V(X) = 5/36
+E: X suit B(20 ; 1/6). E(X) = np = 20/6 = 10/3 ; V(X) = np(1 − p) = 20 × 1/6 × 5/6 = 100/36 = 25/9.
+
+T: Équation du second degré dans ℂ | P: 1.5
+Q: Dans ℂ, l'équation z² − 2z + 5 = 0 a pour solutions :
++ 1 − 2i et 1 + 2i
+- −1 − 2i et −1 + 2i
+- 1 − 4i et 1 + 4i
+- 2 − i et 2 + i
+- elle n'a pas de solution
+E: Δ = 4 − 20 = −16 = (4i)², donc z = (2 ± 4i)/2 = 1 ± 2i. Dans ℂ, une équation du second degré a toujours des solutions.
+
+T: Module et argument | P: 1.5
+Q: Le nombre complexe z = −2 + 2i a pour module et pour argument :
++ |z| = 2√2 et arg z = 3π/4
+- |z| = 2√2 et arg z = π/4
+- |z| = 2 et arg z = 3π/4
+- |z| = 8 et arg z = 3π/4
+- |z| = 2√2 et arg z = −3π/4
+E: |z| = √(4 + 4) = 2√2. cos θ = −2/(2√2) = −√2/2 et sin θ = √2/2 : θ = 3π/4 (deuxième quadrant). |z|² = 8, mais |z| = 2√2.
+
+T: Limites et croissances comparées | P: 1.5
+Q: lim (x → +∞) (x² + 1)·e⁻ˣ vaut :
++ 0
+- +∞
+- 1
+- −∞
+- e
+E: (x² + 1)e⁻ˣ = x²/eˣ + 1/eˣ. Par croissances comparées, l'exponentielle l'emporte sur toute puissance : x²/eˣ → 0, et e⁻ˣ → 0.

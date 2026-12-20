@@ -1,0 +1,516 @@
+TITRE: Concours blanc n°4 — génie génétique, diffraction, chute avec frottement, acide-base, pile, complexes
+## SVT
+T: Génie génétique | P: 1.5
+Q: Une enzyme de restriction reconnaît une séquence spécifique de 6 paires de bases. Dans un ADN où les 4 bases sont réparties au hasard, on trouve en moyenne un site de coupure toutes les :
++ 4096 paires de bases
+- 24 paires de bases
+- 256 paires de bases
+- 1024 paires de bases
+- 6 paires de bases
+E: Probabilité d'une séquence donnée de 6 bases : (1/4)⁶ = 1/4096. Un site apparaît donc en moyenne toutes les 4⁶ = 4096 pb.
+
+T: Génie génétique | P: 1
+Q: Lors de la fabrication d'un plasmide recombinant, l'ADN ligase sert à :
++ souder le fragment d'ADN étranger dans le plasmide ouvert
+- couper le plasmide au site de restriction
+- copier l'ARNm en ADN complémentaire
+- séparer les deux brins de l'ADN
+- traduire le gène inséré en protéine
+E: L'enzyme de restriction coupe (bouts cohésifs), la ligase rétablit les liaisons phosphodiester. La transcriptase inverse fait l'ADNc à partir de l'ARNm.
+
+T: Génie génétique | P: 1
+Q: Un plasmide porte un gène de résistance à l'ampicilline. Après transformation, on cultive les bactéries sur un milieu contenant de l'ampicilline afin de :
++ sélectionner les bactéries qui ont intégré le plasmide
+- tuer les bactéries qui ont intégré le plasmide
+- augmenter la vitesse de réplication du plasmide
+- faire exprimer le gène d'intérêt
+- couper le plasmide au bon endroit
+E: Seules les bactéries transformées (qui possèdent le plasmide, donc le gène de résistance) survivent : c'est un gène marqueur de sélection.
+
+T: PCR | P: 1.5
+Q: À partir d'une seule molécule d'ADN double brin, le nombre de molécules obtenues après 10 cycles de PCR est :
++ 1024
+- 20
+- 100
+- 512
+- 2048
+E: Chaque cycle double le nombre de molécules : 2¹⁰ = 1024.
+
+T: Transcription | P: 1
+Q: Le brin transcrit d'un gène porte la séquence 3'-TAC GGA TTT-5'. L'ARNm correspondant est :
++ 5'-AUG CCU AAA-3'
+- 5'-ATG CCT AAA-3'
+- 3'-AUG CCU AAA-5'
+- 5'-UAC GGA UUU-3'
+- 5'-AAA UCC GUA-3'
+E: L'ARNm est complémentaire et antiparallèle au brin transcrit, avec U à la place de T : 3'-TAC-5' → 5'-AUG-3' (codon d'initiation).
+
+T: Mutations | P: 1.5
+Q: Une substitution touchant la 3ᵉ base d'un codon n'a souvent aucune conséquence sur la protéine, car :
++ le code génétique est redondant (plusieurs codons pour un même acide aminé)
+- le code génétique est chevauchant
+- la 3ᵉ base n'est jamais transcrite
+- l'ARNt corrige l'erreur lors de la traduction
+- la substitution crée toujours un codon stop
+E: C'est une mutation silencieuse (synonyme). Exemple : GCU, GCC, GCA, GCG codent tous l'alanine.
+
+T: Respiration cellulaire | P: 1
+Q: Le cycle de Krebs se déroule :
++ dans la matrice mitochondriale
+- dans le hyaloplasme
+- dans l'espace intermembranaire
+- sur la membrane externe de la mitochondrie
+- dans le noyau
+E: La glycolyse a lieu dans le hyaloplasme, le cycle de Krebs dans la matrice, la chaîne respiratoire dans la membrane interne (crêtes).
+
+T: Fermentation | P: 1
+Q: Au cours de la fermentation lactique, l'accepteur final des électrons (qui réoxyde le NADH,H⁺) est :
++ le pyruvate
+- le dioxygène
+- l'éthanol
+- le CO₂
+- l'ATP
+E: Pyruvate + NADH,H⁺ → lactate + NAD⁺. Le NAD⁺ régénéré permet à la glycolyse de continuer (2 ATP par glucose seulement).
+
+T: Chaîne respiratoire | P: 1
+Q: Si l'on bloque la chaîne respiratoire (par le cyanure par exemple) :
++ le gradient de protons disparaît et la synthèse d'ATP mitochondriale s'arrête
+- la synthèse d'ATP mitochondriale augmente
+- le NADH,H⁺ est réoxydé plus rapidement
+- la consommation de dioxygène augmente
+- le pH de l'espace intermembranaire diminue
+E: Sans transfert d'électrons vers O₂, plus de pompage de H⁺ : l'ATP synthase n'a plus de gradient. Le NADH s'accumule et la consommation d'O₂ s'arrête.
+
+T: Hérédité liée à l'X | P: 2
+Q: Une maladie récessive est liée au chromosome X. Une femme conductrice a un enfant avec un homme sain. La probabilité que cet enfant soit un garçon malade est :
++ 1/4
+- 1/2
+- 1/8
+- 3/4
+- 0
+E: XᴬXᵃ × XᴬY : enfants XᴬXᴬ, XᴬXᵃ, XᴬY, XᵃY, chacun 1/4. Garçon malade = XᵃY = 1/4 (mais 1/2 des garçons sont malades).
+
+T: Anomalies chromosomiques | P: 1
+Q: Le caryotype 45,X correspond :
++ au syndrome de Turner
+- au syndrome de Klinefelter
+- à la trisomie 21
+- au syndrome de Down
+- à une femme normale
+E: Turner : un seul X (monosomie), phénotype féminin. Klinefelter : 47,XXY. Trisomie 21 (syndrome de Down) : 47, +21.
+
+T: Immunité cellulaire | P: 1
+Q: Les lymphocytes T cytotoxiques (LTc) détruisent les cellules infectées en libérant :
++ de la perforine, qui forme des pores dans la membrane de la cellule cible
+- des anticorps spécifiques
+- de l'histamine
+- de l'interleukine 1
+- des protéines du complément
+E: La perforine perce la membrane (puis entrée de granzymes → mort de la cellule). Les anticorps sont produits par les plasmocytes.
+
+T: Immunité humorale | P: 1
+Q: Un plasmocyte est une cellule :
++ riche en réticulum endoplasmique granuleux, qui sécrète des anticorps
+- issue de la différenciation d'un lymphocyte T4
+- qui présente l'antigène aux LT4
+- qui détruit directement les cellules infectées
+- qui mûrit dans le thymus
+E: Le LB activé (avec l'aide de l'IL2 des LT4) prolifère puis se différencie en plasmocytes. Leur REG très développé fabrique les anticorps.
+
+T: CMH | P: 1.5
+Q: Le lymphocyte T4 reconnaît, grâce à son récepteur TCR :
++ un peptide antigénique associé à une molécule du CMH II
+- un peptide antigénique associé à une molécule du CMH I
+- l'antigène libre dans le plasma
+- l'anticorps fixé sur l'antigène
+- l'interleukine 2 seule
+E: Double reconnaissance : LT4 → CMH II (sur les cellules présentatrices : macrophages, LB). LT8 → CMH I (toutes les cellules nucléées).
+
+## Physique
+C: Un laser de longueur d'onde λ = 600 nm éclaire une fente de largeur a = 0,1 mm. Un écran est placé à D = 2 m de la fente.
+T: Diffraction | P: 1.5
+Q: La largeur de la tache centrale sur l'écran est :
++ 2,4 cm
+- 1,2 cm
+- 1,2 mm
+- 2,4 mm
+- 24 cm
+E: L = 2λD/a = 2 × 600·10⁻⁹ × 2 / 10⁻⁴ = 2,4·10⁻² m = 2,4 cm.
+
+T: Diffraction | P: 1
+Q: L'écart angulaire θ (demi-largeur angulaire de la tache centrale) vaut :
++ 6·10⁻³ rad
+- 6·10⁻⁴ rad
+- 1,2·10⁻² rad
+- 3·10⁻³ rad
+- 0,6 rad
+E: θ = λ/a = 600·10⁻⁹ / 10⁻⁴ = 6·10⁻³ rad.
+
+T: Diffraction | P: 1
+Q: Si l'on remplace la fente par une fente deux fois plus fine, la largeur de la tache centrale :
++ double
+- est divisée par 2
+- reste la même
+- est multipliée par 4
+- est divisée par 4
+E: L = 2λD/a : L est inversement proportionnelle à a. Plus l'obstacle est petit, plus la diffraction est marquée.
+
+T: Ondes lumineuses | P: 1
+Q: Ce même laser (λ = 600 nm dans le vide) pénètre dans un verre d'indice n = 1,5. Dans le verre :
++ la fréquence ne change pas et la longueur d'onde vaut 400 nm
+- la fréquence ne change pas et la longueur d'onde vaut 900 nm
+- la fréquence est divisée par 1,5 et la longueur d'onde ne change pas
+- la vitesse vaut 4,5·10⁸ m/s
+- la longueur d'onde et la fréquence sont divisées par 1,5
+E: La fréquence est fixée par la source. v = c/n = 2·10⁸ m/s, donc λ' = λ/n = 600/1,5 = 400 nm.
+
+C: Un patient reçoit une dose d'iode 131 (demi-vie physique 8 jours) d'activité initiale A₀ = 8·10⁶ Bq. On prend ln 2 ≈ 0,69 et 1 jour = 86 400 s.
+T: Radioactivité | P: 1
+Q: Sans élimination biologique, l'activité au bout de 24 jours serait :
++ 1·10⁶ Bq
+- 2·10⁶ Bq
+- 2,67·10⁶ Bq
+- 4·10⁶ Bq
+- 0 Bq
+E: 24 jours = 3 demi-vies : A = A₀/2³ = 8·10⁶/8 = 10⁶ Bq.
+
+T: Radioactivité | P: 2
+Q: Le nombre initial de noyaux d'iode 131 est environ :
++ 8·10¹²
+- 8·10⁶
+- 5,5·10⁶
+- 1·10⁻⁶
+- 6,9·10¹⁴
+E: λ = ln2/t½ = 0,69/(8 × 86 400) ≈ 1,0·10⁻⁶ s⁻¹. N₀ = A₀/λ ≈ 8·10⁶ / 10⁻⁶ = 8·10¹².
+
+T: Période effective | P: 2
+Q: L'iode est aussi éliminé par l'organisme avec une demi-vie biologique de 24 jours. La demi-vie effective est :
++ 6 jours
+- 16 jours
+- 32 jours
+- 12 jours
+- 4 jours
+E: 1/Tₑ = 1/T_phys + 1/T_bio = 1/8 + 1/24 = 4/24, donc Tₑ = 6 jours (toujours plus petite que les deux).
+
+C: Une bille de masse m = 50 g tombe verticalement dans un liquide. Elle subit une force de frottement f = k·v avec k = 0,1 kg/s. On néglige la poussée d'Archimède ; g = 10 m/s².
+T: Chute avec frottement | P: 1.5
+Q: La vitesse limite atteinte par la bille est :
++ 5 m/s
+- 0,5 m/s
+- 50 m/s
+- 2 m/s
+- 10 m/s
+E: Au régime permanent, a = 0 : mg = k·v_lim, donc v_lim = mg/k = 0,05 × 10 / 0,1 = 5 m/s.
+
+T: Chute avec frottement | P: 1
+Q: Le temps caractéristique τ de ce mouvement (dv/dt + v/τ = g) vaut :
++ 0,5 s
+- 2 s
+- 5 s
+- 0,05 s
+- 0,1 s
+E: m·dv/dt = mg − kv ⇒ dv/dt + (k/m)v = g, donc τ = m/k = 0,05/0,1 = 0,5 s. On a bien v_lim = g·τ = 5 m/s.
+
+T: Plan incliné | P: 1
+Q: Un solide part du repos et glisse sans frottement sur un plan incliné de 30° (g = 10 m/s²). La distance parcourue en 2 s est :
++ 10 m
+- 5 m
+- 20 m
+- 17,3 m
+- 2,5 m
+E: a = g·sin30° = 5 m/s². d = ½at² = ½ × 5 × 4 = 10 m.
+
+C: Un projectile est lancé depuis le sol avec v₀ = 20 m/s, à 45° au-dessus de l'horizontale. On néglige l'air ; g = 10 m/s².
+T: Projectile | P: 1.5
+Q: La portée horizontale (retour au niveau du sol) est :
++ 40 m
+- 20 m
+- 28 m
+- 80 m
+- 10 m
+E: Portée = v₀²·sin(2α)/g = 400 × 1/10 = 40 m (maximale pour 45°).
+
+T: Projectile | P: 1.5
+Q: La hauteur maximale atteinte est :
++ 10 m
+- 20 m
+- 5 m
+- 14 m
+- 40 m
+E: h = (v₀·sinα)²/(2g) = 400 × 0,5 / 20 = 10 m.
+
+C: Une bobine (L = 0,5 H) est en série avec un conducteur ohmique. La résistance totale du circuit est R = 50 Ω, et le générateur fournit E = 6 V.
+T: Dipôle RL | P: 1
+Q: La constante de temps du circuit est :
++ τ = 10 ms
+- τ = 25 s
+- τ = 100 ms
+- τ = 1 ms
+- τ = 0,1 ms
+E: τ = L/R = 0,5/50 = 0,01 s = 10 ms.
+
+T: Dipôle RL | P: 2
+Q: En régime permanent, l'énergie stockée dans la bobine vaut :
++ 3,6 mJ
+- 7,2 mJ
+- 1,8 mJ
+- 36 mJ
+- 0,12 J
+E: I = E/R = 6/50 = 0,12 A. Eₘ = ½·L·I² = 0,5 × 0,5 × 0,0144 = 3,6·10⁻³ J.
+
+## Chimie
+C: On décompose n₀ = 0,02 mol d'eau oxygénée : 2 H₂O₂ → 2 H₂O + O₂. On prend V_m = 24 L/mol.
+T: Avancement | P: 1
+Q: L'avancement maximal est :
++ 0,01 mol
+- 0,02 mol
+- 0,04 mol
+- 0,005 mol
+- 0,24 mol
+E: n(H₂O₂) = n₀ − 2x = 0 ⇒ x_max = 0,02/2 = 0,01 mol.
+
+T: Avancement | P: 1
+Q: Le volume de dioxygène obtenu en fin de réaction est :
++ 0,24 L
+- 0,48 L
+- 0,12 L
+- 24 L
+- 2,4 L
+E: n(O₂) = x_max = 0,01 mol ; V = n·V_m = 0,01 × 24 = 0,24 L.
+
+T: Catalyse | P: 1
+Q: On ajoute quelques gouttes d'une solution d'ions Fe³⁺ (catalyseur). Alors :
++ la réaction est plus rapide, mais le volume final de O₂ est le même
+- la réaction est plus rapide et donne plus de O₂
+- la constante d'équilibre augmente
+- l'avancement maximal augmente
+- le temps de demi-réaction augmente
+E: Un catalyseur accélère la réaction (t½ diminue) sans modifier l'état final ni la constante d'équilibre.
+
+C: Solution d'acide éthanoïque de concentration C = 1,0·10⁻² mol/L ; pKₐ(CH₃COOH/CH₃COO⁻) = 4,8 ; 10⁻¹·⁴ ≈ 0,04.
+T: Acide faible | P: 1.5
+Q: Le pH de cette solution (acide peu dissocié) est environ :
++ 3,4
+- 2,0
+- 4,8
+- 6,8
+- 2,4
+E: pH ≈ ½(pKₐ − log C) = ½(4,8 + 2) = 3,4.
+
+T: Taux d'avancement | P: 1.5
+Q: Le taux d'avancement final de la dissociation de l'acide est environ :
++ 4 %
+- 40 %
+- 0,4 %
+- 34 %
+- 100 %
+E: τ = [H₃O⁺]/C = 10⁻³·⁴/10⁻² = 10⁻¹·⁴ ≈ 0,04 = 4 % : l'acide est faible.
+
+T: Dosage acide-base | P: 1
+Q: On dose 20 mL de cette solution par de la soude à 2,0·10⁻² mol/L. Le volume équivalent est :
++ 10 mL
+- 20 mL
+- 40 mL
+- 5 mL
+- 15 mL
+E: À l'équivalence, C_A·V_A = C_B·V_E ⇒ V_E = 0,01 × 20 / 0,02 = 10 mL.
+
+T: Dosage acide-base | P: 1
+Q: Pour un volume de soude versé de 5 mL, le pH du mélange vaut :
++ 4,8
+- 7
+- 3,4
+- 8,7
+- 2,4
+E: 5 mL = V_E/2 : demi-équivalence, [CH₃COOH] = [CH₃COO⁻], donc pH = pKₐ = 4,8.
+
+T: Base faible | P: 1.5
+Q: Le pH d'une solution d'ammoniac à 1,0·10⁻² mol/L (pKₐ NH₄⁺/NH₃ = 9,2) est environ :
++ 10,6
+- 12
+- 9,2
+- 11,6
+- 7
+E: Pour une base faible peu protonée : pH ≈ 7 + ½(pKₐ + log C) = 7 + ½(9,2 − 2) = 10,6.
+
+T: Estérification | P: 1
+Q: On mélange 1 mol d'acide éthanoïque et 1 mol d'éthanol (alcool primaire). À l'équilibre (K = 4), la quantité d'ester formée est :
++ environ 0,67 mol
+- 1 mol
+- 0,5 mol
+- 0,33 mol
+- 0,9 mol
+E: x²/(1 − x)² = 4 ⇒ x/(1 − x) = 2 ⇒ x = 2/3 ≈ 0,67 mol. Rendement 67 % (alcool primaire, mélange équimolaire).
+
+T: Saponification | P: 1
+Q: L'hydrolyse basique d'un ester (saponification) est :
++ totale, et donne un ion carboxylate et un alcool
+- limitée, et donne un acide carboxylique et un alcool
+- totale, et donne un acide carboxylique et un alcool
+- limitée, et donne un anhydride
+- impossible sans catalyseur acide
+E: Ester + HO⁻ → RCOO⁻ + R'OH : réaction totale (base du savon). L'hydrolyse acide est, elle, limitée.
+
+T: Quotient de réaction | P: 1
+Q: Dans un système chimique, le quotient de réaction initial vaut Qr,i = 10⁻³ et la constante d'équilibre K = 10². Le système évolue :
++ dans le sens direct
+- dans le sens inverse
+- il ne change pas, il est à l'équilibre
+- dans le sens direct puis dans le sens inverse
+- on ne peut pas savoir sans la température
+E: Qr,i < K : le système évolue dans le sens direct jusqu'à Qr = K.
+
+C: Pile Daniell : Zn | Zn²⁺ || Cu²⁺ | Cu. Elle débite I = 0,2 A pendant Δt = 965 s. Données : F = 96 500 C/mol ; M(Zn) = 65,4 g/mol.
+T: Piles | P: 1
+Q: Pendant le fonctionnement de cette pile :
++ les électrons vont de l'électrode de zinc vers l'électrode de cuivre par le circuit extérieur
+- le zinc est le pôle positif
+- les ions Cu²⁺ sont oxydés
+- la masse de l'électrode de cuivre diminue
+- les électrons traversent le pont salin
+E: Zn est oxydé (anode, pôle −) : Zn → Zn²⁺ + 2e⁻. Cu²⁺ est réduit sur la cathode (pôle +), dont la masse augmente. Dans le pont salin circulent des ions, jamais des électrons.
+
+T: Piles | P: 2
+Q: La perte de masse de l'électrode de zinc est :
++ 65,4 mg
+- 130,8 mg
+- 32,7 mg
+- 6,54 mg
+- 654 mg
+E: Q = I·Δt = 0,2 × 965 = 193 C ; n(e⁻) = 193/96 500 = 2·10⁻³ mol ; n(Zn) = n(e⁻)/2 = 10⁻³ mol ; Δm = 10⁻³ × 65,4 g = 65,4 mg.
+
+T: Thermochimie | P: 2
+Q: Pour une réaction, ΔH = −100 kJ/mol et ΔS = −200 J/(mol·K). Elle est spontanée (ΔG < 0) :
++ seulement pour T < 500 K
+- seulement pour T > 500 K
+- à toute température
+- à aucune température
+- seulement pour T < 50 K
+E: ΔG = ΔH − TΔS = −100 000 + 200T < 0 ⇔ T < 500 K. ΔH < 0 favorise, mais ΔS < 0 défavorise à haute température.
+
+## Maths
+T: Complexes | P: 1
+Q: Le module et un argument de z = 1 + i√3 sont :
++ 2 et π/3
+- 2 et π/6
+- 4 et π/3
+- √2 et π/4
+- 2 et 2π/3
+E: |z| = √(1 + 3) = 2 ; cos θ = 1/2 et sin θ = √3/2, donc θ = π/3.
+
+T: Complexes | P: 1.5
+Q: (1 + i√3)⁶ est égal à :
++ 64
+- −64
+- 64i
+- 8
+- −8i
+E: Par Moivre : 2⁶·e^(i·6π/3) = 64·e^(2iπ) = 64.
+
+T: Équation dans ℂ | P: 1
+Q: Les solutions de z² − 2z + 5 = 0 sont :
++ 1 + 2i et 1 − 2i
+- −1 + 2i et −1 − 2i
+- 2 + i et 2 − i
+- 1 + 4i et 1 − 4i
+- il n'y a pas de solution
+E: Δ = 4 − 20 = −16 = (4i)² ; z = (2 ± 4i)/2 = 1 ± 2i.
+
+T: Limites | P: 1
+Q: lim (x → +∞) ln(x)/x² est égale à :
++ 0
+- +∞
+- 1
+- 1/2
+- −∞
+E: Croissances comparées : x² l'emporte sur ln x.
+
+T: Limites | P: 1
+Q: lim (x → 0) (e^(2x) − 1)/x est égale à :
++ 2
+- 1
+- 0
+- 1/2
+- +∞
+E: (e^(2x) − 1)/x = 2·(e^(2x) − 1)/(2x) → 2 × 1 = 2 (nombre dérivé de e^(2x) en 0).
+
+T: Dérivation | P: 1
+Q: Si f(x) = ln(x² + 1), alors f'(1) vaut :
++ 1
+- 1/2
+- 2
+- ln 2
+- 0
+E: f'(x) = 2x/(x² + 1), donc f'(1) = 2/2 = 1.
+
+T: Intégration par parties | P: 1.5
+Q: L'intégrale de 0 à 1 de x·eˣ dx vaut :
++ 1
+- e
+- e − 1
+- 2e − 1
+- 1/2
+E: Par parties : [x·eˣ − eˣ] de 0 à 1 = (e − e) − (0 − 1) = 1.
+
+T: Intégrales | P: 1
+Q: L'intégrale de 0 à π/2 de sin x·cos x dx vaut :
++ 1/2
+- 1
+- 0
+- π/4
+- −1/2
+E: Une primitive est sin²x/2 : (1/2)(1 − 0) = 1/2.
+
+T: Suites récurrentes | P: 1.5
+Q: Soit u₀ = 2 et uₙ₊₁ = ½uₙ + 3. La suite (uₙ) converge vers :
++ 6
+- 3
+- 2
+- 4
+- +∞
+E: Point fixe : ℓ = ℓ/2 + 3 ⇒ ℓ = 6. En effet vₙ = uₙ − 6 est géométrique de raison 1/2, donc vₙ → 0.
+
+T: Suites géométriques | P: 1
+Q: La somme 1 + 2 + 2² + … + 2⁹ vaut :
++ 1023
+- 1024
+- 512
+- 2047
+- 511
+E: Somme géométrique : (2¹⁰ − 1)/(2 − 1) = 1023.
+
+T: Probabilités | P: 1.5
+Q: Une urne contient 3 boules rouges et 2 bleues. On tire 2 boules simultanément. La probabilité d'obtenir 2 rouges est :
++ 3/10
+- 9/25
+- 3/5
+- 1/5
+- 2/5
+E: C(3,2)/C(5,2) = 3/10.
+
+T: Probabilités conditionnelles | P: 2
+Q: P(A) = 0,4 ; P(B sachant A) = 0,5 ; P(B sachant non A) = 0,2. Alors P(A sachant B) vaut :
++ 0,625
+- 0,5
+- 0,32
+- 0,2
+- 0,4
+E: P(B) = 0,4 × 0,5 + 0,6 × 0,2 = 0,32 ; P(A|B) = P(A∩B)/P(B) = 0,2/0,32 = 0,625.
+
+T: Géométrie dans l'espace | P: 1.5
+Q: La distance du point A(1, 2, 3) au plan (P) : x + 2y + 2z − 1 = 0 est :
++ 10/3
+- 10
+- 11/3
+- 3
+- 10/9
+E: d = |1 + 4 + 6 − 1|/√(1 + 4 + 4) = 10/3.
+
+T: Sphère | P: 1.5
+Q: L'ensemble des points M(x, y, z) tels que x² + y² + z² − 2x + 4y − 4 = 0 est :
++ la sphère de centre (1, −2, 0) et de rayon 3
+- la sphère de centre (−1, 2, 0) et de rayon 3
+- la sphère de centre (1, −2, 0) et de rayon 9
+- la sphère de centre (2, −4, 0) et de rayon 2
+- l'ensemble vide
+E: (x − 1)² + (y + 2)² + z² = 4 + 1 + 4 = 9 : centre (1, −2, 0), rayon √9 = 3.
