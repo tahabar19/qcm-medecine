@@ -33,15 +33,17 @@ end $$;
 
 -- Épreuves ouvertes pour l'élève (réglées depuis la page admin), plus le résumé des tests rendus
 -- (« faits » : nombre de passages, dernière note, questions justes, temps passé), pour que le site soit le même sur tous ses appareils.
--- Ni les réponses ni le journal ne sortent d'ici.
+-- Ses réponses n'en sortent que pour les tests dont l'admin a affiché la correction (« id=erreurs » ou « id=corrige »). Le journal, jamais.
 create or replace function public.qcm_acces() returns jsonb
 language sql stable security definer set search_path = public as $$
   select coalesce((select valeur from qcm_config where cle = 'acces'), '{"ouverts": ["blanc-00"], "maj": 0}'::jsonb)
     || jsonb_build_object('faits', coalesce((
-      select jsonb_object_agg(concours, jsonb_build_object('n', n, 'note', note, 'tempsS', temps, 'debut', debut, 'justes', justes, 'total', total)) from (
+      select jsonb_object_agg(concours, jsonb_build_object('n', n, 'note', note, 'tempsS', temps, 'debut', debut, 'justes', justes, 'total', total)
+        || case when (select valeur->'ouverts' from qcm_config where cle = 'acces') ?| array[concours || '=erreurs', concours || '=corrige']
+             then jsonb_build_object('reponses', reponses) else '{}'::jsonb end) from (
         select distinct on (data->>'concours') data->>'concours' as concours,
           count(*) over (partition by data->>'concours') as n,
-          data->'resultat'->'sur20' as note, data->'actifS' as temps, data->'debut' as debut,
+          data->'resultat'->'sur20' as note, data->'actifS' as temps, data->'debut' as debut, data->'reponses' as reponses,
           (select sum((m->>'justes')::int) from jsonb_array_elements(data->'resultat'->'matieres') m) as justes,
           (select sum((m->>'justes')::int + (m->>'faux')::int + (m->>'vides')::int) from jsonb_array_elements(data->'resultat'->'matieres') m) as total
         from qcm_tentatives where termine and data->>'concours' is not null

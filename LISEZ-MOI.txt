@@ -16,6 +16,8 @@ PAGE ADMIN (sur ce PC seulement, jamais publiée) : http://127.0.0.1:8790/admin.
   ses erreurs, chaque copie en détail, en haut le suivi en direct
   (sur quel test il est, relu toutes les 10 s ; « pas sur un test » moins d'une minute après son départ), et « Ce que Mohamed voit » :
   l'œil ouvre ou grise un test, une copie rendue grise le test toute seule (l'œil le rouvre), « retirer » l'enlève de son affichage (« remettre » le ramène, grisé).
+  Sous chaque test rendu : il voit seulement sa note, ses erreurs, ou ses erreurs + les bonnes réponses et l'explication
+  (caché tant que le test est rouvert).
   Fichiers : admin.html, admin.js, notions.js (ignorés par git).
 
 LES TESTS (dossier blancs/) — 61 tests, 1 760 questions, une seule bonne réponse sur 5

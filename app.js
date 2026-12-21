@@ -34,7 +34,7 @@ function sauver() { ecrireLocal(); planifierEnvoi(); }
 function bilanTest(id) {
   const ici = etat.tentatives.filter(t => t.concours === id && t.termine).sort((a, b) => b.debut - a.debut)[0], base = (acces.faits || {})[id];
   const n = Math.max(passages(etat.tentatives, id), base ? base.n : 0); if (!n) return null;
-  return ici && !(base && base.debut > ici.debut) ? { n, note: (ici.resultat || noter(ici)).sur20, tempsS: ici.actifS, ...compteJustes(ici.resultat || noter(ici)) } : { ...base, n };
+  return ici && !(base && base.debut > ici.debut) ? { n, note: (ici.resultat || noter(ici)).sur20, tempsS: ici.actifS, reponses: ici.reponses, ...compteJustes(ici.resultat || noter(ici)) } : { ...base, n };
 }
 const estOuvert = id => etatAcces(acces, id, (bilanTest(id) || {}).n) === "ouvert";
 
@@ -89,6 +89,7 @@ function route() {
   window.scrollTo(0, 0);
   if (h[0] === "passer") return pagePasser(h[1], decodeURIComponent(h[2] || "complet"));
   if (h[0] === "score") return pageScore(h[1]);
+  if (h[0] === "correction") return pageCorrection(h[1]);
   return pageAccueil(h[0]);
 }
 window.addEventListener("hashchange", route);
@@ -118,7 +119,7 @@ function pageAccueil(choix) {
     return `<div class="carte${ouvert ? "" : dernierT ? " passe" : " verrouille"}" data-test="${c.id}"${ouvert || dernierT ? "" : ' aria-disabled="true"'}>
       <h3>${echap(nomTest(c))}</h3>
       ${dernierT ? `<div class="meta">passé ${dernierT.n} fois · temps passé : ${fmtDuree(dernierT.tempsS)}</div>` : ""}
-      <div class="pied">${etatC}${ouvert ? boutonTest(c) : ""}</div>
+      <div class="pied">${etatC}${ouvert ? boutonTest(c) : correctionVisible(c.id) ? `<a class="btn" href="#/correction/${c.id}">${correctionVisible(c.id) === "corrige" ? "Voir la correction" : "Voir mes erreurs"}</a>` : ""}</div>
     </div>`;
   };
   vue.className = "";
@@ -264,6 +265,35 @@ function terminer(t, raison) {
 }
 
 // ---------- score (élève : la note seulement) ----------
+// ---------- correction (seulement si l'admin l'a affichée, et jamais quand le test est rouvert) ----------
+function correctionVisible(id) {
+  const b = bilanTest(id); return b && b.reponses && !estOuvert(id) && etatAcces(acces, id, 0) !== "retire" ? correctionDe(acces, id) : "";
+}
+function pageCorrection(id) {
+  const c = concoursParId(id), mode = c && correctionVisible(id); if (!mode) { location.hash = "#/"; return; }
+  const b = bilanTest(id), rep = b.reponses, corrige = mode === "corrige";
+  const questions = c.reponses.split ? c.reponses.split("") : c.reponses;
+  const lignes = [...questions].map((bonne, i) => { const k = i + 1, r = rep[k] || ""; return { k, bonne, r, etatQ: !r ? "vide" : r === bonne ? "juste" : "faux" }; });
+  const rates = lignes.filter(l => l.etatQ !== "juste").length, lib = { juste: ["juste", "ok"], faux: ["faux", "ko"], vide: ["pas répondu", "att"] };
+  const carte = ({ k, bonne, r, etatQ }) => {
+    const m = c.matieres.find(x => k >= x.de && k <= x.a), q = c.questions && c.questions[k - 1];
+    const tete = `<div class="qtete"><b>Q${k}</b> <span class="meta">${m ? m.nom : ""}</span> <span class="pastille ${lib[etatQ][1]}">${lib[etatQ][0]}</span></div>`;
+    if (!q) return `<div class="qcarte" data-etat="${etatQ}">${tete}<div>Ta réponse : <b>${r || "—"}</b>${corrige && etatQ !== "juste" ? ` · bonne réponse : <b>${bonne}</b>` : ""}</div></div>`;
+    return `<div class="qcarte" data-etat="${etatQ}">${tete}${exoQ(q, k)}${q.contexte ? `<div class="qcontexte">${texteQ(q.contexte)}</div>` : ""}${figureQ(q.fig)}<div class="qtexte">${texteQ(q.texte)}</div>
+      ${q.choix.map((x, i) => { const L = LETTRES[i], sien = r === L, bon = L === bonne && (corrige || sien);
+        return `<div class="choix-c${bon ? " bon" : sien ? " mauvais" : ""}"><b>${L}</b> <span>${ligneQ(x)}</span>${sien || bon ? `<small>${[sien ? "ta réponse" : "", bon ? "bonne réponse" : "faux"].filter(Boolean).join(" · ")}</small>` : ""}</div>`; }).join("")}
+      ${corrige && q.e ? `<div class="pourquoi"><b>Pourquoi :</b> ${texteQ(q.e)}</div>` : ""}</div>`;
+  };
+  vue.className = "";
+  vue.innerHTML = `<p><a href="#/${choixDe(c)}">← Retour aux tests</a></p>
+  <h1>${corrige ? "Correction" : "Tes erreurs"} — ${echap(titreEleve(c))}</h1>
+  <p class="sous">${fr(b.note)}/20 · ${b.justes}/${b.total} questions justes</p>
+  <div class="filtres" id="filtres"><button class="btn on" data-f="rates">À revoir (${rates})</button><button class="btn" data-f="tout">Toutes (${lignes.length})</button></div>
+  <div id="corr" class="rates">${rates ? "" : `<div class="carte vide-etat tout-juste">Tout est juste, bravo !</div>`}${lignes.map(carte).join("")}</div>`;
+  $("#filtres").onclick = e => { const x = e.target.closest("button"); if (!x) return;
+    $("#filtres").querySelectorAll("button").forEach(y => y.classList.toggle("on", y === x)); $("#corr").classList.toggle("rates", x.dataset.f === "rates"); };
+}
+
 function pageScore(id) {
   const t = etat.tentatives.find(x => x.id === id); if (!t || !t.termine) { location.hash = "#/"; return; }
   const c = concoursParId(t.concours), r = t.resultat || noter(t);

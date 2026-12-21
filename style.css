@@ -179,3 +179,7 @@ h2 .meta{font-weight:400}
 .direct .point{width:12px;height:12px;flex:none;border-radius:50%;background:var(--doux);opacity:.5}.direct.actif{border-color:var(--vert)}.direct.actif .point{background:var(--vert);opacity:1}.direct.inactif{border-color:var(--orange)}.direct.inactif .point{background:var(--orange);opacity:1}
 .carte.passe{background:var(--fond);box-shadow:none}.carte.passe h3{color:var(--doux)}
 .justes{font-size:1.15em;margin:10px 0 0}
+.ligne-corr{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:0 0 10px 48px}.ligne-corr .btn{font-size:13px;padding:4px 9px;min-height:0}.ligne-corr .btn.on{background:var(--vert);border-color:var(--vert);color:#fff}
+.choix-c{display:flex;gap:8px;align-items:baseline;border:1px solid var(--ligne);border-radius:8px;padding:8px 10px;margin:5px 0;overflow-x:auto}.choix-c>span{flex:1;overflow-wrap:anywhere}.choix-c small{white-space:nowrap;font-weight:600}
+.choix-c.bon{border-color:var(--vert);background:var(--vert-clair,#e6f4ec)}.choix-c.bon small{color:var(--vert)}.choix-c.mauvais{border-color:var(--rouge);background:var(--rouge-clair)}.choix-c.mauvais small{color:var(--rouge)}
+.pourquoi{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--fond)}#corr.rates [data-etat=juste]{display:none}#corr:not(.rates) .tout-juste{display:none}

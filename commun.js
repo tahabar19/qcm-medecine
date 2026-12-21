@@ -109,6 +109,8 @@ const rubriques = () => [...CHOIX.map(([id, lib]) => [id, lib, testsDe(id)]), ["
 const etatAcces = (acces, id, passages) => { const l = acces.ouverts || [];
   const permis = !passages || l.some(x => x.startsWith(id + "#") && +x.split("#")[1] >= passages);
   return l.includes(id) && permis ? "ouvert" : l.includes("!" + id) ? "retire" : "grise"; };
+// Correction affichée à l'élève pour un test rendu : « id=erreurs » (où il s'est trompé) ou « id=corrige » (avec les bonnes réponses).
+const correctionDe = (acces, id) => { const l = acces.ouverts || []; return l.includes(id + "=corrige") ? "corrige" : l.includes(id + "=erreurs") ? "erreurs" : ""; };
 const passages = (ts, id) => ts.filter(t => t.concours === id && t.termine).length;
 const numSerie = c => +c.id.slice(4);
 const choixDe = c => c.serie ? c.serie.toLowerCase() : "complet";
