@@ -165,6 +165,8 @@ function appareilDe(ua, tactile) {
   return /iPhone|iPod/.test(ua) ? "iPhone" : /iPad/.test(ua) || (/Macintosh/.test(ua) && tactile > 1) ? "iPad"
     : /Android/.test(ua) ? (/Mobile/.test(ua) ? "téléphone Android" : "tablette Android") : /Macintosh/.test(ua) ? "Mac" : "PC";
 }
+// Questions justes d'un résultat : { justes, total }.
+const compteJustes = r => r.matieres.reduce((s, m) => ({ justes: s.justes + m.justes, total: s.total + m.justes + m.faux + m.vides }), { justes: 0, total: 0 });
 const jourDe = ms => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 
 // ---------- bilan par chapitre (concours blancs : chaque question porte son chapitre) ----------

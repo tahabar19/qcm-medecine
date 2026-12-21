@@ -34,7 +34,7 @@ function sauver() { ecrireLocal(); planifierEnvoi(); }
 function bilanTest(id) {
   const ici = etat.tentatives.filter(t => t.concours === id && t.termine).sort((a, b) => b.debut - a.debut)[0], base = (acces.faits || {})[id];
   const n = Math.max(passages(etat.tentatives, id), base ? base.n : 0); if (!n) return null;
-  return ici && !(base && base.debut > ici.debut) ? { n, note: (ici.resultat || noter(ici)).sur20, tempsS: ici.actifS } : { n, note: base.note, tempsS: base.tempsS };
+  return ici && !(base && base.debut > ici.debut) ? { n, note: (ici.resultat || noter(ici)).sur20, tempsS: ici.actifS, ...compteJustes(ici.resultat || noter(ici)) } : { ...base, n };
 }
 const estOuvert = id => etatAcces(acces, id, (bilanTest(id) || {}).n) === "ouvert";
 
@@ -114,7 +114,7 @@ function pageAccueil(choix) {
     const ouvert = estOuvert(c.id), encours = commence(c);
     const dernierT = bilanTest(c.id);
     const etatC = !ouvert && !dernierT ? `<span class="pastille">${encours ? "commencé, fermé pour l'instant" : "pas encore ouvert"}</span>` : ouvert && encours ? `<span class="pastille att">en cours</span>`
-      : dernierT ? `<span class="pastille ok">note : ${fr(dernierT.note)}/20</span>` : `<span class="pastille att">à faire</span>`;
+      : dernierT ? `<span class="pastille ok">note : ${fr(dernierT.note)}/20</span>${dernierT.total ? ` <span class="meta">${dernierT.justes}/${dernierT.total} justes</span>` : ""}` : `<span class="pastille att">à faire</span>`;
     return `<div class="carte${ouvert ? "" : dernierT ? " passe" : " verrouille"}" data-test="${c.id}"${ouvert || dernierT ? "" : ' aria-disabled="true"'}>
       <h3>${echap(nomTest(c))}</h3>
       ${dernierT ? `<div class="meta">passé ${dernierT.n} fois · temps passé : ${fmtDuree(dernierT.tempsS)}</div>` : ""}
@@ -272,8 +272,9 @@ function pageScore(id) {
   <p class="sous">${fmtDate(t.debut)}${t.mode === "complet" ? "" : " · " + nomMode(t.mode)}</p>
   <div class="carte"><div class="score-grand">${fr(r.sur20)} / 20</div>
     <div class="meta">${r.matieres.length > 1 ? `soit ${fr(r.total)} / ${r.totalSur} points · ` : ""}temps passé : ${fmtDuree(t.actifS)}</div>
+    <p class="justes"><b>${compteJustes(r).justes}/${compteJustes(r).total}</b> questions justes</p>
     ${t.mode === "complet" && r.elimine ? `<p><span class="pastille ko">Note éliminatoire</span> une matière est sous ${c.eliminatoire}/20</p>` : ""}
-    ${r.matieres.length > 1 ? `<div class="matieres">${r.matieres.map(m => `<div class="carte matiere"><div class="meta">${m.nom}</div><div class="note">${fr(m.sur20)}/20</div>
+    ${r.matieres.length > 1 ? `<div class="matieres">${r.matieres.map(m => `<div class="carte matiere"><div class="meta">${m.nom}</div><div class="note">${fr(m.sur20)}/20</div><div class="meta">${m.justes}/${m.justes + m.faux + m.vides} justes</div>
       <div class="barre-prog"><span style="width:${m.sur20 * 5}%;background:${m.elimine ? "var(--rouge)" : "var(--vert)"}"></span></div></div>`).join("")}</div>` : ""}
     <div class="actions"><a class="btn principal" href="#/">Retour aux épreuves</a></div>
   </div>
