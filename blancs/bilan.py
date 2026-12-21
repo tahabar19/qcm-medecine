@@ -27,7 +27,7 @@ par_notion, par_niveau, par_type, vues = defaultdict(list), defaultdict(list), d
 for t in copies:
     c, hasard, notes = tests[t["concours"]], set(t.get("hasard", [])), []
     for m in c["matieres"]:
-        if t["mode"] not in ("complet", m["nom"]): continue
+        if t["mode"] not in ("complet", m["nom"]) and not (t["mode"] == "PC" and m["nom"] in ("Physique", "Chimie")): continue
         points = 0
         for q in range(m["de"], m["a"] + 1):
             x, r, bon = c["questions"][q - 1], t["reponses"].get(str(q)), c["reponses"][q - 1]

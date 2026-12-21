@@ -93,10 +93,15 @@ function exoQ(q, k, replie = true) {
 const auHasard = (t, q) => (t.hasard || []).includes(q);
 const sait = (t, c, q) => t.reponses[q] === c.reponses[q - 1] && !auHasard(t, q);
 
+/* Un test à plusieurs matières se passe en entier (« complet ») ou par partie, au choix de l'élève. */
+const PARTIES = { SVT: ["SVT"], PC: ["Physique", "Chimie"], Maths: ["Maths"] };
 function questionsDuMode(c, mode) {
   if (mode === "complet") return c.matieres;
-  return c.matieres.filter(m => m.nom === mode);
+  return c.matieres.filter(m => (PARTIES[mode] || [mode]).includes(m.nom));
 }
+const dureeMode = (c, mode) => Math.round(c.dureeMin * questionsDuMode(c, mode).length / c.matieres.length);
+// Test fait : toutes ses matières ont été rendues, en une ou plusieurs fois.
+const testFait = (c, ts) => { const f = new Set(ts.filter(t => t.concours === c.id && t.termine).flatMap(t => questionsDuMode(c, t.mode).map(m => m.nom))); return c.matieres.every(m => f.has(m.nom)); };
 function pts(c, q) { return c.points ? c.points[q - 1] : 1; }
 function noter(t) {
   const c = concoursParId(t.concours);
@@ -122,7 +127,7 @@ const fmtDuree = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s /
 const fmtChrono = s => { s = Math.max(0, Math.ceil(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60;
   return (h ? h + ":" : "") + String(m).padStart(2, "0") + ":" + String(x).padStart(2, "0"); };
 const fmtDate = ms => new Date(ms).toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
-const nomMode = m => m === "complet" ? "Épreuve complète" : "Entraînement " + m;
+const nomMode = m => m === "complet" ? "Épreuve complète" : m === "PC" ? "Physique-Chimie seulement" : m + " seulement";
 const tempsReel = t => t.travailS !== undefined ? t.travailS : (t.actifS || 0);  // travail réel (anciennes copies : chrono)
 const jourDe = ms => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 

@@ -90,6 +90,22 @@ window.addEventListener("hashchange", route);
 const ORDRE = `blanc-00 svt-01 phy-01 svt-02 chi-01 svt-03 mat-01 diag-01 svt-04 phy-02 svt-05 chi-02 mat-02 diag-02 svt-06 phy-03 svt-07 chi-03 mat-03 diag-03
   svt-08 phy-04 mat-04 diag-04 svt-09 chi-04 phy-05 diag-05 svt-10 mat-05 phy-06 diag-06 svt-11 chi-05 mat-06 diag-07 svt-12 phy-07 chi-06 mat-07 diag-08
   svt-13 phy-08 chi-07 mat-08 diag-09 diag-10`.split(/\s+/);
+const dureeTxt = min => min < 60 ? min + " min" : Math.floor(min / 60) + " h" + (min % 60 ? " " + min % 60 : "");
+// Boutons d'un test : un seul s'il a une matière, sinon « Tout » ou une partie au choix.
+function boutonsTest(c) {
+  const ts = etat.tentatives.filter(t => t.concours === c.id), lien = m => `#/passer/${c.id}/${m}`;
+  const encours = m => ts.some(t => t.mode === m && !t.termine);
+  if (c.matieres.length < 2) { const fini = ts.some(t => t.termine) && !encours("complet");
+    return `<a class="btn${fini ? "" : " principal"}" href="${lien("complet")}">${encours("complet") ? "Reprendre" : fini ? "Refaire" : "Commencer"}</a>`; }
+  const note = m => {
+    const noms = questionsDuMode(c, m).map(x => x.nom);
+    const t = ts.filter(t => t.termine && noms.every(n => questionsDuMode(c, t.mode).some(x => x.nom === n))).sort((a, b) => b.debut - a.debut)[0]; if (!t) return "";
+    const l = (t.resultat || noter(t)).matieres.filter(x => noms.includes(x.nom)); return fr(Math.round(l.reduce((s, x) => s + x.sur20, 0) / l.length * 100) / 100) + "/20";
+  };
+  return `<div class="parties" role="group" aria-label="Choisir la matière">${[["complet", "Tout"], ["SVT", "SVT"], ["PC", "Physique-Chimie"], ["Maths", "Maths"]].filter(([m]) => questionsDuMode(c, m).length).map(([m, lib]) => {
+    const n = note(m), e = encours(m);
+    return `<a class="btn${n && !e ? "" : " principal"}" href="${lien(m)}">${lib}<small>${e ? "reprendre" : n ? "note : " + n : dureeTxt(dureeMode(c, m))}</small></a>`; }).join("")}</div>`;
+}
 const infosC = c => `${c.reponses.length} QCM · ${c.dureeMin < 60 ? c.dureeMin + " min" : c.dureeMin / 60 + " h"}${c.langue === "Français" ? "" : " · " + c.langue}`;
 function pageAccueil() {
   const mesT = etat.tentatives;
@@ -97,27 +113,29 @@ function pageAccueil() {
     ["Tests mélangés (les 4 matières)", window.CONCOURS.filter(c => c.id === "blanc-00" || c.diag)],
     ["Vrais concours (sujets officiels)", window.CONCOURS.filter(c => !c.blanc)],
     ["Concours blancs", window.CONCOURS.filter(c => c.blanc && !c.diag && !c.serie && c.id !== "blanc-00")]];
-  const fait = c => mesT.some(t => t.concours === c.id && t.termine), commence = c => mesT.some(t => t.concours === c.id && !t.termine);
+  const fait = c => testFait(c, mesT), commence = c => mesT.some(t => t.concours === c.id && !t.termine);
   const ouverts = window.CONCOURS.filter(c => estOuvert(c.id)), ordre = ORDRE.map(concoursParId).filter(c => c && estOuvert(c.id));
   const prochain = ouverts.find(commence) || ordre.find(c => !fait(c));
   vue.className = "";
   vue.innerHTML = `<h1>Bonjour ${echap(ELEVE.nom.split(" ")[0])}</h1>
   <p class="sous">Concours d'accès Médecine · Pharmacie · Dentaire. Le temps est limité comme le jour J. À la fin, tu vois ta note et le temps passé.</p>
   ${prochain ? `<div class="carte conseil"><div><div class="meta">${commence(prochain) ? "Test commencé, à terminer" : "Prochain test conseillé"} · ${ouverts.filter(fait).length}/${ouverts.length} faits</div>
-    <h3>${echap(prochain.titre)}</h3><div class="meta">${infosC(prochain)}</div></div><a class="btn principal" href="#/passer/${prochain.id}/complet">${commence(prochain) ? "Reprendre" : "Commencer"}</a></div>` : ""}
+    <h3>${echap(prochain.titre)}</h3><div class="meta">${infosC(prochain)}</div></div>${boutonsTest(prochain)}</div>` : ""}
   <div class="note-info"><b>Comment ça marche.</b> Clique ta réponse sous chaque question. Clique une 2e fois dessus pour l'effacer. Pas de points négatifs : ne laisse aucune case vide.
   <b>Si tu réponds sans savoir, clique « J'ai répondu au hasard »</b> : ta note ne change pas, et on saura quoi te faire réviser.
-  Le drapeau ⚑ de la feuille réponse marque une question à revoir. Tu peux fermer la page : le test reprend où tu l'as laissé.</div>
+  Le drapeau ⚑ de la feuille réponse marque une question à revoir. Tu peux fermer la page : le test reprend où tu l'as laissé.
+  <b>Tests mélangés et concours : tu choisis</b> de tout passer, ou seulement la SVT, la physique-chimie ou les maths.</div>
   ${groupes.filter(g => g[1].length).map(([titreG, liste]) => `<h2>${titreG}${liste.some(c => estOuvert(c.id)) ? ` <span class="meta">${liste.filter(fait).length}/${liste.length} faits</span>` : ""}</h2>
   <div class="grille">${liste.map(c => {
     const ouvert = estOuvert(c.id), encours = commence(c);
     const dernierT = mesT.filter(t => t.concours === c.id && t.termine).sort((a, b) => b.debut - a.debut)[0];
     const etatC = !ouvert ? `<span class="pastille">pas encore ouvert</span>` : encours ? `<span class="pastille att">en cours</span>`
+      : dernierT && c.matieres.length > 1 ? `<span class="pastille ${fait(c) ? "ok\">fait" : "att\">commencé, reste des matières"}</span>`
       : dernierT ? `<span class="pastille ok">note : ${fr((dernierT.resultat || noter(dernierT)).sur20)}/20</span>` : `<span class="pastille att">à faire</span>`;
     return `<div class="carte${ouvert ? "" : " verrouille"}"${ouvert ? "" : ' aria-disabled="true"'}>
       <h3>${echap(c.titre)}</h3>
       <div class="meta">${infosC(c)}</div>
-      <div class="pied">${etatC}${ouvert ? `<a class="btn${dernierT && !encours ? "" : " principal"}" href="#/passer/${c.id}/complet">${encours ? "Reprendre" : dernierT ? "Refaire" : "Commencer"}</a>` : ""}</div>
+      <div class="pied">${etatC}${ouvert ? boutonsTest(c) : ""}</div>
     </div>`;
   }).join("")}</div>`).join("")}`;
 }
@@ -138,17 +156,18 @@ document.addEventListener("visibilitychange", () => {
 });
 function pagePasser(id, mode) {
   const c = concoursParId(id); if (!c || !estOuvert(id)) { location.hash = "#/"; return; }
+  if (!questionsDuMode(c, mode).length) { location.hash = "#/"; return; }
   let t = etat.tentatives.find(x => x.concours === id && x.mode === mode && !x.termine);
   if (!t) {
     t = { id: uid(), profil: ELEVE.id, concours: id, mode, debut: Date.now(), actifS: 0, reponses: {}, drapeaux: [], journal: [], termine: false,
-          dureeS: (mode === "complet" ? c.dureeMin : Math.round(c.dureeMin / 4)) * 60 };
+          dureeS: dureeMode(c, mode) * 60 };
     etat.tentatives.push(t); journal(t, "debut", { concours: id, mode });
   } else journal(t, "reprise");
   sauver(); tCourante = t;
 
   const mats = questionsDuMode(c, mode);
   const pagesDe = m => { const i = c.matieres.indexOf(m), fin = c.matieres[i + 1] ? c.matieres[i + 1].page - 1 : c.pages; const r = []; for (let k = m.page; k <= fin; k++) r.push(k); return r; };
-  const pages = mode === "complet" ? Array.from({ length: c.pages }, (_, i) => i + 1) : pagesDe(mats[0]);
+  const pages = mode === "complet" ? Array.from({ length: c.pages }, (_, i) => i + 1) : mats.flatMap(pagesDe);
 
   vue.className = "epreuve-main";
   vue.innerHTML = `
