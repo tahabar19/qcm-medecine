@@ -145,19 +145,21 @@ const fmtChrono = s => { s = Math.max(0, Math.ceil(s)); const h = Math.floor(s /
 const fmtDate = ms => new Date(ms).toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
 const nomMode = m => m === "complet" ? "Épreuve complète" : m === "PC" ? "Physique-Chimie seulement" : m + " seulement";
 const tempsReel = t => t.travailS !== undefined ? t.travailS : (t.actifS || 0);  // travail réel (anciennes copies : chrono)
-/* Sorties de l'épreuve : page fermée ou masquée, retour à l'accueil, autre fenêtre ou application.
-   Changer d'onglet donne deux événements (fenêtre puis page) : ils comptent pour une seule sortie. */
+/* Sortie : il change d'onglet, de fenêtre ou d'application, puis revient sur l'épreuve restée ouverte.
+   Changer d'onglet donne deux événements (fenêtre puis page) : une seule sortie.
+   Si l'épreuve a été fermée (ou quittée pour l'accueil) puis reprise, ce n'est pas une sortie : compté dans « rouvert ». */
 function sortiesDe(t) {
-  let n = 0, dehorsMs = 0, depuis = null, dernier = null;
+  let n = 0, dehorsMs = 0, rouvert = 0, depuis = null;
   for (const e of t.journal || []) {
-    if (e.type === "page-quittee" || e.type === "fenetre-quittee") { if (depuis === null) { n++; depuis = e.t; } }
-    else if (depuis !== null) { dehorsMs += e.t - depuis; depuis = null; }
-    else if (e.type === "reprise") { n++; dehorsMs += Math.max(0, e.t - dernier); }  // sortie non signalée (page fermée d'un coup)
-    dernier = e.t;
+    if (e.type === "page-quittee" || e.type === "fenetre-quittee") { if (depuis === null) depuis = e.t; continue; }
+    if (e.type === "reprise") rouvert++;
+    else if (depuis !== null) { n++; dehorsMs += e.t - depuis; }
+    depuis = null;
   }
-  return { n, dehorsS: dehorsMs / 1000, dehors: depuis !== null && !t.termine };
+  return { n, dehorsS: dehorsMs / 1000, rouvert };
 }
-const txtSorties = t => { const s = sortiesDe(t); return !s.n ? "n'est jamais sorti de l'épreuve" : `sorti ${s.n} fois de l'épreuve${s.dehorsS >= 1 ? ` (${fmtDuree(s.dehorsS)} dehors)` : ""}`; };
+const txtSorties = t => { const s = sortiesDe(t);
+  return (s.n ? `sorti ${s.n} fois de l'épreuve (${fmtDuree(s.dehorsS)} dehors)` : "n'est pas sorti de l'épreuve") + (s.rouvert ? ` · test fermé puis rouvert ${s.rouvert} fois` : ""); };
 // Appareil d'après le navigateur (un iPad récent se présente comme un Mac, mais avec un écran tactile).
 function appareilDe(ua, tactile) {
   return /iPhone|iPod/.test(ua) ? "iPhone" : /iPad/.test(ua) || (/Macintosh/.test(ua) && tactile > 1) ? "iPad"
