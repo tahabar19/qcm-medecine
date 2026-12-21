@@ -108,21 +108,21 @@ function pageAccueil(choix) {
   const carte = c => {
     const ouvert = estOuvert(c.id), encours = commence(c);
     const dernierT = mesT.filter(t => t.concours === c.id && t.termine).sort((a, b) => b.debut - a.debut)[0];
-    const etatC = !ouvert ? `<span class="pastille">pas encore ouvert</span>` : encours ? `<span class="pastille att">en cours</span>`
+    const etatC = !ouvert && !dernierT ? `<span class="pastille">${encours ? "commencé, fermé pour l'instant" : "pas encore ouvert"}</span>` : ouvert && encours ? `<span class="pastille att">en cours</span>`
       : dernierT ? `<span class="pastille ok">note : ${fr((dernierT.resultat || noter(dernierT)).sur20)}/20</span>` : `<span class="pastille att">à faire</span>`;
-    return `<div class="carte${ouvert ? "" : " verrouille"}" data-test="${c.id}"${ouvert ? "" : ' aria-disabled="true"'}>
+    return `<div class="carte${ouvert || dernierT ? "" : " verrouille"}" data-test="${c.id}"${ouvert || dernierT ? "" : ' aria-disabled="true"'}>
       <h3>${echap(nomTest(c))}</h3>
       <div class="meta">${infosC(c)}</div>
-      <div class="pied">${etatC}${ouvert ? boutonTest(c) : ""}</div>
+      <div class="pied">${etatC}${ouvert ? boutonTest(c) : dernierT ? `<span class="meta">fait</span>` : ""}</div>
     </div>`;
   };
   vue.className = "";
   vue.innerHTML = `<h1>Bonjour ${echap(ELEVE.nom.split(" ")[0])}</h1>
   <p class="sous">Choisis un test complet ou une matière. Le temps est limité comme le jour J. À la fin, tu vois ta note et le temps passé.</p>
-  <nav class="choix-matiere" aria-label="Choisir une matière">${CHOIX.filter(([id]) => rubriques().some(r => r[0] === id && r[2].some(visible))).map(([id, lib]) => { const l = testsDe(id).filter(c => estOuvert(c.id));
+  <nav class="choix-matiere" aria-label="Choisir une matière">${CHOIX.filter(([id]) => rubriques().some(r => r[0] === id && r[2].some(visible))).map(([id, lib]) => { const l = testsDe(id).filter(c => visible(c) && (estOuvert(c.id) || fait(c)));
     return `<a class="carte" href="#/${id}"${id === actif ? ' aria-current="page"' : ""}><b>${lib}</b><span class="meta">${l.filter(fait).length}/${l.length} faits</span></a>`; }).join("")}</nav>
   ${groupes.filter(g => g[1].length).map(([titreG, liste]) => `<h2>${titreG}</h2><div class="grille">${liste.map(carte).join("")}</div>`).join("")}
-  ${prochain && !actif ? `<div class="carte conseil"><div><div class="meta">${commence(prochain) ? "Test commencé, à terminer" : "Prochain test conseillé"} · ${ouverts.filter(fait).length}/${ouverts.length} faits</div>
+  ${prochain && !actif ? `<div class="carte conseil"><div><div class="meta">${commence(prochain) ? "Test commencé, à terminer" : "Prochain test conseillé"} · ${window.CONCOURS.filter(fait).length}/${window.CONCOURS.filter(c => estOuvert(c.id) || fait(c)).length} faits</div>
     <h3>${echap(titreEleve(prochain))}</h3><div class="meta">${infosC(prochain)}</div></div>${boutonTest(prochain)}</div>` : ""}
   ${actif ? "" : `<div class="note-info"><b>Comment ça marche.</b> Clique ta réponse sous chaque question. Clique une 2e fois dessus pour l'effacer. Pas de points négatifs : ne laisse aucune case vide.
   <b>Si tu réponds sans savoir, clique « J'ai répondu au hasard »</b> : ta note ne change pas, et on saura quoi te faire réviser.
@@ -280,9 +280,11 @@ route();
 planifierEnvoi();
 const surAccueil = () => !/^#\/(passer|score)/.test(location.hash);
 lireAcces().then(() => { if (!location.hash.startsWith("#/passer")) route(); });
-// De retour sur la page : relire ce que l'admin a ouvert, grisé ou retiré.
-document.addEventListener("visibilitychange", async () => {
+// De retour sur l'accueil ou sur la page : relire ce que l'admin a ouvert, grisé ou retiré.
+async function relireAcces() {
   if (document.hidden || !surAccueil()) return;
   const avant = JSON.stringify(acces.ouverts); await lireAcces();
   if (JSON.stringify(acces.ouverts) !== avant && surAccueil()) route();
-});
+}
+document.addEventListener("visibilitychange", relireAcces);
+window.addEventListener("hashchange", relireAcces);
