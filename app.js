@@ -218,7 +218,7 @@ function pagePasser(id, mode) {
   };
 
   // Le chrono tourne (sans être affiché) quand la page est ouverte ; le travail réel exclut aussi l'inactivité.
-  let dernier = Date.now(), inactif = false;
+  let dernier = Date.now(), dernierSignal = Date.now(), inactif = false;
   derniereAction = Date.now();
   const tic = () => {
     const now = Date.now(), dt = Math.min((now - dernier) / 1000, 5);  // appareil en veille : le temps d'absence ne compte pas
@@ -231,7 +231,8 @@ function pagePasser(id, mode) {
       if (inactif) { inactif = false; journal(t, "reprise-activite"); }
     } else if (!document.hidden && calme && !inactif) { inactif = true; journal(t, "inactif"); sauver(); }
     const reste = t.dureeS - t.actifS;
-    if (Math.round(t.actifS) % 15 === 0) { t.maj = Date.now(); sauver(); }
+    // Signal toutes les 15 s tant que la page est à l'écran : l'admin voit que le test est en cours.
+    if (!document.hidden && now - dernierSignal >= 15000) { dernierSignal = now; t.maj = now; sauver(); }
     if (reste <= 0) { alert("Temps écoulé ! La copie est ramassée."); terminer(t, "temps-ecoule"); }
   };
   tic(); minuterie = setInterval(tic, 1000);
