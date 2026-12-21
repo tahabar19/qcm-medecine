@@ -110,7 +110,7 @@ function pageAccueil(choix) {
       : dernierT ? `<span class="pastille ok">note : ${fr((dernierT.resultat || noter(dernierT)).sur20)}/20</span>` : `<span class="pastille att">à faire</span>`;
     return `<div class="carte${ouvert ? "" : " verrouille"}" data-test="${c.id}"${ouvert ? "" : ' aria-disabled="true"'}>
       <h3>${echap(nomTest(c))}</h3>
-      <div class="meta">${actif === "pc" ? c.serie + " · " : ""}${infosC(c)}</div>
+      <div class="meta">${infosC(c)}</div>
       <div class="pied">${etatC}${ouvert ? boutonTest(c) : ""}</div>
     </div>`;
   };
