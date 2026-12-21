@@ -158,6 +158,8 @@ function pagePasser(id, mode) {
           dureeS: dureeMode(c, mode) * 60 };
     etat.tentatives.push(t); journal(t, "debut", { concours: id, mode });
   } else journal(t, "reprise");
+  t.appareil = appareilDe(navigator.userAgent, navigator.maxTouchPoints);
+  if (!(t.appareils = t.appareils || []).includes(t.appareil)) t.appareils.push(t.appareil);
   sauver(); tCourante = t;
 
   const mats = questionsDuMode(c, mode);

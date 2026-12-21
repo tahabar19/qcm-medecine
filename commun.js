@@ -158,6 +158,11 @@ function sortiesDe(t) {
   return { n, dehorsS: dehorsMs / 1000, dehors: depuis !== null && !t.termine };
 }
 const txtSorties = t => { const s = sortiesDe(t); return !s.n ? "n'est jamais sorti de l'épreuve" : `sorti ${s.n} fois de l'épreuve${s.dehorsS >= 1 ? ` (${fmtDuree(s.dehorsS)} dehors)` : ""}`; };
+// Appareil d'après le navigateur (un iPad récent se présente comme un Mac, mais avec un écran tactile).
+function appareilDe(ua, tactile) {
+  return /iPhone|iPod/.test(ua) ? "iPhone" : /iPad/.test(ua) || (/Macintosh/.test(ua) && tactile > 1) ? "iPad"
+    : /Android/.test(ua) ? (/Mobile/.test(ua) ? "téléphone Android" : "tablette Android") : /Macintosh/.test(ua) ? "Mac" : "PC";
+}
 const jourDe = ms => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 
 // ---------- bilan par chapitre (concours blancs : chaque question porte son chapitre) ----------
