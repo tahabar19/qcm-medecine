@@ -183,3 +183,4 @@ h2 .meta{font-weight:400}
 .choix-c{display:flex;gap:8px;align-items:baseline;border:1px solid var(--ligne);border-radius:8px;padding:8px 10px;margin:5px 0;overflow-x:auto}.choix-c>span{flex:1;overflow-wrap:anywhere}.choix-c small{white-space:nowrap;font-weight:600}
 .choix-c.bon{border-color:var(--vert);background:var(--vert-clair,#e6f4ec)}.choix-c.bon small{color:var(--vert)}.choix-c.mauvais{border-color:var(--rouge);background:var(--rouge-clair)}.choix-c.mauvais small{color:var(--rouge)}
 .pourquoi{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--fond)}#corr.rates [data-etat=juste]{display:none}#corr:not(.rates) .tout-juste{display:none}
+@media(max-width:520px){.kpis{grid-template-columns:1fr 1fr}.kpis .carte{padding:12px}.kpis .note{font-size:1.25em}.chapitres{grid-template-columns:minmax(0,1fr)}}
