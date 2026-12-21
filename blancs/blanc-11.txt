@@ -9,14 +9,14 @@ Q: L'équation globale de la respiration cellulaire d'une molécule de glucose e
 - C₆H₁₂O₆ + 3 O₂ → 3 CO₂ + 3 H₂O
 E: Oxydation complète du glucose. La 2ᵉ équation est la fermentation alcoolique, la 3ᵉ la fermentation lactique, la 4ᵉ la photosynthèse.
 
-T: Quotient respiratoire | P: 1.5
-Q: Le quotient respiratoire QR = volume de CO₂ rejeté / volume de O₂ absorbé, pour l'oxydation du glucose, vaut :
-+ 1
-- 0,7
-- 0,8
-- 2
-- 0
-E: 6 CO₂ pour 6 O₂ : QR = 1. Pour les lipides QR ≈ 0,7 ; pour les protides ≈ 0,8.
+T: Origine de l'ATP en aérobiose | P: 1.5 | CH: Énergie
+Q: La respiration complète d'un glucose fournit 38 ATP, dont 34 grâce à la chaîne respiratoire. Le nombre d'ATP formés directement pendant la glycolyse et le cycle de Krebs est :
++ 4 (2 pendant la glycolyse et 2 pendant le cycle de Krebs)
+- 0 : tout l'ATP vient de la chaîne respiratoire
+- 2, tous pendant la glycolyse
+- 34
+- 36
+E: 38 − 34 = 4. Même en présence d'O₂, une petite partie de l'ATP est produite sans la chaîne respiratoire : 2 ATP dans le hyaloplasme (glycolyse) et 2 ATP dans la matrice (cycle de Krebs).
 
 T: Code génétique | P: 1
 Q: Avec 4 nucléotides différents lus par groupes de 3, le nombre de codons possibles est :
@@ -99,14 +99,14 @@ Q: Lors d'un premier contact avec un antigène, la quantité d'anticorps dans le
 - diminue
 E: Le temps de latence correspond à la sélection, la prolifération et la différenciation des lymphocytes.
 
-T: Énergie musculaire | P: 1
-Q: Un muscle de sprinteur, après 10 s d'effort intense, a surtout consommé :
-+ sa phosphocréatine
-- ses lipides
-- ses protéines
-- son ADN
-- uniquement son dioxygène
-E: La phosphocréatine fournit l'ATP le plus vite, pendant 5 à 10 s environ. Les lipides sont utilisés lors d'efforts longs et modérés.
+T: Phases de la mitose | P: 1 | CH: ADN
+Q: L'ordre des phases de la mitose est :
++ prophase → métaphase → anaphase → télophase
+- métaphase → prophase → anaphase → télophase
+- prophase → anaphase → métaphase → télophase
+- télophase → métaphase → anaphase → prophase
+- anaphase → prophase → télophase → métaphase
+E: Prophase : condensation des chromosomes. Métaphase : alignement à l'équateur. Anaphase : séparation des chromatides. Télophase : reconstitution de deux noyaux.
 
 T: Fatigue musculaire | P: 1
 Q: Lors d'un effort intense et prolongé, l'acide lactique s'accumule parce que :
@@ -217,14 +217,14 @@ Q: Une bille est lancée horizontalement à 10 m/s depuis une hauteur de 5 m (g 
 - 1 m
 E: Durée de chute : 5 = ½ × 10 × t² ⇒ t = 1 s ; x = v₀·t = 10 m.
 
-T: Gravitation | P: 1.5
-Q: À une altitude égale au rayon terrestre (h = R), l'intensité de la pesanteur vaut environ (g₀ = 10 m/s² au sol) :
-+ 2,5 m/s²
-- 5 m/s²
-- 10 m/s²
-- 1,25 m/s²
-- 0 m/s²
-E: g = g₀·R²/(R + h)² = g₀/4 (la distance au centre double).
+T: Calcul mental — décroissance radioactive | P: 1.5 | CH: Radioactivité
+Q: Un traceur a une constante radioactive λ = 0,05 h⁻¹. Son activité est divisée par 3 au bout de (ln 3 ≈ 1,1) :
++ 22 h
+- 60 h
+- 14 h
+- 2,2 h
+- 0,055 h
+E: A₀/3 = A₀·e^(−λt) donne λt = ln 3, donc t = 1,1/0,05 = 22 h.
 
 T: Énergie magnétique | P: 1
 Q: Une bobine L = 40 mH est traversée par I = 0,5 A. Son énergie magnétique est :
@@ -235,23 +235,23 @@ Q: Une bobine L = 40 mH est traversée par I = 0,5 A. Son énergie magnétique e
 - 0,5 J
 E: Eₘ = ½LI² = 0,5 × 0,04 × 0,25 = 5·10⁻³ J.
 
-T: Énergie cinétique | P: 1
-Q: L'énergie cinétique d'un solide de 2 kg qui se déplace à 3 m/s est :
-+ 9 J
-- 6 J
-- 18 J
-- 3 J
-- 36 J
-E: Ec = ½mv² = 0,5 × 2 × 9 = 9 J.
+T: Calcul mental — énergie potentielle élastique (ressort) | P: 1 | CH: Oscillateurs
+Q: Un ressort de raideur k = 200 N/m est comprimé de 5 cm. Son énergie potentielle élastique vaut :
++ 0,25 J
+- 0,5 J
+- 5 J
+- 10 J
+- 2 500 J
+E: E = ½·k·x² = 0,5 × 200 × (0,05)² = 100 × 0,0025 = 0,25 J.
 
-T: Travail du poids | P: 1
-Q: Le travail du poids d'un objet de 2 kg qui descend de 3 m (g = 10 m/s²) est :
-+ +60 J
-- −60 J
-- +6 J
-- +20 J
-- 0 J
-E: W = m·g·h = 2 × 10 × 3 = 60 J, positif (travail moteur) quand l'objet descend.
+T: Calcul mental — activité (curie et becquerel) | P: 1 | CH: Radioactivité
+Q: L'énoncé donne 1 Ci = 3,7·10¹⁰ Bq. Une dose de 200 µCi correspond à :
++ 7,4 MBq
+- 7,4 kBq
+- 74 MBq
+- 7,4 GBq
+- 0,54 MBq
+E: 200·10⁻⁶ × 3,7·10¹⁰ = 7,4·10⁶ Bq = 7,4 MBq.
 
 ## Chimie
 T: Calcul mental — quantité de matière | P: 1
@@ -353,14 +353,14 @@ Q: Pour A + B ⇌ C (K = 10), on a initialement [A] = 0,1 ; [B] = 0,2 ; [C] = 0,
 - dans le sens direct, car Qr,i = 2 > K
 E: Qr,i = [C]/([A][B]) = 0,01/0,02 = 0,5 < 10 : sens direct.
 
-T: Pourcentage massique | P: 1
-Q: On dissout 10 g de sel dans 90 g d'eau. Le pourcentage massique de sel dans la solution est :
-+ 10 %
-- 11,1 %
-- 9 %
-- 90 %
-- 1 %
-E: 10/(10 + 90) = 10 % (on divise par la masse de la SOLUTION, pas par celle de l'eau).
+T: Déplacement d'équilibre (retrait d'un produit) | P: 1 | CH: Équilibre
+Q: Pour l'équilibre A + B ⇌ C + D, on a [A] = [B] = 0,1 et [C] = [D] = 0,2 mol/L (K = 4). On retire la moitié de C. Alors :
++ Qr = 2 < K : le système évolue dans le sens direct
+- Qr = 8 > K : le système évolue dans le sens inverse
+- Qr = 4 = K : le système reste à l'équilibre
+- K passe de 4 à 2 : le système reste à l'équilibre
+- Qr = 1 : le système évolue dans le sens inverse
+E: Après le retrait, [C] = 0,1 : Qr = (0,1 × 0,2)/(0,1 × 0,1) = 2. Qr < K = 4 : sens direct. C'est pourquoi éliminer un produit augmente le rendement.
 
 T: Taux d'avancement | P: 1
 Q: Un acide faible à 0,1 mol/L donne une solution de pH = 3. Son taux d'avancement final est :

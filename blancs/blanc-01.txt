@@ -117,14 +117,14 @@ Q: Lors de la réponse immunitaire à médiation cellulaire, les lymphocytes T c
 - phagocytent les complexes immuns
 E: Les LT8 activés (grâce à l'interleukine 2 des LT4) deviennent des LTc qui reconnaissent le complexe CMH I-peptide et libèrent de la perforine qui perce la membrane de la cellule cible.
 
-T: VIH / SIDA | P: 1.5
-Q: Le VIH provoque un effondrement des défenses immunitaires car il :
-+ détruit les lymphocytes T4, indispensables à l'activation des réponses humorale et cellulaire
-- détruit les globules rouges
-- détruit uniquement les plasmocytes
-- bloque la production des anticorps par le foie
-- est un virus à ADN qui infecte uniquement les macrophages
-E: Le VIH (rétrovirus à ARN) infecte les cellules portant CD4, surtout les LT4. Sans LT4 (et leurs interleukines), ni les LB ni les LT8 ne sont activés : maladies opportunistes.
+T: Cycle du VIH | P: 1.5 | CH: Immunologie
+Q: Après son entrée dans un lymphocyte T4, le VIH :
++ transcrit son ARN en ADN grâce à la transcriptase inverse ; cet ADN s'intègre à l'ADN du lymphocyte
+- injecte son ADN, qui est directement traduit en protéines
+- se multiplie dans le cytoplasme sans utiliser la machinerie de la cellule
+- transforme le lymphocyte T4 en plasmocyte
+- est aussitôt détruit par les anticorps présents dans le cytoplasme
+E: Le VIH est un rétrovirus : son information génétique est portée par de l'ARN. La transcriptase inverse en fait une copie d'ADN, qui s'intègre au génome du LT4. La cellule fabrique alors les constituants de nouveaux virus.
 
 ## Physique
 C: Diffraction. Un laser de longueur d'onde λ = 600 nm éclaire une fente de largeur a = 0,10 mm. On observe la figure sur un écran placé à D = 2,0 m. (c = 3·10⁸ m/s)
@@ -387,14 +387,14 @@ Q: Une réaction a, à 298 K, ΔH° = −40 kJ·mol⁻¹ et ΔS° = −0,10 kJ·
 E: ΔG° = ΔH° − T·ΔS° = −40 − 298 × (−0,10) = −40 + 29,8 ≈ −10 kJ/mol < 0 : spontanée.
 
 ## Maths
-T: Complexes | P: 1
-Q: (1 + i)⁸ est égal à :
-+ 16
-- −16
-- 16i
-- 8
-- −16i
-E: (1 + i)² = 2i ⇒ (1 + i)⁸ = (2i)⁴ = 16·i⁴ = 16.
+T: Complexes (ensemble de points) | P: 2 | CH: Nombres complexes
+Q: L'ensemble des points M d'affixe z (z ≠ −i) tels que la partie réelle de (z − i)/(z + i) soit nulle est :
++ le cercle de centre O et de rayon 1, privé du point d'affixe −i
+- l'axe des réels
+- l'axe des imaginaires purs, privé du point d'affixe −i
+- le cercle de centre O et de rayon 2, privé du point d'affixe −i
+- la droite d'équation y = x
+E: On multiplie par le conjugué : (z − i)(z̄ − i)/|z + i|². Avec z = x + iy, la partie réelle est (x² + y² − 1)/|z + i|². Elle est nulle si x² + y² = 1, avec z ≠ −i.
 
 T: Complexes | P: 1
 Q: Le module et un argument de z = −1 + i√3 sont :
@@ -495,20 +495,20 @@ Q: La suite définie par u₀ = 0 et uₙ₊₁ = ½uₙ + 3 converge vers :
 - 2
 E: La limite ℓ vérifie ℓ = ½ℓ + 3 ⇒ ℓ = 6 (la suite est croissante et majorée par 6).
 
-T: Probabilités | P: 1.5
-Q: Une urne contient 4 boules rouges et 6 boules vertes. On tire simultanément 2 boules. La probabilité d'obtenir 2 boules rouges est :
-+ 2/15
-- 4/25
-- 1/5
-- 4/15
-- 3/5
-E: Tirage simultané : combinaisons. P = C(4,2)/C(10,2) = 6/45 = 2/15.
+T: Probabilités conditionnelles | P: 2 | CH: Probabilités
+Q: Une urne contient 4 boules rouges numérotées 1 à 4 et 4 boules noires numérotées 1 à 4. On tire 2 boules simultanément. Sachant qu'elles sont de couleurs différentes, la probabilité que leurs deux numéros soient impairs est :
++ 1/4
+- 1/2
+- 1/7
+- 3/14
+- 1/16
+E: Couleurs différentes : 4 × 4 = 16 tirages. Parmi eux, les deux numéros sont impairs pour 2 (rouges 1 et 3) × 2 (noires 1 et 3) = 4 tirages. Probabilité : 4/16 = 1/4.
 
-T: Géométrie dans l'espace | P: 2
-Q: La distance du point A(1 ; 2 ; 3) au plan (P) : x + 2y + 2z − 3 = 0 est :
-+ 8/3
-- 3
-- 8/9
-- 11/3
-- 2
-E: d = |1 + 4 + 6 − 3| / √(1 + 4 + 4) = 8/3.
+T: Géométrie dans l'espace (plan tangent) | P: 2 | CH: Géométrie
+Q: La sphère (S) a pour centre Ω(2 ; 1 ; 0) et pour rayon 3. Le plan (P) : x + 2y + 2z + 5 = 0 :
++ est tangent à (S) au point H(1 ; −1 ; −2)
+- est tangent à (S) au point H(3 ; 3 ; 2)
+- coupe (S) selon un cercle de rayon 3
+- ne coupe pas (S)
+- passe par le centre de (S)
+E: d(Ω, P) = |2 + 2 + 0 + 5|/√(1 + 4 + 4) = 9/3 = 3 = R : le plan est tangent. H = Ω − t·n avec t = 9/9 = 1 : H = (2 − 1 ; 1 − 2 ; 0 − 2) = (1 ; −1 ; −2). On vérifie : 1 − 2 − 4 + 5 = 0.

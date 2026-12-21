@@ -1,4 +1,4 @@
-TITRE: Concours blanc n°14 — chapitres encore peu travaillés : ADN, génie génétique, ondes, satellites, piles, rédox, intégration par parties, probabilités conditionnelles
+TITRE: Concours blanc n°14 — chapitres encore peu travaillés : ADN, génie génétique, ondes, périodes, piles, rédox, intégration par parties, probabilités conditionnelles
 
 ## SVT
 T: Mitose | P: 1
@@ -19,23 +19,23 @@ Q: Les histones :
 - sont des lipides membranaires
 E: L'ADN s'enroule autour d'octamères d'histones (nucléosomes), ce qui compacte la chromatine jusqu'aux chromosomes condensés visibles en mitose. (Question tombée en 2026.)
 
-T: Composition de l'ADN | P: 1.5
-Q: Un ADN double brin contient 30 % de guanine. Son pourcentage d'adénine est :
-+ 20 %
-- 30 %
-- 40 %
-- 70 %
-- 10 %
-E: Complémentarité : G = C = 30 %, donc G + C = 60 % et A + T = 40 %. Comme A = T, A = 20 %.
+T: Structure de l'ADN (liaisons hydrogène) | P: 1.5 | CH: ADN
+Q: Un fragment d'ADN compte 10 paires de bases, dont 4 paires G–C. Le nombre de liaisons hydrogène entre ses deux brins est :
++ 24
+- 20
+- 26
+- 30
+- 40
+E: Une paire G–C a 3 liaisons hydrogène et une paire A–T en a 2. 4 × 3 + 6 × 2 = 12 + 12 = 24.
 
-T: Réplication | P: 1.5
-Q: Lors de la réplication de l'ADN :
-+ chaque molécule fille contient un brin ancien et un brin nouveau (réplication semi-conservative)
-- l'ADN polymérase synthétise le nouveau brin de 3' vers 5'
-- les deux brins anciens restent ensemble dans la même molécule
-- l'ARN polymérase copie l'ADN en ADN
-- la réplication a lieu pendant l'anaphase
-E: Démontré par Meselson et Stahl (¹⁵N puis ¹⁴N). L'ADN polymérase allonge le nouveau brin de 5' vers 3', en lisant le brin matrice de 3' vers 5'. La réplication a lieu en phase S.
+T: Enzymes de la réplication de l'ADN | P: 1.5 | CH: ADN
+Q: Pendant la réplication de l'ADN :
++ l'hélicase sépare les deux brins et l'ADN polymérase ajoute les nucléotides dans le sens 5' → 3'
+- l'ADN polymérase sépare les deux brins et l'ARN polymérase les copie
+- l'ADN polymérase ajoute les nucléotides dans le sens 3' → 5'
+- la ligase coupe les deux brins à chaque codon
+- le ribosome assemble les nucléotides sur le brin matrice
+E: L'hélicase ouvre la molécule ; l'ADN polymérase allonge chaque nouveau brin de 5' vers 3', en suivant la complémentarité A–T et G–C. L'ARN polymérase intervient dans la transcription, pas dans la copie de l'ADN.
 
 T: Code génétique | P: 1.5
 Q: On dit que le code génétique est redondant (dégénéré), car :
@@ -156,23 +156,23 @@ Q: Une onde mécanique progressive :
 - change de fréquence quand elle change de milieu
 E: Une onde mécanique a besoin d'un milieu matériel : elle ne se propage pas dans le vide. Chaque point du milieu oscille autour de sa position, sans se déplacer avec l'onde. La célérité dépend du milieu, la fréquence de la source.
 
-T: Satellites | P: 1.5
-Q: Un satellite géostationnaire :
-+ tourne dans le plan de l'équateur, dans le même sens que la Terre, avec une période égale à celle de la rotation de la Terre (environ 24 h)
-- survole les pôles
-- a une période de 12 h
-- est immobile dans le référentiel géocentrique
-- peut tourner à n'importe quelle altitude
-E: Pour rester au-dessus du même point de l'équateur, il doit tourner avec la Terre : même période, même sens, orbite équatoriale. La 3ᵉ loi de Kepler impose alors une seule altitude, environ 36 000 km. Il est immobile dans le référentiel terrestre, pas dans le référentiel géocentrique.
+T: Isotopes et composition du noyau | P: 1 | CH: Radioactivité
+Q: Le carbone 12 (¹²₆C) et le carbone 14 (¹⁴₆C) sont deux isotopes. Leurs noyaux ont :
++ le même nombre de protons (6), mais 6 et 8 neutrons
+- le même nombre de neutrons, mais des nombres de protons différents
+- le même nombre de nucléons
+- 12 et 14 protons
+- la même stabilité
+E: Des isotopes ont le même Z et des A différents : N = A − Z = 6 ou 8. Le carbone 14 a trop de neutrons : il est instable (β⁻).
 
-T: Troisième loi de Kepler | P: 2
-Q: Deux satellites décrivent des orbites circulaires de rayons r₁ et r₂ = 4r₁ autour de la Terre. Le rapport de leurs périodes T₂/T₁ vaut :
-+ 8
-- 4
-- 16
-- 2
-- 64
-E: T²/r³ = constante, donc (T₂/T₁)² = (r₂/r₁)³ = 64 et T₂/T₁ = 8.
+T: Période biologique | P: 2 | CH: Radioactivité
+Q: Un traceur a une période physique de 120 min. Dans l'organisme, sa période effective est de 80 min. Sa période biologique vaut :
++ 4 h
+- 40 min
+- 200 min
+- 48 min
+- 2 h
+E: 1/T_eff = 1/T_p + 1/T_b, donc 1/T_b = 1/80 − 1/120 = 3/240 − 2/240 = 1/240. T_b = 240 min = 4 h.
 
 T: Oscillateur mécanique | P: 1.5
 Q: Un pendule élastique (k, m) a une période propre T₀ = 0,4 s. On remplace la masse par une masse 4 fois plus grande. La nouvelle période propre vaut :
@@ -319,23 +319,23 @@ Q: Une réaction a ΔH = +20 kJ/mol et ΔS = +0,1 kJ·mol⁻¹·K⁻¹. À 400 K
 - ΔG = −20 kJ/mol ; spontanée au-dessus de 2 000 K
 E: ΔG = 20 − 400 × 0,1 = 20 − 40 = −20 kJ/mol. ΔG = 0 pour T = ΔH/ΔS = 20/0,1 = 200 K ; au-dessus, ΔG < 0. (+19,96 vient de ΔS laissé en J alors que ΔH est en kJ.)
 
-T: Anhydride d'acide | P: 1.5
-Q: L'anhydride éthanoïque réagit avec l'éthanol. On obtient :
-+ de l'éthanoate d'éthyle et de l'acide éthanoïque, par une réaction rapide et totale
-- de l'éthanoate d'éthyle et de l'eau, par une réaction limitée
-- de l'éthanal
-- de l'éthanoate d'éthyle seul, par une réaction lente
-- de l'acide éthanoïque et du méthanol
-E: (CH₃CO)₂O + CH₃CH₂OH → CH₃COOCH₂CH₃ + CH₃COOH. Avec l'anhydride, il ne se forme pas d'eau : pas d'hydrolyse, la réaction est totale.
+T: Séparer et purifier un produit (synthèse d'un ester) | P: 1.5 | CH: Esters
+Q: À la fin d'une synthèse, le produit est un solide en suspension dans le mélange, avec un peu d'impuretés. On le récupère puis on le purifie par :
++ filtration sous vide, puis recristallisation
+- chauffage à reflux, puis dilution
+- distillation fractionnée, puis dosage acide-base
+- évaporation complète du mélange, puis chauffage à reflux
+- ajout d'un catalyseur, puis filtration
+E: La filtration sous vide (Büchner) sépare rapidement le solide du liquide. La recristallisation élimine les impuretés. Le chauffage à reflux accélère la réaction ; la distillation fractionnée sépare des liquides de températures d'ébullition différentes.
 
-T: Classe de l'alcool et rendement | P: 1.5
-Q: Un mélange équimolaire d'acide carboxylique et d'alcool secondaire (propan-2-ol) atteint l'équilibre. Le rendement de l'estérification est d'environ :
-+ 60 %
-- 67 %
-- 5 %
-- 100 %
-- 33 %
-E: Rendements classiques en mélange équimolaire : alcool primaire 67 %, secondaire 60 %, tertiaire environ 5 %. Le rendement dépend de la classe de l'alcool, pas de l'acide.
+T: Nomenclature (acide ramifié) | P: 1.5 | CH: Esters
+Q: Le nom de l'acide CH₃–CH₂–CH(CH₃)–COOH est :
++ acide 2-méthylbutanoïque
+- acide 3-méthylbutanoïque
+- acide pentanoïque
+- acide 2-méthylpropanoïque
+- acide 2-éthylpropanoïque
+E: On numérote à partir du carbone du groupe –COOH (carbone 1). La chaîne la plus longue a 4 carbones et le –CH₃ est sur le carbone 2 : acide 2-méthylbutanoïque.
 
 T: Conductimétrie | P: 2
 Q: Une solution d'acide faible HA a une conductivité σ = 4,0·10⁻² S/m. Données : λ(H₃O⁺) = 35·10⁻³ et λ(A⁻) = 5·10⁻³ S·m²/mol. La concentration en ions H₃O⁺ vaut :
@@ -373,14 +373,14 @@ Q: On trace x(t) pour une réaction en solution de volume V = 200 mL. La tangent
 - 1 mmol·L⁻¹·min⁻¹
 E: Pente de la tangente : dx/dt = 4/5 = 0,8 mmol/min. v = (1/V)·dx/dt = 0,8/0,2 = 4 mmol·L⁻¹·min⁻¹. (0,8 si on oublie de diviser par V.)
 
-T: Solution tampon | P: 1.5
-Q: Une solution tampon :
-+ a un pH qui varie peu quand on ajoute modérément un acide ou une base, ou quand on la dilue
-- a toujours un pH égal à 7
-- ne contient qu'un acide fort
-- change fortement de pH quand on la dilue
-- s'obtient en mélangeant un acide fort et une base forte en quantités égales
-E: Un mélange d'un acide faible et de sa base conjuguée en quantités voisines a un pH proche du pKa, qui résiste aux ajouts et à la dilution. Le sang est tamponné vers pH 7,4. Acide fort + base forte en quantités égales donne une solution neutre, pas un tampon.
+T: Constante d'acidité à partir d'une base | P: 2 | CH: Acide-base
+Q: Une solution de base faible B de concentration C a une concentration mesurée [HO⁻]. La constante d'acidité du couple BH⁺/B s'écrit :
++ KA = (C − [HO⁻])·[H₃O⁺] / [HO⁻]
+- KA = (C + [HO⁻])·[H₃O⁺] / [HO⁻]
+- KA = [HO⁻]² / (C − [HO⁻])
+- KA = [HO⁻]·[H₃O⁺] / (C − [HO⁻])
+- KA = C·[H₃O⁺]
+E: B + H₂O ⇌ BH⁺ + HO⁻ : [BH⁺] = [HO⁻] et [B] = C − [HO⁻]. Or KA = [B]·[H₃O⁺]/[BH⁺], d'où l'expression. La proposition [HO⁻]²/(C − [HO⁻]) est la constante de la réaction de B avec l'eau, pas KA.
 
 ## Maths
 T: Équations différentielles | P: 1
@@ -401,14 +401,14 @@ Q: Les solutions sur ℝ de l'équation y'' + 4y = 0 sont les fonctions :
 - y(x) = (A + Bx)·e^(2x)
 E: L'équation caractéristique r² + 4 = 0 a pour racines ±2i, d'où y = A·cos(2x) + B·sin(2x) (ω² = 4, donc ω = 2). C'est la même équation que celle d'un oscillateur LC ou d'un ressort.
 
-T: Intégration par parties | P: 2
-Q: L'intégrale ∫₀¹ x·eˣ dx vaut :
+T: Intégration par parties | P: 1.5 | CH: Intégrales
+Q: L'intégrale ∫₁^e ln x dx vaut :
 + 1
 - e
 - e − 1
-- 2e − 1
-- 0
-E: u = x, v' = eˣ : ∫₀¹ x·eˣ dx = [x·eˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = 1.
+- 1/2
+- 1/e
+E: On pose u = ln x et v' = 1 : [x·ln x] − ∫ x × (1/x) dx = e − (e − 1) = 1. Une primitive de ln x est x·ln x − x.
 
 T: Intégrale et aire | P: 1.5
 Q: L'aire (en unités d'aire) du domaine limité par la courbe de f(x) = 1/x, l'axe des abscisses et les droites d'équations x = 1 et x = e² vaut :
@@ -419,14 +419,14 @@ Q: L'aire (en unités d'aire) du domaine limité par la courbe de f(x) = 1/x, l'
 - 4
 E: f > 0 sur [1 ; e²], donc l'aire vaut ∫₁^(e²) dx/x = ln(e²) − ln 1 = 2.
 
-T: Étude de fonction (exponentielle) | P: 1.5
-Q: La fonction f(x) = (x − 1)eˣ admet sur ℝ :
-+ un minimum égal à −1, atteint en x = 0
-- un maximum égal à −1, atteint en x = 0
-- un minimum égal à 0, atteint en x = 1
-- un maximum égal à 0, atteint en x = 1
-- aucun extremum
-E: f'(x) = eˣ + (x − 1)eˣ = x·eˣ, du signe de x : f est décroissante puis croissante. Minimum en x = 0 : f(0) = −1.
+T: Dérivabilité en un point | P: 2 | CH: Dérivation
+Q: Soit f(x) = 2x + x²·sin(1/x) si x ≠ 0, et f(0) = 0. En 0, la fonction f est :
++ dérivable, avec f'(0) = 2
+- dérivable, avec f'(0) = 0
+- continue mais non dérivable
+- non continue
+- dérivable, avec f'(0) = 3
+E: (f(x) − f(0))/x = 2 + x·sin(1/x). Comme |x·sin(1/x)| ≤ |x|, ce terme tend vers 0. Le taux d'accroissement tend vers 2 : f est dérivable et f'(0) = 2.
 
 T: Logarithme (inéquation) | P: 1.5
 Q: L'ensemble des solutions de l'inéquation ln(2x − 1) ≤ 0 est :
@@ -483,14 +483,14 @@ Q: On lance 20 fois un dé équilibré. X est le nombre de « 6 » obtenus. L'es
 - E(X) = 1/6 et V(X) = 5/36
 E: X suit B(20 ; 1/6). E(X) = np = 20/6 = 10/3 ; V(X) = np(1 − p) = 20 × 1/6 × 5/6 = 100/36 = 25/9.
 
-T: Équation du second degré dans ℂ | P: 1.5
-Q: Dans ℂ, l'équation z² − 2z + 5 = 0 a pour solutions :
-+ 1 − 2i et 1 + 2i
-- −1 − 2i et −1 + 2i
-- 1 − 4i et 1 + 4i
-- 2 − i et 2 + i
-- elle n'a pas de solution
-E: Δ = 4 − 20 = −16 = (4i)², donc z = (2 ± 4i)/2 = 1 ± 2i. Dans ℂ, une équation du second degré a toujours des solutions.
+T: Module et conjugué (complexes) | P: 2 | CH: Nombres complexes
+Q: Soient z et w deux nombres complexes tels que |z| = 1. Alors |1 + z̄·w| est égal à :
++ |z + w|
+- 1 + |w|
+- |z − w|
+- |w|
+- 1
+E: Comme |z| = 1, on a z·z̄ = 1. Donc 1 + z̄·w = z̄·z + z̄·w = z̄(z + w), et |1 + z̄·w| = |z̄|·|z + w| = |z + w|.
 
 T: Module et argument | P: 1.5
 Q: Le nombre complexe z = −2 + 2i a pour module et pour argument :

@@ -100,14 +100,14 @@ Q: Un plasmide recombinant est :
 - un virus qui infecte les bactéries
 E: Le plasmide, petite molécule d'ADN circulaire, sert de vecteur. Ouvert par une enzyme de restriction, il reçoit le gène d'intérêt, puis la ligase referme le tout : on obtient de l'ADN recombinant.
 
-T: PCR | P: 1.5
-Q: À partir d'une seule molécule d'ADN double brin, 10 cycles de PCR donnent environ :
-+ 1 000 molécules (2¹⁰ = 1 024)
-- 20 molécules
-- 100 molécules
-- 10 molécules
-- 1 000 000 de molécules
-E: Chaque cycle (dénaturation, hybridation des amorces, élongation) double le nombre de molécules : 2ⁿ après n cycles, soit 2¹⁰ = 1 024 ≈ 10³.
+T: Galle du collet (transfert naturel de gènes) | P: 1.5 | CH: Génie génétique
+Q: Dans la galle du collet, les cellules végétales infectées par Agrobacterium tumefaciens :
++ ont reçu l'ADN-T du plasmide Ti ; elles se multiplient et fabriquent des opines utilisées par la bactérie
+- fabriquent des opines pour détruire la bactérie
+- ont intégré le chromosome entier de la bactérie
+- se multiplient seulement tant que la bactérie reste présente
+- perdent leurs propres gènes, remplacés par ceux de la bactérie
+E: L'ADN-T s'intègre au génome de la plante : la cellule végétale est transformée. Elle se multiplie sans contrôle (tumeur), même sans la bactérie, et produit des opines, qui nourrissent Agrobacterium. C'est un transfert naturel de gènes.
 
 T: Immunité humorale | P: 1.5
 Q: L'activation et la différenciation d'un lymphocyte B nécessitent :

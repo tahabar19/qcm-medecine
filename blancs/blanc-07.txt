@@ -54,23 +54,23 @@ Q: L'hémophilie est récessive et liée à X. Un homme hémophile a des enfants
 - toutes ses filles sont hémophiles
 E: XʰY × XᴴXᴴ : filles XᴴXʰ (conductrices saines), fils XᴴY (sains).
 
-T: Anomalies chromosomiques | P: 1
-Q: Le caryotype 47,XXY correspond :
-+ au syndrome de Klinefelter (phénotype masculin)
-- au syndrome de Turner (phénotype féminin)
-- à une trisomie 21
-- à un homme normal
-- à une femme porteuse
-E: La présence du chromosome Y (gène SRY) donne un phénotype masculin ; le X supplémentaire entraîne souvent une stérilité.
+T: Limites du caryotype (génétique humaine) | P: 1.5 | CH: Génétique humaine
+Q: Un caryotype réalisé sur des cellules fœtales :
++ révèle les anomalies du nombre de chromosomes et les grandes anomalies de structure, mais pas une mutation ponctuelle
+- révèle toutes les maladies héréditaires, y compris la drépanocytose
+- donne la séquence des nucléotides des gènes
+- ne permet pas de connaître le sexe du fœtus
+- ne montre que les chromosomes sexuels
+E: Le caryotype montre le nombre, la taille et la forme des chromosomes. Une substitution d'un nucléotide (drépanocytose, mucoviscidose) est invisible : il faut analyser l'ADN.
 
-T: Diagnostic prénatal | P: 1
-Q: L'amniocentèse permet principalement :
-+ d'établir le caryotype du fœtus à partir de cellules fœtales du liquide amniotique
-- de connaître le groupe sanguin de la mère
-- de traiter une maladie génétique avant la naissance
-- de mesurer la taille du fœtus
-- de vacciner le fœtus
-E: Les cellules fœtales sont cultivées puis bloquées en métaphase pour le caryotype ; on peut aussi analyser l'ADN (détection d'allèles mutés).
+T: Diagnostic prénatal (échographie) | P: 1.5 | CH: Génétique humaine
+Q: Vers 12 semaines de grossesse, l'échographie montre une clarté nucale anormalement épaisse. Cela signifie que :
++ le risque de trisomie 21 est augmenté ; il faut le confirmer par un caryotype fœtal
+- le fœtus est atteint de trisomie 21 avec certitude
+- le fœtus est atteint d'hémophilie
+- le caryotype est inutile, car l'échographie montre les chromosomes
+- le fœtus est forcément sain
+E: L'échographie est un examen de dépistage : elle donne un signe d'alerte. Seul le caryotype de cellules fœtales, prélevées par choriocentèse ou amniocentèse, donne un diagnostic de certitude.
 
 T: Chaîne respiratoire | P: 1
 Q: L'accepteur final des électrons de la chaîne respiratoire est :
@@ -137,14 +137,14 @@ Q: Au bout de 42 jours, la masse de ³²P restante est :
 - 0 mg
 E: 42 jours = 3 demi-vies : m = m₀/8 = 0,125 mg.
 
-T: Radioactivité | P: 1
-Q: La proportion de noyaux désintégrés au bout de 28 jours est :
-+ 75 %
-- 25 %
-- 50 %
-- 87,5 %
-- 100 %
-E: 28 jours = 2 demi-vies : il reste 1/4 des noyaux, donc 3/4 = 75 % sont désintégrés.
+T: Diagramme (N, Z) et radioactivité | P: 1.5 | CH: Radioactivité
+Q: Le noyau de phosphore 32 (³²₁₅P) a trop de neutrons par rapport aux noyaux stables : il est au-dessus de la zone de stabilité du diagramme (N, Z). Il se désintègre donc par :
++ radioactivité β⁻ : un neutron se transforme en proton, et le noyau fils est ³²₁₆S
+- radioactivité β⁺ : un proton se transforme en neutron, et le noyau fils est ³²₁₄Si
+- radioactivité α : le noyau fils est ²⁸₁₃Al
+- émission γ seule : le noyau fils est ³²₁₅P stable
+- fission en deux noyaux légers
+E: ³²P a 15 protons et 17 neutrons. Un noyau trop riche en neutrons se rapproche de la stabilité en transformant un neutron en proton et en émettant un électron : A ne change pas, Z augmente de 1.
 
 T: Période effective | P: 2
 Q: Un traceur a une demi-vie physique de 6 h et une demi-vie biologique de 12 h. Sa demi-vie effective est :
@@ -294,16 +294,16 @@ Q: Pour une même réaction, le temps de demi-réaction :
 - augmente avec un catalyseur
 E: Tout ce qui accélère la réaction (température, concentration, catalyseur) diminue t½.
 
-T: Couples acide-base | P: 1
-Q: Pour un couple acide/base dans l'eau à 25 °C, la relation entre Kₐ et Kᵦ est :
-+ Kₐ × Kᵦ = Kₑ = 10⁻¹⁴
-- Kₐ + Kᵦ = 14
-- Kₐ = Kᵦ
-- Kₐ / Kᵦ = Kₑ
-- Kₐ × Kᵦ = 1
-E: Kₐ·Kᵦ = [H₃O⁺][HO⁻] = Kₑ, soit pKₐ + pKᵦ = 14.
+T: Base faible (taux d'avancement) | P: 2 | CH: Acide-base
+Q: Une solution de méthylamine CH₃NH₂ de concentration C = 1,0·10⁻² mol/L a un pH de 11,3 (10⁻²·⁷ ≈ 2·10⁻³). La méthylamine est :
++ une base faible : [HO⁻] = 2·10⁻³ mol/L et τ = 0,2
+- une base forte : [HO⁻] = 1,0·10⁻² mol/L et τ = 1
+- une base faible : [HO⁻] = 5·10⁻¹² mol/L et τ ≈ 0
+- un acide faible : [H₃O⁺] = 2·10⁻³ mol/L et τ = 0,2
+- une base faible : [HO⁻] = 2·10⁻³ mol/L et τ = 0,02
+E: [HO⁻] = 10^(pH − 14) = 10⁻²·⁷ ≈ 2·10⁻³ mol/L. τ = [HO⁻]/C = 0,2 < 1 : la réaction avec l'eau est limitée, la base est faible.
 
-T: Solution tampon | P: 1.5
+T: pH = pKa (mélange équimolaire) | P: 1.5
 Q: Un mélange contenant autant d'ions NH₄⁺ que de molécules NH₃ (pKₐ = 9,2) a un pH de :
 + 9,2
 - 7
@@ -340,14 +340,14 @@ Q: Entre deux acides de même concentration, d'acidités pKₐ = 3 et pKₐ = 5,
 - a le plus petit taux d'avancement
 E: Plus le pKₐ est petit, plus Kₐ est grand : l'acide est plus dissocié (τ plus grand), donc le pH est plus bas.
 
-T: Taux d'avancement | P: 1.5
-Q: Quand on dilue une solution d'acide faible, le taux d'avancement de sa réaction avec l'eau :
-+ augmente
-- diminue
-- reste constant
-- devient nul
-- devient égal à Kₐ
-E: Loi de dilution (Ostwald) : plus l'acide est dilué, plus il se dissocie. τ dépend de C et de K.
+T: Dosage acide-base (réactif limitant) | P: 1.5 | CH: Acide-base
+Q: On dose un acide faible par une solution de soude. Avant l'équivalence, le réactif limitant est :
++ la soude versée (HO⁻), entièrement consommée à chaque ajout
+- l'acide faible, entièrement consommé dès le premier ajout
+- l'eau
+- l'indicateur coloré
+- aucun : les réactifs sont toujours en proportions stœchiométriques
+E: Avant l'équivalence, l'acide est en excès et HO⁻ est limitant. À l'équivalence, les réactifs sont en proportions stœchiométriques. Après, c'est l'acide qui est limitant et le milieu devient nettement basique.
 
 T: Quotient de réaction | P: 1
 Q: Dans l'état initial d'un système qui ne contient que les réactifs :
@@ -422,14 +422,14 @@ Q: Si z = a + ib (a et b réels), alors z·z̄ est égal à :
 - (a + b)²
 E: (a + ib)(a − ib) = a² + b² = |z|².
 
-T: Limites | P: 1
-Q: lim (x → +∞) (2x² + 1)/(x² − 3) est égale à :
-+ 2
+T: Limites (racine en 0) | P: 1.5 | CH: Limites
+Q: lim (x → 0⁺) √(x/(x + 3√x)) est égale à :
++ 0
 - 1
-- 0
+- 1/√3
 - +∞
-- −1/3
-E: Au voisinage de +∞, une fraction rationnelle a la limite du quotient de ses termes de plus haut degré : 2x²/x² = 2.
+- 1/3
+E: On divise par √x : x/(x + 3√x) = √x/(√x + 3), qui tend vers 0/3 = 0. La racine tend donc vers 0.
 
 T: Limites | P: 1
 Q: lim (x → 0) ln(1 + x)/x est égale à :
@@ -449,14 +449,14 @@ Q: La fonction f(x) = |x| en 0 est :
 - non définie
 E: Les dérivées à gauche (−1) et à droite (+1) sont différentes : point anguleux.
 
-T: Variations | P: 1.5
-Q: La fonction f(x) = x³ − 3x admet sur ℝ :
-+ un maximum local en x = −1 et un minimum local en x = 1
-- un minimum local en x = −1 et un maximum local en x = 1
-- aucun extremum
-- un seul extremum en x = 0
-- un maximum en x = 3
-E: f'(x) = 3x² − 3 = 3(x − 1)(x + 1) : positive, négative puis positive. f(−1) = 2 (max local), f(1) = −2 (min local).
+T: Maximum d'une fonction trigonométrique | P: 2 | CH: Dérivation
+Q: Le maximum sur ℝ de f(x) = sin x + √3·cos x est :
++ 2
+- 1 + √3
+- √3
+- 1
+- 4
+E: f(x) = 2(½ sin x + (√3/2) cos x) = 2·sin(x + π/3). Le maximum est 2. En général, a·sin x + b·cos x a pour maximum √(a² + b²). La valeur 1 + √3 est fausse : sin et cos ne valent pas 1 en même temps.
 
 T: Primitives | P: 1
 Q: Une primitive de f(x) = 1/(2x + 1) sur ]−1/2 ; +∞[ est :
@@ -476,14 +476,14 @@ Q: L'aire (en unités d'aire) entre la courbe de y = x², l'axe des abscisses et
 - 4/3
 E: Intégrale de 0 à 2 de x² dx = [x³/3] de 0 à 2 = 8/3.
 
-T: Logarithme | P: 1
-Q: L'équation ln(x) + ln(x − 1) = ln 2 a pour solution(s) :
-+ x = 2 seulement
-- x = 2 et x = −1
-- x = −1 seulement
-- x = 3
-- aucune solution
-E: Domaine : x > 1. ln(x(x − 1)) = ln 2 ⇒ x² − x − 2 = 0 ⇒ x = 2 ou x = −1 ; on rejette −1 (hors domaine).
+T: Logarithme (équation avec puissances) | P: 2 | CH: Logarithme
+Q: Dans ]0 ; +∞[, les solutions de l'équation x^(2x) = x^(x + 3) sont :
++ 1 et 3
+- 3 seulement
+- 0 et 3
+- 1 seulement
+- aucune
+E: On passe au logarithme : 2x·ln x = (x + 3)·ln x, soit (x − 3)·ln x = 0. Donc x = 3 ou ln x = 0, c'est-à-dire x = 1. Le piège est de simplifier par ln x sans étudier ln x = 0.
 
 T: Suites | P: 1.5
 Q: Soit uₙ = (n + 1)/(2n + 3). La suite (uₙ) converge vers :

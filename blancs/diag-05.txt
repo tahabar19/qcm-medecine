@@ -58,14 +58,14 @@ Q: L'activité en carbone 14 d'un bois ancien vaut 1/8 de celle d'un bois vivant
 - 2 865 ans
 E: 1/8 = (1/2)³ : il s'est écoulé 3 demi-vies, soit 3 × 5 730 ≈ 17 190 ans. Le calcul 8 × 5 730 est faux, car la décroissance est exponentielle et non linéaire.
 
-T: Propriétés d'une onde | P: 1 | CH: Ondes mécaniques | TY: cours
-Q: Une onde mécanique progressive :
-+ transporte de l'énergie sans transport global de matière
-- transporte de la matière
-- se propage dans le vide
-- a une célérité qui dépend de son amplitude
-- est transversale si la perturbation est parallèle à la direction de propagation
-E: Le milieu est perturbé localement puis revient à sa position : l'énergie se propage, pas la matière. Une onde mécanique a besoin d'un milieu matériel. Une onde est transversale quand la perturbation est perpendiculaire à la direction de propagation, longitudinale quand elle lui est parallèle.
+T: Onde transversale ou longitudinale | P: 1 | CH: Ondes mécaniques | TY: cours
+Q: Une onde mécanique est transversale lorsque :
++ la perturbation est perpendiculaire à la direction de propagation
+- la perturbation est parallèle à la direction de propagation
+- elle se propage dans le vide
+- elle transporte de la matière
+- sa célérité dépend de son amplitude
+E: Transversale : perturbation perpendiculaire à la propagation (corde, surface de l'eau). Longitudinale : perturbation parallèle (son, ressort comprimé).
 
 T: Inductance à partir de T₀ | P: 1.5 | CH: Circuits | TY: application
 Q: Un circuit LC idéal avec C = 1,0 µF oscille avec une période T₀ = 2,0 ms. L'inductance L vaut environ :

@@ -36,14 +36,14 @@ Q: Une cellule 2n = 46 subit la méiose. Chaque cellule fille obtenue en fin de 
 - 92 chromosomes
 E: La méiose I sépare les homologues (passage de 2n à n) ; la méiose II sépare les chromatides : 4 cellules à n = 23 chromosomes simples.
 
-T: Mitose | P: 1
-Q: La mitose produit :
-+ deux cellules génétiquement identiques à la cellule mère
-- quatre cellules haploïdes génétiquement différentes
-- deux cellules haploïdes
-- des gamètes
-- deux cellules ayant deux fois plus de chromosomes
-E: La mitose conserve le caryotype et l'information génétique (reproduction conforme), grâce à la réplication qui la précède.
+T: Mitose animale et végétale | P: 1 | CH: ADN
+Q: À la fin de la mitose, la division du cytoplasme se fait :
++ par étranglement chez la cellule animale et par formation d'une nouvelle paroi au centre chez la cellule végétale
+- par étranglement chez la cellule végétale et par formation d'une paroi chez la cellule animale
+- par étranglement dans les deux cas
+- avant la séparation des chromatides dans les deux cas
+- seulement chez la cellule animale : la cellule végétale garde deux noyaux
+E: La paroi rigide empêche la cellule végétale de s'étrangler : des vésicules se rassemblent à l'équateur et construisent une nouvelle paroi. Dans les deux cas, on obtient deux cellules filles identiques à la cellule mère.
 
 T: Réplication | P: 2
 Q: Des bactéries cultivées longtemps sur ¹⁵N (azote lourd) sont transférées sur ¹⁴N. Après 2 divisions, l'ADN extrait contient :
@@ -117,14 +117,14 @@ Q: Une personne est dite séropositive pour le VIH lorsque :
 - elle a été vaccinée contre le VIH
 E: La séropositivité est la présence d'anticorps spécifiques (tests ELISA puis Western Blot). Le stade SIDA vient plus tard, avec la chute des LT4.
 
-T: Greffe | P: 1.5
-Q: Le rejet d'une greffe d'organe entre deux personnes non apparentées est surtout dû :
-+ à la différence des molécules du CMH (HLA) entre donneur et receveur
-- à la différence des groupes sanguins Rhésus seulement
-- à l'absence de lymphocytes chez le receveur
-- à une infection bactérienne du greffon
-- à la production d'histamine par le greffon
-E: Les LT du receveur reconnaissent les molécules HLA du donneur comme étrangères (non-soi). On cherche des donneurs compatibles et on utilise des immunosuppresseurs.
+T: Greffe de moelle osseuse | P: 1.5 | CH: Immunologie
+Q: Un enfant est atteint d'un déficit immunitaire héréditaire grave. La greffe de moelle osseuse :
++ apporte des cellules souches qui donneront des lymphocytes fonctionnels ; le CMH du donneur doit être le plus proche possible de celui du receveur
+- apporte des anticorps qui protègent l'enfant toute sa vie
+- fonctionne avec n'importe quel donneur, car la moelle ne porte pas de CMH
+- modifie le génotype de toutes les cellules de l'enfant
+- remplace une vaccination, car elle contient l'antigène atténué
+E: Les cellules souches de la moelle osseuse sont à l'origine de toutes les cellules immunitaires. Si les CMH sont trop différents, il y a rejet, ou attaque du receveur par les lymphocytes greffés. Le donneur idéal est un frère ou une sœur au CMH identique.
 
 ## Physique
 C: Le cobalt 60 (t½ = 5,3 ans) d'une source médicale a une activité initiale A₀ = 4·10¹⁰ Bq.
@@ -203,14 +203,14 @@ Q: En régime permanent, la tension aux bornes de cette bobine (de résistance n
 E: u_L = L·di/dt + r·i ; en régime permanent di/dt = 0 et r = 0, donc u_L = 0.
 
 C: Un circuit LC idéal comporte L = 0,1 H et C = 10 µF ; le condensateur est initialement chargé.
-T: Circuit LC | P: 1.5
-Q: La période propre des oscillations est environ :
-+ 6,3 ms
-- 1 ms
-- 0,63 ms
-- 63 ms
-- 6,3 s
-E: T₀ = 2π√(LC) = 2π√(10⁻⁶) = 2π·10⁻³ s ≈ 6,3 ms.
+T: Circuit RLC entretenu | P: 1.5 | CH: Circuits LC
+Q: Dans la réalité, le circuit a une résistance R et les oscillations s'amortissent. On ajoute un générateur dont la tension est proportionnelle à l'intensité (u = k·i). Son rôle est :
++ de fournir à chaque instant l'énergie dissipée par effet Joule, pour garder une amplitude constante
+- d'augmenter la période propre du circuit
+- de supprimer la bobine du circuit
+- de charger le condensateur une seule fois
+- de transformer les oscillations en courant continu
+E: C'est l'entretien des oscillations. Avec k égal à la résistance totale du circuit, l'équation différentielle redevient celle du circuit LC idéal : les oscillations sont sinusoïdales, de période 2π√(LC).
 
 T: Circuit LC | P: 1
 Q: Dans ce circuit idéal (sans résistance) :
@@ -221,14 +221,14 @@ Q: Dans ce circuit idéal (sans résistance) :
 - les oscillations sont amorties
 E: E = ½Cu² + ½Li² = constante. Avec une résistance, on aurait des oscillations amorties (régime pseudo-périodique).
 
-T: Chute libre | P: 1.5
-Q: Une bille est lâchée sans vitesse d'une hauteur de 20 m (g = 10 m/s², frottements négligés). Elle atteint le sol au bout de :
-+ 2 s, avec une vitesse de 20 m/s
-- 4 s, avec une vitesse de 40 m/s
-- 2 s, avec une vitesse de 10 m/s
-- 1,4 s, avec une vitesse de 14 m/s
-- 20 s, avec une vitesse de 200 m/s
-E: h = ½gt² ⇒ t = √(2h/g) = √4 = 2 s ; v = g·t = 20 m/s.
+T: Lancer vertical (chute libre) | P: 1.5 | CH: Mécanique
+Q: On lance une balle verticalement vers le haut avec v₀ = 12 m/s (g = 10 m/s², frottements négligés). Elle atteint son point le plus haut au bout de :
++ 1,2 s, à 7,2 m au-dessus du point de lancement
+- 1,2 s, à 14,4 m au-dessus du point de lancement
+- 2,4 s, à 7,2 m au-dessus du point de lancement
+- 0,83 s, à 10 m au-dessus du point de lancement
+- 12 s, à 72 m au-dessus du point de lancement
+E: Au sommet, v = v₀ − g·t = 0, donc t = 12/10 = 1,2 s. Hauteur : h = v₀²/(2g) = 144/20 = 7,2 m.
 
 C: Un oscillateur horizontal est formé d'un ressort (k = 20 N/m) et d'un solide (m = 200 g). On l'écarte de 5 cm puis on le lâche sans vitesse (π ≈ 3,14).
 T: Oscillateur mécanique | P: 1
@@ -269,14 +269,14 @@ Q: Le réactif limitant et l'avancement maximal sont :
 - les deux ; x_max = 4,0·10⁻³ mol
 E: I⁻ : 10⁻² − 2x = 0 ⇒ x = 5·10⁻³ ; S₂O₈²⁻ : 4·10⁻³ − x = 0 ⇒ x = 4·10⁻³ mol, plus petit : c'est S₂O₈²⁻ qui limite.
 
-T: Temps de demi-réaction | P: 1
-Q: Le temps de demi-réaction t½ est la durée au bout de laquelle :
-+ l'avancement atteint la moitié de sa valeur finale
-- la moitié du temps total de réaction est écoulée
-- la vitesse de réaction est maximale
-- tout le réactif limitant a disparu
-- la concentration de I₂ est égale à celle de I⁻
-E: x(t½) = x_f/2. On le lit sur la courbe x = f(t) ; il permet de choisir une méthode de suivi adaptée.
+T: Oxydoréduction (ions spectateurs) | P: 1 | CH: Oxydoréduction
+Q: Les ions I⁻ viennent d'une solution d'iodure de potassium (K⁺ + I⁻) et les ions S₂O₈²⁻ d'une solution de peroxodisulfate de sodium (2 Na⁺ + S₂O₈²⁻). Les ions spectateurs sont :
++ K⁺ et Na⁺
+- I⁻ et S₂O₈²⁻
+- K⁺ et I⁻
+- SO₄²⁻ et Na⁺
+- aucun : tous les ions réagissent
+E: Couples mis en jeu : S₂O₈²⁻/SO₄²⁻ et I₂/I⁻. K⁺ et Na⁺ ne participent pas à l'échange d'électrons : ils n'apparaissent pas dans l'équation.
 
 T: Facteurs cinétiques | P: 1
 Q: Si l'on réalise la même expérience à une température plus élevée :
@@ -360,14 +360,14 @@ Q: Quelques gouttes d'acide sulfurique concentré ajoutées au mélange acide + 
 - diminuent la constante d'équilibre
 E: H⁺ est un catalyseur : l'équilibre est atteint plus vite, mais la composition finale (K) ne change pas.
 
-T: Classe de l'alcool | P: 1
-Q: Pour un mélange équimolaire acide + alcool tertiaire, le rendement de l'estérification est environ :
-+ 5 %
-- 67 %
-- 60 %
-- 90 %
-- 100 %
-E: Rendements usuels : alcool primaire 67 %, secondaire 60 %, tertiaire 5 %.
+T: Nomenclature (ester ramifié) | P: 1.5 | CH: Esters
+Q: L'ester (CH₃)₂CH–COO–CH₃ s'appelle :
++ 2-méthylpropanoate de méthyle
+- éthanoate de 2-méthylpropyle
+- butanoate de méthyle
+- méthanoate de 2-méthylpropyle
+- 2-méthylpropanoate d'éthyle
+E: Côté C=O : (CH₃)₂CH–COO vient de l'acide 2-méthylpropanoïque. Côté oxygène : –CH₃ vient du méthanol. L'ester est le 2-méthylpropanoate de méthyle.
 
 T: Nomenclature | P: 1
 Q: Le nom de CH₃–CH₂–COOH est :
@@ -415,14 +415,14 @@ Q: Les solutions dans ℂ de z³ = 1 :
 - sont toutes réelles
 E: 1, e^(2iπ/3), e^(4iπ/3) : 1 + j + j² = 0. Leurs images forment un triangle équilatéral.
 
-T: Rotation | P: 1.5
-Q: L'image du point d'affixe 1 + i par la rotation de centre O et d'angle π/2 a pour affixe :
-+ −1 + i
-- 1 − i
-- −1 − i
-- i
-- 2i
-E: z' = e^(iπ/2)·z = i(1 + i) = i − 1.
+T: Transformation du plan complexe | P: 1.5 | CH: Nombres complexes
+Q: La transformation qui associe au point M(z) le point M'(z') tel que z' − 1 = 3(z − 1) est :
++ l'homothétie de centre A(1) et de rapport 3
+- la translation de vecteur d'affixe 3
+- la rotation de centre A(1) et d'angle 3
+- l'homothétie de centre O et de rapport 3
+- la rotation de centre O et d'angle π/3
+E: z' − ω = k(z − ω), avec k réel : homothétie de centre ω et de rapport k. Translation : z' = z + b. Rotation : z' − ω = e^(iθ)(z − ω).
 
 T: Limites | P: 1
 Q: lim (x → +∞) x·e^(−x) est égale à :
@@ -433,14 +433,14 @@ Q: lim (x → +∞) x·e^(−x) est égale à :
 - e
 E: x·e^(−x) = x/eˣ → 0 (croissances comparées).
 
-T: Limites | P: 1
-Q: lim (x → 0⁺) x·ln x est égale à :
-+ 0
-- −∞
+T: Limites (racine carrée) | P: 1.5 | CH: Limites
+Q: lim (x → 0) (√(4 + x) − 2)/x est égale à :
++ 1/4
+- 0
+- 1/2
 - +∞
-- 1
-- −1
-E: Limite usuelle : x·ln x → 0 quand x → 0⁺.
+- 2
+E: On multiplie par l'expression conjuguée : ((4 + x) − 4)/(x(√(4 + x) + 2)) = 1/(√(4 + x) + 2), qui tend vers 1/4. C'est aussi le nombre dérivé de √x en 4.
 
 T: Limites | P: 1
 Q: lim (x → 2) (x² − 4)/(x − 2) est égale à :
@@ -451,23 +451,23 @@ Q: lim (x → 2) (x² − 4)/(x − 2) est égale à :
 - elle n'existe pas
 E: (x² − 4)/(x − 2) = x + 2 pour x ≠ 2, qui tend vers 4.
 
-T: Dérivation | P: 1
-Q: La dérivée de f(x) = e^(x²) est :
-+ 2x·e^(x²)
-- e^(x²)
-- x²·e^(x² − 1)
-- 2e^(x²)
-- e^(2x)
-E: (e^u)' = u'·e^u avec u = x², u' = 2x.
+T: Linéarisation (complexes) | P: 1.5 | CH: Nombres complexes
+Q: En utilisant cos x = (e^(ix) + e^(−ix))/2, on obtient pour tout réel x :
++ cos²x = (1 + cos 2x)/2
+- cos²x = (1 − cos 2x)/2
+- cos²x = cos 2x
+- cos²x = (cos 2x)/2
+- cos²x = 1 + cos 2x
+E: cos²x = (e^(2ix) + 2 + e^(−2ix))/4 = (2cos 2x + 2)/4 = (1 + cos 2x)/2. La forme (1 − cos 2x)/2 est celle de sin²x. Ces formules servent à calculer ∫cos²x dx.
 
-T: Tangente | P: 1.5
-Q: L'équation de la tangente à la courbe de y = ln x au point d'abscisse 1 est :
-+ y = x − 1
-- y = x
-- y = x + 1
-- y = 1
-- y = −x + 1
-E: y = f'(1)(x − 1) + f(1) = 1·(x − 1) + 0.
+T: Tangente parallèle à une droite | P: 1.5 | CH: Dérivation
+Q: Le nombre de points de la courbe de f(x) = x³ − 2x où la tangente est parallèle à la droite y = x est :
++ 2
+- 0
+- 1
+- 3
+- une infinité
+E: La tangente est parallèle à y = x si f'(x) = 1 : 3x² − 2 = 1, donc x² = 1 et x = ±1. Il y a deux points : (1 ; −1) et (−1 ; 1).
 
 T: Intégrales | P: 1
 Q: L'intégrale de 0 à ln 2 de eˣ dx vaut :
@@ -496,20 +496,20 @@ Q: Si uₙ = 3 × 2ⁿ, alors u₅ vaut :
 - 243
 E: 3 × 2⁵ = 3 × 32 = 96.
 
-T: Probabilités | P: 1.5
-Q: On lance deux dés équilibrés. La probabilité que la somme des faces soit égale à 7 est :
-+ 1/6
-- 7/36
-- 1/12
-- 1/36
-- 5/36
-E: 6 couples favorables sur 36 : (1,6), (2,5), (3,4), (4,3), (5,2), (6,1).
+T: Probabilités (événements indépendants) | P: 1 | CH: Probabilités
+Q: Trois événements indépendants ont pour probabilités 1/2, 1/3 et 1/4. La probabilité qu'ils se réalisent tous les trois est :
++ 1/24
+- 13/12
+- 1/9
+- 1/4
+- 23/24
+E: Pour des événements indépendants, on multiplie : 1/2 × 1/3 × 1/4 = 1/24. Additionner donnerait 13/12, impossible car supérieur à 1.
 
-T: Plan dans l'espace | P: 1.5
-Q: Le plan passant par A(1, 1, 1) et de vecteur normal n(1, −1, 2) a pour équation :
-+ x − y + 2z − 2 = 0
-- x − y + 2z = 0
-- x + y + z − 3 = 0
-- x − y + 2z + 2 = 0
-- 2x − y + z − 2 = 0
-E: x − y + 2z + d = 0 ; A ∈ P : 1 − 1 + 2 + d = 0 ⇒ d = −2.
+T: Ensemble de points de l'espace (sphère) | P: 1.5 | CH: Géométrie
+Q: A et B sont deux points distincts de l'espace. L'ensemble des points M tels que le produit scalaire MA·MB soit nul est :
++ la sphère de diamètre [AB]
+- la sphère de centre A et de rayon AB
+- le plan médiateur de [AB]
+- la droite (AB)
+- le segment [AB]
+E: MA·MB = 0 signifie que M = A, M = B ou que le triangle AMB est rectangle en M : M est sur la sphère de diamètre [AB]. Le plan médiateur est l'ensemble MA = MB.

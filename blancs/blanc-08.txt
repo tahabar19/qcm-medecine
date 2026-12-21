@@ -1,4 +1,4 @@
-TITRE: Concours blanc n°8 — populations, allergie, satellites, fusion, RL avec r, Beer-Lambert, oxydoréduction
+TITRE: Concours blanc n°8 — populations, allergie, équilibre radioactif, fusion, RL avec r, dosage du diiode, oxydoréduction
 ## SVT
 T: Allèle létal | P: 1.5
 Q: Chez la souris, le croisement de deux souris jaunes donne toujours 2/3 de jaunes et 1/3 de grises. On en déduit que :
@@ -27,23 +27,23 @@ Q: Le gène du système ABO possède 3 allèles (A, B, O). Le nombre de génotyp
 - 8
 E: Homozygotes : AA, BB, OO (3) ; hétérozygotes : AB, AO, BO (3). Total 6, pour 4 phénotypes.
 
-T: Hardy-Weinberg | P: 1
-Q: La loi de Hardy-Weinberg s'applique à une population :
-+ de grand effectif, panmictique, sans mutation, sans sélection et sans migration
-- de petit effectif, soumise à la sélection
-- où les individus choisissent leur partenaire selon leur phénotype
-- soumise à de fortes migrations
-- dans laquelle apparaissent de nombreuses mutations
-E: C'est une population théorique idéale : les fréquences alléliques et génotypiques restent constantes d'une génération à l'autre.
+T: Définition de l'espèce | P: 1 | CH: Génétique des populations
+Q: Deux populations appartiennent à la même espèce lorsque leurs individus :
++ peuvent se reproduire entre eux et donner une descendance fertile
+- se ressemblent, même si leur descendance est stérile
+- vivent dans la même région
+- ont exactement le même génotype
+- ont la même taille et la même couleur
+E: Le critère principal est l'interfécondité avec une descendance fertile. La ressemblance ne suffit pas : l'âne et la jument se croisent, mais le mulet est stérile ; ce sont donc deux espèces différentes.
 
-T: Dérive génétique | P: 1
-Q: La dérive génétique :
-+ modifie au hasard les fréquences alléliques, surtout dans les petites populations
-- favorise toujours les allèles avantageux
-- n'agit que dans les très grandes populations
-- crée de nouveaux allèles
-- maintient les fréquences alléliques constantes
-E: Elle est due au hasard de l'échantillonnage des gamètes ; elle peut fixer ou faire disparaître un allèle, sans lien avec son intérêt adaptatif.
+T: Sélection naturelle | P: 1.5 | CH: Génétique des populations
+Q: L'allèle HbS de la drépanocytose est plus fréquent dans les régions où le paludisme sévit, car les hétérozygotes HbA//HbS y résistent mieux au paludisme. Ce facteur d'évolution est :
++ la sélection naturelle
+- la dérive génétique
+- la mutation dirigée par le milieu
+- la panmixie
+- la migration
+E: Dans ce milieu, les hétérozygotes survivent mieux et transmettent davantage leurs allèles : la fréquence de HbS se maintient à un niveau élevé. Le milieu trie les phénotypes ; il ne provoque pas la mutation.
 
 T: Mutation | P: 1
 Q: Le facteur de l'évolution qui crée de nouveaux allèles est :
@@ -63,14 +63,14 @@ Q: Lors d'un sprint de 30 secondes, l'ATP du muscle est surtout régénéré par
 - la synthèse de glycogène
 E: Les voies anaérobies sont rapides : la phosphocréatine (quelques secondes), puis la glycolyse et la fermentation lactique. La respiration domine dans les efforts longs.
 
-T: Sarcomère | P: 1.5
-Q: Lors de la contraction d'un sarcomère :
-+ la bande H et la bande I raccourcissent, la bande A garde la même longueur
-- la bande A raccourcit
-- les filaments d'actine raccourcissent
-- les filaments de myosine raccourcissent
-- toutes les bandes gardent la même longueur
-E: Les filaments ne changent pas de longueur : l'actine glisse entre les myosines, ce qui rapproche les stries Z.
+T: Secousse musculaire (myogramme) | P: 1 | CH: Muscle
+Q: Sur le myogramme d'une secousse musculaire isolée, on observe dans l'ordre :
++ un temps de latence, une phase de contraction, puis une phase de relâchement plus longue
+- une phase de relâchement, puis une phase de contraction
+- une phase de contraction immédiate, sans temps de latence
+- un plateau continu sans relâchement
+- plusieurs contractions fusionnées
+E: Après une excitation efficace, il y a un court temps de latence, puis la tension augmente (contraction) et diminue plus lentement (relâchement). Le plateau continu correspond au tétanos parfait, obtenu avec des excitations rapprochées.
 
 T: Immunodéficience | P: 1
 Q: Au stade SIDA, les maladies opportunistes apparaissent principalement parce que :
@@ -81,14 +81,14 @@ Q: Au stade SIDA, les maladies opportunistes apparaissent principalement parce q
 - le virus devient bactérien
 E: Les LT4 sont au centre de la coopération (IL2) : sans eux, ni les LB ni les LT8 ne sont efficacement activés.
 
-T: Allergie | P: 1.5
-Q: Lors d'une réaction allergique immédiate (deuxième contact avec l'allergène) :
-+ l'allergène se fixe sur des IgE portées par les mastocytes, qui libèrent de l'histamine
-- les LTc détruisent l'allergène
-- les IgG neutralisent l'allergène sans symptôme
-- les macrophages libèrent de l'interleukine 2
-- aucun anticorps n'intervient
-E: Premier contact : sensibilisation (production d'IgE qui se fixent sur les mastocytes). Deuxième contact : dégranulation (histamine) → vasodilatation, œdème, bronchoconstriction.
+T: Allergie (sensibilisation) | P: 1.5 | CH: Immunologie
+Q: Lors du premier contact avec un allergène (phase de sensibilisation) :
++ des plasmocytes produisent des IgE, qui se fixent sur les mastocytes, sans symptômes
+- les mastocytes libèrent aussitôt de l'histamine, ce qui déclenche la crise
+- les LT8 détruisent les mastocytes
+- l'allergène détruit les lymphocytes T4
+- des IgG se fixent sur les globules rouges et les font éclater
+E: Au premier contact, l'organisme se sensibilise : il produit des IgE qui se fixent sur les mastocytes. C'est au deuxième contact que l'allergène se lie à ces IgE et provoque la libération d'histamine, donc les symptômes.
 
 T: Sérothérapie | P: 1
 Q: La sérothérapie consiste à injecter :
@@ -108,14 +108,14 @@ Q: La vaccination provoque :
 - la destruction des lymphocytes
 E: Le vaccin (antigène inoffensif) déclenche une réponse primaire ; une infection ultérieure déclenche une réponse secondaire rapide.
 
-T: Soi et non-soi | P: 1
-Q: Les marqueurs du soi présents sur toutes les cellules nucléées sont :
-+ les molécules du CMH I (HLA)
-- les anticorps
-- les molécules du CMH II uniquement
-- les antigènes des groupes sanguins uniquement
-- les interleukines
-E: Le CMH I est présent sur toutes les cellules nucléées ; le CMH II seulement sur les cellules présentatrices de l'antigène (macrophages, LB…).
+T: Gènes du CMH | P: 1.5 | CH: Immunologie
+Q: Deux personnes non apparentées ont presque toujours des molécules du CMH différentes, car les gènes du CMH :
++ possèdent de très nombreux allèles, codominants, et sont portés par le chromosome 6
+- sont portés par le chromosome Y
+- n'existent que sous deux allèles, A et B
+- sont modifiés à chaque infection
+- ne sont exprimés que par les globules rouges
+E: Plusieurs gènes, chacun avec de nombreux allèles codominants : le nombre de combinaisons est immense. Comme ces gènes sont liés (chromosome 6), ils sont transmis en bloc : deux frères ou sœurs ont 1 chance sur 4 d'avoir le même CMH.
 
 T: Immunité innée | P: 1
 Q: La réaction inflammatoire et la phagocytose sont des réponses :
@@ -127,33 +127,32 @@ Q: La réaction inflammatoire et la phagocytose sont des réponses :
 E: Elles font intervenir des cellules qui reconnaissent des motifs communs aux microbes (macrophages, granulocytes) et ne s'améliorent pas d'une exposition à l'autre.
 
 ## Physique
-C: Données : G = 6,67·10⁻¹¹ N·m²·kg⁻² ; masse de la Terre M = 6·10²⁴ kg ; rayon de la Terre R = 6 400 km.
-T: Satellites | P: 1
-Q: Un satellite géostationnaire :
-+ tourne dans le plan de l'équateur, dans le même sens que la Terre, avec une période de 24 h environ
-- tourne autour des pôles avec une période de 24 h
-- est immobile dans le référentiel géocentrique
-- a une altitude d'environ 400 km
-- a une période de 12 h
-E: Il paraît immobile pour un observateur terrestre ; son altitude est d'environ 36 000 km.
+T: Équilibre radioactif | P: 2 | CH: Radioactivité
+Q: Dans un minerai très ancien, l'uranium 238 (t½ = 4,5·10⁹ ans) et le radium 226 de sa famille (t½ = 1 600 ans) ont la même activité. Le rapport N(Ra)/N(U) des nombres de noyaux vaut environ :
++ 3,6·10⁻⁷
+- 2,8·10⁶
+- 1
+- 3,6·10⁻⁴
+- 7,2·10⁻⁷
+E: Activités égales : λ(U)·N(U) = λ(Ra)·N(Ra). Donc N(Ra)/N(U) = λ(U)/λ(Ra) = t½(Ra)/t½(U) = 1 600/4,5·10⁹ ≈ 3,6·10⁻⁷. Le noyau à vie courte est le moins abondant.
 
-T: Satellites | P: 2
-Q: La vitesse d'un satellite en orbite circulaire de rayon r = 7 000 km est environ :
-+ 7,6 km/s
-- 3,1 km/s
-- 11,2 km/s
-- 76 km/s
-- 0,76 km/s
-E: v = √(GM/r) = √(6,67·10⁻¹¹ × 6·10²⁴ / 7·10⁶) ≈ 7,6·10³ m/s.
+T: Chute libre de deux billes | P: 2 | CH: Mécanique
+Q: On lâche une bille A sans vitesse d'un pont très haut, puis une bille B du même point 1 s plus tard (g = 10 m/s², frottements négligés). 3 s après le départ de A, la distance entre les deux billes est :
++ 25 m
+- 5 m
+- 10 m
+- 20 m
+- 45 m
+E: A est tombée de ½ × 10 × 3² = 45 m. B, lâchée depuis 2 s, est tombée de ½ × 10 × 2² = 20 m. Distance : 45 − 20 = 25 m. La distance augmente avec le temps.
 
-T: Troisième loi de Kepler | P: 1.5
-Q: Si le rayon de l'orbite d'un satellite est multiplié par 4, sa période de révolution est :
-+ multipliée par 8
-- multipliée par 4
-- multipliée par 16
-- multipliée par 2
-- inchangée
-E: T²/r³ = constante ⇒ T ∝ r^(3/2) = 4^(3/2) = 8.
+T: Tension aux bornes d'une bobine | P: 2 | CH: Dipôle RL
+Q: Une bobine (L = 50 mH, r = 10 Ω) est traversée par un courant d'intensité i(t) = 2 − 100·t (i en A, t en s). La tension à ses bornes à t = 0, en convention récepteur, vaut :
++ 15 V
+- 20 V
+- 25 V
+- 5 V
+- −5 V
+E: u = r·i + L·di/dt. À t = 0, i = 2 A et di/dt = −100 A/s : u = 10 × 2 + 0,05 × (−100) = 20 − 5 = 15 V. Le signe de di/dt est le piège.
 
 T: Fusion nucléaire | P: 1
 Q: Dans la réaction ²₁H + ³₁H → ⁴₂He + X, la particule X est :
@@ -201,14 +200,14 @@ Q: En régime permanent, la tension aux bornes de la bobine vaut :
 - 0,1 V
 E: u_L = L·di/dt + r·i = 0 + 10 × 0,1 = 1 V (la bobine se comporte comme une résistance r).
 
-T: Dispersion | P: 1
-Q: Un prisme décompose la lumière blanche parce que :
-+ l'indice du verre dépend de la fréquence de la radiation (le violet est le plus dévié)
-- le rouge est plus dévié que le violet
-- la fréquence change dans le verre
-- le verre absorbe le blanc
-- la lumière se diffracte sur l'arête du prisme
-E: Le verre est dispersif : n est plus grand pour le violet que pour le rouge, donc la réfraction est plus forte pour le violet.
+T: Résonance mécanique (oscillateur) | P: 1 | CH: Oscillateurs
+Q: Un excitateur impose des oscillations à un pendule élastique faiblement amorti. L'amplitude des oscillations est maximale (résonance) lorsque :
++ la fréquence de l'excitateur est voisine de la fréquence propre du pendule
+- la fréquence de l'excitateur est nulle
+- la fréquence de l'excitateur est très supérieure à la fréquence propre
+- l'amortissement est très fort
+- la masse du pendule est nulle
+E: L'excitateur impose sa fréquence au résonateur. La résonance a lieu quand cette fréquence est proche de la fréquence propre du résonateur. Plus l'amortissement est faible, plus la résonance est aiguë.
 
 T: Ondes lumineuses | P: 1
 Q: Parmi ces radiations visibles, celle qui a la plus grande fréquence est :
@@ -237,16 +236,16 @@ Q: Cette onde traverse une ouverture de largeur 1 cm. On observe :
 - une onde qui s'arrête
 E: Quand a ≤ λ (ou du même ordre), l'onde se propage dans toutes les directions après l'ouverture. La fréquence et λ ne changent pas.
 
-T: Deuxième loi de Newton | P: 1.5
-Q: Une personne de 60 kg est dans un ascenseur qui monte avec une accélération de 2 m/s² (g = 10 m/s²). Le plancher exerce sur elle une force de :
-+ 720 N
-- 600 N
-- 480 N
-- 120 N
-- 60 N
-E: R − mg = m·a ⇒ R = m(g + a) = 60 × 12 = 720 N : la personne se sent plus lourde.
+T: Lois de Newton (actions réciproques) | P: 2 | CH: Mécanique
+Q: Une personne de 60 kg est dans un ascenseur qui monte avec une accélération de 2 m/s² vers le haut (g = 10 m/s²). La force exercée par la personne sur le plancher est :
++ de 720 N, vers le bas
+- de 720 N, vers le haut
+- de 600 N, vers le bas
+- de 480 N, vers le bas
+- de 120 N, vers le haut
+E: Deuxième loi : R − m·g = m·a, donc R = 60 × (10 + 2) = 720 N, vers le haut (plancher sur personne). Troisième loi : la personne exerce sur le plancher une force de même valeur et de sens opposé.
 
-T: Mouvement circulaire uniforme | P: 1
+T: Mouvement circulaire uniforme | P: 1 | CH: Mécanique
 Q: Une voiture prend un virage de rayon 50 m à la vitesse constante de 10 m/s. Son accélération est :
 + 2 m/s², dirigée vers le centre du virage
 - 0 m/s², car la vitesse est constante
@@ -256,24 +255,24 @@ Q: Une voiture prend un virage de rayon 50 m à la vitesse constante de 10 m/s. 
 E: Mouvement circulaire uniforme : accélération normale (centripète) a = v²/r = 100/50 = 2 m/s².
 
 ## Chimie
-C: Une solution de diiode de concentration 2,0·10⁻³ mol/L a une absorbance A = 0,60 (loi de Beer-Lambert : A = k·c).
-T: Spectrophotométrie | P: 1.5
-Q: Une solution de diiode d'absorbance 0,45 (mêmes conditions) a une concentration de :
-+ 1,5·10⁻³ mol/L
-- 2,7·10⁻³ mol/L
-- 1,5·10⁻² mol/L
-- 0,75·10⁻³ mol/L
-- 3,0·10⁻³ mol/L
-E: k = 0,60/2·10⁻³ = 300 L/mol ; c = A/k = 0,45/300 = 1,5·10⁻³ mol/L.
+C: Un antiseptique porte l'étiquette « polyvidone iodée : 9,5 g pour 100 mL » (M = 2 400 g/mol ; une molécule libère une molécule de I₂). On le dilue 10 fois, puis on dose 20 mL de la solution diluée par du thiosulfate à 0,010 mol/L : I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻. L'équivalence est obtenue pour 16 mL.
+T: Dosage d'oxydoréduction (diiode) | P: 1.5 | CH: Oxydoréduction
+Q: La concentration en I₂ de la solution diluée vaut :
++ 4,0·10⁻³ mol/L
+- 8,0·10⁻³ mol/L
+- 1,6·10⁻² mol/L
+- 4,0·10⁻² mol/L
+- 2,0·10⁻³ mol/L
+E: n(I₂) = n(S₂O₃²⁻)/2 = 0,010 × 16·10⁻³ / 2 = 8,0·10⁻⁵ mol dans 20 mL, soit C = 8,0·10⁻⁵/0,020 = 4,0·10⁻³ mol/L. Le facteur 2 vient de l'équation.
 
-T: Spectrophotométrie | P: 1
-Q: Le suivi d'une réaction par spectrophotométrie est possible si :
-+ une des espèces de la réaction est colorée (absorbe la lumière)
-- la réaction produit des ions
-- la réaction produit un gaz
-- toutes les espèces sont incolores
-- la réaction est totale
-E: L'absorbance est proportionnelle à la concentration de l'espèce colorée (par exemple I₂, jaune-brun).
+T: Contrôle d'une étiquette | P: 2 | CH: Calculs de base
+Q: On en déduit que l'antiseptique du flacon contient :
++ 9,6 g de polyvidone iodée pour 100 mL : l'étiquette est correcte
+- 0,96 g pour 100 mL : l'étiquette est fausse
+- 96 g pour 100 mL : l'étiquette est fausse
+- 4,8 g pour 100 mL : l'étiquette est fausse
+- 19,2 g pour 100 mL : l'étiquette est fausse
+E: Avant dilution : C₀ = 10 × 4,0·10⁻³ = 0,040 mol/L. Concentration massique : 0,040 × 2 400 = 96 g/L, soit 9,6 g pour 100 mL. L'écart avec 9,5 g est d'environ 1 %.
 
 C: On dose 20 mL d'une solution d'ions Fe²⁺ par une solution de permanganate de potassium à 0,02 mol/L. Réaction : MnO₄⁻ + 5Fe²⁺ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H₂O. L'équivalence est obtenue pour V_E = 10 mL.
 T: Dosage d'oxydoréduction | P: 1
@@ -457,14 +456,14 @@ Q: Sur ]1 ; +∞[, la dérivée de f(x) = ln(ln x) est :
 - x·ln x
 E: (ln u)' = u'/u avec u = ln x et u' = 1/x.
 
-T: Domaine de définition | P: 1
-Q: Le domaine de définition de f(x) = ln(x² − 1) est :
-+ ]−∞ ; −1[ ∪ ]1 ; +∞[
+T: Domaine de définition | P: 1.5 | CH: Logarithme
+Q: Le domaine de définition de f(x) = eˣ·ln(1 − 1/x) est :
++ ]−∞ ; 0[ ∪ ]1 ; +∞[
+- ]0 ; 1[
 - ]1 ; +∞[
-- ]−1 ; 1[
-- ℝ
+- ℝ privé de 0
 - ]0 ; +∞[
-E: Il faut x² − 1 > 0 ⇔ |x| > 1.
+E: Il faut 1 − 1/x = (x − 1)/x > 0 : x − 1 et x de même signe, donc x < 0 ou x > 1.
 
 T: Suites récurrentes | P: 1.5
 Q: Soit u₀ = 0 et uₙ₊₁ = √(2 + uₙ). La suite (uₙ), croissante et majorée par 2, converge vers :
@@ -502,11 +501,11 @@ Q: La sphère de centre O(0, 0, 0) et de rayon 3, et le plan d'équation z = 3 :
 - sont confondus
 E: La distance de O au plan est 3, égale au rayon : le plan est tangent à la sphère.
 
-T: Droites de l'espace | P: 1
-Q: La droite (AB), avec A(1, 2, 3) et B(2, 4, 6) :
-+ passe par l'origine O
-- est parallèle à l'axe des x
-- est perpendiculaire au vecteur (1, 2, 3)
-- est contenue dans le plan z = 0
-- ne passe pas par O
-E: Vecteur AB(1, 2, 3) = vecteur OA : O, A et B sont alignés. Représentation : (t, 2t, 3t).
+T: Espace : aire d'un triangle | P: 2 | CH: Géométrie
+Q: Dans un repère orthonormé, AB(1 ; 2 ; 2) et AC(2 ; 1 ; −2). L'aire du triangle ABC vaut (unités d'aire) :
++ 9/2
+- 9
+- 3
+- 0
+- 9/4
+E: AB ∧ AC = (2×(−2) − 2×1 ; 2×2 − 1×(−2) ; 1×1 − 2×2) = (−6 ; 6 ; −3), de norme √(36 + 36 + 9) = 9. Aire = ½·‖AB ∧ AC‖ = 9/2.

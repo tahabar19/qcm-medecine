@@ -76,14 +76,14 @@ Q: Le phénomène de diffraction de la lumière est d'autant plus marqué que :
 - l'écran est proche
 E: θ = λ/a : l'écart angulaire augmente quand a diminue ou quand λ augmente. La diffraction devient visible quand a est de l'ordre de λ, ou quelques centaines de fois λ.
 
-T: Vitesse d'un satellite | P: 1.5 | CH: Satellites | TY: application
-Q: Un satellite tourne autour de la Terre à 1 600 km d'altitude (R_Terre = 6 400 km ; G·M = 4,0×10¹⁴ m³·s⁻²). Sa vitesse vaut environ :
-+ 7,1 km/s
-- 7,9 km/s
-- 5,0 km/s
-- 224 m/s
-- 50 km/s
-E: r = R + h = 8 000 km = 8,0×10⁶ m. v = √(GM/r) = √(5,0×10⁷) ≈ 7,1×10³ m/s. Oublier l'altitude (r = R) donne 7,9 km/s, et oublier de convertir les km donne 224 m/s.
+T: Freinage | P: 1.5 | CH: Mécanique | TY: application
+Q: Une voiture roule à 20 m/s. Elle freine avec une décélération constante et s'arrête après 40 m. La valeur de la décélération et la durée du freinage sont :
++ 5 m/s² et 4 s
+- 5 m/s² et 2 s
+- 10 m/s² et 4 s
+- 0,5 m/s² et 40 s
+- 2,5 m/s² et 8 s
+E: 0 − v₀² = −2·a·d, donc a = 400/(2 × 40) = 5 m/s². Durée : t = v₀/a = 20/5 = 4 s. On vérifie : vitesse moyenne 10 m/s × 4 s = 40 m.
 
 C: Enregistrement x(t) d'un pendule élastique : amplitude 4 cm ; 10 oscillations complètes en 2 s ; à t = 0, x = 0 et le mobile part vers les x négatifs.
 T: Équation horaire à partir d'un enregistrement | P: 2 | CH: Oscillateurs | TY: document
@@ -123,24 +123,24 @@ Q: Pendant une électrolyse à intensité constante I, de durée Δt, la quantit
 - Q = Δt/I et n(e⁻) = Q·F
 E: Q (en C) = I (en A) × Δt (en s). F = 96 500 C/mol est la charge d'une mole d'électrons, donc n(e⁻) = Q/F.
 
-T: Masse à peser (hydrate) | P: 1.5 | CH: Calculs de base | TY: application
-Q: Pour préparer 250 mL d'une solution de sulfate de cuivre à 0,10 mol/L, on dispose de sulfate de cuivre pentahydraté CuSO₄·5H₂O (M = 249,7 g/mol ; M(CuSO₄) = 159,6 g/mol). Il faut peser environ :
-+ 6,2 g
-- 4,0 g
-- 25 g
-- 62 g
-- 0,62 g
-E: n = 0,10 × 0,250 = 0,025 mol. On pèse le solide hydraté : m = 0,025 × 249,7 ≈ 6,2 g. Avec la masse molaire du sel anhydre, on trouverait 4,0 g, ce qui est faux puisque le solide pesé contient de l'eau.
+T: Réactif limitant (volumes et concentrations) | P: 1.5 | CH: Calculs de base | TY: application
+Q: On mélange 50 mL de solution d'ions I⁻ à 0,10 mol/L et 20 mL de solution d'ions S₂O₈²⁻ à 0,20 mol/L. Pour 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻, réaction totale :
++ I⁻ est limitant et x_max = 2,5 mmol
+- S₂O₈²⁻ est limitant et x_max = 4,0 mmol
+- I⁻ est limitant et x_max = 5,0 mmol
+- S₂O₈²⁻ est limitant et x_max = 2,0 mmol
+- les réactifs sont en proportions stœchiométriques et x_max = 5,0 mmol
+E: n(I⁻) = 5,0 mmol et n(S₂O₈²⁻) = 4,0 mmol. I⁻ : x ≤ 5,0/2 = 2,5 mmol. S₂O₈²⁻ : x ≤ 4,0 mmol. Le plus petit l'emporte : I⁻ est limitant. Piège : ne pas oublier le coefficient 2.
 
-C: Enthalpies standard de formation, en kJ/mol : CH₄(g) : −75 ; CO₂(g) : −393 ; H₂O(l) : −286 ; O₂(g) : 0.
-T: Enthalpie de combustion | P: 1.5 | CH: Thermochimie | TY: document
-Q: L'enthalpie de combustion du méthane, CH₄ + 2O₂ → CO₂ + 2H₂O(l), vaut :
-+ −890 kJ/mol
-- −604 kJ/mol
-- −1 040 kJ/mol
-- +890 kJ/mol
-- −754 kJ/mol
-E: ΔH = Σ ΔfH(produits) − Σ ΔfH(réactifs) = [−393 + 2 × (−286)] − [−75 + 0] = −965 + 75 = −890 kJ/mol. Oublier le 2 de H₂O donne −604, et se tromper de signe pour CH₄ donne −1 040.
+C: Trois réactions, avec ΔH en kJ/mol et ΔS en kJ·mol⁻¹·K⁻¹. Réaction 1 : ΔH = −50 et ΔS = +0,10. Réaction 2 : ΔH = +50 et ΔS = −0,10. Réaction 3 : ΔH = −60 et ΔS = −0,20.
+T: Comparer trois réactions | P: 1.5 | CH: Thermochimie | TY: document
+Q: À 400 K, la ou les réactions spontanées sont :
++ la réaction 1 seulement
+- les réactions 1 et 3
+- la réaction 3 seulement
+- les réactions 2 et 3
+- les trois réactions
+E: ΔG = ΔH − TΔS. Réaction 1 : −50 − 40 = −90. Réaction 2 : +50 + 40 = +90. Réaction 3 : −60 + 80 = +20. Seule la réaction 1 a ΔG < 0. Être exothermique ne suffit pas.
 
 ## Maths
 T: Suites bornées | P: 1.5 | CH: Suites | TY: piège

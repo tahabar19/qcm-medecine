@@ -36,14 +36,14 @@ Q: Chez les eucaryotes, la maturation de l'ARN pré-messager consiste notamment 
 - dupliquer l'ARN avant sa sortie du noyau
 E: Épissage : les introns (non codants) sont retirés dans le noyau ; l'ARNm mature ne contient que les exons.
 
-T: Mutations | P: 1.5
-Q: La délétion d'un seul nucléotide au début de la séquence codante d'un gène entraîne en général :
-+ un décalage du cadre de lecture qui modifie tous les acides aminés suivants
-- le remplacement d'un seul acide aminé
-- aucune modification de la protéine
-- la perte d'un seul acide aminé
-- la duplication du gène
-E: Le cadre de lecture (lecture par 3) est décalé ; on obtient souvent un codon stop prématuré et une protéine non fonctionnelle.
+T: Mutation génique ou chromosomique | P: 1 | CH: Expression
+Q: Laquelle de ces modifications est une mutation ponctuelle ?
++ le remplacement d'un nucléotide par un autre dans un gène
+- la présence d'un troisième chromosome 21
+- la perte d'un fragment de chromosome
+- l'échange de fragments entre deux chromosomes non homologues (translocation)
+- l'inversion d'un segment de chromosome
+E: Une mutation ponctuelle touche un nucléotide (substitution, insertion ou délétion) et ne se voit pas au caryotype. La trisomie est une anomalie de nombre ; les trois autres sont des remaniements de structure des chromosomes.
 
 T: Hérédité autosomique dominante | P: 1.5
 Q: Une maladie est autosomique dominante. Un parent malade hétérozygote a un enfant avec une personne saine. La probabilité que l'enfant soit malade est :
@@ -54,14 +54,14 @@ Q: Une maladie est autosomique dominante. Un parent malade hétérozygote a un e
 - 0
 E: Mm × mm : enfants Mm (malades) 1/2 et mm (sains) 1/2.
 
-T: Arbre généalogique | P: 1
-Q: Deux parents sains ont un enfant malade. On peut affirmer que l'allèle de la maladie est :
-+ récessif
-- dominant
-- forcément lié au chromosome X
-- forcément lié au chromosome Y
-- codominant
-E: Les parents portent l'allèle sans l'exprimer : il est masqué, donc récessif. Pour la localisation (autosome ou X), il faut d'autres indices.
+T: Mutation génique (définition) | P: 1 | CH: Expression
+Q: Une mutation génique est :
++ une modification de la séquence des nucléotides d'un gène, qui peut créer un nouvel allèle
+- un changement du nombre de chromosomes
+- une modification de l'ordre des acides aminés sans changement de l'ADN
+- un échange de fragments entre chromosomes homologues
+- toujours une maladie visible dès la naissance
+E: Une mutation génique change la séquence d'ADN d'un gène. Elle est à l'origine des allèles. Elle peut être neutre, favorable ou défavorable. L'échange entre homologues est le crossing-over, qui réassocie des allèles déjà existants.
 
 T: Anomalies chromosomiques | P: 1
 Q: La trisomie 21 libre résulte le plus souvent :
@@ -90,23 +90,23 @@ Q: La rigidité cadavérique s'explique par :
 - la fermentation lactique dans le muscle
 E: C'est la fixation d'une nouvelle molécule d'ATP qui libère la tête de myosine. Sans ATP, les ponts actine-myosine restent fixés.
 
-T: Régénération de l'ATP | P: 1
-Q: La phosphocréatine permet de régénérer l'ATP :
-+ très rapidement, par transfert de son phosphate à l'ADP
-- lentement, grâce à la chaîne respiratoire
-- à partir du glycogène, par la glycolyse
-- en consommant du dioxygène
-- en produisant de l'acide lactique
-E: Phosphocréatine + ADP → créatine + ATP : la voie la plus rapide, mais les réserves sont épuisées en quelques secondes.
+T: Chaleur et contraction musculaire | P: 1.5 | CH: Muscle
+Q: Au cours d'une contraction, un muscle dégage de la chaleur. On distingue :
++ une chaleur initiale, pendant la contraction et le relâchement, puis une chaleur retardée, liée à la régénération de l'ATP
+- une chaleur dégagée uniquement avant la contraction
+- une chaleur initiale liée à la respiration et une chaleur retardée liée à l'hydrolyse de l'ATP
+- une seule chaleur, dégagée quand le muscle est au repos complet
+- une absorption de chaleur pendant la contraction et un dégagement au repos
+E: La chaleur initiale accompagne la secousse (hydrolyse de l'ATP, phosphocréatine). La chaleur retardée se dégage ensuite plus lentement : elle accompagne les oxydations qui régénèrent les réserves et disparaît sans O₂.
 
-T: Mémoire immunitaire | P: 1
-Q: Par rapport à la réponse primaire, la réponse immunitaire secondaire (après un rappel de vaccin) est :
-+ plus rapide, plus intense et plus durable, grâce aux cellules mémoire
-- plus lente et moins intense
-- identique à la réponse primaire
-- non spécifique
-- réalisée sans lymphocytes
-E: Les lymphocytes B et T mémoire formés lors du premier contact se réactivent vite et en grand nombre.
+T: Réaction inflammatoire (étapes de l'immunité) | P: 1.5 | CH: Immunologie
+Q: Après une blessure infectée, les étapes de la réaction inflammatoire se succèdent dans l'ordre :
++ libération d'histamine → vasodilatation → sortie des phagocytes hors des vaisseaux (diapédèse) → phagocytose
+- phagocytose → diapédèse → libération d'histamine → vasodilatation
+- production d'anticorps → vasodilatation → libération d'histamine → phagocytose
+- diapédèse → phagocytose → vasodilatation → libération d'histamine
+- vasodilatation → production d'anticorps → diapédèse → libération de perforine
+E: Les mastocytes libèrent des médiateurs chimiques (histamine). Les vaisseaux se dilatent (rougeur, chaleur, gonflement), les phagocytes en sortent par diapédèse, sont attirés vers les microbes et les phagocytent. Cette réponse est innée : ni anticorps ni perforine.
 
 T: Anticorps | P: 1
 Q: Une molécule d'anticorps (immunoglobuline G) est formée de :
@@ -174,14 +174,14 @@ Q: Un os ne contient plus que le quart du carbone 14 d'un os actuel. Son âge es
 - 17 190 ans
 E: 1/4 = (1/2)² : 2 demi-vies, soit 2 × 5 730 = 11 460 ans.
 
-T: Datation | P: 1.5
-Q: Un charbon de bois a une activité en carbone 14 égale à 1/8 de celle d'un bois vivant. Son âge est environ :
-+ 17 190 ans
-- 11 460 ans
-- 45 840 ans
-- 716 ans
-- 5 730 ans
-E: 1/8 = (1/2)³ : 3 demi-vies, soit 3 × 5 730 = 17 190 ans.
+T: Loi de décroissance (durée) | P: 2 | CH: Radioactivité
+Q: On prépare à 8 h une dose de technétium 99m (demi-vie 6 h). À quelle heure son activité est-elle égale à 70 % de l'activité initiale ? (ln 2 ≈ 0,70 ; ln(10/7) ≈ 0,35)
++ 11 h
+- 9 h 48
+- 10 h
+- 14 h
+- 12 h 12
+E: A = A₀·e^(−λt) = 0,7·A₀ donne t = ln(10/7)/λ = ln(10/7) × t½/ln 2 = 0,35 × 6/0,70 = 3 h. Il est donc 8 h + 3 h = 11 h.
 
 C: Une onde progressive sinusoïdale de fréquence N = 50 Hz se propage le long d'une corde à la célérité v = 10 m/s.
 T: Ondes mécaniques | P: 1
@@ -230,24 +230,24 @@ Q: La vitesse du solide au bout de 3 s est :
 - 15 m/s
 E: Mouvement rectiligne uniformément accéléré depuis le repos : v = a·t = 4 × 3 = 12 m/s.
 
-C: Un pendule simple a une longueur ℓ = 0,4 m ; g = 10 m/s².
-T: Pendule simple | P: 1
-Q: La période des petites oscillations est environ :
-+ 1,26 s
-- 0,4 s
-- 2,5 s
-- 0,63 s
-- 12,6 s
-E: T = 2π√(ℓ/g) = 2π√0,04 = 2π × 0,2 ≈ 1,26 s.
+C: Une bobine d'inductance L et de résistance négligeable est en série avec R = 50 Ω. On ferme le circuit sur un générateur de tension E. La courbe donnant dU_R/dt en fonction de U_R est une droite d'ordonnée à l'origine 500 V/s et de pente −50 s⁻¹.
+T: Dipôle RL (exploiter une droite) | P: 2 | CH: Dipôle RL
+Q: L'inductance L et la tension E valent :
++ L = 1 H et E = 10 V
+- L = 1 H et E = 500 V
+- L = 2 500 H et E = 10 V
+- L = 0,02 H et E = 25 V
+- L = 1 H et E = 50 V
+E: E = L·di/dt + U_R avec i = U_R/R, d'où dU_R/dt = R·E/L − (R/L)·U_R. Pente : R/L = 50 donc L = 1 H. Ordonnée à l'origine : R·E/L = 500 donc E = 500 × 1/50 = 10 V.
 
-T: Pendule simple | P: 1
-Q: Si la longueur du pendule est multipliée par 4, sa période est :
-+ multipliée par 2
-- multipliée par 4
-- divisée par 2
-- multipliée par 16
-- inchangée
-E: T est proportionnelle à √ℓ : √4 = 2.
+T: Dipôle RL (régime permanent) | P: 1.5 | CH: Dipôle RL
+Q: Une autre bobine (L = 0,5 H, résistance négligeable) est en série avec R = 20 Ω sous E = 8 V. En régime permanent, l'intensité et l'énergie stockée dans la bobine valent :
++ 0,4 A et 40 mJ
+- 0,4 A et 80 mJ
+- 2,5 A et 1,6 J
+- 0,4 A et 0,1 J
+- 0,04 A et 0,4 mJ
+E: En régime permanent, di/dt = 0, donc I = E/R = 8/20 = 0,4 A. Énergie : ½·L·I² = 0,5 × 0,5 × 0,16 = 0,04 J = 40 mJ.
 
 T: Énergie de liaison | P: 2
 Q: Le défaut de masse du noyau d'hélium 4 est Δm = 0,0304 u (1 u ≈ 931,5 MeV/c²). Son énergie de liaison par nucléon est environ :
@@ -259,14 +259,14 @@ Q: Le défaut de masse du noyau d'hélium 4 est Δm = 0,0304 u (1 u ≈ 931,5 Me
 E: E_l = Δm·c² = 0,0304 × 931,5 ≈ 28,3 MeV, divisée par A = 4 nucléons : ≈ 7,1 MeV/nucléon.
 
 ## Chimie
-T: Cinétique | P: 1.5
-Q: Un réactif disparaît selon une loi exponentielle (ordre 1) avec t½ = 10 min. Sa concentration initiale est 0,1 mol/L. Au bout de 30 min, elle vaut :
-+ 0,0125 mol/L
-- 0,025 mol/L
-- 0,033 mol/L
-- 0,05 mol/L
-- 0 mol/L
-E: 30 min = 3 demi-vies (pour l'ordre 1, t½ ne dépend pas de la concentration) : 0,1/2³ = 0,0125 mol/L.
+T: Facteurs cinétiques | P: 1 | CH: Cinétique
+Q: Pour une réaction entre deux espèces dissoutes dans l'eau, lequel de ces paramètres n'a pratiquement PAS d'effet sur la vitesse ?
++ la pression
+- la température
+- la concentration des réactifs
+- la présence d'un catalyseur
+- la dilution du mélange
+E: Les liquides et les solutions sont pratiquement incompressibles : la pression ne change pas les concentrations. La température, la concentration (donc la dilution) et le catalyseur modifient la vitesse.
 
 T: Vitesse de réaction | P: 1
 Q: Au cours d'une réaction à température constante, la vitesse volumique de réaction en général :
@@ -287,14 +287,14 @@ Q: Une solution de chlorure de sodium a une concentration c = 1,0·10⁻³ mol/L
 E: c = 10⁻³ mol/L = 1 mol/m³. σ = (λ_Na⁺ + λ_Cl⁻)·c = 12,6·10⁻³ × 1 = 12,6·10⁻³ S/m.
 
 C: Synthèse de l'ammoniac : N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), réaction exothermique.
-T: Déplacement d'équilibre | P: 1
-Q: Une augmentation de la pression (à température constante) :
-+ déplace l'équilibre dans le sens de formation de NH₃
-- déplace l'équilibre dans le sens de décomposition de NH₃
-- ne modifie pas l'équilibre
-- augmente la constante d'équilibre
-- arrête la réaction
-E: Le Chatelier : l'équilibre se déplace vers le côté qui a le moins de moles de gaz (4 → 2), donc vers NH₃. K ne dépend que de la température.
+T: Déplacement d'équilibre | P: 1.5 | CH: Équilibre
+Q: Le système est à l'équilibre. On ajoute du diazote, à température et volume constants. Alors :
++ Qr devient inférieur à K : le système évolue dans le sens direct (formation de NH₃)
+- Qr devient supérieur à K : le système évolue dans le sens inverse
+- K augmente, donc le système évolue dans le sens direct
+- Qr ne change pas : le système reste à l'équilibre
+- K diminue, donc le système évolue dans le sens inverse
+E: N₂ est au dénominateur de Qr : l'ajouter fait baisser Qr. Comme Qr < K, le système évolue dans le sens direct et consomme une partie du réactif ajouté. K ne change pas, car elle ne dépend que de la température.
 
 T: Déplacement d'équilibre | P: 1.5
 Q: Une augmentation de la température :
@@ -323,23 +323,23 @@ Q: Dans une solution de pH = 6, pour le couple CH₃COOH/CH₃COO⁻ (pKₐ = 4,
 - on ne peut pas savoir
 E: pH > pKₐ : la base conjuguée prédomine.
 
-T: Mélange acide fort / base forte | P: 2
-Q: On mélange 10 mL d'acide chlorhydrique à 0,1 mol/L et 5 mL de soude à 0,1 mol/L. Le pH du mélange est environ (log 3 ≈ 0,48) :
-+ 1,5
-- 1,0
-- 7
-- 2,0
-- 12,5
-E: n(H₃O⁺) restant = 10⁻³ − 5·10⁻⁴ = 5·10⁻⁴ mol dans 15 mL : [H₃O⁺] = 1/30 mol/L, donc pH = log 30 = 1 + log 3 ≈ 1,48.
+T: Montage de l'estérification | P: 1 | CH: Esters
+Q: On réalise une estérification avec un chauffage à reflux. L'intérêt de ce montage est :
++ d'accélérer la réaction en chauffant, sans perdre de réactifs ni de produits, car les vapeurs se condensent et retombent dans le ballon
+- d'augmenter la constante d'équilibre K
+- de rendre la réaction totale
+- de séparer l'ester au fur et à mesure de sa formation
+- de refroidir le mélange pour arrêter la réaction
+E: Le réfrigérant condense les vapeurs, qui retombent dans le ballon. Le chauffage accélère la réaction. Pour séparer un produit, on utilise la distillation fractionnée.
 
-T: Dilution | P: 1
-Q: On dilue 10 fois une solution d'acide chlorhydrique de pH = 2. Le pH devient :
-+ 3
-- 1
-- 2
-- 20
-- 0,2
-E: Acide fort : [H₃O⁺] passe de 10⁻² à 10⁻³ mol/L, donc pH = 3.
+T: Piles (masse des électrodes) | P: 1.5 | CH: Piles
+Q: Une pile nickel-argent fonctionne selon Ni + 2 Ag⁺ → Ni²⁺ + 2 Ag. Pendant son fonctionnement :
++ la masse de l'électrode d'argent augmente et celle de l'électrode de nickel diminue
+- la masse de l'électrode d'argent diminue et celle de l'électrode de nickel augmente
+- les masses des deux électrodes augmentent
+- les masses des deux électrodes ne changent pas
+- la concentration des ions Ag⁺ augmente
+E: Ag⁺ est réduit : de l'argent se dépose à la cathode (pôle +), dont la masse augmente. Le nickel est oxydé à l'anode (pôle −) et passe en solution : sa masse diminue.
 
 T: Estérification | P: 2
 Q: On fait réagir 1 mol d'acide éthanoïque avec 3 mol d'éthanol (K = 4). La quantité d'ester obtenue à l'équilibre est environ :
@@ -359,14 +359,14 @@ Q: Remplacer l'acide carboxylique par son anhydride dans la synthèse d'un ester
 - de réaliser une saponification
 E: Anhydride + alcool → ester + acide carboxylique : réaction totale (pas d'eau formée, donc pas d'hydrolyse).
 
-T: Nomenclature | P: 1
-Q: Le nom de l'ester CH₃–COO–CH₂–CH₃ est :
-+ éthanoate d'éthyle
-- propanoate de méthyle
-- éthanoate de méthyle
-- méthanoate de propyle
-- butanoate d'éthyle
-E: La partie acide CH₃–COO– (2 C) donne « éthanoate » ; la partie alcool –CH₂–CH₃ donne « d'éthyle ».
+T: Nomenclature (chlorure d'acyle) | P: 1.5 | CH: Esters
+Q: L'acide butanoïque est CH₃–CH₂–CH₂–COOH. Le chlorure d'acyle correspondant, qui réagit plus vite avec les alcools, a pour formule :
++ CH₃–CH₂–CH₂–COCl
+- CH₃–CH₂–CH₂–CH₂Cl
+- CH₃–CHCl–CH₂–COOH
+- (CH₃)₂CH–COCl
+- CH₃–CH₂–COCl
+E: Dans un chlorure d'acyle, le groupe –OH de l'acide est remplacé par –Cl : R–COOH devient R–COCl. La chaîne carbonée ne change pas (4 carbones, linéaire).
 
 T: Électrolyse | P: 1
 Q: Au cours d'une électrolyse :
@@ -414,14 +414,14 @@ Q: L'ensemble des points M d'affixe z tels que |z − 2| = |z + 2i| est :
 - l'ensemble vide
 E: |z − 2| = AM et |z + 2i| = BM ; AM = BM : M est sur la médiatrice de [AB], c'est la droite y = −x.
 
-T: Limites | P: 1.5
-Q: lim (x → +∞) (1 + 2/x)ˣ est égale à :
-+ e²
+T: Limites (forme puissance) | P: 2 | CH: Limites
+Q: lim (x → +∞) (3/x)ˣ est égale à :
++ 0
 - 1
-- e
-- 2
+- e³
+- 3
 - +∞
-E: (1 + 2/x)ˣ = e^(x·ln(1 + 2/x)) et x·ln(1 + 2/x) → 2, donc la limite est e².
+E: (3/x)ˣ = e^(x·ln(3/x)). Quand x → +∞, ln(3/x) → −∞, donc x·ln(3/x) → −∞ et la limite est 0. À ne pas confondre avec (1 + 3/x)ˣ, qui tend vers e³.
 
 T: Limites | P: 1
 Q: lim (x → 0) sin(3x)/x est égale à :
@@ -450,14 +450,14 @@ Q: L'intégrale de 1 à e de (ln x)/x dx vaut :
 - 2
 E: Primitive : (ln x)²/2 ; de 1 à e : 1/2 − 0 = 1/2.
 
-T: Intégrales | P: 1
-Q: L'intégrale de 0 à 1 de 1/(1 + x) dx vaut :
-+ ln 2
-- 1
+T: Intégrales (reconnaître une dérivée) | P: 2 | CH: Intégrales
+Q: La dérivée de x/(1 + x²) est (1 − x²)/(1 + x²)². L'intégrale de 0 à 2 de (1 − x²)/(1 + x²)² dx vaut donc :
++ 2/5
+- −3/25
 - 1/2
-- ln 3
-- e − 1
-E: Primitive ln(1 + x) : ln 2 − ln 1 = ln 2.
+- 2
+- −2/5
+E: [x/(1 + x²)] entre 0 et 2 = 2/5 − 0 = 2/5. Il ne faut pas remplacer x dans la fonction à intégrer (cela donnerait −3/25).
 
 T: Suites arithmétiques | P: 1.5
 Q: (uₙ) est arithmétique de premier terme u₀ = 3 et de raison 2. La somme u₀ + u₁ + … + u₁₀ vaut :
@@ -504,11 +504,11 @@ Q: Les plans (P) : 2x − y + 2z = 0 et (Q) : x + 2y + 5 = 0 sont :
 - on ne peut pas savoir
 E: n(2, −1, 2)·n'(1, 2, 0) = 2 − 2 + 0 = 0 : vecteurs normaux orthogonaux, donc plans perpendiculaires.
 
-T: Équations différentielles | P: 1.5
-Q: Les solutions de l'équation différentielle y'' + 4y = 0 sont les fonctions :
-+ y = A·cos(2x) + B·sin(2x)
-- y = A·e^(2x) + B·e^(−2x)
-- y = A·cos(4x) + B·sin(4x)
-- y = A·e^(−4x)
-- y = A·cos(x/2) + B·sin(x/2)
-E: y'' + ω²y = 0 avec ω² = 4, donc ω = 2 : y = A·cos(2x) + B·sin(2x).
+T: Domaine de définition (composée) | P: 2 | CH: Logarithme
+Q: La fonction f(x) = √(ln(x − 2) + 1) est définie sur :
++ [2 + 1/e ; +∞[
+- ]2 ; +∞[
+- [3 ; +∞[
+- [2 + e ; +∞[
+- [1/e ; +∞[
+E: Il faut x > 2 et ln(x − 2) ≥ −1, soit x − 2 ≥ e⁻¹. Donc x ≥ 2 + 1/e.

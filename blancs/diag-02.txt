@@ -67,15 +67,15 @@ Q: Un laser (λ = 600 nm) éclaire une fente de largeur a = 0,1 mm. L'écran est
 - 12 cm
 E: θ = λ/a = 6×10⁻⁷ / 10⁻⁴ = 6×10⁻³ rad. L = 2D·θ = 2 × 2 × 6×10⁻³ = 2,4×10⁻² m = 2,4 cm. Oublier le facteur 2 donne 1,2 cm.
 
-C: Pour plusieurs satellites d'une même planète, on calcule T²/r³ (T : période, r : rayon de l'orbite). On trouve toujours 1,0×10⁻¹³ s²·m⁻³. On donne G = 6,67×10⁻¹¹ SI et 4π² ≈ 39,5.
-T: Troisième loi de Kepler | P: 2 | CH: Satellites | TY: document
-Q: La masse de la planète vaut environ :
-+ 6×10²⁴ kg
-- 1,5×10²³ kg
-- 9,4×10²³ kg
-- 6×10²² kg
-- 6×10²⁶ kg
-E: Kepler : T²/r³ = 4π²/(GM), d'où M = 4π² / (G × T²/r³) = 39,5 / (6,67×10⁻¹¹ × 10⁻¹³) ≈ 5,9×10²⁴ kg (c'est la masse de la Terre). Oublier 4π² donne 1,5×10²³ kg.
+C: Deux radioéléments X et Y ont la même activité initiale : 640 MBq. Activité de X : 160 MBq à 6 jours, 40 MBq à 12 jours, 10 MBq à 18 jours. Activité de Y : 320 MBq à 6 jours, 160 MBq à 12 jours, 80 MBq à 18 jours.
+T: Comparer deux décroissances | P: 2 | CH: Radioactivité | TY: document
+Q: Le rapport A(X)/A(Y) des activités vaudra 1/32 au bout de :
++ 30 jours
+- 15 jours
+- 24 jours
+- 60 jours
+- 96 jours
+E: Demi-vies : 3 jours pour X, 6 jours pour Y. Le rapport vaut 1/2 à 6 jours, 1/4 à 12 jours, 1/8 à 18 jours : il est divisé par 2 tous les 6 jours. 1/32 = (1/2)⁵, donc 5 × 6 = 30 jours.
 
 T: Amplitude et période | P: 1.5 | CH: Oscillateurs | TY: piège
 Q: On double l'amplitude des oscillations d'un pendule élastique horizontal sans frottement. Alors :
@@ -114,15 +114,15 @@ Q: On électrolyse une solution de sulfate de cuivre avec I = 2,0 A pendant 30 m
 - environ 2,4 g de cuivre déposé à l'anode
 E: Q = 2,0 × 1 800 = 3 600 C, donc n(e⁻) = 3 600/96 500 ≈ 3,73×10⁻² mol. Cu²⁺ + 2e⁻ → Cu : n(Cu) ≈ 1,87×10⁻² mol, soit m ≈ 1,18 g. La réduction a lieu à la cathode.
 
-C: Étiquette d'un flacon d'acide chlorhydrique commercial : « 37 % en masse ; densité 1,19 ». M(HCl) = 36,5 g/mol.
-T: Concentration d'une solution commerciale | P: 1.5 | CH: Calculs de base | TY: document
-Q: La concentration molaire de cette solution vaut environ :
-+ 12 mol/L
-- 10 mol/L
-- 1,2 mol/L
-- 33 mol/L
-- 0,012 mol/L
-E: 1 L de solution a une masse de 1 190 g, dont 37 % de HCl : 440 g. n = 440/36,5 ≈ 12 mol, donc c ≈ 12 mol/L. Oublier la densité (370/36,5) donne 10 mol/L.
+C: Étiquette d'un flacon de perfusion : « solution de glucose à 50 g/L ». Masse molaire du glucose : M = 180 g/mol.
+T: Lire une étiquette | P: 1.5 | CH: Calculs de base | TY: document
+Q: La concentration molaire en glucose de cette solution et la quantité de glucose contenue dans 500 mL valent environ :
++ 0,28 mol/L et 0,14 mol
+- 0,28 mol/L et 0,56 mol
+- 3,6 mol/L et 1,8 mol
+- 0,28 mol/L et 140 mol
+- 9 mol/L et 4,5 mol
+E: c = 50/180 ≈ 0,28 mol/L. Dans 0,500 L : n = c·V = 0,28 × 0,5 = 0,14 mol (soit 25 g).
 
 T: Signe de ΔG et température | P: 1.5 | CH: Thermochimie | TY: piège
 Q: Une réaction a ΔH = −100 kJ/mol et ΔS = −200 J·mol⁻¹·K⁻¹ (supposés constants). Elle est spontanée :

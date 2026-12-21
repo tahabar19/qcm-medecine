@@ -136,14 +136,14 @@ Q: Une radiation a une fréquence ν = 5·10¹⁴ Hz (c = 3·10⁸ m/s). Sa long
 - 600 µm
 E: λ = c/ν = 3·10⁸/5·10¹⁴ = 6·10⁻⁷ m = 600 nm. Lis bien l'unité de chaque proposition : nm (10⁻⁹), pm (10⁻¹²), µm (10⁻⁶).
 
-T: Énergie d'un photon | P: 1.5
-Q: L'énergie d'un photon de longueur d'onde 600 nm est environ (h = 6,63·10⁻³⁴ J·s ; 1 eV = 1,6·10⁻¹⁹ J) :
-+ 2,07 eV
-- 3,3 eV
-- 3,3·10⁻¹⁹ eV
-- 2,07 J
-- 0,2 eV
-E: E = hc/λ = 6,63·10⁻³⁴ × 3·10⁸ / 6·10⁻⁷ ≈ 3,3·10⁻¹⁹ J ≈ 2,07 eV. Le piège : 3,3·10⁻¹⁹ est en J, pas en eV.
+T: Piège — stabilité des noyaux | P: 1.5 | CH: Radioactivité
+Q: Énergie de liaison : ²H : 2,2 MeV ; ⁴He : 28 MeV ; ⁵⁶Fe : 492 MeV ; ²³⁸U : 1 802 MeV. Le noyau le plus stable est :
++ ⁵⁶Fe, car son énergie de liaison par nucléon est la plus grande (8,8 MeV)
+- ²³⁸U, car son énergie de liaison est la plus grande
+- ²H, car il a le moins de nucléons
+- ⁴He, car il est émis lors des désintégrations α
+- ils sont tous aussi stables
+E: Il faut comparer E/A et non E : ²H : 1,1 ; ⁴He : 7,0 ; ⁵⁶Fe : 492/56 ≈ 8,8 ; ²³⁸U : 1 802/238 ≈ 7,6 MeV par nucléon. Le fer est au creux de la courbe d'Aston.
 
 T: Piège — désintégrés ou restants | P: 1
 Q: Au bout de 3 demi-vies, le pourcentage de noyaux DÉSINTÉGRÉS est :
@@ -190,14 +190,14 @@ Q: Quand la tension aux bornes d'un condensateur vaut la moitié de sa valeur ma
 - zéro
 E: E = ½Cu² : si u est divisée par 2, E est divisée par 2² = 4.
 
-T: Dipôle RL | P: 1
-Q: Si l'on double l'inductance L d'un circuit RL (R inchangée), la constante de temps :
-+ double
-- est divisée par 2
-- est multipliée par 4
-- reste la même
-- est multipliée par √2
-E: τ = L/R : proportionnelle à L.
+T: Piège — dimensions (dipôle RL) | P: 1.5 | CH: Dipôle RL
+Q: Laquelle de ces grandeurs a la dimension d'un temps ? (R résistance, L inductance, C capacité)
++ L/R
+- R/L
+- L·R
+- R/C
+- L·C
+E: La constante de temps du dipôle RL est τ = L/R, celle du dipôle RC est τ = RC. L·C est le carré d'un temps (T₀ = 2π√(LC)). R/L est l'inverse d'un temps.
 
 T: Piège — racine carrée | P: 1.5
 Q: Dans un circuit LC, si l'on multiplie la capacité C par 4, la période propre est :
@@ -254,14 +254,14 @@ Q: On double l'amplitude des oscillations d'un pendule élastique (ressort, sans
 E: T₀ = 2π√(m/k) ne dépend pas de l'amplitude (isochronisme). Ce qui change, c'est l'énergie (multipliée par 4) et la vitesse maximale (doublée).
 
 ## Chimie
-T: Piège — acide fort très dilué | P: 2
-Q: Le pH d'une solution d'acide chlorhydrique à 1,0·10⁻⁸ mol/L, à 25 °C, est environ :
-+ un peu inférieur à 7 (≈ 6,98)
-- 8
-- 1·10⁻⁸
-- 14
-- exactement 8,0
-E: Un acide ne peut pas donner un pH basique ! Ici les ions H₃O⁺ de l'eau (10⁻⁷ mol/L) ne sont plus négligeables devant ceux de l'acide.
+T: Piège — réactif limitant (acide-base) | P: 2 | CH: Acide-base
+Q: On mélange 10 mL de méthylamine CH₃NH₂ à 0,010 mol/L et 10 mL d'acide méthanoïque HCOOH à 0,030 mol/L. La réaction CH₃NH₂ + HCOOH → CH₃NH₃⁺ + HCOO⁻ est quasi totale. La concentration en CH₃NH₃⁺ dans le mélange vaut :
++ 5,0·10⁻³ mol/L
+- 1,0·10⁻² mol/L
+- 1,5·10⁻² mol/L
+- 3,0·10⁻² mol/L
+- 2,0·10⁻² mol/L
+E: n(CH₃NH₂) = 1,0·10⁻⁴ mol et n(HCOOH) = 3,0·10⁻⁴ mol : la méthylamine est limitante. Il se forme 1,0·10⁻⁴ mol de CH₃NH₃⁺ dans 20 mL : 5,0·10⁻³ mol/L. Piège : le volume total est V₁ + V₂.
 
 T: Piège — dilution | P: 1.5
 Q: On dilue 100 fois une solution d'acide FORT de pH = 3. Le nouveau pH est :
@@ -335,14 +335,14 @@ Q: Au cours d'une électrolyse, le système chimique :
 - produit un courant électrique
 E: C'est une transformation forcée : le générateur fournit l'énergie et le système s'éloigne de l'équilibre.
 
-T: Piège — classe de l'alcool | P: 1
-Q: Un mélange équimolaire d'acide éthanoïque et de propan-2-ol (alcool secondaire) donne un rendement d'environ :
-+ 60 %
-- 67 %
-- 5 %
-- 100 %
-- 33 %
-E: Primaire ≈ 67 %, secondaire ≈ 60 %, tertiaire ≈ 5 %. Le propan-2-ol est secondaire (OH sur un carbone lié à 2 carbones).
+T: Piège — nomenclature des alcools | P: 1.5 | CH: Esters
+Q: La formule semi-développée du 3-méthylbutan-2-ol est :
++ CH₃–CH(OH)–CH(CH₃)–CH₃
+- CH₃–C(OH)(CH₃)–CH₂–CH₃
+- HO–CH₂–CH₂–CH(CH₃)–CH₃
+- CH₃–CH(OH)–CH₂–CH₂–CH₃
+- CH₃–CH(OH)–CH₂–CH₃
+E: Butan-2-ol : 4 carbones, –OH sur le carbone 2. On ajoute un –CH₃ sur le carbone 3. Les autres : 2-méthylbutan-2-ol, 3-méthylbutan-1-ol, pentan-2-ol et butan-2-ol.
 
 T: Taux d'avancement | P: 1
 Q: Une réaction dont le taux d'avancement final vaut τ = 1 est :
@@ -408,14 +408,14 @@ Q: Parmi ces égalités, laquelle est toujours vraie (a, b > 0) ?
 - ln(a²) = (ln a)²
 E: ln transforme les produits en sommes. ln(a²) = 2 ln a, ce qui est différent de (ln a)².
 
-T: Dérivation | P: 1
-Q: La dérivée de f(x) = e^(−x) est :
-+ −e^(−x)
-- e^(−x)
-- e^x
-- −e^x
-- −x·e^(−x−1)
-E: (e^u)' = u'·e^u avec u' = −1.
+T: Piège — logarithme décimal | P: 1.5 | CH: Logarithme
+Q: L'ensemble des solutions de l'inéquation 10ˣ ≤ 0,01 est :
++ ]−∞ ; −2]
+- [−2 ; +∞[
+- ]−∞ ; 2]
+- ]0 ; 0,001]
+- vide, car 10ˣ est toujours supérieur à 1
+E: 0,01 = 10⁻². La fonction x ↦ 10ˣ est croissante, donc 10ˣ ≤ 10⁻² équivaut à x ≤ −2. Pour x négatif, 10ˣ est compris entre 0 et 1.
 
 T: Piège — limite à gauche | P: 1
 Q: lim (x → 0, x < 0) 1/x est égale à :

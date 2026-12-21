@@ -245,24 +245,24 @@ Q: Pour un son de fréquence 850 Hz, la longueur d'onde est :
 - 289 m
 E: λ = v/N = 340/850 = 0,4 m.
 
-C: Un solide de masse m = 100 g est suspendu à un ressort vertical de raideur k = 10 N/m (g = 10 m/s²).
-T: Oscillateur vertical | P: 1
-Q: L'allongement du ressort à l'équilibre est :
-+ 10 cm
-- 1 cm
-- 1 m
-- 100 cm
-- 0,1 cm
-E: À l'équilibre : k·Δℓ = mg ⇒ Δℓ = 0,1 × 10/10 = 0,1 m.
+C: Enregistrement du mouvement d'un pendule élastique horizontal de masse m = 200 g, sans frottement : à t = 0, le solide est à x = −4 cm, sans vitesse ; il atteint x = +4 cm pour la première fois à t = 0,5 s. On prend π² = 10.
+T: Oscillateur (équation horaire) | P: 2 | CH: Oscillateurs
+Q: L'équation horaire du mouvement (x en cm, t en s) est :
++ x(t) = 4·cos(2πt + π)
+- x(t) = 4·cos(2πt)
+- x(t) = 4·cos(4πt + π)
+- x(t) = 8·cos(2πt + π)
+- x(t) = 4·cos(πt + π/2)
+E: Passer de −Xm à +Xm dure une demi-période : T₀ = 1 s et ω₀ = 2π rad/s. À t = 0, x = −Xm impose cos φ = −1, soit φ = π. L'amplitude est 4 cm (et non 8 cm).
 
-T: Oscillateur vertical | P: 1.5
-Q: La période des oscillations verticales autour de l'équilibre est environ :
-+ 0,63 s
-- 6,3 s
-- 0,1 s
-- 1 s
-- 0,2 s
-E: T₀ = 2π√(m/k) = 2π√0,01 = 0,63 s (c'est aussi 2π√(Δℓ/g)).
+T: Oscillateur (raideur) | P: 1.5 | CH: Oscillateurs
+Q: La raideur du ressort de ce pendule vaut :
++ 8 N/m
+- 0,8 N/m
+- 1,26 N/m
+- 32 N/m
+- 8 000 N/m
+E: T₀ = 1 s, donc ω₀ = 2π rad/s. k = m·ω₀² = 0,2 × (2π)² = 0,2 × 4 × 10 = 8 N/m. Il faut convertir la masse en kg, sinon on trouve 8 000.
 
 ## Chimie
 C: On introduit m = 0,12 g de magnésium (M = 24 g/mol) dans 50 mL d'acide chlorhydrique à 0,50 mol/L. Réaction : Mg + 2H⁺ → Mg²⁺ + H₂. On suit le volume de H₂ dégagé (V_m = 24 L/mol).

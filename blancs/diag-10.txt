@@ -21,14 +21,14 @@ Q: L'anticodon de l'ARNt qui reconnaît le codon 5′-AUG-3′ est :
 - 5′-ATG-3′
 E: L'anticodon est complémentaire et antiparallèle au codon : en face de 5′-AUG-3′ se trouve 3′-UAC-5′. C'est un ARN, il ne contient pas de T. Écrite dans le sens 5′→3′, la même séquence se lit 5′-CAU-3′, et non 5′-UAC-3′.
 
-T: Trihybridisme | P: 1.5 | CH: Méiose | TY: raisonnement
-Q: Dans le croisement AaBbCc × AaBbCc (trois gènes indépendants, dominance complète), la proportion de descendants de phénotype [ABC] est :
-+ 27/64
+T: Dihybridisme (raisonnement) | P: 2 | CH: Méiose | TY: raisonnement
+Q: Dans la F2 d'un dihybridisme (AaBb × AaBb, gènes indépendants, dominance complète), on choisit un individu de phénotype [AB]. La probabilité qu'il soit homozygote pour les deux gènes est :
++ 1/9
+- 1/16
 - 9/16
-- 1/64
-- 3/4
-- 9/64
-E: Pour chaque gène, P(phénotype dominant) = 3/4. Les gènes étant indépendants : (3/4)³ = 27/64.
+- 1/4
+- 4/9
+E: Sur 16 cases de l'échiquier, 9 donnent le phénotype [AB], dont une seule est AABB. Sachant que l'individu est [AB], la probabilité est 1/9. Le piège est de répondre 1/16 (probabilité sur toute la F2).
 
 T: Origine de la trisomie 21 | P: 1 | CH: Génétique humaine | TY: cours
 Q: La trisomie 21 résulte le plus souvent :
@@ -49,15 +49,15 @@ Q: Une personne de groupe AB peut recevoir des globules rouges :
 E: Une personne du groupe AB porte les antigènes A et B sur ses hématies et n'a donc ni anticorps anti-A ni anti-B dans son plasma. Elle peut recevoir des globules rouges A, B, AB ou O : c'est le receveur universel du système ABO.
 
 ## Physique
-C: Une bille lâchée dans un liquide visqueux accélère d'abord, puis sa vitesse se stabilise à v_lim = 0,5 m/s au bout de 1 s environ.
-T: Vitesse limite | P: 1 | CH: Mécanique | TY: document
-Q: Lorsque la vitesse limite est atteinte :
-+ la somme des forces (poids, poussée d'Archimède, frottement) est nulle et le mouvement est rectiligne uniforme
-- l'accélération vaut g
-- la force de frottement est nulle
-- le poids est nul
-- la vitesse continue d'augmenter lentement
-E: Vitesse constante en ligne droite signifie accélération nulle. D'après la deuxième loi de Newton, la somme des forces est alors nulle : le frottement, qui augmente avec la vitesse, compense le poids diminué de la poussée d'Archimède.
+C: Courbe v(t) d'un solide sur une route horizontale rectiligne : de 0 à 3 s, v augmente régulièrement de 0 à 6 m/s ; de 3 s à 8 s, v reste égale à 6 m/s ; de 8 s à 10 s, v diminue régulièrement jusqu'à 0.
+T: Lire une courbe v(t) | P: 1.5 | CH: Mécanique | TY: document
+Q: La somme des forces exercées sur le solide est :
++ nulle entre 3 s et 8 s, et opposée au mouvement entre 8 s et 10 s
+- maximale entre 3 s et 8 s, car la vitesse est maximale
+- constante et non nulle de 0 à 10 s
+- nulle entre 0 et 3 s, car le solide part du repos
+- dans le sens du mouvement entre 8 s et 10 s
+E: ΣF = m·a, et a est la pente de v(t) : +2 m/s² au départ, 0 quand v est constante, −3 m/s² pendant le freinage. Une vitesse constante en ligne droite signifie des forces qui se compensent.
 
 T: Condensateurs en série | P: 1.5 | CH: Dipôle RC | TY: piège
 Q: Deux condensateurs identiques de 10 µF associés en série sont équivalents à un condensateur de capacité :

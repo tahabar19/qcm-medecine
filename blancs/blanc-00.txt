@@ -238,14 +238,14 @@ Q: Une bille est lâchée sans vitesse d'une hauteur de 20 m (g = 10 m/s², frot
 - 1 s, avec une vitesse de 20 m/s
 E: h = ½gt² donne t = √(2h/g) = √4 = 2 s, puis v = g·t = 20 m/s (ou v² = 2gh = 400).
 
-T: Satellites | P: 1.5
-Q: Un satellite décrit autour de la Terre une orbite circulaire de rayon r. Sa vitesse :
-+ vaut √(GM/r) et diminue quand r augmente
-- vaut √(GM/r) et augmente quand r augmente
-- dépend de la masse du satellite
-- vaut GM/r²
-- est nulle, car le satellite est en équilibre
-E: La seule force est l'attraction de la Terre, centripète : GMm/r² = m·v²/r, d'où v = √(GM/r). La masse du satellite s'élimine. Plus il est loin, plus il est lent. GM/r², c'est l'intensité de la pesanteur à la distance r.
+T: Oscillateur mécanique (équation différentielle) | P: 1.5 | CH: Oscillateurs
+Q: Un solide de masse m, attaché à un ressort horizontal de raideur k, oscille sans frottement. Son abscisse x (position d'équilibre à x = 0) vérifie :
++ d²x/dt² + (k/m)·x = 0
+- d²x/dt² − (k/m)·x = 0
+- d²x/dt² + (m/k)·x = 0
+- dx/dt + (k/m)·x = 0
+- d²x/dt² + k·m·x = 0
+E: Deuxième loi de Newton sur l'axe horizontal : m·d²x/dt² = −k·x, donc d²x/dt² + (k/m)·x = 0. On en tire ω₀ = √(k/m) et T₀ = 2π√(m/k).
 
 T: Oscillateur mécanique | P: 1.5
 Q: Un pendule élastique horizontal (k = 40 N/m ; m = 100 g) oscille sans frottement. Sa période propre vaut :

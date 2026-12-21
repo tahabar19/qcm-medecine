@@ -1,22 +1,22 @@
 TITRE: Concours blanc n°3 — méiose, populations, RLC, satellites, électrolyse, équations différentielles
 ## SVT
-T: Méiose | P: 1
-Q: Le brassage interchromosomique se produit :
-+ en anaphase I, par la répartition aléatoire des chromosomes homologues
-- en prophase I, par crossing-over
-- en anaphase II, par séparation des chromatides
-- pendant la fécondation uniquement
-- pendant la phase S de l'interphase
-E: En anaphase I, chaque paire d'homologues se sépare indépendamment des autres : 2ⁿ combinaisons possibles. Le crossing-over (prophase I) est le brassage intrachromosomique.
+T: Méiose (prophase I) | P: 1.5 | CH: Méiose
+Q: En prophase I de méiose, un bivalent (tétrade) est formé :
++ de deux chromosomes homologues appariés, soit 4 chromatides
+- d'un seul chromosome à deux chromatides
+- de deux chromosomes homologues à une seule chromatide chacun
+- de deux chromosomes non homologues appariés
+- de quatre chromosomes homologues
+E: L'ADN a été répliqué avant la méiose : chaque chromosome a 2 chromatides. En prophase I, les homologues s'apparient : 2 × 2 = 4 chromatides. C'est à ce stade qu'ont lieu les crossing-over.
 
-T: Méiose | P: 1.5
-Q: Le nombre de combinaisons chromosomiques différentes dans les gamètes d'un individu 2n = 8, sans crossing-over, est :
-+ 16
-- 8
-- 4
-- 64
-- 256
-E: Brassage interchromosomique : 2ⁿ = 2⁴ = 16 gamètes différents (n = 4 paires).
+T: Méiose et fécondation | P: 1 | CH: Méiose
+Q: Le nombre de chromosomes d'une espèce (2n = 8) reste constant d'une génération à l'autre, car :
++ la méiose donne des gamètes à n = 4 chromosomes et la fécondation rétablit 2n = 8
+- la méiose donne des gamètes à 2n = 8 et la fécondation ne change rien
+- la mitose divise le nombre de chromosomes par deux avant chaque fécondation
+- la fécondation donne des cellules à n = 4 chromosomes
+- les chromosomes en trop sont détruits après la fécondation
+E: La méiose fait passer de la diploïdie (2n) à l'haploïdie (n). La fécondation réunit deux gamètes : n + n = 2n. Les deux phénomènes se compensent.
 
 T: Test-cross | P: 1.5
 Q: Le croisement-test d'un dihybride donne : 42 % [AB], 42 % [ab], 8 % [Ab], 8 % [aB]. On en déduit que :
@@ -165,7 +165,7 @@ Q: Si l'on ajoute une résistance au circuit, les oscillations deviennent :
 E: L'énergie totale diminue par effet Joule : régime pseudo-périodique (pseudo-période ≈ T₀ pour un faible amortissement), ou apériodique si R est grande.
 
 C: Satellite. Un satellite de masse m décrit une orbite circulaire de rayon r autour de la Terre (masse M). G est la constante de gravitation.
-T: Satellites | P: 1
+T: Satellites (filière PC) | P: 1
 Q: La vitesse du satellite sur son orbite vaut :
 + v = √(GM/r)
 - v = √(GMm/r)
@@ -174,7 +174,7 @@ Q: La vitesse du satellite sur son orbite vaut :
 - v = √(Gm/r)
 E: Mouvement circulaire uniforme : GMm/r² = mv²/r ⇒ v = √(GM/r), indépendante de m.
 
-T: Satellites | P: 1.5
+T: Satellites (filière PC) | P: 1.5
 Q: Si le rayon de l'orbite est multiplié par 4, la période de révolution :
 + est multipliée par 8
 - est multipliée par 4
@@ -183,7 +183,7 @@ Q: Si le rayon de l'orbite est multiplié par 4, la période de révolution :
 - ne change pas
 E: Troisième loi de Kepler : T²/r³ = constante ⇒ T ∝ r^(3/2) = 4^(3/2) = 8.
 
-T: Satellites | P: 1
+T: Satellites (filière PC) | P: 1
 Q: Un satellite géostationnaire :
 + tourne dans le plan de l'équateur avec une période de 24 h environ (jour sidéral)
 - a une période de 12 h
@@ -192,15 +192,15 @@ Q: Un satellite géostationnaire :
 - a une orbite elliptique très allongée
 E: Pour rester au-dessus du même point, il doit tourner dans le plan équatorial, dans le même sens que la Terre, avec la période de rotation de la Terre (≈ 23 h 56 min).
 
-C: Pendule élastique vertical. Un ressort de raideur k = 40 N/m porte un solide de masse m = 100 g. On prend g = 10 m/s² et π² = 10.
-T: Oscillateur mécanique | P: 1
-Q: L'allongement du ressort à l'équilibre vaut :
-+ 2,5 cm
-- 25 cm
-- 4 cm
-- 0,25 cm
-- 40 cm
-E: À l'équilibre k·Δℓ = mg ⇒ Δℓ = 0,1 × 10/40 = 0,025 m.
+C: Pendule élastique horizontal. Un solide de masse m = 100 g est attaché à un ressort horizontal de raideur k = 40 N/m. On l'écarte de 2 cm de sa position d'équilibre, puis on le lâche sans vitesse. Frottements négligés ; π² = 10.
+T: Oscillateur mécanique (force de rappel) | P: 1 | CH: Oscillateurs
+Q: Au moment du lâcher, la force exercée par le ressort sur le solide est :
++ égale à 0,8 N et dirigée vers la position d'équilibre
+- égale à 0,8 N et dirigée dans le sens opposé à la position d'équilibre
+- égale à 80 N et dirigée vers la position d'équilibre
+- égale à 20 N et dirigée vers la position d'équilibre
+- nulle
+E: F = k·|x| = 40 × 0,02 = 0,8 N. C'est une force de rappel : elle ramène toujours le solide vers sa position d'équilibre.
 
 T: Oscillateur mécanique | P: 1
 Q: La période propre de l'oscillateur vaut :
@@ -334,14 +334,14 @@ Q: Pour ce dosage (pH à l'équivalence ≈ 8), l'indicateur le plus adapté est
 E: La zone de virage doit contenir le pH à l'équivalence, qui est basique pour un acide faible dosé par une base forte.
 
 C: Cinétique : décomposition de l'eau oxygénée 2H₂O₂ → 2H₂O + O₂, catalysée par les ions Fe³⁺.
-T: Catalyse | P: 1
-Q: Dans cette réaction, les ions Fe³⁺ réalisent une catalyse :
-+ homogène, car le catalyseur et les réactifs sont dans la même phase
-- hétérogène
-- enzymatique
-- qui modifie la composition finale
-- impossible, car Fe³⁺ est consommé
-E: Fe³⁺ et H₂O₂ sont tous deux en solution aqueuse : catalyse homogène. Avec un fil de platine on aurait une catalyse hétérogène ; avec la catalase, une catalyse enzymatique.
+T: Catalyse | P: 1 | CH: Cinétique
+Q: Les ions Fe³⁺ n'apparaissent pas dans l'équation de la réaction, car :
++ ils accélèrent la réaction et sont régénérés : leur quantité est la même à la fin
+- ils sont le réactif limitant
+- ils ralentissent la réaction
+- ils sont transformés en dioxygène
+- ils déplacent l'équilibre vers les réactifs
+E: Un catalyseur participe à la réaction mais se retrouve intact à la fin. Il augmente la vitesse sans changer l'état final ; il ne figure donc pas dans l'équation bilan.
 
 T: Suivi temporel | P: 1.5
 Q: On suit la réaction par mesure du volume de O₂. À la fin de la réaction, V(O₂) = 120 mL (Vm = 24 L/mol). La quantité initiale de H₂O₂ était :

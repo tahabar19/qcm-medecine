@@ -39,14 +39,14 @@ Q: Des cellules répliquent leur ADN en présence de thymidine radioactive, puis
 - un quart des chromatides est radioactif
 E: Après la 1re réplication (milieu radioactif), chaque molécule d'ADN a un brin ancien non marqué et un brin neuf marqué. Lors de la 2e réplication (milieu froid), chacun de ces deux brins sert de matrice à un brin neuf non marqué. On obtient une molécule marquée/froide (chromatide radioactive) et une molécule froide/froide (chromatide non radioactive). C'est la réplication semi-conservative.
 
-T: Jonction neuromusculaire | P: 1 | CH: Muscle | TY: cours
-Q: Au niveau de la plaque motrice, le motoneurone libère :
-+ de l'acétylcholine, qui déclenche un potentiel d'action dans la fibre musculaire
-- de l'adrénaline
-- des ions Ca²⁺ qui se fixent directement sur la troponine
-- de l'ATP
-- de l'actine
-E: Le message nerveux provoque la libération d'acétylcholine dans la fente synaptique. Elle se fixe sur des récepteurs de la membrane de la fibre et déclenche un potentiel d'action musculaire. Celui-ci provoque ensuite la libération de Ca²⁺ par le réticulum sarcoplasmique.
+T: Myofilaments | P: 1 | CH: Muscle | TY: cours
+Q: Dans une myofibrille :
++ les filaments fins contiennent de l'actine, de la troponine et de la tropomyosine ; les filaments épais contiennent de la myosine
+- les filaments fins contiennent de la myosine et les filaments épais de l'actine
+- les filaments fins et épais sont tous formés d'actine
+- la troponine se trouve sur les têtes de myosine
+- la tropomyosine forme les filaments épais
+E: Filament fin : actine, tropomyosine (qui masque les sites de fixation au repos) et troponine (qui fixe le Ca²⁺). Filament épais : myosine, dont les têtes se fixent sur l'actine et hydrolysent l'ATP.
 
 ## Physique
 T: Écho ultrasonore | P: 1 | CH: Ondes mécaniques | TY: application
@@ -86,14 +86,14 @@ Q: Un prisme de verre décompose la lumière blanche, parce que :
 - toutes les radiations ont le même indice
 E: Le verre est un milieu dispersif : n dépend de λ, et n(violet) > n(rouge). D'après la loi de Snell-Descartes, plus n est grand, plus la déviation est forte. La fréquence ne change pas d'un milieu à l'autre.
 
-T: Accélération d'un satellite | P: 1 | CH: Satellites | TY: cours
-Q: Dans le référentiel géocentrique, un satellite en mouvement circulaire uniforme a :
-+ une accélération centripète, de valeur GM/r², dirigée vers le centre de la Terre
-- une accélération nulle, puisque son mouvement est uniforme
-- une accélération tangente à la trajectoire
-- une vitesse qui dépend de sa masse
-- une force exercée par la Terre dirigée selon sa vitesse
-E: Le mouvement est uniforme (valeur de la vitesse constante) mais circulaire : la direction de la vitesse change, donc l'accélération n'est pas nulle. a = v²/r = GM/r², dirigée vers le centre.
+T: Mouvement accéléré ou retardé | P: 1 | CH: Mécanique | TY: cours
+Q: Le mouvement d'un solide est retardé (il ralentit) lorsque le produit scalaire de son accélération et de sa vitesse, a·v, est :
++ négatif
+- positif
+- nul
+- égal à g
+- égal à 1
+E: a·v > 0 : mouvement accéléré. a·v < 0 : mouvement retardé. a·v = 0 : la valeur de la vitesse ne change pas (mouvement uniforme).
 
 ## Chimie
 T: Nom d'un ester | P: 1 | CH: Esters | TY: application
@@ -115,14 +115,14 @@ Q: On en déduit que :
 - les ions Zn²⁺ sont réduits
 E: Le cuivre se dépose (Cu²⁺ + 2e⁻ → Cu) et la solution, qui perd ses Cu²⁺, se décolore : il y a réduction à l'électrode de cuivre, qui est la cathode, pôle +. Le zinc s'oxyde (pôle −). Les électrons vont du zinc vers le cuivre dans les fils.
 
-T: Nombre d'oxydation | P: 1.5 | CH: Oxydoréduction | TY: piège
-Q: Dans la demi-équation MnO₄⁻ + 8H⁺ + 5e⁻ = Mn²⁺ + 4H₂O, le nombre d'oxydation du manganèse passe de :
-+ +VII à +II
-- +VIII à +II
-- −I à +II
-- +VII à 0
-- +V à +II
-E: Dans MnO₄⁻ : x + 4 × (−2) = −1, donc x = +7. Dans Mn²⁺ : +2. La variation, 5, correspond bien aux 5 électrons captés. Le −1 est la charge de l'ion, pas le nombre d'oxydation du manganèse.
+T: Reconnaître les couples | P: 1.5 | CH: Oxydoréduction | TY: piège
+Q: Dans la réaction I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻, les deux couples oxydant/réducteur sont :
++ I₂/I⁻ et S₄O₆²⁻/S₂O₃²⁻
+- I⁻/I₂ et S₂O₃²⁻/S₄O₆²⁻
+- I₂/I⁻ et S₂O₃²⁻/S₄O₆²⁻
+- I₂/S₂O₃²⁻ et I⁻/S₄O₆²⁻
+- I⁻/I₂ et S₄O₆²⁻/S₂O₃²⁻
+E: Un couple s'écrit toujours oxydant/réducteur. I₂ gagne des électrons (oxydant) : I₂/I⁻. S₂O₃²⁻ en perd (réducteur) : S₄O₆²⁻/S₂O₃²⁻. Le piège est l'ordre d'écriture.
 
 T: Durée d'une électrolyse | P: 1.5 | CH: Électrolyse | TY: raisonnement
 Q: On veut déposer 0,635 g de cuivre (M = 63,5 g/mol) par électrolyse d'une solution de Cu²⁺ avec I = 1,0 A (F = 96 500 C/mol). La durée nécessaire est :

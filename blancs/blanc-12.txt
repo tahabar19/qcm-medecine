@@ -460,14 +460,14 @@ Q: Dans un repère orthonormé, avec u(1 ; 0 ; 1) et v(0 ; 1 ; 1), le produit ve
 - (−1 ; 1 ; 1)
 E: u ∧ v = (0×1 − 1×1 ; 1×0 − 1×1 ; 1×1 − 0×0) = (−1 ; −1 ; 1). Vérification : il est orthogonal à u (−1 + 0 + 1 = 0) et à v (0 − 1 + 1 = 0).
 
-T: Dénombrement | P: 1
-Q: Le nombre de façons de choisir 3 délégués (sans ordre) parmi 10 élèves est :
-+ 120
-- 720
-- 1 000
-- 30
-- 60
-E: Choix sans ordre et sans répétition : C(10,3) = (10 × 9 × 8)/(3 × 2 × 1) = 720/6 = 120. 720 compterait les choix ordonnés (arrangements).
+T: Dénombrement et probabilité | P: 2 | CH: Probabilités
+Q: On tire au sort 20 personnes parmi 500 (sans ordre, sans remise). La probabilité qu'une personne donnée soit choisie est :
++ 0,04
+- 0,05
+- 0,02
+- 1/500
+- 1/20
+E: Tirages favorables : C(499 ; 19), sur C(500 ; 20) au total. Le rapport se simplifie : 20/500 = 0,04.
 
 T: Loi binomiale | P: 2
 Q: Un QCM compte 5 questions, chacune avec 4 propositions dont une seule juste. On répond au hasard. La probabilité d'avoir exactement 2 bonnes réponses vaut :
@@ -487,14 +487,14 @@ Q: La suite définie par uₙ = ln(1 + n·e⁻ⁿ) a pour limite :
 - e
 E: Par croissances comparées, n·e⁻ⁿ = n/eⁿ → 0, donc uₙ → ln(1) = 0.
 
-T: Somme d'une suite arithmétique | P: 1.5
-Q: La somme S = 1 + 3 + 5 + … + 99 vaut :
-+ 2 500
-- 5 000
-- 2 450
-- 2 550
-- 9 801
-E: Ce sont les 50 premiers nombres impairs (99 = 2 × 50 − 1). S = nombre de termes × (premier + dernier)/2 = 50 × 100/2 = 2 500 = 50².
+T: Suites (produit télescopique) | P: 2 | CH: Suites
+Q: Pour n ≥ 2, on pose Pₙ = (1 − 1/2)(1 − 1/3)…(1 − 1/n). Alors :
++ Pₙ = 1/n et (Pₙ) tend vers 0
+- Pₙ = 1/2ⁿ et (Pₙ) tend vers 0
+- Pₙ = (n − 1)/n et (Pₙ) tend vers 1
+- Pₙ = 1/n et (Pₙ) tend vers 1
+- (Pₙ) tend vers 1/2
+E: 1 − 1/k = (k − 1)/k. Le produit vaut (1/2) × (2/3) × … × ((n − 1)/n) : tout se simplifie sauf 1/n. Limite : 0.
 
 T: Primitives | P: 1.5
 Q: Sur ℝ, une primitive de f(x) = cos x / (2 + sin x) est :
@@ -505,11 +505,11 @@ Q: Sur ℝ, une primitive de f(x) = cos x / (2 + sin x) est :
 - F(x) = ln(2 + cos x)
 E: f est de la forme u'/u avec u = 2 + sin x > 0 (car sin x ≥ −1). Une primitive est ln(u) = ln(2 + sin x).
 
-T: Équation exponentielle | P: 1.5
-Q: L'équation e^(2x) − 3eˣ + 2 = 0 a pour ensemble de solutions :
-+ {0 ; ln 2}
-- {1 ; 2}
-- {0}
-- {ln 2}
-- {0 ; ln 3}
-E: On pose X = eˣ > 0 : X² − 3X + 2 = 0, donc X = 1 ou X = 2, soit eˣ = 1 (x = 0) ou eˣ = 2 (x = ln 2). {1 ; 2} sont les valeurs de X, pas de x.
+T: Équation exponentielle | P: 1.5 | CH: Logarithme
+Q: L'équation e^(2x)/√(e^(2x + 6)) = e^(1 − x) a pour solution :
++ x = 2
+- x = 4
+- x = −1
+- x = 7/2
+- x = 1
+E: √(e^(2x + 6)) = e^(x + 3). Le membre de gauche vaut e^(2x − x − 3) = e^(x − 3). Donc x − 3 = 1 − x et x = 2.

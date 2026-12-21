@@ -1,13 +1,13 @@
-TITRE: Concours blanc n°4 — génie génétique, diffraction, chute avec frottement, acide-base, pile, complexes
+TITRE: Concours blanc n°4 — génie génétique, diffraction (droite L = f(1/a)), chute avec frottement, acide-base, pile, complexes
 ## SVT
-T: Génie génétique | P: 1.5
-Q: Une enzyme de restriction reconnaît une séquence spécifique de 6 paires de bases. Dans un ADN où les 4 bases sont réparties au hasard, on trouve en moyenne un site de coupure toutes les :
-+ 4096 paires de bases
-- 24 paires de bases
-- 256 paires de bases
-- 1024 paires de bases
-- 6 paires de bases
-E: Probabilité d'une séquence donnée de 6 bases : (1/4)⁶ = 1/4096. Un site apparaît donc en moyenne toutes les 4⁶ = 4096 pb.
+T: Insuline humaine | P: 1.5 | CH: Génie génétique
+Q: L'insuline, produite aujourd'hui par génie génétique, est :
++ une hormone protéique formée de deux chaînes (A et B), sécrétée par les cellules β du pancréas et qui fait baisser la glycémie
+- une hormone protéique sécrétée par les cellules α du pancréas et qui fait monter la glycémie
+- un glucide de réserve stocké dans le foie
+- une hormone formée d'une seule chaîne et qui fait monter la glycémie
+- une enzyme de restriction produite par les bactéries
+E: L'insuline est hypoglycémiante. Ses 51 acides aminés sont répartis en deux chaînes, A (21) et B (30), reliées par des ponts disulfure. Les cellules α sécrètent le glucagon, qui est hyperglycémiant.
 
 T: Génie génétique | P: 1
 Q: Lors de la fabrication d'un plasmide recombinant, l'ADN ligase sert à :
@@ -27,14 +27,14 @@ Q: Un plasmide porte un gène de résistance à l'ampicilline. Après transforma
 - couper le plasmide au bon endroit
 E: Seules les bactéries transformées (qui possèdent le plasmide, donc le gène de résistance) survivent : c'est un gène marqueur de sélection.
 
-T: PCR | P: 1.5
-Q: À partir d'une seule molécule d'ADN double brin, le nombre de molécules obtenues après 10 cycles de PCR est :
-+ 1024
-- 20
-- 100
-- 512
-- 2048
-E: Chaque cycle double le nombre de molécules : 2¹⁰ = 1024.
+T: Plantes résistantes aux insectes | P: 1.5 | CH: Génie génétique
+Q: Le maïs Bt résiste à la pyrale (chenille nuisible). Pour l'obtenir, on a transféré dans ses cellules :
++ un gène de la bactérie Bacillus thuringiensis, qui code une protéine toxique pour l'insecte
+- un gène humain qui code l'insuline
+- la protéine toxique elle-même, injectée dans chaque graine
+- un gène de la pyrale qui bloque sa reproduction
+- le chromosome entier de la bactérie Agrobacterium tumefaciens
+E: On isole le gène de la toxine chez B. thuringiensis, on l'insère dans le plasmide Ti modifié d'Agrobacterium tumefaciens, puis la bactérie le transfère aux cellules végétales. La plante transgénique fabrique alors elle-même la toxine.
 
 T: Transcription | P: 1
 Q: Le brin transcrit d'un gène porte la séquence 3'-TAC GGA TTT-5'. L'ARNm correspondant est :
@@ -54,14 +54,14 @@ Q: Une substitution touchant la 3ᵉ base d'un codon n'a souvent aucune conséqu
 - la substitution crée toujours un codon stop
 E: C'est une mutation silencieuse (synonyme). Exemple : GCU, GCC, GCA, GCG codent tous l'alanine.
 
-T: Respiration cellulaire | P: 1
-Q: Le cycle de Krebs se déroule :
-+ dans la matrice mitochondriale
-- dans le hyaloplasme
-- dans l'espace intermembranaire
-- sur la membrane externe de la mitochondrie
-- dans le noyau
-E: La glycolyse a lieu dans le hyaloplasme, le cycle de Krebs dans la matrice, la chaîne respiratoire dans la membrane interne (crêtes).
+T: Chaîne respiratoire (gradient de protons) | P: 1.5 | CH: Énergie
+Q: Lorsque la chaîne respiratoire fonctionne, le pompage des protons à travers la membrane interne de la mitochondrie fait que :
++ le pH de la matrice augmente et celui de l'espace intermembranaire diminue
+- le pH de la matrice diminue et celui de l'espace intermembranaire augmente
+- le pH diminue des deux côtés de la membrane
+- la concentration en H⁺ devient égale des deux côtés
+- le pH du hyaloplasme devient basique et celui de la matrice acide
+E: Les complexes de la chaîne pompent les H⁺ de la matrice vers l'espace intermembranaire. La matrice s'appauvrit en H⁺ : son pH augmente. L'espace intermembranaire s'enrichit en H⁺ : son pH diminue. Ce gradient fait fonctionner l'ATP synthase.
 
 T: Fermentation | P: 1
 Q: Au cours de la fermentation lactique, l'accepteur final des électrons (qui réoxyde le NADH,H⁺) est :
@@ -81,14 +81,14 @@ Q: Si l'on bloque la chaîne respiratoire (par le cyanure par exemple) :
 - le pH de l'espace intermembranaire diminue
 E: Sans transfert d'électrons vers O₂, plus de pompage de H⁺ : l'ATP synthase n'a plus de gradient. Le NADH s'accumule et la consommation d'O₂ s'arrête.
 
-T: Hérédité liée à l'X | P: 2
-Q: Une maladie récessive est liée au chromosome X. Une femme conductrice a un enfant avec un homme sain. La probabilité que cet enfant soit un garçon malade est :
-+ 1/4
-- 1/2
-- 1/8
-- 3/4
-- 0
-E: XᴬXᵃ × XᴬY : enfants XᴬXᴬ, XᴬXᵃ, XᴬY, XᵃY, chacun 1/4. Garçon malade = XᵃY = 1/4 (mais 1/2 des garçons sont malades).
+T: Étude de l'hérédité humaine | P: 1 | CH: Génétique humaine
+Q: L'hérédité est plus difficile à étudier chez l'Homme que chez la drosophile, car chez l'Homme :
++ les croisements dirigés sont impossibles, les générations sont longues et les descendants peu nombreux
+- les gènes ne suivent pas les lois de Mendel
+- les chromosomes sont trop peu nombreux
+- les caractères ne dépendent pas des gènes
+- il n'existe pas de maladies héréditaires
+E: On ne peut pas organiser de croisements, il faut environ 25 ans par génération, les familles sont petites et les chromosomes sont nombreux (46). On utilise donc d'autres outils : arbres généalogiques, caryotypes, analyse de l'ADN.
 
 T: Anomalies chromosomiques | P: 1
 Q: Le caryotype 45,X correspond :
@@ -99,14 +99,14 @@ Q: Le caryotype 45,X correspond :
 - à une femme normale
 E: Turner : un seul X (monosomie), phénotype féminin. Klinefelter : 47,XXY. Trisomie 21 (syndrome de Down) : 47, +21.
 
-T: Immunité cellulaire | P: 1
-Q: Les lymphocytes T cytotoxiques (LTc) détruisent les cellules infectées en libérant :
-+ de la perforine, qui forme des pores dans la membrane de la cellule cible
-- des anticorps spécifiques
-- de l'histamine
-- de l'interleukine 1
-- des protéines du complément
-E: La perforine perce la membrane (puis entrée de granzymes → mort de la cellule). Les anticorps sont produits par les plasmocytes.
+T: Organes lymphoïdes (immunité) | P: 1 | CH: Immunologie
+Q: Laquelle de ces associations est exacte ?
++ moelle osseuse et thymus : organes centraux, où les lymphocytes se forment et deviennent matures
+- ganglions et rate : organes centraux, où naissent toutes les cellules du sang
+- thymus : lieu de maturation des lymphocytes B
+- moelle osseuse : lieu de maturation des lymphocytes T
+- foie : lieu de maturation des lymphocytes T cytotoxiques
+E: Tous les lymphocytes naissent dans la moelle osseuse. Les LB y deviennent matures, les LT migrent dans le thymus. Les ganglions, la rate et les amygdales sont des organes périphériques : c'est là que les lymphocytes rencontrent l'antigène.
 
 T: Immunité humorale | P: 1
 Q: Un plasmocyte est une cellule :
@@ -127,42 +127,42 @@ Q: Le lymphocyte T4 reconnaît, grâce à son récepteur TCR :
 E: Double reconnaissance : LT4 → CMH II (sur les cellules présentatrices : macrophages, LB). LT8 → CMH I (toutes les cellules nucléées).
 
 ## Physique
-C: Un laser de longueur d'onde λ = 600 nm éclaire une fente de largeur a = 0,1 mm. Un écran est placé à D = 2 m de la fente.
-T: Diffraction | P: 1.5
-Q: La largeur de la tache centrale sur l'écran est :
-+ 2,4 cm
-- 1,2 cm
-- 1,2 mm
-- 2,4 mm
-- 24 cm
-E: L = 2λD/a = 2 × 600·10⁻⁹ × 2 / 10⁻⁴ = 2,4·10⁻² m = 2,4 cm.
+C: Diffraction. On fait varier la largeur a d'une fente éclairée par un laser, l'écran étant placé à D = 4 m. La largeur L de la tache centrale en fonction de 1/a est représentée par une droite passant par l'origine, de pente P = 5,2·10⁻⁶ m².
+T: Diffraction (exploiter une droite) | P: 2 | CH: Ondes lumineuses
+Q: La longueur d'onde du laser vaut :
++ λ = P/(2D) = 650 nm
+- λ = P/D = 1 300 nm
+- λ = 2D·P = 42 µm
+- λ = P/(4D) = 325 nm
+- λ = 2P/D = 2 600 nm
+E: L = 2λD/a = (2λD) × (1/a) : la pente vaut P = 2λD. Donc λ = 5,2·10⁻⁶ / 8 = 6,5·10⁻⁷ m = 650 nm.
 
-T: Diffraction | P: 1
-Q: L'écart angulaire θ (demi-largeur angulaire de la tache centrale) vaut :
-+ 6·10⁻³ rad
-- 6·10⁻⁴ rad
-- 1,2·10⁻² rad
-- 3·10⁻³ rad
-- 0,6 rad
-E: θ = λ/a = 600·10⁻⁹ / 10⁻⁴ = 6·10⁻³ rad.
+T: Ondes lumineuses (spectre visible) | P: 1 | CH: Ondes lumineuses
+Q: La couleur de la lumière de ce laser est :
++ rouge
+- violette
+- bleue
+- verte
+- aucune : cette radiation est invisible (ultraviolet)
+E: Le spectre visible va d'environ 400 nm (violet) à 800 nm (rouge). 650 nm est dans le rouge. L'ultraviolet est en dessous de 400 nm, l'infrarouge au-dessus de 800 nm.
 
-T: Diffraction | P: 1
-Q: Si l'on remplace la fente par une fente deux fois plus fine, la largeur de la tache centrale :
-+ double
-- est divisée par 2
-- reste la même
-- est multipliée par 4
-- est divisée par 4
-E: L = 2λD/a : L est inversement proportionnelle à a. Plus l'obstacle est petit, plus la diffraction est marquée.
+T: Diffraction | P: 1.5 | CH: Ondes lumineuses
+Q: La même installation donne, avec un fil fin de diamètre d, une tache centrale de largeur L = 26 mm. Le diamètre d vaut :
++ 0,2 mm
+- 0,5 mm
+- 0,02 mm
+- 2 mm
+- 0,1 mm
+E: Un fil diffracte comme une fente de même largeur : d = P/L = 5,2·10⁻⁶ / 2,6·10⁻² = 2·10⁻⁴ m = 0,2 mm.
 
-T: Ondes lumineuses | P: 1
-Q: Ce même laser (λ = 600 nm dans le vide) pénètre dans un verre d'indice n = 1,5. Dans le verre :
-+ la fréquence ne change pas et la longueur d'onde vaut 400 nm
-- la fréquence ne change pas et la longueur d'onde vaut 900 nm
-- la fréquence est divisée par 1,5 et la longueur d'onde ne change pas
-- la vitesse vaut 4,5·10⁸ m/s
-- la longueur d'onde et la fréquence sont divisées par 1,5
-E: La fréquence est fixée par la source. v = c/n = 2·10⁸ m/s, donc λ' = λ/n = 600/1,5 = 400 nm.
+T: Ondes lumineuses (fréquence) | P: 1.5 | CH: Ondes lumineuses
+Q: Un autre laser émet une radiation violette de longueur d'onde 400 nm dans le vide (c = 3·10⁸ m/s). Sa fréquence vaut :
++ 7,5·10¹⁴ Hz, dans l'air comme dans le verre
+- 7,5·10¹⁴ Hz dans l'air et une valeur plus petite dans le verre
+- 1,2·10² Hz, dans l'air comme dans le verre
+- 7,5·10¹¹ Hz, dans l'air comme dans le verre
+- 1,3·10¹⁵ Hz dans l'air et une valeur plus grande dans le verre
+E: ν = c/λ = 3·10⁸ / 4·10⁻⁷ = 7,5·10¹⁴ Hz. La fréquence d'une radiation ne change pas quand elle change de milieu : seules la célérité et la longueur d'onde changent.
 
 C: Un patient reçoit une dose d'iode 131 (demi-vie physique 8 jours) d'activité initiale A₀ = 8·10⁶ Bq. On prend ln 2 ≈ 0,69 et 1 jour = 86 400 s.
 T: Radioactivité | P: 1
@@ -183,17 +183,17 @@ Q: Le nombre initial de noyaux d'iode 131 est environ :
 - 6,9·10¹⁴
 E: λ = ln2/t½ = 0,69/(8 × 86 400) ≈ 1,0·10⁻⁶ s⁻¹. N₀ = A₀/λ ≈ 8·10⁶ / 10⁻⁶ = 8·10¹².
 
-T: Période effective | P: 2
-Q: L'iode est aussi éliminé par l'organisme avec une demi-vie biologique de 24 jours. La demi-vie effective est :
-+ 6 jours
-- 16 jours
-- 32 jours
-- 12 jours
-- 4 jours
-E: 1/Tₑ = 1/T_phys + 1/T_bio = 1/8 + 1/24 = 4/24, donc Tₑ = 6 jours (toujours plus petite que les deux).
+T: Filiation radioactive | P: 2 | CH: Radioactivité
+Q: Le molybdène 99 (demi-vie 66 h) se désintègre en technétium 99m (demi-vie 6 h), lui-même radioactif. Au départ, il n'y a que du molybdène. L'activité du technétium augmente, passe par un maximum, puis diminue. Au moment du maximum :
++ les activités du molybdène et du technétium sont égales
+- l'activité du molybdène est nulle
+- les nombres de noyaux de molybdène et de technétium sont égaux
+- l'activité du technétium est égale à l'activité initiale du molybdène
+- le technétium cesse de se désintégrer
+E: dN₂/dt = (noyaux formés) − (noyaux désintégrés) = λ₁N₁ − λ₂N₂ = A₁ − A₂. Au maximum, dN₂/dt = 0, donc A₁ = A₂ : il se forme autant de technétium qu'il s'en désintègre.
 
 C: Une bille de masse m = 50 g tombe verticalement dans un liquide. Elle subit une force de frottement f = k·v avec k = 0,1 kg/s. On néglige la poussée d'Archimède ; g = 10 m/s².
-T: Chute avec frottement | P: 1.5
+T: Chute avec frottement (filière PC) | P: 1.5
 Q: La vitesse limite atteinte par la bille est :
 + 5 m/s
 - 0,5 m/s
@@ -202,7 +202,7 @@ Q: La vitesse limite atteinte par la bille est :
 - 10 m/s
 E: Au régime permanent, a = 0 : mg = k·v_lim, donc v_lim = mg/k = 0,05 × 10 / 0,1 = 5 m/s.
 
-T: Chute avec frottement | P: 1
+T: Chute avec frottement (filière PC) | P: 1
 Q: Le temps caractéristique τ de ce mouvement (dv/dt + v/τ = g) vaut :
 + 0,5 s
 - 2 s
@@ -240,14 +240,14 @@ Q: La hauteur maximale atteinte est :
 E: h = (v₀·sinα)²/(2g) = 400 × 0,5 / 20 = 10 m.
 
 C: Une bobine (L = 0,5 H) est en série avec un conducteur ohmique. La résistance totale du circuit est R = 50 Ω, et le générateur fournit E = 6 V.
-T: Dipôle RL | P: 1
-Q: La constante de temps du circuit est :
-+ τ = 10 ms
-- τ = 25 s
-- τ = 100 ms
-- τ = 1 ms
-- τ = 0,1 ms
-E: τ = L/R = 0,5/50 = 0,01 s = 10 ms.
+T: Dipôle RL (oscilloscope) | P: 1 | CH: Dipôle RL
+Q: Pour visualiser l'allure de l'intensité i(t) à l'oscilloscope, on branche une voie aux bornes :
++ du conducteur ohmique, car sa tension est proportionnelle à l'intensité (u = R·i)
+- du générateur, car sa tension est égale à l'intensité
+- de la bobine, car sa tension est toujours proportionnelle à l'intensité
+- de l'interrupteur
+- d'un ampèremètre : l'oscilloscope mesure directement des intensités
+E: Un oscilloscope affiche des tensions, jamais des intensités. Aux bornes d'un conducteur ohmique, u_R = R·i : la courbe de u_R(t) a la même allure que celle de i(t).
 
 T: Dipôle RL | P: 2
 Q: En régime permanent, l'énergie stockée dans la bobine vaut :
@@ -342,14 +342,14 @@ Q: On mélange 1 mol d'acide éthanoïque et 1 mol d'éthanol (alcool primaire).
 - 0,9 mol
 E: x²/(1 − x)² = 4 ⇒ x/(1 − x) = 2 ⇒ x = 2/3 ≈ 0,67 mol. Rendement 67 % (alcool primaire, mélange équimolaire).
 
-T: Saponification | P: 1
-Q: L'hydrolyse basique d'un ester (saponification) est :
-+ totale, et donne un ion carboxylate et un alcool
-- limitée, et donne un acide carboxylique et un alcool
-- totale, et donne un acide carboxylique et un alcool
-- limitée, et donne un anhydride
-- impossible sans catalyseur acide
-E: Ester + HO⁻ → RCOO⁻ + R'OH : réaction totale (base du savon). L'hydrolyse acide est, elle, limitée.
+T: Savon (ion carboxylate) | P: 1.5 | CH: Esters
+Q: Un ion carboxylate à longue chaîne R–COO⁻ (savon) possède :
++ une tête –COO⁻ hydrophile et une longue chaîne carbonée hydrophobe
+- une tête –COO⁻ hydrophobe et une longue chaîne carbonée hydrophile
+- deux extrémités hydrophiles
+- deux extrémités hydrophobes
+- une chaîne chargée positivement qui attire l'eau
+E: La tête, chargée, aime l'eau ; la chaîne carbonée la fuit et se fixe dans les graisses. C'est ce qui permet au savon d'entourer les graisses et de les entraîner dans l'eau.
 
 T: Quotient de réaction | P: 1
 Q: Dans un système chimique, le quotient de réaction initial vaut Qr,i = 10⁻³ et la constante d'équilibre K = 10². Le système évolue :
@@ -389,14 +389,14 @@ Q: Pour une réaction, ΔH = −100 kJ/mol et ΔS = −200 J/(mol·K). Elle est 
 E: ΔG = ΔH − TΔS = −100 000 + 200T < 0 ⇔ T < 500 K. ΔH < 0 favorise, mais ΔS < 0 défavorise à haute température.
 
 ## Maths
-T: Complexes | P: 1
-Q: Le module et un argument de z = 1 + i√3 sont :
-+ 2 et π/3
-- 2 et π/6
-- 4 et π/3
-- √2 et π/4
-- 2 et 2π/3
-E: |z| = √(1 + 3) = 2 ; cos θ = 1/2 et sin θ = √3/2, donc θ = π/3.
+T: Complexes (somme géométrique) | P: 2 | CH: Nombres complexes
+Q: La somme S = 1 + e^(iπ/4) + e^(2iπ/4) + … + e^(7iπ/4) est égale à :
++ 0
+- 8
+- 1
+- 8·e^(iπ/4)
+- 1 + i
+E: C'est la somme de 8 termes d'une suite géométrique de raison q = e^(iπ/4) : S = (1 − q⁸)/(1 − q). Or q⁸ = e^(2iπ) = 1, donc S = 0. Les 8 points sont régulièrement répartis sur le cercle unité.
 
 T: Complexes | P: 1.5
 Q: (1 + i√3)⁶ est égal à :
@@ -407,23 +407,23 @@ Q: (1 + i√3)⁶ est égal à :
 - −8i
 E: Par Moivre : 2⁶·e^(i·6π/3) = 64·e^(2iπ) = 64.
 
-T: Équation dans ℂ | P: 1
-Q: Les solutions de z² − 2z + 5 = 0 sont :
-+ 1 + 2i et 1 − 2i
-- −1 + 2i et −1 − 2i
-- 2 + i et 2 − i
-- 1 + 4i et 1 − 4i
-- il n'y a pas de solution
-E: Δ = 4 − 20 = −16 = (4i)² ; z = (2 ± 4i)/2 = 1 ± 2i.
+T: Équation se ramenant au second degré | P: 2 | CH: Nombres complexes
+Q: Les solutions dans ℂ de z⁴ + 3z² − 4 = 0 sont :
++ 1, −1, 2i et −2i
+- 1 et −4
+- 1 et −1 seulement
+- 1, −1, 2 et −2
+- i, −i, 2 et −2
+E: On pose Z = z² : Z² + 3Z − 4 = 0 donne Z = 1 ou Z = −4. z² = 1 donne z = ±1 ; z² = −4 donne z = ±2i.
 
-T: Limites | P: 1
-Q: lim (x → +∞) ln(x)/x² est égale à :
-+ 0
-- +∞
-- 1
+T: Fonction réciproque (dérivée) | P: 2 | CH: Dérivation
+Q: La fonction f(x) = x³ + x est une bijection de ℝ sur ℝ, et f(1) = 2. Le nombre dérivé (f⁻¹)'(2) vaut :
++ 1/4
+- 4
+- 1/13
+- 13
 - 1/2
-- −∞
-E: Croissances comparées : x² l'emporte sur ln x.
+E: (f⁻¹)'(b) = 1/f'(a) avec b = f(a). Ici b = 2 et a = 1. f'(x) = 3x² + 1, donc f'(1) = 4 et (f⁻¹)'(2) = 1/4. Le piège est de calculer f'(2) = 13.
 
 T: Limites | P: 1
 Q: lim (x → 0) (e^(2x) − 1)/x est égale à :
@@ -443,32 +443,32 @@ Q: Si f(x) = ln(x² + 1), alors f'(1) vaut :
 - 0
 E: f'(x) = 2x/(x² + 1), donc f'(1) = 2/2 = 1.
 
-T: Intégration par parties | P: 1.5
-Q: L'intégrale de 0 à 1 de x·eˣ dx vaut :
+T: Intégrale d'une valeur absolue | P: 1.5 | CH: Intégrales
+Q: L'intégrale de 0 à 2 de |x − 1| dx vaut :
 + 1
-- e
-- e − 1
-- 2e − 1
-- 1/2
-E: Par parties : [x·eˣ − eˣ] de 0 à 1 = (e − e) − (0 − 1) = 1.
-
-T: Intégrales | P: 1
-Q: L'intégrale de 0 à π/2 de sin x·cos x dx vaut :
-+ 1/2
-- 1
 - 0
-- π/4
-- −1/2
-E: Une primitive est sin²x/2 : (1/2)(1 − 0) = 1/2.
-
-T: Suites récurrentes | P: 1.5
-Q: Soit u₀ = 2 et uₙ₊₁ = ½uₙ + 3. La suite (uₙ) converge vers :
-+ 6
-- 3
 - 2
-- 4
-- +∞
-E: Point fixe : ℓ = ℓ/2 + 3 ⇒ ℓ = 6. En effet vₙ = uₙ − 6 est géométrique de raison 1/2, donc vₙ → 0.
+- 1/2
+- −1
+E: On coupe en x = 1 : ∫₀¹ (1 − x) dx + ∫₁² (x − 1) dx = 1/2 + 1/2 = 1. Le piège est d'oublier la valeur absolue, ce qui donne 0.
+
+T: Intégrales (trigonométrie) | P: 2 | CH: Intégrales
+Q: L'intégrale de π/6 à π/2 de cos x / sin²x dx vaut :
++ 1
+- −1
+- 1/2
+- 2
+- ln 2
+E: Avec u = sin x, on reconnaît u'/u², de primitive −1/u. Donc [−1/sin x] entre π/6 et π/2 = −1 − (−2) = 1. Remarque : cos x/sin²x = 1/(sin x·tan x).
+
+T: Suite auxiliaire | P: 2 | CH: Suites
+Q: Soit u₀ = 1 et uₙ₊₁ = 3uₙ/(3 + uₙ). On pose vₙ = 1/uₙ. Alors :
++ (vₙ) est arithmétique de raison 1/3 et uₙ = 3/(n + 3)
+- (vₙ) est géométrique de raison 1/3 et uₙ = 3ⁿ
+- (vₙ) est arithmétique de raison 3 et uₙ = 1/(3n + 1)
+- (vₙ) est constante et uₙ = 1
+- (vₙ) est géométrique de raison 3 et uₙ tend vers +∞
+E: vₙ₊₁ = (3 + uₙ)/(3uₙ) = 1/uₙ + 1/3 = vₙ + 1/3. Donc vₙ = 1 + n/3 = (n + 3)/3 et uₙ = 3/(n + 3), qui tend vers 0.
 
 T: Suites géométriques | P: 1
 Q: La somme 1 + 2 + 2² + … + 2⁹ vaut :
@@ -497,20 +497,20 @@ Q: P(A) = 0,4 ; P(B sachant A) = 0,5 ; P(B sachant non A) = 0,2. Alors P(A sacha
 - 0,4
 E: P(B) = 0,4 × 0,5 + 0,6 × 0,2 = 0,32 ; P(A|B) = P(A∩B)/P(B) = 0,2/0,32 = 0,625.
 
-T: Géométrie dans l'espace | P: 1.5
-Q: La distance du point A(1, 2, 3) au plan (P) : x + 2y + 2z − 1 = 0 est :
-+ 10/3
-- 10
-- 11/3
-- 3
-- 10/9
-E: d = |1 + 4 + 6 − 1|/√(1 + 4 + 4) = 10/3.
+T: Vecteurs de l'espace (coplanarité) | P: 1.5 | CH: Géométrie
+Q: Dans l'espace, u(1 ; 2 ; 0), v(0 ; 1 ; 1) et w(2 ; 7 ; 3). Les réels x et y tels que w = x·u + y·v sont :
++ x = 2 et y = 3
+- x = 3 et y = 2
+- x = 2 et y = 7
+- x = 1 et y = 3
+- ils n'existent pas : les trois vecteurs ne sont pas coplanaires
+E: Première coordonnée : x = 2. Troisième : y = 3. On vérifie la deuxième : 2x + y = 4 + 3 = 7. Les trois vecteurs sont donc coplanaires.
 
-T: Sphère | P: 1.5
-Q: L'ensemble des points M(x, y, z) tels que x² + y² + z² − 2x + 4y − 4 = 0 est :
-+ la sphère de centre (1, −2, 0) et de rayon 3
-- la sphère de centre (−1, 2, 0) et de rayon 3
-- la sphère de centre (1, −2, 0) et de rayon 9
-- la sphère de centre (2, −4, 0) et de rayon 2
-- l'ensemble vide
-E: (x − 1)² + (y + 2)² + z² = 4 + 1 + 4 = 9 : centre (1, −2, 0), rayon √9 = 3.
+T: Droite contenue dans un plan | P: 2 | CH: Géométrie
+Q: La droite (Δ) : x = 1 + t ; y = 2 + t ; z = 1 + 2t (t réel) et le plan (P) : x + y − z − 2 = 0. Alors :
++ (Δ) est contenue dans (P)
+- (Δ) est strictement parallèle à (P)
+- (Δ) est perpendiculaire à (P)
+- (Δ) coupe (P) en un seul point, (1 ; 2 ; 1)
+- (Δ) coupe (P) en un seul point, (0 ; 1 ; −1)
+E: Vecteur directeur (1 ; 1 ; 2), vecteur normal (1 ; 1 ; −1) : produit scalaire 1 + 1 − 2 = 0, donc (Δ) est parallèle à (P). Le point (1 ; 2 ; 1) vérifie 1 + 2 − 1 − 2 = 0 : (Δ) est contenue dans (P).

@@ -2,14 +2,14 @@ TITRE: Test de niveau n°8
 DUREE: 40
 
 ## SVT
-T: PCR | P: 1 | CH: Génie génétique | TY: application
-Q: On amplifie par PCR une seule molécule d'ADN. Après 10 cycles, on obtient théoriquement :
-+ 1 024 molécules
-- 20 molécules
-- 100 molécules
-- 512 molécules
-- 10 molécules
-E: Chaque cycle double le nombre de molécules : 2¹⁰ = 1 024. La croissance est exponentielle, pas linéaire.
+T: Étapes du transfert d'un gène | P: 1 | CH: Génie génétique | TY: application
+Q: Pour faire produire une protéine humaine par une bactérie, l'ordre correct des étapes est :
++ isoler le gène → l'insérer dans un plasmide → introduire le plasmide dans des bactéries → sélectionner et cultiver les bactéries transformées
+- cultiver les bactéries → isoler la protéine → insérer la protéine dans un plasmide → sélectionner
+- introduire un plasmide vide → isoler le gène → cultiver → insérer le gène dans la protéine
+- sélectionner les bactéries transformées → isoler le gène → l'insérer dans le plasmide → cultiver
+- insérer le gène dans un ribosome → introduire le ribosome dans la bactérie → cultiver
+E: Le plasmide recombinant sert de vecteur. Un gène marqueur (résistance à un antibiotique) permet de repérer les bactéries transformées. Leur culture (clonage) donne de grandes quantités de la protéine.
 
 C: Des mitochondries isolées sont placées avec du pyruvate, de l'ADP et du phosphate. On ajoute du DNP, une molécule qui rend la membrane interne perméable aux protons. La consommation d'O₂ continue, et même augmente, mais la synthèse d'ATP s'arrête.
 T: Couplage respiration-ATP | P: 2 | CH: Énergie | TY: raisonnement
@@ -106,7 +106,7 @@ Q: Pour N₂ + 3H₂ → 2NH₃ à 298 K : ΔH = −92 kJ/mol et ΔS = −199 J�
 - +5,9×10⁴ kJ/mol
 E: ΔG = ΔH − TΔS = −92 − 298 × (−0,199) = −92 + 59,3 ≈ −33 kJ/mol. Il faut convertir ΔS en kJ et faire attention au double signe moins.
 
-T: Solution tampon | P: 1.5 | CH: Acide-base | TY: raisonnement
+T: Rapport des formes acide et base | P: 1.5 | CH: Acide-base | TY: raisonnement
 Q: On dissout 0,01 mol d'acide éthanoïque et 0,1 mol d'éthanoate de sodium dans le même volume d'eau (pKa = 4,8). Le pH vaut environ :
 + 5,8
 - 3,8

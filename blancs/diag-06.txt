@@ -49,14 +49,14 @@ Q: Au cours de la méiose, le brassage interchromosomique résulte :
 E: À l'anaphase I, chaque paire d'homologues se sépare indépendamment des autres : 2ⁿ combinaisons possibles de chromosomes. Les crossing-over (prophase I) réalisent le brassage intrachromosomique.
 
 ## Physique
-T: Altitude géostationnaire | P: 2 | CH: Satellites | TY: raisonnement
-Q: Un satellite géostationnaire a une période T = 86 400 s. On donne G·M_Terre = 4,0×10¹⁴ m³·s⁻² et R_Terre = 6 400 km. Son altitude est d'environ :
-+ 36 000 km
-- 42 000 km
-- 6 400 km
-- 3 600 km
-- 360 000 km
-E: r³ = GM·T²/(4π²) = 4,0×10¹⁴ × 7,46×10⁹ / 39,5 ≈ 7,6×10²² m³, donc r ≈ 4,2×10⁷ m = 42 000 km. Il s'agit du rayon de l'orbite, mesuré depuis le centre de la Terre. L'altitude vaut r − R ≈ 36 000 km.
+T: Vitesse initiale et hauteur atteinte | P: 1.5 | CH: Mécanique | TY: raisonnement
+Q: On lance une balle verticalement vers le haut avec une vitesse v₀ (frottements négligés). Si l'on double v₀ :
++ la durée de montée est multipliée par 2 et la hauteur maximale par 4
+- la durée de montée et la hauteur maximale sont multipliées par 2
+- la durée de montée est multipliée par 4 et la hauteur maximale par 2
+- la durée de montée ne change pas et la hauteur maximale est multipliée par 2
+- la durée de montée et la hauteur maximale sont multipliées par 4
+E: Durée de montée : t = v₀/g, proportionnelle à v₀. Hauteur : h = v₀²/(2g), proportionnelle au carré de v₀. Donc × 2 et × 4.
 
 T: Énergie d'un pendule élastique | P: 1 | CH: Oscillateurs | TY: cours
 Q: L'énergie mécanique d'un pendule élastique horizontal non amorti :
