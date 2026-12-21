@@ -126,8 +126,6 @@ sup,sub{font-size:.74em;line-height:0}
 .jour{text-align:center}.jour .col{height:110px;display:flex;align-items:flex-end;background:#f4f6f9;border-radius:6px;overflow:hidden}
 .jour .col span{display:block;width:100%;background:var(--vert);min-height:0}
 .jour .meta{font-size:11.5px}
-.acces label{display:flex;gap:8px;align-items:flex-start;font-size:14px;padding:4px 0}
-.acces input{width:18px;height:18px;margin-top:1px}
 .scroll{overflow-x:auto}
 @media (max-width:600px){.jours{gap:2px}.jour .meta{font-size:10px}}
 
@@ -173,3 +171,7 @@ h2 .meta{font-weight:400}
 .choix-matiere{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.choix-matiere a{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:inherit}.choix-matiere b{font-size:1.1em}.choix-matiere a:hover,.choix-matiere a[aria-current]{border-color:var(--vert);box-shadow:inset 0 0 0 1px var(--vert)}
 @media(max-width:640px){.choix-matiere{grid-template-columns:1fr 1fr}}
 .grille .carte{display:flex;flex-direction:column}.grille .pied{margin-top:auto;padding-top:10px}
+
+.ligne-acces{display:flex;align-items:center;gap:10px;padding:6px 0;border-top:1px solid var(--ligne,#e3e6ee)}.ligne-acces .nom{flex:1;min-width:0}.acces .tous{margin:4px 0 8px}
+.ligne-acces.grise .nom{opacity:.6}.ligne-acces.retire .nom{opacity:.6;text-decoration:line-through}
+.oeil{display:grid;place-items:center;width:38px;height:38px;flex:none;border:1px solid var(--ligne,#e3e6ee);border-radius:8px;background:none;color:inherit;cursor:pointer}.ligne-acces.ouvert .oeil{color:var(--vert);border-color:var(--vert)}.oeil:focus-visible{outline:2px solid var(--vert);outline-offset:2px}

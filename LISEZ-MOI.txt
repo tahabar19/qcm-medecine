@@ -14,7 +14,8 @@ PAGE ADMIN (sur ce PC seulement, jamais publiée) : http://127.0.0.1:8790/admin.
   Raccourci « Suivi Mohamed » sur le Bureau. Si elle ne répond pas : systemctl --user restart qcm-medecine.service
   serveur.py va chercher les copies dans Supabase avec la clé service (~/.config/achat-revente/).
   On y voit : quoi travailler en premier, la carte de ses 163 notions, ses notes, son temps réel,
-  ses erreurs, chaque copie en détail, et on y ouvre ou ferme les tests.
+  ses erreurs, chaque copie en détail, et « Ce que Mohamed voit » :
+  l'œil ouvre ou grise un test, « retirer » l'enlève de son affichage (« remettre » le ramène, grisé).
   Fichiers : admin.html, admin.js, notions.js (ignorés par git).
 
 LES TESTS (dossier blancs/) — 61 tests, 1 760 questions, une seule bonne réponse sur 5

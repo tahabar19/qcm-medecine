@@ -101,6 +101,11 @@ function questionsDuMode(c, mode) {
 }
 /* Ce que voit l'élève : la matière et un numéro, jamais le thème du test (le titre complet reste dans l'admin). */
 const CHOIX = [["complet", "Test complet", "4 matières"], ["svt", "SVT"], ["pc", "Physique-Chimie"], ["maths", "Maths"]];
+// Rubriques de l'accueil de l'élève, reprises telles quelles dans l'admin : [choix, titre, tests].
+const rubriques = () => [...CHOIX.map(([id, lib]) => [id, lib, testsDe(id)]), ["complet", "Vrais concours (sujets officiels)", window.CONCOURS.filter(c => !c.blanc)],
+  ["complet", "Concours blancs", window.CONCOURS.filter(c => c.blanc && !c.diag && !c.serie && c.id !== "blanc-00")]];
+// Accès : la liste « ouverts » contient les tests ouverts ; « !id » = retiré de l'affichage de l'élève ; absent = grisé.
+const etatAcces = (acces, id) => { const l = acces.ouverts || []; return l.includes(id) ? "ouvert" : l.includes("!" + id) ? "retire" : "grise"; };
 const numSerie = c => +c.id.slice(4);
 const choixDe = c => c.serie === "SVT" ? "svt" : c.serie === "Maths" ? "maths" : c.serie ? "pc" : "complet";
 const testsDe = ch => window.CONCOURS.filter(c => choixDe(c) === ch && (c.serie || c.diag || c.id === "blanc-00"))

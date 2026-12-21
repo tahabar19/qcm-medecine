@@ -101,9 +101,8 @@ function pageAccueil(choix) {
   const ouverts = window.CONCOURS.filter(c => estOuvert(c.id)), ordre = ORDRE.map(concoursParId).filter(c => c && estOuvert(c.id));
   const prochain = ouverts.find(commence) || ordre.find(c => !fait(c));
   const actif = CHOIX.some(x => x[0] === choix) ? choix : "";
-  const groupes = !actif ? [] : [[CHOIX.find(x => x[0] === actif)[1], testsDe(actif)], ...(actif === "complet" ? [
-    ["Vrais concours (sujets officiels)", window.CONCOURS.filter(c => !c.blanc)],
-    ["Concours blancs", window.CONCOURS.filter(c => c.blanc && !c.diag && !c.serie && c.id !== "blanc-00")]] : [])];
+  const visible = c => etatAcces(acces, c.id) !== "retire";
+  const groupes = rubriques().filter(r => r[0] === actif).map(([, titre, l]) => [titre, l.filter(visible)]);
   const carte = c => {
     const ouvert = estOuvert(c.id), encours = commence(c);
     const dernierT = mesT.filter(t => t.concours === c.id && t.termine).sort((a, b) => b.debut - a.debut)[0];
@@ -118,7 +117,7 @@ function pageAccueil(choix) {
   vue.className = "";
   vue.innerHTML = `<h1>Bonjour ${echap(ELEVE.nom.split(" ")[0])}</h1>
   <p class="sous">Choisis un test complet ou une matière. Le temps est limité comme le jour J. À la fin, tu vois ta note et le temps passé.</p>
-  <nav class="choix-matiere" aria-label="Choisir une matière">${CHOIX.map(([id, lib]) => { const l = testsDe(id).filter(c => estOuvert(c.id));
+  <nav class="choix-matiere" aria-label="Choisir une matière">${CHOIX.filter(([id]) => rubriques().some(r => r[0] === id && r[2].some(visible))).map(([id, lib]) => { const l = testsDe(id).filter(c => estOuvert(c.id));
     return `<a class="carte" href="#/${id}"${id === actif ? ' aria-current="page"' : ""}><b>${lib}</b><span class="meta">${l.filter(fait).length}/${l.length} faits</span></a>`; }).join("")}</nav>
   ${groupes.filter(g => g[1].length).map(([titreG, liste]) => `<h2>${titreG}</h2><div class="grille">${liste.map(carte).join("")}</div>`).join("")}
   ${prochain && !actif ? `<div class="carte conseil"><div><div class="meta">${commence(prochain) ? "Test commencé, à terminer" : "Prochain test conseillé"} · ${ouverts.filter(fait).length}/${ouverts.length} faits</div>
@@ -274,4 +273,11 @@ function pageScore(id) {
 // ---------- démarrage ----------
 route();
 planifierEnvoi();
+const surAccueil = () => !/^#\/(passer|score)/.test(location.hash);
 lireAcces().then(() => { if (!location.hash.startsWith("#/passer")) route(); });
+// De retour sur la page : relire ce que l'admin a ouvert, grisé ou retiré.
+document.addEventListener("visibilitychange", async () => {
+  if (document.hidden || !surAccueil()) return;
+  const avant = JSON.stringify(acces.ouverts); await lireAcces();
+  if (JSON.stringify(acces.ouverts) !== avant && surAccueil()) route();
+});
