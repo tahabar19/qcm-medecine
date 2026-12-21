@@ -2,8 +2,8 @@ QCM Médecine — entraînement au concours d'accès (médecine, pharmacie, dent
 
 SITE DE MOHAMED : https://tahabar19.github.io/qcm-medecine/
   Il ne voit que les tests ouverts, sa note et le temps passé à la fin. Pas de chrono, pas de corrigé, pas de bilan.
-  Tests mélangés et concours : il choisit « Tout », SVT, Physique-Chimie ou Maths. Le test compte comme fait
-  quand toutes ses matières ont été rendues, en une ou plusieurs fois.
+  Il choisit « Test complet », SVT, Physique-Chimie ou Maths, puis Test 1, 2, 3… Il ne voit pas le thème du test.
+  PC alterne physique et chimie : la page admin indique le numéro, par exemple « Physique 3 (PC Test 5) ».
   Sous chaque question : « J'ai répondu au hasard ». S'il le coche, la note ne change pas,
   mais une bonne réponse trouvée par chance ne compte pas comme sue dans la page admin.
   En haut de son accueil : « Prochain test conseillé » (ordre réglé dans app.js, constante ORDRE).

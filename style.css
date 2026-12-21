@@ -170,5 +170,6 @@ h2 .meta{font-weight:400}
 /* ---- Accueil ---- */
 .conseil{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-color:var(--vert);margin-bottom:12px}.conseil h3{margin:2px 0}
 .pied{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;min-height:38px}
-.parties{display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:1 1 100%;max-width:340px}.pied:has(.parties){flex-wrap:wrap}.pied .parties{max-width:none}.pied .pastille{white-space:nowrap}.parties .btn{text-align:center;line-height:1.25;padding:6px 10px}.parties small{display:block;font-weight:400;font-size:.78em}
+.choix-matiere{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.choix-matiere a{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:inherit}.choix-matiere b{font-size:1.1em}.choix-matiere a:hover,.choix-matiere a[aria-current]{border-color:var(--vert);box-shadow:inset 0 0 0 1px var(--vert)}
+@media(max-width:640px){.choix-matiere{grid-template-columns:1fr 1fr}}
 .grille .carte{display:flex;flex-direction:column}.grille .pied{margin-top:auto;padding-top:10px}

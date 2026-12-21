@@ -99,6 +99,14 @@ function questionsDuMode(c, mode) {
   if (mode === "complet") return c.matieres;
   return c.matieres.filter(m => (PARTIES[mode] || [mode]).includes(m.nom));
 }
+/* Ce que voit l'élève : la matière et un numéro, jamais le thème du test (le titre complet reste dans l'admin). */
+const CHOIX = [["complet", "Test complet", "4 matières"], ["svt", "SVT"], ["pc", "Physique-Chimie"], ["maths", "Maths"]];
+const numSerie = c => +c.id.slice(4);
+const choixDe = c => c.serie === "SVT" ? "svt" : c.serie === "Maths" ? "maths" : c.serie ? "pc" : "complet";
+const testsDe = ch => window.CONCOURS.filter(c => choixDe(c) === ch && (c.serie || c.diag || c.id === "blanc-00"))
+  .sort((a, b) => ch === "pc" ? numSerie(a) - numSerie(b) || (a.serie === "Physique" ? -1 : 1) : 0);  // PC : physique et chimie en alternance
+const nomTest = c => c.id === "blanc-00" ? "Grand test (comme le jour J)" : c.serie ? "Test " + (testsDe(choixDe(c)).indexOf(c) + 1) : c.diag ? "Test " + numSerie({ id: c.id.slice(1) }) : c.titre.split(" — ")[0];
+const titreEleve = c => c.serie || c.diag ? `${CHOIX.find(x => x[0] === choixDe(c))[1]} · ${nomTest(c)}` : nomTest(c);
 const dureeMode = (c, mode) => Math.round(c.dureeMin * questionsDuMode(c, mode).length / c.matieres.length);
 // Test fait : toutes ses matières ont été rendues, en une ou plusieurs fois.
 const testFait = (c, ts) => { const f = new Set(ts.filter(t => t.concours === c.id && t.termine).flatMap(t => questionsDuMode(c, t.mode).map(m => m.nom))); return c.matieres.every(m => f.has(m.nom)); };
