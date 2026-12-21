@@ -30,7 +30,13 @@ window.addEventListener("storage", e => {
   if (!tCourante && !location.hash.startsWith("#/score")) pageAccueil();
 });
 function sauver() { ecrireLocal(); planifierEnvoi(); }
-const estOuvert = id => etatAcces(acces, id, passages(etat.tentatives, id)) === "ouvert";
+// Tests rendus : ceux de cet appareil et ceux que la base connaît (passés sur un autre appareil).
+function bilanTest(id) {
+  const ici = etat.tentatives.filter(t => t.concours === id && t.termine).sort((a, b) => b.debut - a.debut)[0], base = (acces.faits || {})[id];
+  const n = Math.max(passages(etat.tentatives, id), base ? base.n : 0); if (!n) return null;
+  return ici && !(base && base.debut > ici.debut) ? { n, note: (ici.resultat || noter(ici)).sur20, tempsS: ici.actifS } : { n, note: base.note, tempsS: base.tempsS };
+}
+const estOuvert = id => etatAcces(acces, id, (bilanTest(id) || {}).n) === "ouvert";
 
 // ---------- envoi vers la base (Supabase) ----------
 const SB = CFG.supabase && CFG.supabase.url ? CFG.supabase : null;
@@ -93,13 +99,13 @@ const ORDRE = `blanc-00 svt-01 phy-01 svt-02 chi-01 svt-03 mat-01 diag-01 svt-04
   svt-08 phy-04 mat-04 diag-04 svt-09 chi-04 phy-05 diag-05 svt-10 mat-05 phy-06 diag-06 svt-11 chi-05 mat-06 diag-07 svt-12 phy-07 chi-06 mat-07 diag-08
   svt-13 phy-08 chi-07 mat-08 diag-09 diag-10`.split(/\s+/);
 function boutonTest(c) {
-  const ts = etat.tentatives.filter(t => t.concours === c.id), encours = ts.some(t => !t.termine), fini = ts.some(t => t.termine);
+  const ts = etat.tentatives.filter(t => t.concours === c.id), encours = ts.some(t => !t.termine), fini = !!bilanTest(c.id);
   return `<a class="btn${fini && !encours ? "" : " principal"}" href="#/passer/${c.id}/complet">${encours ? "Reprendre" : fini ? "Refaire" : "Commencer"}</a>`;
 }
 const infosC = c => `${c.reponses.length} QCM · ${c.dureeMin < 60 ? c.dureeMin + " min" : c.dureeMin / 60 + " h"}${c.langue === "Français" ? "" : " · " + c.langue}`;
 function pageAccueil(choix) {
   const mesT = etat.tentatives;
-  const fait = c => testFait(c, mesT), commence = c => mesT.some(t => t.concours === c.id && !t.termine);
+  const fait = c => !!bilanTest(c.id), commence = c => mesT.some(t => t.concours === c.id && !t.termine);
   const ouverts = window.CONCOURS.filter(c => estOuvert(c.id)), ordre = ORDRE.map(concoursParId).filter(c => c && estOuvert(c.id));
   const prochain = ouverts.find(commence) || ordre.find(c => !fait(c)) || ordre[0];
   const actif = CHOIX.some(x => x[0] === choix) ? choix : "";
@@ -107,13 +113,13 @@ function pageAccueil(choix) {
   const groupes = rubriques().filter(r => r[0] === actif).map(([, titre, l]) => [titre, l.filter(visible)]);
   const carte = c => {
     const ouvert = estOuvert(c.id), encours = commence(c);
-    const dernierT = mesT.filter(t => t.concours === c.id && t.termine).sort((a, b) => b.debut - a.debut)[0];
+    const dernierT = bilanTest(c.id);
     const etatC = !ouvert && !dernierT ? `<span class="pastille">${encours ? "commencé, fermé pour l'instant" : "pas encore ouvert"}</span>` : ouvert && encours ? `<span class="pastille att">en cours</span>`
-      : dernierT ? `<span class="pastille ok">note : ${fr((dernierT.resultat || noter(dernierT)).sur20)}/20</span>` : `<span class="pastille att">à faire</span>`;
+      : dernierT ? `<span class="pastille ok">note : ${fr(dernierT.note)}/20</span>` : `<span class="pastille att">à faire</span>`;
     return `<div class="carte${ouvert ? "" : dernierT ? " passe" : " verrouille"}" data-test="${c.id}"${ouvert || dernierT ? "" : ' aria-disabled="true"'}>
       <h3>${echap(nomTest(c))}</h3>
       <div class="meta">${infosC(c)}</div>
-      ${dernierT ? `<div class="meta">temps passé : ${fmtDuree(dernierT.actifS)} · passé ${passages(mesT, c.id)} fois</div>` : ""}
+      ${dernierT ? `<div class="meta">temps passé : ${fmtDuree(dernierT.tempsS)} · passé ${dernierT.n} fois</div>` : ""}
       <div class="pied">${etatC}${ouvert ? boutonTest(c) : ""}</div>
     </div>`;
   };
@@ -284,8 +290,8 @@ lireAcces().then(() => { if (!location.hash.startsWith("#/passer")) route(); });
 // De retour sur l'accueil ou sur la page : relire ce que l'admin a ouvert, grisé ou retiré.
 async function relireAcces() {
   if (document.hidden || !surAccueil()) return;
-  const avant = JSON.stringify(acces.ouverts); await lireAcces();
-  if (JSON.stringify(acces.ouverts) !== avant && surAccueil()) route();
+  const etatA = () => JSON.stringify([acces.ouverts, acces.faits]), avant = etatA(); await lireAcces();
+  if (etatA() !== avant && surAccueil()) route();
 }
 document.addEventListener("visibilitychange", relireAcces);
 window.addEventListener("hashchange", relireAcces);

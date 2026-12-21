@@ -31,10 +31,20 @@ begin
   return i;
 end $$;
 
--- Épreuves ouvertes pour l'élève (réglées depuis la page admin).
+-- Épreuves ouvertes pour l'élève (réglées depuis la page admin), plus le résumé des tests rendus
+-- (« faits » : nombre de passages, dernière note, temps passé), pour que le site soit le même sur tous ses appareils.
+-- Ni les réponses ni le journal ne sortent d'ici.
 create or replace function public.qcm_acces() returns jsonb
 language sql stable security definer set search_path = public as $$
-  select coalesce((select valeur from qcm_config where cle = 'acces'), '{"ouverts": ["blanc-00", "diag-01", "diag-02", "diag-03", "diag-04", "diag-05", "diag-06", "diag-07", "diag-08", "diag-09", "diag-10"], "maj": 0}'::jsonb)
+  select coalesce((select valeur from qcm_config where cle = 'acces'), '{"ouverts": ["blanc-00"], "maj": 0}'::jsonb)
+    || jsonb_build_object('faits', coalesce((
+      select jsonb_object_agg(concours, jsonb_build_object('n', n, 'note', note, 'tempsS', temps, 'debut', debut)) from (
+        select distinct on (data->>'concours') data->>'concours' as concours,
+          count(*) over (partition by data->>'concours') as n,
+          data->'resultat'->'sur20' as note, data->'actifS' as temps, data->'debut' as debut
+        from qcm_tentatives where termine and data->>'concours' is not null
+        order by data->>'concours', (data->>'debut')::numeric desc
+      ) x), '{}'::jsonb))
 $$;
 
 revoke all on function public.qcm_enregistrer(jsonb), public.qcm_acces() from public;
