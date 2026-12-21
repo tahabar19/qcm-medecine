@@ -75,7 +75,9 @@ async function lireAcces() {
 // ---------- routeur ----------
 let minuterie = null;
 function route() {
-  clearInterval(minuterie); minuterie = null; tCourante = null;
+  clearInterval(minuterie); minuterie = null;
+  if (tCourante && !tCourante.termine) { journal(tCourante, "page-quittee"); sauver(); envoyer(); }  // retour à l'accueil sans rendre
+  tCourante = null;
   const h = location.hash.replace(/^#\/?/, "").split("/");
   $("#nomEleve").textContent = ELEVE.nom;
   window.scrollTo(0, 0);
@@ -134,8 +136,9 @@ const INACTIF_MS = 3 * 60 * 1000;
 let derniereAction = Date.now();
 ["click", "keydown", "scroll", "wheel", "touchstart", "mousemove"].forEach(ev =>
   document.addEventListener(ev, () => { derniereAction = Date.now(); }, { passive: true, capture: true }));
-window.addEventListener("blur", () => { if (tCourante && !document.hidden) { journal(tCourante, "fenetre-quittee"); sauver(); } });
-window.addEventListener("focus", () => { derniereAction = Date.now(); if (tCourante) { journal(tCourante, "fenetre-revenue"); sauver(); } });
+let enDialogue = false;  // la question « Rendre la copie ? » n'est pas une sortie
+window.addEventListener("blur", () => { if (tCourante && !enDialogue && !document.hidden) { journal(tCourante, "fenetre-quittee"); sauver(); } });
+window.addEventListener("focus", () => { derniereAction = Date.now(); if (tCourante && !enDialogue) { journal(tCourante, "fenetre-revenue"); sauver(); } });
 function journal(t, type, extra = {}) { t.journal.push({ t: Date.now(), actif: Math.round(t.actifS), type, ...extra }); t.maj = Date.now(); }
 document.addEventListener("visibilitychange", () => {
   if (tCourante) { journal(tCourante, document.hidden ? "page-quittee" : "page-revenue"); sauver(); }
@@ -214,7 +217,8 @@ function pagePasser(id, mode) {
   $("#voirFeuille").onclick = () => { if ($("#zone").classList.contains("voir-feuille")) return; hauteur = window.scrollY; montrerFeuille(true); window.scrollTo(0, 0); };
   $("#rendre").onclick = () => {
     const n = mats.reduce((s, m) => s + (m.a - m.de + 1), 0), rep = Object.keys(t.reponses).length;
-    if (confirm(`Rendre la copie ? (${rep}/${n} questions répondues)`)) terminer(t, "rendue");
+    enDialogue = true; const oui = confirm(`Rendre la copie ? (${rep}/${n} questions répondues)`); setTimeout(() => { enDialogue = false; }, 500);
+    if (oui) terminer(t, "rendue");
   };
 
   // Le chrono tourne (sans être affiché) quand la page est ouverte ; le travail réel exclut aussi l'inactivité.

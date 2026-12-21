@@ -141,6 +141,19 @@ const fmtChrono = s => { s = Math.max(0, Math.ceil(s)); const h = Math.floor(s /
 const fmtDate = ms => new Date(ms).toLocaleString("fr-FR", { day: "2-digit", month: "2-digit", year: "numeric", hour: "2-digit", minute: "2-digit" });
 const nomMode = m => m === "complet" ? "Épreuve complète" : m === "PC" ? "Physique-Chimie seulement" : m + " seulement";
 const tempsReel = t => t.travailS !== undefined ? t.travailS : (t.actifS || 0);  // travail réel (anciennes copies : chrono)
+/* Sorties de l'épreuve : page fermée ou masquée, retour à l'accueil, autre fenêtre ou application.
+   Changer d'onglet donne deux événements (fenêtre puis page) : ils comptent pour une seule sortie. */
+function sortiesDe(t) {
+  let n = 0, dehorsMs = 0, depuis = null, dernier = null;
+  for (const e of t.journal || []) {
+    if (e.type === "page-quittee" || e.type === "fenetre-quittee") { if (depuis === null) { n++; depuis = e.t; } }
+    else if (depuis !== null) { dehorsMs += e.t - depuis; depuis = null; }
+    else if (e.type === "reprise") { n++; dehorsMs += Math.max(0, e.t - dernier); }  // sortie non signalée (page fermée d'un coup)
+    dernier = e.t;
+  }
+  return { n, dehorsS: dehorsMs / 1000, dehors: depuis !== null && !t.termine };
+}
+const txtSorties = t => { const s = sortiesDe(t); return !s.n ? "n'est jamais sorti de l'épreuve" : `sorti ${s.n} fois de l'épreuve${s.dehorsS >= 1 ? ` (${fmtDuree(s.dehorsS)} dehors)` : ""}`; };
 const jourDe = ms => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 
 // ---------- bilan par chapitre (concours blancs : chaque question porte son chapitre) ----------
