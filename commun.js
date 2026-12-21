@@ -105,7 +105,11 @@ const CHOIX = [["complet", "Test complet", "4 matières"], ["svt", "SVT"], ["phy
 const rubriques = () => [...CHOIX.map(([id, lib]) => [id, lib, testsDe(id)]), ["complet", "Vrais concours (sujets officiels)", window.CONCOURS.filter(c => !c.blanc)],
   ["complet", "Concours blancs", window.CONCOURS.filter(c => c.blanc && !c.diag && !c.serie && c.id !== "blanc-00")]];
 // Accès : la liste « ouverts » contient les tests ouverts ; « !id » = retiré de l'affichage de l'élève ; absent = grisé.
-const etatAcces = (acces, id) => { const l = acces.ouverts || []; return l.includes(id) ? "ouvert" : l.includes("!" + id) ? "retire" : "grise"; };
+// Une copie rendue grise le test ; « id#2 » = rouvert par l'admin après 2 passages.
+const etatAcces = (acces, id, passages) => { const l = acces.ouverts || [];
+  const permis = !passages || l.some(x => x.startsWith(id + "#") && +x.split("#")[1] >= passages);
+  return l.includes(id) && permis ? "ouvert" : l.includes("!" + id) ? "retire" : "grise"; };
+const passages = (ts, id) => ts.filter(t => t.concours === id && t.termine).length;
 const numSerie = c => +c.id.slice(4);
 const choixDe = c => c.serie ? c.serie.toLowerCase() : "complet";
 const testsDe = ch => window.CONCOURS.filter(c => choixDe(c) === ch && (c.serie || c.diag || c.id === "blanc-00"));

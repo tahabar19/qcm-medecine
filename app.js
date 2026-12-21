@@ -30,7 +30,7 @@ window.addEventListener("storage", e => {
   if (!tCourante && !location.hash.startsWith("#/score")) pageAccueil();
 });
 function sauver() { ecrireLocal(); planifierEnvoi(); }
-const estOuvert = id => (acces.ouverts || []).includes(id);
+const estOuvert = id => etatAcces(acces, id, passages(etat.tentatives, id)) === "ouvert";
 
 // ---------- envoi vers la base (Supabase) ----------
 const SB = CFG.supabase && CFG.supabase.url ? CFG.supabase : null;
@@ -101,19 +101,20 @@ function pageAccueil(choix) {
   const mesT = etat.tentatives;
   const fait = c => testFait(c, mesT), commence = c => mesT.some(t => t.concours === c.id && !t.termine);
   const ouverts = window.CONCOURS.filter(c => estOuvert(c.id)), ordre = ORDRE.map(concoursParId).filter(c => c && estOuvert(c.id));
-  const prochain = ouverts.find(commence) || ordre.find(c => !fait(c));
+  const prochain = ouverts.find(commence) || ordre.find(c => !fait(c)) || ordre[0];
   const actif = CHOIX.some(x => x[0] === choix) ? choix : "";
-  const visible = c => etatAcces(acces, c.id) !== "retire";
+  const visible = c => etatAcces(acces, c.id, 0) !== "retire";
   const groupes = rubriques().filter(r => r[0] === actif).map(([, titre, l]) => [titre, l.filter(visible)]);
   const carte = c => {
     const ouvert = estOuvert(c.id), encours = commence(c);
     const dernierT = mesT.filter(t => t.concours === c.id && t.termine).sort((a, b) => b.debut - a.debut)[0];
     const etatC = !ouvert && !dernierT ? `<span class="pastille">${encours ? "commencé, fermé pour l'instant" : "pas encore ouvert"}</span>` : ouvert && encours ? `<span class="pastille att">en cours</span>`
       : dernierT ? `<span class="pastille ok">note : ${fr((dernierT.resultat || noter(dernierT)).sur20)}/20</span>` : `<span class="pastille att">à faire</span>`;
-    return `<div class="carte${ouvert || dernierT ? "" : " verrouille"}" data-test="${c.id}"${ouvert || dernierT ? "" : ' aria-disabled="true"'}>
+    return `<div class="carte${ouvert ? "" : dernierT ? " passe" : " verrouille"}" data-test="${c.id}"${ouvert || dernierT ? "" : ' aria-disabled="true"'}>
       <h3>${echap(nomTest(c))}</h3>
       <div class="meta">${infosC(c)}</div>
-      <div class="pied">${etatC}${ouvert ? boutonTest(c) : dernierT ? `<span class="meta">fait</span>` : ""}</div>
+      ${dernierT ? `<div class="meta">temps passé : ${fmtDuree(dernierT.actifS)} · passé ${passages(mesT, c.id)} fois</div>` : ""}
+      <div class="pied">${etatC}${ouvert ? boutonTest(c) : ""}</div>
     </div>`;
   };
   vue.className = "";
