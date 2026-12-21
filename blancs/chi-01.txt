@@ -1,0 +1,181 @@
+TITRE: Chimie 1 — Vitesse de réaction, temps de demi-réaction, catalyse
+DUREE: 40
+## Chimie
+T: Transformation rapide | P: 1 | N: C02 | NV: 1 | TY: cours
+Q: Une transformation chimique est dite rapide quand elle :
++ semble instantanée à l'œil
+- dure moins d'une heure
+- consomme tous les réactifs
+- libère beaucoup de chaleur
+- ne peut pas revenir en arrière
+E: Rapide : l'œil ou les appareils usuels ne peuvent pas suivre son évolution (précipitation, réaction acide-base). Rapide ne veut pas dire totale.
+T: Diluer le mélange | P: 1.5 | N: C02 | NV: 2 | TY: raisonnement
+Q: Au cours d'une réaction lente en solution, on ajoute de l'eau distillée au mélange, sans changer la température. La vitesse volumique de la réaction :
++ diminue, car les réactifs sont moins concentrés
+- diminue, car il y a moins de réactifs en moles
+- augmente, car le volume du mélange augmente
+- augmente, car l'eau est toujours un catalyseur
+- ne change pas, car la température est la même
+E: L'ajout d'eau ne change pas les quantités de matière, mais il fait baisser les concentrations. La concentration des réactifs est un facteur cinétique.
+T: La trempe | P: 1.5 | N: C06 | NV: 2 | TY: raisonnement
+Q: Avant de doser un échantillon prélevé dans un mélange réactionnel, on le verse dans de l'eau glacée. Le but est :
++ de bloquer presque totalement la réaction
+- d'accélérer la réaction
+- de rendre la réaction totale
+- de changer la couleur de l'échantillon
+- d'apporter le réactif de dosage
+E: C'est la trempe : le froid et la dilution diminuent beaucoup la vitesse. La composition ne change presque plus pendant le dosage.
+T: Catalyseur | P: 1 | N: C08 | NV: 1 | TY: cours
+Q: Un catalyseur :
++ accélère la réaction et n'apparaît pas dans son équation
+- accélère la réaction et augmente la constante K
+- accélère la réaction et est consommé totalement
+- augmente la quantité finale de produit
+- rend possible une réaction interdite par le critère d'évolution
+E: Le catalyseur participe à la réaction mais il est régénéré. Il ne change ni la constante d'équilibre ni l'état final : on y arrive seulement plus vite.
+T: Types de catalyse | P: 1.5 | N: C08 | NV: 2 | TY: application
+Q: L'eau oxygénée (solution) est décomposée plus vite par un fil de platine, par des ions Fe³⁺ en solution, ou par la catalase du sang. Ces catalyses sont, dans cet ordre :
++ hétérogène, homogène, enzymatique
+- homogène, hétérogène, enzymatique
+- enzymatique, homogène, hétérogène
+- hétérogène, enzymatique, homogène
+- homogène, homogène, hétérogène
+E: Hétérogène : catalyseur et réactifs dans des phases différentes (solide et liquide). Homogène : même phase. Enzymatique : le catalyseur est une enzyme.
+T: Choix du catalyseur | P: 1.5 | N: C08 | NV: 2 | TY: raisonnement
+Q: Avec les mêmes réactifs, un catalyseur 1 donne surtout le produit P₁ et un catalyseur 2 surtout le produit P₂. Cela montre qu'un catalyseur est :
++ sélectif
+- consommé
+- toxique
+- réversible
+- limitant
+E: Plusieurs réactions sont possibles avec les mêmes réactifs. Un catalyseur sélectif accélère surtout l'une d'elles.
+X: Exercice 1 (Q7 à Q12) | À t = 0, on mélange 50 mL d'une solution de S₂O₈²⁻ à 0,080 mol/L et 50 mL d'une solution de I⁻ à 0,20 mol/L. La réaction est lente et totale :
+S₂O₈²⁻ + 2 I⁻ → 2 SO₄²⁻ + I₂
+La courbe donne l'avancement x.
+F: x-de-t
+T: Réactif limitant | P: 1.5 | N: C03 | NV: 2 | TY: application
+Q: Le réactif limitant et l'avancement maximal sont :
++ S₂O₈²⁻ et 4 mmol
+- I⁻ et 4 mmol
+- I⁻ et 5 mmol
+- I⁻ et 10 mmol
+- S₂O₈²⁻ et 8 mmol
+E: n(S₂O₈²⁻) = 50 × 0,080 = 4 mmol, donc x ≤ 4. n(I⁻) = 50 × 0,20 = 10 mmol, donc x ≤ 10/2 = 5. Le plus petit l'emporte : S₂O₈²⁻ est limitant et x_max = 4 mmol.
+V: min(50*0.080, 50*0.20/2) = 4
+T: Temps de demi-réaction | P: 1.5 | N: C05 | NV: 2 | TY: document
+Q: Le temps de demi-réaction est proche de :
++ 7 min
+- 2 min
+- 10 min
+- 20 min
+- 25 min
+E: On cherche la date où x = x_max/2 = 2 mmol : environ 7 min sur la courbe. Ce n'est pas la moitié de la durée totale.
+V: 10*ln(2) ~ 6.93
+T: Vitesse volumique initiale | P: 2 | N: C04 | NV: 3 | TY: document
+Q: La vitesse volumique de la réaction à t = 0 est, en mmol·L⁻¹·min⁻¹ :
++ 4
+- 0,04
+- 0,4
+- 2,5
+- 40
+E: v = (1/V)·dx/dt. La tangente passe par (0 ; 0) et (10 min ; 4 mmol) : pente = 0,4 mmol/min. V = 100 mL = 0,1 L : v = 0,4/0,1 = 4. Le piège 0,4 oublie de diviser par le volume.
+V: (4/10)/0.1 = 4
+T: Évolution de la vitesse | P: 1.5 | N: C04 | NV: 2 | TY: document
+Q: Au cours du temps, la vitesse de cette réaction :
++ diminue, car les réactifs sont consommés
+- augmente, car l'avancement augmente
+- reste constante jusqu'à la fin de la réaction
+- augmente, puis diminue après t½
+- diminue, car la température baisse
+E: La vitesse est liée à la pente de la tangente : elle est de plus en plus faible, puis nulle à la fin. La concentration des réactifs diminue.
+T: Concentration finale | P: 2 | N: C03 | NV: 2 | TY: application
+Q: À la fin de la réaction, la concentration des ions I⁻ restants est :
++ 0,020 mol/L
+- 0 mol/L
+- 0,040 mol/L
+- 0,060 mol/L
+- 0,10 mol/L
+E: n(I⁻) restant = 10 – 2 × 4 = 2 mmol dans 100 mL, soit 0,020 mol/L. Le piège 0,060 oublie le coefficient 2 (10 – 4 = 6 mmol).
+V: (10-2*4)/100 = 0.02
+T: Refaire à chaud | P: 2 | N: C05 | NV: 3 | TY: raisonnement
+Q: On refait la même expérience à une température plus élevée. Le temps de demi-réaction et l'avancement maximal :
++ t½ diminue et x_max ne change pas
+- t½ diminue et x_max augmente
+- t½ augmente et x_max ne change pas
+- t½ augmente et x_max diminue
+- t½ et x_max ne changent pas
+E: La température accélère la réaction : t½ diminue. x_max ne dépend que des quantités initiales.
+X: fin
+F: trois-courbes
+T: Comparer trois expériences | P: 2 | N: C02,C05 | NV: 3 | TY: document
+Q: La courbe 1 est obtenue à 20 °C. On refait l'expérience une fois à 40 °C, une fois avec deux fois plus de chaque réactif à 20 °C. On associe :
++ 2 à 40 °C et 3 au double des réactifs
+- 3 à 40 °C et 2 au double des réactifs
+- 2 et 3 à 40 °C
+- 2 et 3 au double des réactifs
+- aucune des deux courbes à 40 °C
+E: La température change la vitesse, pas l'état final : même palier que 1, atteint plus tôt (courbe 2). Doubler les réactifs double l'avancement final (courbe 3) et augmente aussi la vitesse.
+X: Exercice 2 (Q14 à Q16) | On plonge 72 mg de magnésium dans de l'acide chlorhydrique en excès : Mg + 2 H₃O⁺ → Mg²⁺ + H₂ + 2 H₂O. On mesure le volume de dihydrogène formé.
+| t (s) | 0 | 20 | 40 | 60 | 100 | 200 | 300 |
+| V(H₂) (mL) | 0 | 21 | 36 | 47 | 60 | 72 | 72 |
+On donne : M(Mg) = 24 g/mol ; volume molaire V_m = 24 L/mol.
+T: Avancement avec un volume de gaz | P: 1.5 | N: C06 | NV: 2 | TY: application
+Q: À t = 40 s, l'avancement de la réaction est :
++ 1,5 mmol
+- 0,75 mmol
+- 3 mmol
+- 36 mmol
+- 0,86 mmol
+E: x = n(H₂) = V/V_m = 0,036/24 = 1,5 × 10⁻³ mol. Il faut convertir le volume en litres.
+V: 0.036/24 = 1.5e-3
+T: Avancement maximal | P: 1.5 | N: C03 | NV: 2 | TY: application
+Q: Le magnésium est le réactif limitant. L'avancement maximal est :
++ 3 mmol
+- 1,5 mmol
+- 6 mmol
+- 72 mmol
+- 0,33 mmol
+E: n(Mg) = m/M = 0,072/24 = 3 × 10⁻³ mol, coefficient 1. On vérifie : V(H₂) final = 3 × 10⁻³ × 24 = 0,072 L = 72 mL.
+V: 0.072/24 = 3e-3
+T: t½ dans un tableau | P: 1.5 | N: C05 | NV: 2 | TY: document
+Q: Le temps de demi-réaction est :
++ 40 s
+- 20 s
+- 60 s
+- 100 s
+- 150 s
+E: À t½, x = x_max/2 = 1,5 mmol, donc V(H₂) = 72/2 = 36 mL : c'est t = 40 s. Le piège 100 s prend la moitié de la durée de la réaction.
+X: fin
+T: Suivi par conductimétrie | P: 2 | N: C06,C12 | NV: 3 | TY: raisonnement
+Q: Un ester réagit avec des ions HO⁻ et forme un alcool et des ions carboxylate RCOO⁻, qui conduisent moins bien le courant que HO⁻. Pendant la réaction, la conductance du mélange :
++ diminue, car RCOO⁻ remplace HO⁻
+- diminue, car il y a de moins en moins d'ions
+- augmente, car l'ester est très conducteur
+- augmente, car l'alcool est très conducteur
+- ne change pas, car le nombre d'ions est constant
+E: Il disparaît autant de HO⁻ qu'il se forme de RCOO⁻ : le nombre d'ions est constant, mais les nouveaux sont moins mobiles. L'ester et l'alcool ne sont pas des ions.
+T: Dosage du diiode | P: 2 | N: C07 | NV: 2 | TY: application
+Q: On dose le diiode formé par I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻. À l'équivalence, on a versé 16 mL de solution de S₂O₃²⁻ à 0,10 mol/L. La quantité de diiode dosée est :
++ 0,8 mmol
+- 0,4 mmol
+- 1,6 mmol
+- 3,2 mmol
+- 8,0 mmol
+E: À l'équivalence : n(I₂) = n(S₂O₃²⁻)/2 = (16 × 0,10)/2 = 0,8 mmol. Le piège 3,2 multiplie par 2 au lieu de diviser.
+V: 16*0.10/2 = 0.8
+T: Unité de la vitesse volumique | P: 1 | N: C04 | NV: 1 | TY: cours
+Q: La vitesse volumique d'une réaction peut s'exprimer en :
++ mol·L⁻¹·s⁻¹
+- mol·s⁻¹
+- mol·L⁻¹
+- L·mol⁻¹·s⁻¹
+- m·s⁻¹
+E: v = (1/V)·dx/dt : des moles, divisées par un volume et par une durée. mol·m⁻³·s⁻¹ et mol·L⁻¹·min⁻¹ conviennent aussi.
+T: Au temps de demi-réaction | P: 1 | N: C05 | NV: 1 | TY: piège
+Q: Une réaction est totale et l'un des réactifs est en excès. À la date t½, il reste :
++ la moitié du réactif limitant
+- la moitié de chacun des réactifs
+- la moitié du réactif en excès
+- un quart du réactif limitant
+- plus aucun réactif limitant
+E: x(t½) = x_max/2 : la moitié du réactif limitant a disparu. De l'autre réactif, il reste plus de la moitié, car il ne sera jamais totalement consommé.

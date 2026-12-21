@@ -1,22 +1,23 @@
 TITRE: Concours blanc n°7 — simulation 2027 (thèmes les plus probables, style national)
+NOTIONS: S20 S20,S22 S22 S36,S19 S34 S34,S35 S38 S38 S04 S03 S02,S04 S51 S54 S49,S47 P10 P08,P09 P13 P07 P07 P05 P20 P20 P19 P32 P32 P32,P30 P02 P01 C04 C02,C04 C06,C12 C05,C02 C10,C11 C14 C17 C17 C14 C17,C03 C18 C24 C25 C20 M23 M25 M24 M22 M04 M15 M05,M06 M08 M16 M19 M13,M12 M03 M34 M29
 ## SVT
 T: Transcription | P: 1
 Q: Au cours de la transcription, l'ARN polymérase :
-+ synthétise un ARN complémentaire du brin transcrit, dans le sens 5' → 3'
-- synthétise un ADN complémentaire de l'ARNm
++ assemble un ARN dans le sens 5' → 3'
+- assemble un ARN dans le sens 3' → 5'
+- assemble un ADN à partir d'un ARNm
 - relie les acides aminés entre eux
-- lit l'ARNm dans le sens 5' → 3'
-- duplique les deux brins de l'ADN
+- copie les deux brins de l'ADN à la fois
 E: L'ARN polymérase ouvre la double hélice et assemble des ribonucléotides (A, U, G, C) complémentaires du brin transcrit (lu de 3' vers 5').
 
 T: Expression génétique | P: 1
-Q: Chez une cellule eucaryote :
-+ la transcription a lieu dans le noyau et la traduction dans le cytoplasme
-- la transcription et la traduction ont lieu dans le noyau
-- la transcription a lieu dans le cytoplasme et la traduction dans le noyau
-- la traduction a lieu dans la mitochondrie uniquement
-- la transcription a lieu sur les ribosomes
-E: L'ARNm, une fois maturé, sort du noyau par les pores nucléaires et est traduit par les ribosomes cytoplasmiques (libres ou sur le REG).
+Q: Une bactérie n'a pas de noyau. Chez elle, la traduction d'un ARNm :
++ peut commencer avant la fin de la transcription
+- commence seulement après l'élimination des introns
+- a lieu sans ribosomes, directement sur l'ADN
+- utilise un autre code génétique que chez l'Homme
+- est impossible, car l'ARNm reste collé à l'ADN
+E: Sans enveloppe nucléaire, les ribosomes se fixent sur l'ARNm pendant qu'il est encore en cours de synthèse. Chez les eucaryotes, l'ARNm doit d'abord perdre ses introns, puis sortir du noyau. Le code génétique est le même.
 
 T: Codon et anticodon | P: 1.5
 Q: Le codon 5'-UGG-3' (tryptophane) est reconnu par l'anticodon :
@@ -28,13 +29,13 @@ Q: Le codon 5'-UGG-3' (tryptophane) est reconnu par l'anticodon :
 E: L'anticodon de l'ARNt est complémentaire et antiparallèle au codon : U-A, G-C, G-C, soit 3'-ACC-5' (aussi écrit 5'-CCA-3').
 
 T: Drépanocytose | P: 1
-Q: Dans la drépanocytose, la mutation du gène de la β-globine (GAG → GTG sur le brin codant) entraîne :
-+ le remplacement de l'acide glutamique par la valine
-- la perte de toute la chaîne β
-- un codon stop prématuré
-- un décalage du cadre de lecture
-- aucune modification de la protéine
-E: C'est une substitution ponctuelle : le codon GAG (Glu) devient GUG (Val). L'hémoglobine S polymérise et les hématies prennent une forme de faucille.
+Q: On analyse l'hémoglobine d'une personne hétérozygote HbA//HbS (drépanocytose). On trouve :
++ les deux hémoglobines, A et S
+- l'hémoglobine A seulement
+- l'hémoglobine S seulement
+- une seule hémoglobine, intermédiaire entre A et S
+- aucune hémoglobine
+E: Chaque allèle est exprimé : l'un donne la chaîne bêta normale, l'autre la chaîne bêta anormale. À l'échelle des protéines, les deux allèles sont codominants. Cette personne a assez d'hémoglobine A pour être, en général, en bonne santé.
 
 T: Dominant lié à l'X | P: 1.5
 Q: Une maladie est dominante et liée au chromosome X. Un père malade a avec une femme saine :
@@ -47,87 +48,87 @@ E: Le père XᴹY transmet son X à toutes ses filles (XᴹXᵐ, malades) et son
 
 T: Hémophilie | P: 1.5
 Q: L'hémophilie est récessive et liée à X. Un homme hémophile a des enfants avec une femme saine non conductrice (homozygote). Alors :
-+ toutes ses filles sont conductrices et tous ses fils sont sains
-- tous ses fils sont hémophiles
-- la moitié de ses filles sont hémophiles
-- tous ses enfants sont sains et non conducteurs
++ toutes ses filles sont conductrices
 - toutes ses filles sont hémophiles
+- tous ses fils sont hémophiles
+- la moitié de ses fils sont hémophiles
+- la moitié de ses filles sont conductrices
 E: XʰY × XᴴXᴴ : filles XᴴXʰ (conductrices saines), fils XᴴY (sains).
 
 T: Limites du caryotype (génétique humaine) | P: 1.5 | CH: Génétique humaine
 Q: Un caryotype réalisé sur des cellules fœtales :
-+ révèle les anomalies du nombre de chromosomes et les grandes anomalies de structure, mais pas une mutation ponctuelle
-- révèle toutes les maladies héréditaires, y compris la drépanocytose
++ ne montre pas une mutation ponctuelle
+- montre toutes les maladies héréditaires
 - donne la séquence des nucléotides des gènes
 - ne permet pas de connaître le sexe du fœtus
 - ne montre que les chromosomes sexuels
-E: Le caryotype montre le nombre, la taille et la forme des chromosomes. Une substitution d'un nucléotide (drépanocytose, mucoviscidose) est invisible : il faut analyser l'ADN.
+E: Le caryotype montre le nombre, la taille et la forme des chromosomes : il révèle les anomalies de nombre et les grandes anomalies de structure. Une substitution d'un nucléotide (drépanocytose, mucoviscidose) est invisible : il faut analyser l'ADN.
 
 T: Diagnostic prénatal (échographie) | P: 1.5 | CH: Génétique humaine
 Q: Vers 12 semaines de grossesse, l'échographie montre une clarté nucale anormalement épaisse. Cela signifie que :
-+ le risque de trisomie 21 est augmenté ; il faut le confirmer par un caryotype fœtal
++ le risque de trisomie 21 est plus élevé que la moyenne
 - le fœtus est atteint de trisomie 21 avec certitude
-- le fœtus est atteint d'hémophilie
-- le caryotype est inutile, car l'échographie montre les chromosomes
-- le fœtus est forcément sain
+- le fœtus est atteint du syndrome de Turner avec certitude
+- le fœtus est sain et le caryotype est inutile
+- le fœtus est atteint d'une maladie liée au chromosome Y
 E: L'échographie est un examen de dépistage : elle donne un signe d'alerte. Seul le caryotype de cellules fœtales, prélevées par choriocentèse ou amniocentèse, donne un diagnostic de certitude.
 
 T: Chaîne respiratoire | P: 1
-Q: L'accepteur final des électrons de la chaîne respiratoire est :
-+ le dioxygène, réduit en eau
-- le NAD⁺, réduit en NADH
-- le pyruvate, réduit en lactate
-- le CO₂, réduit en glucose
-- l'ADP, transformé en ATP
-E: ½O₂ + 2H⁺ + 2e⁻ → H₂O, au niveau du dernier complexe de la membrane interne mitochondriale.
+Q: Sans dioxygène, la chaîne respiratoire s'arrête, parce que :
++ ses transporteurs restent chargés d'électrons
+- ses transporteurs manquent d'électrons
+- la membrane interne laisse passer les protons
+- le NAD⁺ devient trop abondant
+- la glycolyse s'arrête la première
+E: Le dioxygène est l'accepteur final : c'est lui qui prend les électrons au bout de la chaîne. Sans lui, les transporteurs restent réduits, le NADH,H⁺ n'est plus réoxydé et le pompage des protons s'arrête.
 
 T: Cycle de Krebs | P: 1.5
 Q: Le cycle de Krebs produit notamment :
-+ du CO₂, des coenzymes réduits (NADH,H⁺ et FADH₂) et un peu d'ATP
++ du CO₂ et des coenzymes réduits
 - du dioxygène et du glucose
-- de l'eau et beaucoup d'ATP
+- de l'eau et presque tout l'ATP
 - de l'éthanol et du CO₂
 - du pyruvate et du lactate
-E: Les décarboxylations libèrent le CO₂ ; les déshydrogénations réduisent NAD⁺ et FAD ; un seul ATP par tour (2 par glucose).
+E: Les décarboxylations libèrent le CO₂ ; les déshydrogénations réduisent NAD⁺ et FAD (en NADH,H⁺ et FADH₂) ; un seul ATP par tour (2 par glucose). L'essentiel de l'ATP est formé par l'ATP synthase.
 
 T: Mitochondrie | P: 1
-Q: Les ATP synthases de la mitochondrie sont situées :
-+ dans la membrane interne (crêtes mitochondriales)
-- dans la membrane externe
-- dans la matrice, libres
-- dans l'espace intermembranaire, libres
-- dans le hyaloplasme
-E: Le flux de H⁺ revenant de l'espace intermembranaire vers la matrice à travers l'ATP synthase fournit l'énergie de la phosphorylation de l'ADP.
+Q: En plus des enzymes du cycle de Krebs, la matrice d'une mitochondrie contient :
++ de l'ADN et des ribosomes
+- les transporteurs d'électrons
+- les enzymes de la glycolyse
+- une réserve de glycogène
+- des filaments d'actine
+E: La mitochondrie possède son propre ADN et ses ribosomes : elle fabrique une partie de ses protéines. Les transporteurs d'électrons et les ATP synthases sont dans la membrane interne. La glycolyse et le glycogène sont dans le hyaloplasme.
 
-T: Interleukines | P: 1
-Q: L'interleukine 2 (IL2), sécrétée par les LT4 activés :
-+ stimule la prolifération et la différenciation des lymphocytes activés
-- détruit directement les cellules infectées
-- neutralise l'antigène en formant un complexe immun
-- est produite par les plasmocytes
-- active la libération d'histamine
-E: L'IL2 agit sur les LT4 eux-mêmes, les LT8 (→ LTc) et les LB (→ plasmocytes) sélectionnés par l'antigène : c'est la coopération cellulaire.
+T: Coopération cellulaire | P: 1
+Q: On cultive des lymphocytes B avec un antigène, mais sans aucun lymphocyte T4. On obtient :
++ très peu d'anticorps
+- autant d'anticorps qu'avec des LT4
+- beaucoup d'anticorps non spécifiques
+- des lymphocytes T cytotoxiques
+- des anticorps dirigés contre les LT4
+E: Sans lymphocytes T4, il n'y a pas d'interleukines : les lymphocytes B qui reconnaissent l'antigène se multiplient mal et donnent très peu de plasmocytes. C'est pourquoi le VIH, qui détruit les LT4, affaiblit aussi la production d'anticorps.
 
 T: VIH / SIDA | P: 1
 Q: Le VIH infecte principalement les lymphocytes T4 car :
-+ sa protéine gp120 se fixe sur la molécule CD4 de ces cellules
-- il se fixe sur les molécules du CMH I
-- les LT4 n'ont pas de membrane plasmique
-- il se fixe sur les anticorps
-- les LT4 produisent la transcriptase inverse
-E: Le récepteur CD4 (et un corécepteur) permet l'entrée du virus. La destruction des LT4 paralyse les réponses humorale et cellulaire.
++ il se fixe sur la molécule CD4 de ces cellules
+- il se fixe sur les anticorps de ces cellules
+- il se fixe sur le CMH I de ces cellules
+- ces cellules n'ont pas de membrane plasmique
+- ces cellules produisent la transcriptase inverse
+E: La protéine gp120 du virus se fixe sur le récepteur CD4 (avec un corécepteur), ce qui permet l'entrée du virus. La destruction des LT4 paralyse les réponses humorale et cellulaire. La transcriptase inverse est apportée par le virus.
 
 T: Complexe immun | P: 1
 Q: Après la formation du complexe antigène-anticorps, l'antigène est éliminé principalement par :
-+ la phagocytose, facilitée par la fixation des anticorps (et du complément)
++ la phagocytose
 - les lymphocytes T8
 - les plasmocytes
 - l'interleukine 2
-- la destruction du complexe par les hématies
-E: Les macrophages possèdent des récepteurs pour le fragment constant des anticorps : ils phagocytent plus facilement les complexes immuns.
+- les hématies
+E: La fixation des anticorps (et du complément) facilite la phagocytose : les macrophages possèdent des récepteurs pour le fragment constant des anticorps et phagocytent plus facilement les complexes immuns.
 
 ## Physique
-C: Le phosphore 32 (t½ = 14 jours) est utilisé en médecine. Un échantillon contient initialement m₀ = 1 mg de ³²P.
+X: Phosphore 32 (Q15 et Q16) | Le phosphore 32 (t½ = 14 jours) est utilisé en médecine. Un échantillon contient initialement m₀ = 1 mg de ³²P.
 T: Radioactivité | P: 1
 Q: Au bout de 42 jours, la masse de ³²P restante est :
 + 0,125 mg
@@ -139,12 +140,14 @@ E: 42 jours = 3 demi-vies : m = m₀/8 = 0,125 mg.
 
 T: Diagramme (N, Z) et radioactivité | P: 1.5 | CH: Radioactivité
 Q: Le noyau de phosphore 32 (³²₁₅P) a trop de neutrons par rapport aux noyaux stables : il est au-dessus de la zone de stabilité du diagramme (N, Z). Il se désintègre donc par :
-+ radioactivité β⁻ : un neutron se transforme en proton, et le noyau fils est ³²₁₆S
-- radioactivité β⁺ : un proton se transforme en neutron, et le noyau fils est ³²₁₄Si
++ radioactivité β⁻ : le noyau fils est ³²₁₆S
+- radioactivité β⁺ : le noyau fils est ³²₁₄Si
 - radioactivité α : le noyau fils est ²⁸₁₃Al
-- émission γ seule : le noyau fils est ³²₁₅P stable
+- émission γ : le noyau fils est ³²₁₅P
 - fission en deux noyaux légers
 E: ³²P a 15 protons et 17 neutrons. Un noyau trop riche en neutrons se rapproche de la stabilité en transformant un neutron en proton et en émettant un électron : A ne change pas, Z augmente de 1.
+
+X: fin
 
 T: Période effective | P: 2
 Q: Un traceur a une demi-vie physique de 6 h et une demi-vie biologique de 12 h. Sa demi-vie effective est :
@@ -166,24 +169,24 @@ Q: Le diamètre du cheveu est environ :
 E: Un fil diffracte comme une fente de même largeur : a = 2λD/L = 2 × 633·10⁻⁹ × 2/0,02 ≈ 1,27·10⁻⁴ m.
 
 T: Diffraction | P: 1
-Q: Le phénomène de diffraction est d'autant plus marqué que :
-+ la taille de l'ouverture est petite (proche de la longueur d'onde)
-- la taille de l'ouverture est grande
-- la lumière est intense
-- l'écran est proche
-- la fréquence de la lumière est grande
-E: θ = λ/a : la diffraction est importante quand a est de l'ordre de λ (ou plus petite).
+Q: Un laser éclaire une fente fine et VERTICALE. Sur l'écran, la figure de diffraction est formée de taches :
++ alignées sur une ligne horizontale
+- alignées sur une ligne verticale
+- disposées en anneaux autour du centre
+- de même largeur et de même luminosité
+- de plusieurs couleurs, du violet au rouge
+E: La lumière s'étale perpendiculairement à la fente : fente verticale, figure horizontale. La tache centrale est deux fois plus large que les autres, et bien plus lumineuse. Des anneaux viennent d'un trou circulaire. Un laser n'a qu'une seule couleur.
 
 T: Ondes lumineuses | P: 1
-Q: La fréquence d'une radiation de longueur d'onde 500 nm dans le vide est (c = 3·10⁸ m/s) :
-+ 6·10¹⁴ Hz
-- 1,5·10¹⁴ Hz
-- 6·10¹¹ Hz
-- 1,67·10⁻¹⁵ Hz
-- 1,5·10¹⁷ Hz
-E: ν = c/λ = 3·10⁸/5·10⁻⁷ = 6·10¹⁴ Hz.
+Q: La fréquence d'une radiation de longueur d'onde 750 nm dans le vide est (c = 3·10⁸ m/s) :
++ 4·10¹⁴ Hz
+- 4·10¹¹ Hz
+- 4·10⁵ Hz
+- 225 Hz
+- 2,5·10⁻¹⁵ Hz
+E: ν = c/λ = 3·10⁸/7,5·10⁻⁷ = 4·10¹⁴ Hz. Oublier de convertir les nanomètres donne 4·10⁵ ; 2,5·10⁻¹⁵ est la période, en secondes.
 
-C: Un condensateur (C = 1 µF), chargé sous E = 10 V, se décharge à t = 0 dans un conducteur ohmique R = 1 kΩ (e⁻² ≈ 0,135).
+X: Décharge d'un condensateur (Q21 et Q22) | Un condensateur (C = 1 µF), chargé sous E = 10 V, se décharge à t = 0 dans un conducteur ohmique R = 1 kΩ (e⁻² ≈ 0,135).
 T: Décharge RC | P: 1.5
 Q: À la date t = 2 ms, la tension aux bornes du condensateur est environ :
 + 1,35 V
@@ -202,6 +205,8 @@ Q: Juste après le début de la décharge, l'intensité du courant a pour valeur
 - 10 A
 E: À t = 0, u_R = u_C = E, donc |i| = E/R = 10/1000 = 10 mA (puis i décroît exponentiellement).
 
+X: fin
+
 T: Dipôle RC | P: 1
 Q: Lors de la charge d'un condensateur, la tangente à l'origine de la courbe u_C(t) coupe l'asymptote u_C = E à la date :
 + t = τ
@@ -211,7 +216,7 @@ Q: Lors de la charge d'un condensateur, la tangente à l'origine de la courbe u_
 - t = τ/2
 E: Méthode graphique classique pour déterminer τ. Autre méthode : u_C(τ) = 0,63E.
 
-C: Un solide de masse m = 1 kg glisse depuis le repos sur un plan incliné de 30°. Il subit une force de frottement constante f = 2 N ; g = 10 m/s².
+X: Plan incliné avec frottement (Q24 à Q26) | Un solide de masse m = 1 kg glisse depuis le repos sur un plan incliné de 30°. Il subit une force de frottement constante f = 2 N ; g = 10 m/s².
 T: Plan incliné | P: 1.5
 Q: L'accélération du solide est :
 + 3 m/s²
@@ -239,33 +244,35 @@ Q: Après un parcours de 4 m, la vitesse du solide est environ :
 - 24 m/s
 E: v² = 2·a·d = 2 × 3 × 4 = 24 ⇒ v ≈ 4,9 m/s.
 
-T: Échographie | P: 1.5
-Q: Une sonde émet des ultrasons dans le corps (v = 1 500 m/s). L'écho d'un organe revient au bout de 40 µs. L'organe est à une profondeur de :
-+ 3 cm
-- 6 cm
-- 1,5 cm
-- 30 cm
-- 0,6 cm
-E: L'onde fait l'aller-retour : 2d = v·Δt ⇒ d = 1 500 × 40·10⁻⁶ / 2 = 0,03 m.
+X: fin
 
-T: Ondes mécaniques | P: 1
-Q: Une onde sonore dans l'air est une onde :
-+ mécanique et longitudinale
-- mécanique et transversale
-- électromagnétique
-- qui se propage aussi dans le vide
-- qui transporte de la matière
-E: La perturbation (compression/dilatation) a la même direction que la propagation. Elle a besoin d'un milieu matériel et transporte de l'énergie, pas de la matière.
+T: Échographie | P: 1.5
+Q: Une sonde reçoit deux échos d'un même os : le premier vient de la face avant, le second de la face arrière, 10 µs plus tard. Les ultrasons vont à 3 000 m/s dans l'os. L'os a une épaisseur de :
++ 1,5 cm
+- 3 cm
+- 0,75 cm
+- 1,5 mm
+- 15 cm
+E: Entre les deux échos, l'onde a traversé l'os deux fois (aller et retour) : 2e = v·Δt, donc e = 3 000 × 10·10⁻⁶ / 2 = 0,015 m = 1,5 cm.
+
+T: Célérité du son | P: 1
+Q: Le son se propage le plus vite dans :
++ l'acier
+- l'air
+- l'eau
+- le vide
+- la vapeur d'eau
+E: Le son va plus vite dans les solides (environ 5 000 m/s dans l'acier) que dans les liquides (1 500 m/s dans l'eau) et que dans les gaz (340 m/s dans l'air). Il ne se propage pas dans le vide : c'est une onde mécanique.
 
 ## Chimie
 T: Vitesse de réaction | P: 1.5
-Q: Dans un volume V = 100 mL, la tangente à l'origine de la courbe x(t) a une pente de 0,2 mmol/min. La vitesse volumique initiale vaut :
-+ 2·10⁻³ mol·L⁻¹·min⁻¹
-- 2·10⁻⁴ mol·L⁻¹·min⁻¹
-- 0,2 mol·L⁻¹·min⁻¹
-- 2·10⁻² mol·L⁻¹·min⁻¹
-- 20 mol·L⁻¹·min⁻¹
-E: v = (1/V)·dx/dt = 0,2·10⁻³ / 0,1 = 2·10⁻³ mol·L⁻¹·min⁻¹.
+Q: Dans un volume V = 100 mL, la tangente à l'origine de la courbe x(t) a une pente de 0,5 mmol/min. La vitesse volumique initiale vaut :
++ 5·10⁻³ mol·L⁻¹·min⁻¹
+- 5·10⁻⁴ mol·L⁻¹·min⁻¹
+- 5·10⁻⁵ mol·L⁻¹·min⁻¹
+- 5·10⁻⁶ mol·L⁻¹·min⁻¹
+- 5 mol·L⁻¹·min⁻¹
+E: v = (1/V)·dx/dt = 0,5·10⁻³ / 0,1 = 5·10⁻³ mol·L⁻¹·min⁻¹. Multiplier par V au lieu de diviser donne 5·10⁻⁵ ; oublier de convertir les mmol donne 5.
 
 T: Facteurs cinétiques | P: 1
 Q: On refait la même réaction en ajoutant de l'eau au mélange initial (mêmes quantités de réactifs). Alors :
@@ -278,30 +285,30 @@ E: La dilution diminue les concentrations des réactifs, qui sont des facteurs c
 
 T: Suivi temporel | P: 1
 Q: On peut suivre l'évolution d'une réaction par conductimétrie à condition que :
-+ la réaction fasse varier la nature ou la quantité des ions en solution
-- la réaction produise un gaz
-- la réaction soit colorée
++ la quantité ou la nature des ions change
+- la réaction produise au moins un gaz
+- le mélange réactionnel soit coloré
 - tous les réactifs soient des molécules
-- la réaction soit rapide
+- le volume du mélange augmente
 E: σ = Σλᵢ[Xᵢ] : la conductivité ne change que si les ions changent. On peut aussi utiliser la pression (gaz), la spectrophotométrie (couleur) ou des dosages.
 
-T: Temps de demi-réaction | P: 1
-Q: Pour une même réaction, le temps de demi-réaction :
-+ diminue quand on ajoute un catalyseur ou quand on chauffe
-- augmente quand on chauffe
-- est toujours égal à la moitié de la durée totale
-- ne dépend que de la nature des réactifs
-- augmente avec un catalyseur
-E: Tout ce qui accélère la réaction (température, concentration, catalyseur) diminue t½.
+T: Comparer deux expériences | P: 1
+Q: On fait deux fois la même réaction. L'avancement final est le même, mais t½ vaut 4 min dans l'expérience 1 et 10 min dans l'expérience 2. L'expérience 1 a pu être faite :
++ à une température plus élevée
+- avec plus de réactif limitant
+- avec moins de réactif limitant
+- dans un plus grand volume d'eau
+- sans catalyseur, contrairement à la 2
+E: Même avancement final : même quantité de réactif limitant. t½ plus petit : la réaction est plus rapide, par exemple grâce à une température plus élevée ou à un catalyseur. Un plus grand volume d'eau (dilution) la ralentirait.
 
 T: Base faible (taux d'avancement) | P: 2 | CH: Acide-base
-Q: Une solution de méthylamine CH₃NH₂ de concentration C = 1,0·10⁻² mol/L a un pH de 11,3 (10⁻²·⁷ ≈ 2·10⁻³). La méthylamine est :
+Q: Une solution de méthylamine CH₃NH₂ de concentration C = 1,0·10⁻² mol/L a un pH de 11,3 (10^(−2,7) ≈ 2·10⁻³). La méthylamine est :
 + une base faible : [HO⁻] = 2·10⁻³ mol/L et τ = 0,2
 - une base forte : [HO⁻] = 1,0·10⁻² mol/L et τ = 1
 - une base faible : [HO⁻] = 5·10⁻¹² mol/L et τ ≈ 0
 - un acide faible : [H₃O⁺] = 2·10⁻³ mol/L et τ = 0,2
 - une base faible : [HO⁻] = 2·10⁻³ mol/L et τ = 0,02
-E: [HO⁻] = 10^(pH − 14) = 10⁻²·⁷ ≈ 2·10⁻³ mol/L. τ = [HO⁻]/C = 0,2 < 1 : la réaction avec l'eau est limitée, la base est faible.
+E: [HO⁻] = 10^(pH − 14) = 10^(−2,7) ≈ 2·10⁻³ mol/L. τ = [HO⁻]/C = 0,2 < 1 : la réaction avec l'eau est limitée, la base est faible.
 
 T: pH = pKa (mélange équimolaire) | P: 1.5
 Q: Un mélange contenant autant d'ions NH₄⁺ que de molécules NH₃ (pKₐ = 9,2) a un pH de :
@@ -312,7 +319,7 @@ Q: Un mélange contenant autant d'ions NH₄⁺ que de molécules NH₃ (pKₐ =
 - 2,6
 E: pH = pKₐ + log([NH₃]/[NH₄⁺]) = pKₐ + log 1 = 9,2. Ce mélange est un tampon (son pH varie peu).
 
-C: On dose V = 10 mL d'une solution d'ammoniac par l'acide chlorhydrique à 0,05 mol/L. L'équivalence est obtenue pour V_E = 12 mL.
+X: Dosage de l'ammoniac (Q35 et Q36) | On dose V = 10 mL d'une solution d'ammoniac par l'acide chlorhydrique à 0,05 mol/L. L'équivalence est obtenue pour V_E = 12 mL.
 T: Dosage acide-base | P: 1.5
 Q: La concentration de la solution d'ammoniac est :
 + 0,06 mol/L
@@ -324,18 +331,20 @@ E: C·V = C_A·V_E ⇒ C = 0,05 × 12/10 = 0,06 mol/L.
 
 T: Dosage acide-base | P: 1
 Q: Le pH à l'équivalence de ce dosage est :
-+ inférieur à 7, car on obtient une solution d'ions NH₄⁺ (acide faible)
++ inférieur à 7
 - égal à 7
-- supérieur à 7, car l'ammoniac est une base
+- supérieur à 7
 - égal au pKₐ
 - égal à 14
-E: Base faible dosée par un acide fort : l'équivalence est acide. Indicateur adapté : le rouge de méthyle.
+E: Base faible dosée par un acide fort : à l'équivalence, on a une solution d'ions NH₄⁺ (acide faible), donc un pH inférieur à 7. Indicateur adapté : le rouge de méthyle.
+
+X: fin
 
 T: Force des acides | P: 1
 Q: Entre deux acides de même concentration, d'acidités pKₐ = 3 et pKₐ = 5, celui de pKₐ = 3 :
-+ est le plus fort et donne la solution de pH le plus petit
++ est le plus fort
 - est le plus faible
-- donne la solution de pH le plus grand
+- donne le pH le plus grand
 - a la plus petite constante Kₐ
 - a le plus petit taux d'avancement
 E: Plus le pKₐ est petit, plus Kₐ est grand : l'acide est plus dissocié (τ plus grand), donc le pH est plus bas.
@@ -351,11 +360,11 @@ E: Avant l'équivalence, l'acide est en excès et HO⁻ est limitant. À l'équi
 
 T: Quotient de réaction | P: 1
 Q: Dans l'état initial d'un système qui ne contient que les réactifs :
-+ Qr,i = 0 et le système évolue dans le sens direct
-- Qr,i = K
-- Qr,i est infini
-- le système évolue dans le sens inverse
-- Qr,i = 1
++ Qr,i = 0 : évolution dans le sens direct
+- Qr,i = 0 : évolution dans le sens inverse
+- Qr,i = 1 : évolution dans le sens direct
+- Qr,i = K : aucune évolution
+- Qr,i est infini : évolution dans le sens inverse
 E: Les concentrations des produits sont nulles au numérateur : Qr,i = 0 < K.
 
 T: Hydrolyse d'un ester | P: 2
@@ -367,14 +376,14 @@ Q: On mélange 1 mol d'ester et 1 mol d'eau ; la constante de la réaction d'hyd
 - 1 mol
 E: x²/(1 − x)² = 0,25 ⇒ x/(1 − x) = 0,5 ⇒ x = 1/3 mol. L'hydrolyse est la réaction inverse de l'estérification (K' = 1/4).
 
-T: Rendement | P: 1
-Q: Pour augmenter le rendement d'une estérification, on peut :
-+ éliminer l'eau (ou l'ester) au fur et à mesure de sa formation
-- ajouter de l'eau
-- ajouter un catalyseur
-- diminuer la température
-- utiliser un alcool tertiaire
-E: L'élimination d'un produit (Qr < K) déplace l'équilibre dans le sens direct. Le catalyseur ne change pas le rendement.
+T: Élimination de l'eau | P: 1
+Q: On estérifie 1 mol d'acide avec 1 mol d'éthanol, en éliminant toute l'eau au fur et à mesure. À la fin, on obtient environ :
++ 1 mol d'ester
+- 0,33 mol d'ester
+- 0,50 mol d'ester
+- 0,67 mol d'ester
+- 2 mol d'ester
+E: Sans eau, l'hydrolyse de l'ester est impossible : Qr reste inférieur à K et la réaction continue jusqu'à la disparition des réactifs. Le rendement s'approche de 100 %, au lieu de 67 %.
 
 T: Piles | P: 1
 Q: Dans la pile Cu | Cu²⁺ || Ag⁺ | Ag, l'équation de fonctionnement est Cu + 2Ag⁺ → Cu²⁺ + 2Ag. On en déduit que :
@@ -398,9 +407,9 @@ E: |z| = 2 ; le point est sur le demi-axe des imaginaires négatifs : arg z = �
 T: Complexes et géométrie | P: 1.5
 Q: Les points A(1), B(i) et C(−1) : le triangle ABC est :
 + rectangle et isocèle en B
+- rectangle et isocèle en A
+- rectangle en C, non isocèle
 - équilatéral
-- rectangle en A
-- isocèle en A seulement
 - aplati
 E: (z_A − z_B)/(z_C − z_B) = (1 − i)/(−1 − i) = i, donc BA = BC et (BC, BA) = π/2.
 
@@ -459,13 +468,13 @@ Q: Le maximum sur ℝ de f(x) = sin x + √3·cos x est :
 E: f(x) = 2(½ sin x + (√3/2) cos x) = 2·sin(x + π/3). Le maximum est 2. En général, a·sin x + b·cos x a pour maximum √(a² + b²). La valeur 1 + √3 est fausse : sin et cos ne valent pas 1 en même temps.
 
 T: Primitives | P: 1
-Q: Une primitive de f(x) = 1/(2x + 1) sur ]−1/2 ; +∞[ est :
-+ ½·ln(2x + 1)
-- ln(2x + 1)
-- 2·ln(2x + 1)
-- −1/(2x + 1)²
-- ln(2x)
-E: (ln u)' = u'/u avec u' = 2 : la dérivée de ½·ln(2x + 1) est 1/(2x + 1).
+Q: Une primitive de f(x) = (2x + 1)³ sur ℝ est :
++ (2x + 1)⁴/8
+- (2x + 1)⁴/4
+- (2x + 1)⁴/2
+- 6(2x + 1)²
+- (x² + x)⁴/4
+E: Avec u = 2x + 1 et u' = 2, la dérivée de u⁴/4 est 2u³ : il faut encore diviser par 2, d'où u⁴/8. 6(2x + 1)² est la dérivée de f.
 
 T: Intégrales | P: 1.5
 Q: L'aire (en unités d'aire) entre la courbe de y = x², l'axe des abscisses et les droites x = 0 et x = 2 est :

@@ -1,15 +1,16 @@
 TITRE: Test de niveau n°9
 DUREE: 40
 
+NOTIONS: S54 S40,S34 S17,S15 S11 S24,S19 P26 P24,P22 P07 P30 P34 C20,C18 C01,C07 C21,C22 C03 C29 M03 M08 M15 M29 M20
 ## SVT
-T: VIH et LT4 | P: 1.5 | CH: Immunologie | TY: piège
-Q: Le VIH détruit principalement les lymphocytes T4. Conséquence :
-+ la réponse humorale et la réponse cellulaire sont toutes deux affaiblies
-- seule la réponse à médiation cellulaire est affaiblie
-- seule la réponse à médiation humorale est affaiblie
-- la production d'anticorps n'est pas touchée
-- les LT8 détruisent le virus libre dans le sang
-E: Les LT4 sécrètent l'interleukine 2, qui est nécessaire à l'activation des LB (réponse humorale) comme des LT8 (réponse cellulaire). Leur disparition affaiblit donc les deux réponses : c'est le sida. Le piège est de croire que les anticorps ne dépendent pas des LT.
+T: Bloquer le VIH | P: 1.5 | CH: Immunologie | TY: piège
+Q: Un médicament bloque la transcriptase inverse du VIH. Dans un lymphocyte T4 qui vient d'être infecté, il empêche directement :
++ la copie de l'ARN viral en ADN
+- la copie de l'ADN viral en ARN
+- la fixation du virus sur la cellule
+- la traduction des protéines du virus
+- le bourgeonnement des nouveaux virus
+E: Le VIH est un rétrovirus : son information est un ARN. La transcriptase inverse le copie en ADN, qui s'intègre ensuite dans un chromosome de la cellule. Si cette étape est bloquée, les suivantes ne peuvent plus se faire. La copie de l'ADN en ARN, elle, est faite par une enzyme de la cellule.
 
 T: Daltonisme dans une population | P: 1.5 | CH: Génétique des populations | TY: raisonnement
 Q: Le daltonisme est récessif et lié à X. Dans une population à l'équilibre, 8 % des hommes sont daltoniens. La proportion attendue de femmes daltoniennes est :
@@ -20,33 +21,34 @@ Q: Le daltonisme est récessif et lié à X. Dans une population à l'équilibre
 - 0,08 %
 E: Un homme n'a qu'un X : la fréquence des hommes atteints est égale à la fréquence de l'allèle, q = 0,08. Une femme doit avoir deux allèles : q² = 0,0064, soit 0,64 %. C'est pourquoi les maladies récessives liées à X touchent surtout les hommes.
 
-T: Réplication semi-conservative | P: 1 | CH: ADN | TY: cours
-Q: La réplication de l'ADN est dite semi-conservative, car :
-+ chaque molécule fille contient un brin ancien et un brin nouvellement synthétisé
-- une molécule fille est entièrement ancienne, l'autre entièrement nouvelle
-- chaque brin est fait d'un mélange de fragments anciens et nouveaux
-- seule la moitié des gènes est copiée
-- seule la moitié de l'ADN est répliquée
-E: Les deux brins se séparent et chacun sert de matrice : chaque molécule fille conserve un brin parental. Ce modèle a été démontré par Meselson et Stahl.
+T: Réplication et composition de l'ADN | P: 1 | CH: ADN | TY: cours
+Q: Une molécule d'ADN contient 30 % d'adénine. Elle est répliquée. Chaque molécule fille contient :
++ 30 % de A et 20 % de G
+- 15 % de A et 10 % de G
+- 60 % de A et 40 % de G
+- 30 % de A et 30 % de G
+- 20 % de A et 30 % de G
+E: Chaque brin sert de modèle : les deux molécules filles sont identiques à la molécule de départ. A = T = 30 % ; il reste 40 % pour G et C, donc G = C = 20 %.
+V: (100-2*30)/2 = 20
 
 T: Voies de régénération de l'ATP | P: 1 | CH: Muscle | TY: application
 Q: Au tout début d'un sprint de 10 secondes, la voie qui régénère le plus rapidement l'ATP est :
-+ l'hydrolyse de la phosphocréatine (voie anaérobie alactique)
++ la dégradation de la phosphocréatine
+- la fermentation lactique du glycogène
+- l'oxydation complète des acides gras
 - la respiration cellulaire
-- la fermentation lactique
-- l'oxydation des lipides
-- la glycogénogenèse
+- la fermentation alcoolique
 E: La phosphocréatine transfère immédiatement son phosphate à l'ADP. Elle est très rapide, mais ses réserves sont faibles (quelques secondes). Vient ensuite la fermentation lactique (de quelques secondes à environ une minute), puis la respiration, plus lente à démarrer mais très rendante.
 
 C: Électrophorèse après digestion d'un fragment d'ADN par EcoRI. Repères de taille : 1 000, 2 000, 3 000 et 5 000 pb. Individu 1 : deux bandes, à 3 000 et à 2 000 pb. Individu 2 : une seule bande, à 5 000 pb.
 T: Analyser une électrophorèse | P: 1.5 | CH: Génie génétique | TY: document
-Q: L'interprétation la plus probable est :
-+ chez l'individu 2, une mutation a fait disparaître un site EcoRI : les deux fragments restent liés
-- l'individu 2 possède un site EcoRI supplémentaire
-- l'individu 2 a perdu un fragment de 5 000 pb
-- c'est l'individu 1 qui porte la mutation, avec un site en moins
-- les deux individus ont exactement la même séquence
-E: 3 000 + 2 000 = 5 000 pb : chez l'individu 2, la région n'est plus coupée en son milieu, il manque un site. C'est un polymorphisme de longueur des fragments de restriction (RFLP), utilisé pour le diagnostic.
+Q: Par rapport à l'individu 1, on peut dire que l'individu 2 :
++ a un site EcoRI en moins
+- a un site EcoRI en plus
+- a deux sites EcoRI en plus
+- a perdu un fragment de 5 000 pb
+- a la même séquence d'ADN
+E: 3 000 + 2 000 = 5 000 pb : chez l'individu 2, la région n'est pas coupée en son milieu, il manque un site EcoRI. C'est un polymorphisme de longueur des fragments de restriction (RFLP), utilisé pour le diagnostic.
 
 ## Physique
 T: Effet de C sur la période | P: 1 | CH: Circuits | TY: piège
@@ -60,7 +62,7 @@ E: T₀ = 2π√(LC) : si C est multipliée par 4, √C est multipliée par 2. L
 
 T: Surtension à l'ouverture | P: 1.5 | CH: Dipôle RL | TY: raisonnement
 Q: Une bobine (L = 0,2 H) est parcourue par un courant de 0,5 A, qui est annulé en 1 ms à l'ouverture de l'interrupteur. La tension à ses bornes atteint en valeur absolue :
-+ environ 100 V
++ 100 V
 - 0,1 V
 - 10 V
 - 1 000 V
@@ -69,21 +71,22 @@ E: |u| = L·|di/dt| = 0,2 × 0,5 / 10⁻³ = 100 V. Une variation rapide du cour
 
 T: Condition de diffraction | P: 1 | CH: Ondes lumineuses | TY: cours
 Q: Le phénomène de diffraction de la lumière est d'autant plus marqué que :
-+ l'ouverture est petite, de taille comparable à la longueur d'onde
++ l'ouverture est petite
 - l'ouverture est grande
-- la longueur d'onde est petite
+- la fréquence de la lumière est grande
 - la source est intense
 - l'écran est proche
-E: θ = λ/a : l'écart angulaire augmente quand a diminue ou quand λ augmente. La diffraction devient visible quand a est de l'ordre de λ, ou quelques centaines de fois λ.
+E: θ = λ/a : l'écart angulaire augmente quand a diminue ou quand λ augmente. Une grande fréquence donne une petite longueur d'onde, donc moins de diffraction. L'intensité de la source et la distance de l'écran ne changent pas θ.
 
-T: Freinage | P: 1.5 | CH: Mécanique | TY: application
-Q: Une voiture roule à 20 m/s. Elle freine avec une décélération constante et s'arrête après 40 m. La valeur de la décélération et la durée du freinage sont :
-+ 5 m/s² et 4 s
-- 5 m/s² et 2 s
-- 10 m/s² et 4 s
-- 0,5 m/s² et 40 s
-- 2,5 m/s² et 8 s
-E: 0 − v₀² = −2·a·d, donc a = 400/(2 × 40) = 5 m/s². Durée : t = v₀/a = 20/5 = 4 s. On vérifie : vitesse moyenne 10 m/s × 4 s = 40 m.
+T: Distance d'arrêt | P: 1.5 | CH: Mécanique | TY: application
+Q: Une voiture roule à 30 m/s. Le conducteur met 1 s à réagir, puis il freine avec une décélération constante de 6 m/s². La distance totale parcourue jusqu'à l'arrêt est :
++ 105 m
+- 30 m
+- 75 m
+- 150 m
+- 180 m
+E: Pendant la réaction : 30 × 1 = 30 m, à vitesse constante. Pendant le freinage : d = v²/(2a) = 900/12 = 75 m. Total : 105 m. Oublier le temps de réaction donne 75 m ; oublier le facteur 2 donne 180 m.
+V: 30*1 + 30**2/(2*6) = 105
 
 C: Enregistrement x(t) d'un pendule élastique : amplitude 4 cm ; 10 oscillations complètes en 2 s ; à t = 0, x = 0 et le mobile part vers les x négatifs.
 T: Équation horaire à partir d'un enregistrement | P: 2 | CH: Oscillateurs | TY: document
@@ -98,11 +101,11 @@ E: T₀ = 2/10 = 0,2 s, donc ω₀ = 2π/T₀ = 10π rad/s. x(0) = 4 cos φ = 0 
 ## Chimie
 T: Pile usée | P: 1.5 | CH: Piles | TY: piège
 Q: Une pile est « usée » lorsque :
-+ le système chimique a atteint l'équilibre (Qr = K) : la pile ne débite plus
-- Qr = 0
-- K = 0
-- les deux électrodes ont totalement disparu
-- le pont salin est vide
++ Qr = K : la pile ne débite plus
+- Qr = 0 : la pile ne débite plus
+- K = 0 : la pile ne débite plus
+- les deux électrodes ont disparu
+- le pont salin n'a plus d'ions
 E: Une pile débite tant que le système évolue spontanément vers l'équilibre. Quand Qr = K, il n'y a plus d'évolution : plus de courant, f.é.m. nulle. Il reste souvent beaucoup de métal sur les électrodes.
 
 T: Dosage par le dichromate | P: 1.5 | CH: Oxydoréduction | TY: raisonnement
@@ -145,7 +148,7 @@ E: ΔG = ΔH − TΔS. Réaction 1 : −50 − 40 = −90. Réaction 2 : +50 + 4
 ## Maths
 T: Suites bornées | P: 1.5 | CH: Suites | TY: piège
 Q: Laquelle de ces affirmations est vraie ?
-+ Une suite bornée n'est pas forcément convergente
++ Une suite bornée peut ne pas converger
 - Toute suite bornée converge
 - Toute suite divergente tend vers +∞ ou −∞
 - Toute suite décroissante converge

@@ -1,0 +1,186 @@
+TITRE: Physique 5 — Lois de Newton, chute libre, plan incliné
+DUREE: 40
+## Physique
+T: Accélération perpendiculaire à la vitesse | P: 1 | N: P28 | NV: 1 | TY: cours
+Q: À chaque instant, l'accélération d'un point n'est pas nulle et elle est perpendiculaire à sa vitesse. Son mouvement est :
++ curviligne et uniforme
+- rectiligne et uniforme
+- curviligne et accéléré
+- curviligne et retardé
+- rectiligne et accéléré
+E: Le produit $\vec{a}·\vec{v}$ est nul : la valeur de la vitesse ne change pas (uniforme). L'accélération n'est pas nulle : la direction de la vitesse change, donc la trajectoire est courbe. Exemple : le mouvement circulaire uniforme. Produit positif : mouvement accéléré ; négatif : retardé.
+T: Vitesse à partir des coordonnées | P: 1.5 | N: P28 | NV: 2 | TY: application
+Q: Un point a pour coordonnées x = 2t² et y = 3t (en mètres, t en secondes). À t = 1 s, la valeur de sa vitesse est :
++ 5 m/s
+- 3,6 m/s
+- 4 m/s
+- 7 m/s
+- 25 m/s
+E: On dérive : v_x = 4t = 4 et v_y = 3. v = √(4² + 3²) = 5 m/s. Le piège 7 ajoute les coordonnées. La valeur 3,6 est la distance à l'origine, pas la vitesse.
+V: sqrt(16+9) = 5
+T: Accélération dans un virage | P: 2 | N: P28 | NV: 2 | TY: piège
+Q: Une voiture prend un virage circulaire de rayon 50 m à la vitesse constante de 10 m/s. Son accélération est :
++ 2 m/s², dirigée vers le centre du virage
+- 2 m/s², dirigée vers l'extérieur du virage
+- 2 m/s², dirigée dans le sens du mouvement
+- 5 m/s², dirigée vers le centre du virage
+- nulle, car la vitesse est constante
+E: Base de Frenet : a_T = dv/dt = 0 et a_N = v²/r = 100/50 = 2 m/s², vers le centre. La valeur de la vitesse est constante, mais sa direction change : l'accélération n'est pas nulle.
+V: 10**2/50 = 2
+T: Principe d'inertie | P: 1 | N: P29 | NV: 1 | TY: piège
+Q: Une caisse avance en ligne droite à vitesse constante sur un sol horizontal rugueux, tirée par une corde. La somme des forces appliquées à la caisse est :
++ nulle
+- dirigée dans le sens du mouvement
+- dirigée dans le sens opposé au mouvement
+- égale à la force de traction
+- égale au poids de la caisse
+E: Vitesse constante en ligne droite : accélération nulle, donc somme des forces nulle. La traction compense exactement les frottements.
+T: Troisième loi de Newton | P: 1.5 | N: P29 | NV: 2 | TY: piège
+Q: Un camion de 10 tonnes heurte une voiture de 1 tonne. Pendant le choc, la force exercée par le camion sur la voiture est, en valeur :
++ égale à celle de la voiture sur le camion
+- 10 fois plus grande que celle de la voiture
+- 10 fois plus petite que celle de la voiture
+- 100 fois plus grande que celle de la voiture
+- plus grande seulement si le camion va plus vite
+E: Actions réciproques : même valeur, sens opposés, quels que soient les masses et les mouvements. C'est l'accélération qui est 10 fois plus grande pour la voiture.
+T: Passager d'un ascenseur | P: 2 | N: P29 | NV: 3 | TY: raisonnement
+Q: Un passager de 60 kg est dans un ascenseur qui MONTE en freinant, avec une décélération de 2 m/s² (g = 10 m/s²). La force exercée par le plancher sur le passager est :
++ 480 N
+- 120 N
+- 600 N
+- 720 N
+- 1 200 N
+E: L'ascenseur monte en ralentissant : l'accélération est dirigée vers le bas. m·g – R = m·a, donc R = 60 × (10 – 2) = 480 N. On trouve 720 N quand il démarre vers le haut.
+V: 60*(10-2) = 480
+X: Exercice 1 (Q7 à Q9) | La courbe donne la vitesse d'une voiture de 1 000 kg sur une route droite et horizontale.
+F: vitesse-3-phases
+T: Accélération sur la courbe v(t) | P: 1.5 | N: P30 | NV: 1 | TY: document
+Q: Pendant les 4 premières secondes, l'accélération est :
++ 2 m/s²
+- 0,5 m/s²
+- 4 m/s²
+- 8 m/s²
+- 32 m/s²
+E: a = Δv/Δt = (8 – 0)/(4 – 0) = 2 m/s² : c'est la pente de la droite.
+V: 8/4 = 2
+T: Distance sur la courbe v(t) | P: 2 | N: P30 | NV: 3 | TY: document
+Q: La distance totale parcourue en 12 s est :
++ 72 m
+- 48 m
+- 64 m
+- 80 m
+- 96 m
+E: La distance est l'aire sous la courbe : ½ × 4 × 8 + 6 × 8 + ½ × 2 × 8 = 16 + 48 + 8 = 72 m. Le piège 96 suppose que la voiture roule à 8 m/s tout le temps.
+V: 0.5*4*8+6*8+0.5*2*8 = 72
+T: Force de freinage | P: 1.5 | N: P29,P30 | NV: 2 | TY: application
+Q: Pendant les 2 dernières secondes, la somme des forces appliquées à la voiture a pour valeur :
++ 4 000 N
+- 2 000 N
+- 8 000 N
+- 10 000 N
+- 16 000 N
+E: a = (0 – 8)/(12 – 10) = –4 m/s². Deuxième loi de Newton : F = m·|a| = 1 000 × 4 = 4 000 N, dans le sens opposé au mouvement.
+V: 1000*8/2 = 4000
+X: fin
+T: Freinage d'une voiture | P: 2 | N: P30 | NV: 2 | TY: piège
+Q: Une voiture roule à 72 km/h. Elle freine avec une décélération constante et s'arrête après 40 m. La valeur de la décélération est :
++ 5 m/s²
+- 0,25 m/s²
+- 2,5 m/s²
+- 10 m/s²
+- 65 m/s²
+E: 72 km/h = 20 m/s. v² – v₀² = 2·a·d donne |a| = 20²/(2 × 40) = 5 m/s². Avec 72 au lieu de 20, on trouve 65 : il faut toujours convertir.
+V: (72/3.6)**2/(2*40) = 5
+T: Distance de freinage et vitesse | P: 2 | N: P30 | NV: 3 | TY: raisonnement
+Q: Avec la même décélération, si la vitesse au début du freinage est multipliée par 3, la distance de freinage est multipliée par :
++ 9
+- 3
+- 6
+- 1,7
+- 27
+E: d = v₀²/(2a) : la distance dépend du carré de la vitesse, donc 3² = 9.
+V: 3**2 = 9
+T: Durée d'une chute libre | P: 1.5 | N: P31 | NV: 2 | TY: application
+Q: Une bille tombe sans vitesse initiale d'une hauteur de 20 m. On néglige l'air et on prend g = 10 m/s². La durée de la chute est :
++ 2 s
+- 1,4 s
+- 4 s
+- 10 s
+- 0,5 s
+E: h = ½·g·t², donc t = √(2h/g) = √(40/10) = 2 s. Elle arrive au sol à v = g·t = 20 m/s.
+V: sqrt(2*20/10) = 2
+T: Chute et masse | P: 1 | N: P31 | NV: 1 | TY: piège
+Q: Dans le vide, on lâche en même temps, de la même hauteur, une bille de 100 g et une bille de 1 kg. La bille de 1 kg arrive au sol :
++ en même temps que l'autre
+- 10 fois plus tôt que l'autre
+- 3 fois plus tôt que l'autre
+- un peu après l'autre
+- avec une vitesse 10 fois plus grande
+E: En chute libre, a = g pour tous les objets : la masse se simplifie dans m·a = m·g. Les deux billes ont la même durée de chute et la même vitesse d'arrivée.
+X: Exercice 2 (Q14 et Q15) | Une balle est lancée verticalement vers le haut depuis un point O. On néglige l'air. La droite donne sa vitesse selon un axe vertical dirigé vers le haut.
+F: vitesse-lancer
+T: Hauteur maximale | P: 2 | N: P31 | NV: 3 | TY: document
+Q: La hauteur maximale atteinte au-dessus de O est environ :
++ 11 m
+- 15 m
+- 22 m
+- 30 m
+- 45 m
+E: Au sommet, v = 0 à t = 1,5 s. La hauteur est l'aire sous la droite entre 0 et 1,5 s : ½ × 1,5 × 15 = 11,25 m. On retrouve v₀²/(2g) = 225/20.
+V: 0.5*1.5*15 = 11.25
+T: Retour au point de départ | P: 1.5 | N: P31 | NV: 2 | TY: document
+Q: La balle repasse par O :
++ à t = 3 s, avec une vitesse de valeur 15 m/s
+- à t = 1,5 s, avec une vitesse de valeur 0 m/s
+- à t = 3 s, avec une vitesse de valeur 0 m/s
+- à t = 3 s, avec une vitesse de valeur 30 m/s
+- à t = 2 s, avec une vitesse de valeur 5 m/s
+E: La descente dure autant que la montée (1,5 s), et la balle retrouve la même valeur de vitesse dans l'autre sens : v = –15 m/s à t = 3 s.
+X: Exercice 3 (Q16 à Q18) | Un solide de masse 2 kg est lâché sans vitesse sur un plan incliné d'un angle α.
+On donne : g = 10 m/s² ; sin α = 0,6 ; cos α = 0,8.
+F: plan-incline
+T: Plan incliné sans frottement | P: 1.5 | N: P32 | NV: 2 | TY: application
+Q: Si les frottements sont négligeables, l'accélération du solide est :
++ 6 m/s²
+- 3 m/s²
+- 8 m/s²
+- 10 m/s²
+- 12 m/s²
+E: Sur l'axe parallèle au plan : m·g·sin α = m·a, donc a = 10 × 0,6 = 6 m/s². La masse n'intervient pas.
+V: 10*0.6 = 6
+T: Force de frottement | P: 2 | N: P32 | NV: 3 | TY: application
+Q: En réalité, on mesure une accélération de 4 m/s². La force de frottement, supposée constante, vaut :
++ 4 N
+- 2 N
+- 8 N
+- 12 N
+- 20 N
+E: m·g·sin α – f = m·a, donc f = 2 × (10 × 0,6 – 4) = 4 N.
+V: 2*(10*0.6-4) = 4
+T: Réaction du plan | P: 1.5 | N: P32 | NV: 2 | TY: application
+Q: La composante de la réaction du plan perpendiculaire au plan vaut :
++ 16 N
+- 8 N
+- 10 N
+- 12 N
+- 20 N
+E: Le solide ne quitte pas le plan : R_N = m·g·cos α = 2 × 10 × 0,8 = 16 N. Elle est plus petite que le poids (20 N).
+V: 2*10*0.8 = 16
+X: fin
+T: Traction sur un plan horizontal | P: 1.5 | N: P32,P29 | NV: 2 | TY: application
+Q: Un solide de 5 kg est tiré sur un plan horizontal par une force horizontale de 30 N. Son accélération est 4 m/s². La force de frottement vaut :
++ 10 N
+- 20 N
+- 26 N
+- 30 N
+- 50 N
+E: F – f = m·a, donc f = 30 – 5 × 4 = 10 N.
+V: 30-5*4 = 10
+T: Vérifier une formule par les dimensions | P: 2 | N: P38 | NV: 3 | TY: raisonnement
+Q: h est une hauteur, g l'intensité de la pesanteur et v une vitesse. L'expression qui peut représenter une durée est :
++ $\sqrt{\frac{2h}{g}}$
+- $\sqrt{2gh}$
+- $\frac{2g}{h}$
+- $\frac{v^{2}}{2g}$
+- $\frac{h}{g}$
+E: h/g est en m/(m·s⁻²) = s², donc sa racine est en secondes. √(2gh) est une vitesse et v²/(2g) une hauteur. Vérifier les unités élimine souvent plusieurs réponses.

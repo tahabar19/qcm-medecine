@@ -1,0 +1,183 @@
+TITRE: Maths 3 — Suites numériques
+DUREE: 40
+## Maths
+T: Suite arithmétique | P: 1 | N: M01 | NV: 1 | TY: application
+Q: $(u_{n})$ est une suite arithmétique avec $u_{0} = 3$ et $u_{4} = 19$. Sa raison est :
++ 4
+- 3
+- 5
+- 16
+- $\frac{19}{4}$
+E: u₄ = u₀ + 4r, donc r = (19 – 3)/4 = 4.
+V: (19-3)/4 = 4
+T: Suite géométrique | P: 1 | N: M01 | NV: 1 | TY: piège
+Q: $(u_{n})$ est une suite géométrique de raison 2, avec $u_{1} = 5$. Alors $u_{5}$ est égal à :
++ 80
+- 13
+- 40
+- 50
+- 160
+E: u₅ = u₁ × 2⁵⁻¹ = 5 × 2⁴ = 80. Le premier terme est u₁, donc l'exposant est 4 et non 5 (160). 13 est le résultat d'une suite arithmétique.
+V: 5*2**4 = 80
+T: Somme de termes arithmétiques | P: 1.5 | N: M01 | NV: 2 | TY: application
+Q: La somme 4 + 7 + 10 + … + 40 est égale à :
++ 286
+- 264
+- 308
+- 572
+- 820
+E: Raison 3 : (40 – 4)/3 + 1 = 13 termes. S = 13 × (4 + 40)/2 = 286. Le piège 264 compte 12 termes ; 572 oublie de diviser par 2.
+V: sum(range(4,41,3)) = 286
+T: Somme de termes géométriques | P: 1.5 | N: M01 | NV: 2 | TY: application
+Q: La somme $1 + \frac{1}{2} + \frac{1}{4} + … + \frac{1}{2^{9}}$ est égale à :
++ $2 - \frac{1}{2^{9}}$
+- $2 - \frac{1}{2^{10}}$
+- $1 - \frac{1}{2^{10}}$
+- $1 - \frac{1}{2^{9}}$
+- 2
+E: 10 termes de raison 1/2 : S = (1 – (1/2)¹⁰)/(1 – 1/2) = 2(1 – 1/2¹⁰) = 2 – 1/2⁹.
+V: sum(0.5**k for k in range(10)) = 2-0.5**9
+T: Produit de termes | P: 2 | N: M01 | NV: 3 | TY: raisonnement
+Q: Pour $u_{n} = 2^{n}$, le produit $u_{1} × u_{2} × … × u_{10}$ est égal à :
++ $2^{55}$
+- $2^{10}$
+- $2^{45}$
+- $2^{100}$
+- $2^{11} - 2$
+E: On ajoute les exposants : 1 + 2 + … + 10 = 10 × 11/2 = 55. Le piège 2¹¹ – 2 est la SOMME des termes.
+V: sum(range(1,11)) = 55
+T: Trois termes consécutifs | P: 1.5 | N: M01 | NV: 2 | TY: application
+Q: Les nombres x – 1, x + 2 et 2x + 3 sont, dans cet ordre, trois termes consécutifs d'une suite arithmétique si x est égal à :
++ 2
+- –2
+- 0
+- 1
+- 3
+E: Le terme du milieu est la moyenne des deux autres : 2(x + 2) = (x – 1) + (2x + 3), donc 2x + 4 = 3x + 2 et x = 2. On vérifie : 1, 4, 7.
+V: 2*(2+2) = (2-1)+(2*2+3)
+T: Limite de q puissance n | P: 1 | N: M03 | NV: 1 | TY: cours
+Q: La suite $u_{n} = \pa{-\frac{2}{3}}^{n}$ :
++ converge vers 0
+- converge vers 1
+- tend vers $+\inf$
+- tend vers $-\inf$
+- n'a pas de limite
+E: |–2/3| < 1, donc la suite tend vers 0, en changeant de signe à chaque rang. Elle n'aurait pas de limite pour q ≤ –1.
+V: (-2/3)**101 = 0
+T: Quotient de puissances | P: 1.5 | N: M03 | NV: 2 | TY: application
+Q: $\lim_{n\to +\inf} \frac{3^{n} - 2^{n}}{3^{n} + 2^{n}}$ est égale à :
++ 1
+- 0
+- –1
+- $\frac{1}{5}$
+- $\frac{2}{3}$
+E: On divise tout par 3ⁿ : (1 – (2/3)ⁿ)/(1 + (2/3)ⁿ), qui tend vers 1.
+V: (3**80-2**80)/(3**80+2**80) = 1
+T: Différence de racines | P: 1.5 | N: M03 | NV: 2 | TY: piège
+Q: $\lim_{n\to +\inf} (\sqrt{n + 1} - \sqrt{n})$ est égale à :
++ 0
+- 1
+- $\frac{1}{2}$
+- $+\inf$
+- la suite n'a pas de limite
+E: Quantité conjuguée : 1/(√(n + 1) + √n), qui tend vers 0.
+V: sqrt(1e12+1)-sqrt(1e12) = 0
+T: Encadrement d'une suite | P: 2 | N: M03 | NV: 3 | TY: raisonnement
+Q: Une suite vérifie $|u_{n} - 3| \le \pa{\frac{1}{2}}^{n}$ pour tout n. On peut affirmer que :
++ la suite converge vers 3
+- la suite converge vers 0
+- la suite converge vers $\frac{1}{2}$
+- la suite est géométrique
+- la suite est décroissante
+E: (1/2)ⁿ tend vers 0, donc |uₙ – 3| aussi : la limite est 3. On ne sait rien sur le sens de variation.
+X: Exercice 1 (Q11 à Q13) | La suite $(u_{n})$ est définie par $u_{0} = 4$ et $u_{n+1} = \frac{1}{4}u_{n} + 6$. On pose $v_{n} = u_{n} - a$, où a est un réel.
+T: Suite auxiliaire | P: 1.5 | N: M02 | NV: 2 | TY: application
+Q: La suite $(v_{n})$ est géométrique si a est égal à :
++ 8
+- 2
+- 4
+- 6
+- –8
+E: a est la solution de x = x/4 + 6, soit a = 8. On vérifie : uₙ₊₁ – 8 = (uₙ – 8)/4.
+V: 8/4+6 = 8
+T: Expression en fonction de n | P: 2 | N: M02 | NV: 2 | TY: application
+Q: Pour tout entier n, $u_{n}$ est égal à :
++ $8 - 4\pa{\frac{1}{4}}^{n}$
+- $8 + 4\pa{\frac{1}{4}}^{n}$
+- $8 - 4\pa{\frac{1}{2}}^{n}$
+- $4\pa{\frac{1}{4}}^{n} + 6$
+- $4 - 8\pa{\frac{1}{4}}^{n}$
+E: v₀ = 4 – 8 = –4 et la raison est 1/4 : vₙ = –4(1/4)ⁿ, donc uₙ = 8 – 4(1/4)ⁿ. On vérifie : u₀ = 4 et u₁ = 7.
+V: 8-4*0.25 = 0.25*4+6
+T: Variation et limite | P: 1.5 | N: M02,M03 | NV: 2 | TY: raisonnement
+Q: La suite $(u_{n})$ est :
++ croissante et tend vers 8
+- croissante et tend vers $+\inf$
+- décroissante et tend vers 8
+- décroissante et tend vers 0
+- constante à partir du rang 8
+E: 4(1/4)ⁿ diminue et tend vers 0, donc uₙ = 8 – 4(1/4)ⁿ augmente et tend vers 8.
+X: fin
+F: escargot
+T: Suite et graphique | P: 2 | N: M02 | NV: 3 | TY: document
+Q: La suite $(u_{n})$ est définie par $u_{0} = 0$ et $u_{n+1} = f(u_{n})$. D'après le graphique, elle est :
++ croissante et converge vers 3
+- décroissante et converge vers 3
+- croissante et tend vers $+\inf$
+- croissante et converge vers 4
+- ni croissante ni décroissante
+E: Les termes se lisent sur l'axe des abscisses en suivant les pointillés : 0 ; 1,7 ; 2,5 ; 2,8… Ils augmentent et se rapprochent du point où la courbe coupe la droite y = x, d'abscisse 3.
+V: sqrt(2*3+3) = 3
+T: Limite d'une suite récurrente | P: 2 | N: M02 | NV: 2 | TY: application
+Q: La suite définie par $u_{0} = 1$ et $u_{n+1} = \sqrt{u_{n} + 6}$ est convergente. Sa limite est :
++ 3
+- –2
+- 2
+- $\sqrt{6}$
+- 6
+E: La limite l vérifie l = √(l + 6), donc l² – l – 6 = 0 : l = 3 ou l = –2. Les termes sont positifs, donc l = 3.
+V: sqrt(3+6) = 3
+T: Inverse d'une suite | P: 2 | N: M02 | NV: 3 | TY: raisonnement
+Q: On donne $u_{0} = 1$ et $u_{n+1} = \frac{u_{n}}{1 + 2u_{n}}$. En étudiant la suite $\frac{1}{u_{n}}$, on trouve que $u_{n}$ est égal à :
++ $\frac{1}{2n + 1}$
+- $\frac{1}{n + 1}$
+- $\frac{1}{n + 2}$
+- $\frac{1}{3^{n}}$
+- 2n + 1
+E: 1/uₙ₊₁ = (1 + 2uₙ)/uₙ = 1/uₙ + 2 : suite arithmétique de raison 2 et de premier terme 1. Donc 1/uₙ = 2n + 1. On vérifie : u₁ = 1/3.
+V: (1/3)/(1+2/3) = 1/5
+T: Médicament dans le sang | P: 2 | N: M02,M03 | NV: 3 | TY: raisonnement
+Q: Chaque heure, le corps d'un patient élimine 20 % d'un médicament, puis on lui en injecte 10 mg. On note $u_{n}$ la quantité en mg après n heures. À la longue, $u_{n}$ se rapproche de :
++ 50 mg
+- 10 mg
+- 12,5 mg
+- 40 mg
+- $+\inf$
+E: uₙ₊₁ = 0,8·uₙ + 10. La limite vérifie l = 0,8·l + 10, donc 0,2·l = 10 et l = 50. Le piège 12,5 divise par 0,8.
+V: 10/(1-0.8) = 50
+T: Critère de convergence | P: 1 | N: M03 | NV: 1 | TY: cours
+Q: Une suite décroissante et minorée par 2 est :
++ convergente, de limite au moins égale à 2
+- convergente, de limite toujours égale à 2
+- convergente, de limite égale à 0
+- divergente, elle tend vers $-\inf$
+- parfois convergente, parfois divergente
+E: Toute suite décroissante et minorée converge. Sa limite est au moins égale à 2, mais pas forcément 2 : 5 + 1/n est minorée par 2 et tend vers 5.
+T: Somme télescopique | P: 2 | N: M03 | NV: 3 | TY: raisonnement
+Q: On remarque que $\frac{1}{k(k + 1)} = \frac{1}{k} - \frac{1}{k + 1}$. La limite de $S_{n} = \frac{1}{1×2} + \frac{1}{2×3} + … + \frac{1}{n(n + 1)}$ est :
++ 1
+- 0
+- $\frac{1}{2}$
+- 2
+- $+\inf$
+E: Les termes s'éliminent deux à deux : Sₙ = 1 – 1/(n + 1), qui tend vers 1.
+V: 1-sum(1/(k*(k+1)) for k in range(1,1000)) = 1/1000
+T: Croissance d'une population | P: 1.5 | N: M01 | NV: 2 | TY: application
+Q: Une population de 1 000 bactéries double toutes les 20 minutes. Au bout de 3 heures, elle est de :
++ 512 000
+- 8 000
+- 9 000
+- 18 000
+- 1 024 000
+E: 3 h = 9 × 20 min : 1 000 × 2⁹ = 512 000. Le piège 9 000 multiplie par 9 au lieu de doubler 9 fois.
+V: 1000*2**(180/20) = 512000

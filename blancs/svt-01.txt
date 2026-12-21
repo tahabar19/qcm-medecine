@@ -1,0 +1,171 @@
+TITRE: SVT 1 — ADN, noyau et mitose (les bases)
+DUREE: 40
+## SVT
+T: Rôle du noyau | P: 1 | N: S12 | NV: 1 | TY: cours
+Q: Dans une cellule eucaryote, l'essentiel de l'information génétique se trouve :
++ dans le noyau
+- dans les ribosomes
+- dans la membrane plasmique
+- dans l'appareil de Golgi
+- dans le réticulum endoplasmique
+E: L'information génétique est portée par l'ADN des chromosomes, dans le noyau. Les mitochondries (et les chloroplastes) contiennent aussi un peu d'ADN, mais l'essentiel est nucléaire.
+F: acetabulaires
+T: Greffe d'acétabulaires | P: 1.5 | N: S12 | NV: 2 | TY: document
+Q: L'acétabulaire est une algue faite d'une seule cellule. On greffe une tige de l'espèce 2, sans chapeau, sur le pied de l'espèce 1, qui contient le noyau. Quand la régénération est terminée, on observe :
++ un chapeau entier, comme chez l'espèce 1
+- un chapeau découpé, comme chez l'espèce 2
+- un chapeau moitié entier, moitié découpé
+- une tige sans chapeau, car la cellule est morte
+- un chapeau entier ou découpé, selon le hasard
+E: La forme du chapeau est commandée par le noyau. Le noyau est celui de l'espèce 1 : le chapeau définitif est entier. C'est l'expérience classique qui montre que l'information génétique est dans le noyau.
+T: Section d'une amibe | P: 1.5 | N: S12 | NV: 2 | TY: raisonnement
+C: On coupe une amibe en deux. Le fragment avec le noyau grandit et se divise. Le fragment sans noyau ne se divise plus et meurt.
+Q: Si l'on greffe à temps le noyau d'une autre amibe dans le fragment sans noyau, ce fragment :
++ reprend sa croissance et se divise
+- meurt au bout du même délai
+- fabrique un second noyau différent
+- survit, mais ne se divise jamais
+- se transforme en spore sans se nourrir
+E: Le noyau est nécessaire à la vie et à la division de la cellule. En lui rendant un noyau, on lui rend l'information génétique : il se comporte de nouveau comme une amibe entière.
+T: Ordre des phases de la mitose | P: 1 | N: S13 | NV: 1 | TY: cours
+Q: Les phases de la mitose se succèdent dans l'ordre :
++ prophase, métaphase, anaphase, télophase
+- prophase, anaphase, métaphase, télophase
+- métaphase, prophase, anaphase, télophase
+- interphase, métaphase, prophase, anaphase
+- prophase, métaphase, télophase, anaphase
+E: Moyen de le retenir : PMAT. L'interphase (G1, S, G2) ne fait pas partie de la mitose : elle la précède.
+F: mitose-4-cellules
+T: Reconnaître les phases | P: 1.5 | N: S13 | NV: 2 | TY: document
+Q: Ces quatre cellules sont en mitose. L'ordre chronologique est :
++ 2 – 4 – 1 – 3
+- 2 – 1 – 4 – 3
+- 4 – 2 – 1 – 3
+- 2 – 4 – 3 – 1
+- 3 – 1 – 4 – 2
+E: 2 : prophase (chromosomes condensés, enveloppe nucléaire qui disparaît). 4 : métaphase (plaque équatoriale). 1 : anaphase (les chromatides montent aux pôles). 3 : télophase (deux noyaux, étranglement du cytoplasme).
+T: Métaphase | P: 1 | N: S13 | NV: 1 | TY: cours
+Q: En métaphase de mitose, les chromosomes :
++ sont alignés à l'équateur de la cellule
+- migrent vers les deux pôles opposés
+- se décondensent et deviennent invisibles
+- sont associés par paires d'homologues
+- ne possèdent plus qu'une chromatide
+E: C'est la plaque équatoriale. Les chromosomes y sont le plus condensés et ont deux chromatides. L'association par paires d'homologues est propre à la méiose I.
+T: Cellule animale et cellule végétale | P: 1.5 | N: S13 | NV: 2 | TY: piège
+Q: La mitose d'une cellule végétale diffère de celle d'une cellule animale par :
++ la formation d'une nouvelle paroi en télophase
+- la présence d'un aster à chacun des deux pôles
+- l'étranglement du cytoplasme par l'équateur
+- la séparation des chromosomes homologues
+- l'absence totale de fuseau de division
+E: Cellule végétale : pas de centrosomes ni d'asters (calottes polaires), et cloison (phragmoplaste) formée au centre en télophase. Cellule animale : asters et étranglement. Les deux ont un fuseau.
+T: Chromosomes et chromatides | P: 1.5 | N: S13,S16 | NV: 2 | TY: application
+Q: Une cellule humaine (2n = 46) est en métaphase de mitose. Elle contient :
++ 46 chromosomes et 92 chromatides
+- 46 chromosomes et 46 chromatides
+- 92 chromosomes et 92 chromatides
+- 23 chromosomes et 46 chromatides
+- 92 chromosomes et 184 chromatides
+E: Après la phase S, chaque chromosome a deux chromatides : 46 × 2 = 92 chromatides, donc 92 molécules d'ADN. Le nombre de chromosomes reste 46 jusqu'à la séparation des chromatides en anaphase.
+T: Phase de réplication | P: 1 | N: S14 | NV: 1 | TY: cours
+Q: Dans le cycle cellulaire, la quantité d'ADN double pendant :
++ la phase S
+- la phase G1
+- la phase G2
+- la prophase
+- l'anaphase
+E: S comme synthèse : l'ADN est répliqué pendant la phase S de l'interphase. En G2, la cellule a déjà 2 fois plus d'ADN et se prépare à la mitose.
+X: Exercice 1 (Q10 à Q12) | On suit la quantité d'ADN d'une cellule pendant un cycle cellulaire complet.
+F: adn-cellule-mitose
+T: Durée de la phase S | P: 1.5 | N: S14 | NV: 2 | TY: document
+Q: Pour cette cellule, la phase S dure :
++ 7 heures
+- 5 heures
+- 9 heures
+- 16 heures
+- 21 heures
+E: La quantité d'ADN passe de q à 2q entre 9 h et 16 h : 16 − 9 = 7 h. De 0 à 9 h, c'est G1 ; de 16 à 21 h, G2 puis la mitose.
+T: Chute de la quantité d'ADN | P: 1.5 | N: S14 | NV: 2 | TY: document
+Q: La chute brutale de la quantité d'ADN, à 21 h, correspond :
++ au partage de la cellule en deux cellules filles
+- à la destruction de la moitié des chromosomes
+- à la réplication de l'ADN avant la mitose
+- à la séparation des chromosomes homologues
+- au départ de l'ADN vers le cytoplasme
+E: En fin de mitose, chaque cellule fille reçoit une chromatide de chaque chromosome : la quantité d'ADN par cellule passe de 2q à q. Aucun chromosome n'est perdu. La séparation des homologues n'existe qu'en méiose.
+T: État des chromosomes en G1 | P: 1.5 | N: S14,S16 | NV: 2 | TY: raisonnement
+Q: Pendant la portion a de la courbe, chaque chromosome est formé :
++ d'une chromatide, donc d'une molécule d'ADN
+- de deux chromatides, donc de deux molécules d'ADN
+- de deux chromatides et d'une seule molécule d'ADN
+- d'une chromatide et de deux molécules d'ADN
+- de quatre chromatides reliées au centromère
+E: En G1 (portion a), l'ADN n'est pas encore répliqué : un chromosome = une chromatide = une molécule d'ADN double brin. Après la phase S, il a deux chromatides.
+X: fin
+T: Composition d'un nucléotide | P: 1 | N: S15 | NV: 1 | TY: cours
+Q: Un nucléotide d'ADN est formé d'une base azotée et :
++ d'un acide phosphorique et d'un désoxyribose
+- d'un acide phosphorique et d'un ribose
+- d'un acide aminé et d'un désoxyribose
+- d'un acide gras et d'un désoxyribose
+- de deux acides phosphoriques et d'un glucose
+E: Nucléotide = acide phosphorique + sucre (désoxyribose dans l'ADN, ribose dans l'ARN) + base azotée (A, T, G ou C dans l'ADN ; U remplace T dans l'ARN).
+F: adn-schema
+T: Schéma de l'ADN | P: 1.5 | N: S15 | NV: 2 | TY: document
+Q: Sur ce schéma, les repères 1, 2, 3 et 4 désignent dans l'ordre :
++ acide phosphorique, désoxyribose, base azotée, liaisons hydrogène
+- désoxyribose, acide phosphorique, base azotée, liaisons hydrogène
+- acide phosphorique, base azotée, désoxyribose, liaisons peptidiques
+- acide aminé, désoxyribose, base azotée, liaisons peptidiques
+- acide phosphorique, ribose, base azotée, liaisons hydrogène
+E: Les brins sont une alternance acide phosphorique – désoxyribose. Les bases sont tournées vers l'intérieur et liées par des liaisons hydrogène : 2 entre A et T, 3 entre G et C. La base T montre que c'est de l'ADN, donc le sucre est le désoxyribose.
+T: Règle de Chargaff | P: 1.5 | N: S15 | NV: 2 | TY: application
+Q: Une molécule d'ADN double brin contient 20 % d'adénine. Son pourcentage de guanine est :
++ 30 %
+- 20 %
+- 40 %
+- 60 %
+- 80 %
+E: A = T = 20 %, donc A + T = 40 %. Il reste 60 % pour G + C, avec G = C : 30 % chacune.
+T: Brin complémentaire | P: 1.5 | N: S15 | NV: 2 | TY: application
+Q: Le brin d'ADN 5'-ATGCCA-3' s'apparie avec le brin :
++ 3'-TACGGT-5'
+- 5'-TACGGT-3'
+- 3'-ATGCCA-5'
+- 3'-UACGGU-5'
+- 5'-ACCGTA-3'
+E: A avec T, G avec C, et les deux brins sont antiparallèles : 3'-TACGGT-5'. La proposition 5'-TACGGT-3' a les bonnes bases, mais la mauvaise orientation. U n'existe pas dans l'ADN.
+T: Histones | P: 1 | N: S16 | NV: 1 | TY: cours
+Q: Dans le noyau, la molécule d'ADN est enroulée autour de protéines appelées :
++ histones
+- troponines
+- globulines
+- myosines
+- interleukines
+E: ADN + 8 histones = un nucléosome. La suite des nucléosomes forme la chromatine, qui se condense en chromosomes au début de la mitose.
+T: Chromosome métaphasique | P: 1.5 | N: S16 | NV: 2 | TY: cours
+Q: Les deux chromatides d'un chromosome en métaphase de mitose :
++ portent les mêmes gènes et les mêmes allèles
+- viennent l'une du père et l'autre de la mère
+- portent les mêmes gènes mais des allèles différents
+- contiennent chacune un seul brin d'ADN
+- sont deux chromosomes homologues appariés
+E: Les deux chromatides sœurs viennent de la réplication d'une même molécule d'ADN : elles sont identiques. Chacune est une molécule d'ADN à deux brins. Ce sont les homologues qui viennent l'un du père, l'autre de la mère.
+T: Réplication semi-conservative | P: 1 | N: S17 | NV: 1 | TY: cours
+Q: La réplication de l'ADN est semi-conservative parce que chaque molécule fille :
++ garde un brin ancien et reçoit un brin nouveau
+- est formée de deux brins entièrement nouveaux
+- garde les deux brins de la molécule de départ
+- contient seulement la moitié des gènes de départ
+- mélange sur chaque brin des morceaux des deux
+E: Les deux brins s'écartent et chacun sert de modèle à un brin complémentaire. Chaque molécule fille a donc un brin ancien et un brin nouveau.
+F: meselson
+T: Expérience de Meselson et Stahl | P: 2 | N: S17 | NV: 3 | TY: raisonnement
+Q: Des bactéries dont l'ADN est entièrement lourd (¹⁵N) sont transférées dans un milieu ¹⁴N. La figure donne les résultats après 1 et 2 générations. Après 3 générations, la part d'ADN hybride est :
++ 1/4
+- 1/2
+- 1/8
+- 3/4
+- 3/8
+E: Une molécule lourde donne 2 molécules à la 1re génération, 4 à la 2e, 8 à la 3e. Les 2 brins ¹⁵N de départ sont toujours là, dans 2 molécules hybrides : 2/8 = 1/4. Le reste (3/4) est léger.

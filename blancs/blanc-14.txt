@@ -1,23 +1,24 @@
 TITRE: Concours blanc n°14 — chapitres encore peu travaillés : ADN, génie génétique, ondes, périodes, piles, rédox, intégration par parties, probabilités conditionnelles
 
+NOTIONS: S13 S16 S15 S17 S21 S24 S24 S36 S34 S35 S31 S40 S53 S56 P03 P03 P01 P08 P13 P34 P35 P26 P25 P14,P15 P14 P15 P33 P33 C01 C07 C20 C20,C18 C21 C29 C29 C28 C23 C12 C15 C30 C04 C14 M20 M21 M18 M19 M06 M12 M29 M29 M35 M35 M36 M22 M23 M15
 ## SVT
 T: Mitose | P: 1
-Q: Pendant l'anaphase de la mitose :
-+ les chromatides sœurs de chaque chromosome se séparent et migrent vers les pôles opposés
-- les chromosomes homologues se séparent
-- l'ADN se réplique
-- les chromosomes s'alignent sur la plaque équatoriale
-- l'enveloppe nucléaire se reforme
-E: Prophase : condensation. Métaphase : alignement sur la plaque équatoriale. Anaphase : séparation des chromatides sœurs. Télophase : reformation des noyaux. La séparation des homologues a lieu en anaphase I de méiose ; la réplication a lieu en phase S de l'interphase.
+Q: Le fuseau de division (fuseau achromatique) se forme pendant :
++ la prophase
+- la phase S
+- la métaphase
+- l'anaphase
+- la télophase
+E: En prophase, les chromosomes se condensent, le fuseau se met en place et l'enveloppe nucléaire disparaît. En métaphase, les chromosomes sont alignés à l'équateur ; en anaphase, les chromatides sœurs se séparent ; en télophase, le fuseau disparaît et les noyaux se reforment. La phase S est celle de la réplication.
 
 T: Chromatine et histones | P: 1
 Q: Les histones :
-+ sont des protéines autour desquelles l'ADN s'enroule pour former les nucléosomes (compaction de la chromatine)
-- sont des ARN
++ sont des protéines associées à l'ADN
+- sont des ARN associés à l'ADN
 - sont les enzymes de la réplication
-- transportent les acides aminés vers les ribosomes
-- sont des lipides membranaires
-E: L'ADN s'enroule autour d'octamères d'histones (nucléosomes), ce qui compacte la chromatine jusqu'aux chromosomes condensés visibles en mitose. (Question tombée en 2026.)
+- transportent les acides aminés aux ribosomes
+- sont des lipides de l'enveloppe nucléaire
+E: L'ADN s'enroule autour de groupes de huit histones (nucléosomes), ce qui compacte la chromatine jusqu'aux chromosomes condensés visibles en mitose. (Question tombée en 2026.)
 
 T: Structure de l'ADN (liaisons hydrogène) | P: 1.5 | CH: ADN
 Q: Un fragment d'ADN compte 10 paires de bases, dont 4 paires G–C. Le nombre de liaisons hydrogène entre ses deux brins est :
@@ -30,48 +31,48 @@ E: Une paire G–C a 3 liaisons hydrogène et une paire A–T en a 2. 4 × 3 + 6
 
 T: Enzymes de la réplication de l'ADN | P: 1.5 | CH: ADN
 Q: Pendant la réplication de l'ADN :
-+ l'hélicase sépare les deux brins et l'ADN polymérase ajoute les nucléotides dans le sens 5' → 3'
-- l'ADN polymérase sépare les deux brins et l'ARN polymérase les copie
-- l'ADN polymérase ajoute les nucléotides dans le sens 3' → 5'
++ l'hélicase sépare les deux brins de l'ADN
+- l'ARN polymérase copie les deux brins de l'ADN
+- l'ADN polymérase allonge les brins de 3' vers 5'
 - la ligase coupe les deux brins à chaque codon
-- le ribosome assemble les nucléotides sur le brin matrice
+- le ribosome assemble les nucléotides
 E: L'hélicase ouvre la molécule ; l'ADN polymérase allonge chaque nouveau brin de 5' vers 3', en suivant la complémentarité A–T et G–C. L'ARN polymérase intervient dans la transcription, pas dans la copie de l'ADN.
 
 T: Code génétique | P: 1.5
-Q: On dit que le code génétique est redondant (dégénéré), car :
-+ plusieurs codons différents peuvent coder le même acide aminé
-- un même codon peut coder plusieurs acides aminés
-- il est différent d'une espèce à l'autre
-- les codons se chevauchent
-- il ne compte que 20 codons
-E: 64 codons : 61 codent 20 acides aminés, et 3 sont des codons stop. Plusieurs codons (synonymes) codent donc souvent le même acide aminé. Le code est aussi universel et non chevauchant, et chaque codon est univoque (il ne code qu'un seul acide aminé).
+Q: Le code génétique est non chevauchant. Cela veut dire que :
++ chaque nucléotide appartient à un seul codon
+- plusieurs codons codent un même acide aminé
+- un codon code un seul acide aminé
+- il est le même chez tous les êtres vivants
+- les codons sont séparés par des introns
+E: Les codons se lisent l'un après l'autre, sans nucléotide en commun. C'est pourquoi perdre un seul nucléotide décale toute la lecture. Les autres propriétés du code : redondant (plusieurs codons pour un acide aminé), univoque (un codon pour un seul acide aminé), universel.
 
 T: Enzymes de restriction | P: 2
-Q: Un plasmide circulaire de 6 000 paires de bases possède 3 sites de coupure pour l'enzyme EcoRI. Sa digestion complète par EcoRI donne :
-+ 3 fragments
-- 4 fragments
-- 2 fragments
-- 6 fragments
-- un seul fragment linéaire
-E: Pour une molécule circulaire, n coupures donnent n fragments. Pour une molécule linéaire, n coupures donnent n + 1 fragments : c'est le piège classique.
+Q: Beaucoup d'enzymes de restriction coupent une séquence qui se lit de la même façon sur les deux brins, de 5' vers 3'. C'est le cas de :
++ 5'-GGATCC-3'
+- 5'-GGAAGG-3'
+- 5'-GATGAT-3'
+- 5'-CCTTCC-3'
+- 5'-AAGGAA-3'
+E: Le brin complémentaire de 5'-GGATCC-3' est 3'-CCTAGG-5'. Lu de 5' vers 3', il donne GGATCC : la même séquence. Pour GGAAGG, l'autre brin donne CCTTCC, qui est différent. Attention : il ne faut pas lire un seul brin à l'envers.
 
-T: Transgenèse | P: 1.5
-Q: Le plasmide recombinant porte un gène de résistance à l'ampicilline. Pour garder seulement les bactéries qui l'ont intégré, on les cultive :
-+ sur un milieu contenant de l'ampicilline : seules les bactéries transformées survivent
-- sur un milieu sans antibiotique
-- à très haute température
-- sur un milieu contenant des enzymes de restriction
-- en présence de virus
-E: Le gène de résistance sert de marqueur de sélection. Les bactéries sans plasmide meurent sur ampicilline ; celles qui ont le plasmide (et donc le gène d'intérêt) se multiplient.
+T: Repérer un gène | P: 1.5
+Q: Parmi des milliers de colonies de bactéries, on repère celle qui porte un gène précis grâce à une sonde radioactive. Cette sonde est :
++ un brin d'ADN complémentaire du gène
+- une enzyme qui coupe le gène
+- un plasmide qui ne porte aucun gène
+- un antibiotique qui tue les autres colonies
+- un ribosome qui traduit le gène
+E: La sonde est un ADN simple brin radioactif. Elle s'apparie avec le gène cherché (A–T et G–C) dans les bactéries qui le portent. Un film photographique montre ensuite la position de la colonie.
 
 T: Thalassémie | P: 1
 Q: La β-thalassémie est due :
-+ à un défaut de synthèse de la chaîne β de l'hémoglobine (gène porté par le chromosome 11)
-- à la substitution Glu → Val en position 6 de la chaîne β
-- à un excès de chaînes β
++ à un défaut de synthèse de la chaîne β de l'hémoglobine
+- à un excès de synthèse de la chaîne β de l'hémoglobine
+- à la substitution Glu → Val dans la chaîne β
 - à une anomalie du chromosome X
-- à une infection virale
-E: Des mutations du gène β diminuent ou suppriment la production de chaînes β : anémie. La substitution Glu → Val en position 6 correspond à la drépanocytose (HbS). (Question tombée en 2024.)
+- à une infection virale des hématies
+E: Des mutations du gène β (porté par le chromosome 11) diminuent ou suppriment la production de chaînes β : anémie. La substitution Glu → Val en position 6 correspond à la drépanocytose (HbS). (Question tombée en 2024.)
 
 T: Favisme | P: 1.5
 Q: Le favisme (déficit en G6PD) est récessif et lié à l'X. Un garçon atteint a deux parents sains. Son allèle morbide vient :
@@ -111,24 +112,24 @@ E: Nombre d'allèles a : 480 + 2 × 160 = 800, sur 2 000 allèles au total : q =
 
 T: Allergie | P: 1
 Q: Lors d'une réaction allergique immédiate, la libération d'histamine par les mastocytes est déclenchée par :
-+ la fixation de l'allergène sur des IgE déjà fixées à la membrane des mastocytes
-- les lymphocytes T cytotoxiques
-- des IgG libres dans le plasma
-- la phagocytose de l'allergène
-- les hématies
++ la fixation de l'allergène sur les IgE des mastocytes
+- la fixation d'IgG libres sur les mastocytes
+- la destruction des mastocytes par les LT8
+- la phagocytose de l'allergène par un macrophage
+- la fixation de l'allergène sur les globules rouges
 E: Au premier contact (sensibilisation), des IgE spécifiques se fixent sur les mastocytes. Au second contact, l'allergène relie ces IgE, et les mastocytes libèrent de l'histamine (vasodilatation, œdème…).
 
 T: Vaccin et sérum | P: 1.5
 Q: Après une morsure de serpent venimeux, on injecte d'urgence :
-+ un sérum (anticorps tout faits), qui protège immédiatement mais pour peu de temps
-- un vaccin, qui protège immédiatement et durablement
-- un sérum, qui protège durablement grâce à la mémoire immunitaire
++ un sérum, qui protège aussitôt mais peu de temps
+- un sérum, qui protège longtemps grâce à la mémoire
+- un vaccin, qui protège aussitôt et longtemps
 - un vaccin, car il contient des anticorps
-- des antibiotiques
+- des antibiotiques, qui détruisent le venin
 E: Sérothérapie : immunité passive, immédiate, mais sans mémoire, car les anticorps reçus finissent par être éliminés. Vaccination : immunité active, lente à se mettre en place, mais durable (cellules mémoire). Elle est préventive.
 
 ## Physique
-C: Une onde progressive sinusoïdale de fréquence N = 50 Hz se propage à la surface de l'eau. Deux points M et P, situés sur la même direction de propagation et distants de 3 cm, vibrent en phase ; aucun point situé entre eux ne vibre en phase avec eux.
+X: Onde à la surface de l'eau (Q15 et Q16) | Une onde progressive sinusoïdale de fréquence N = 50 Hz se propage à la surface de l'eau. Deux points M et P, situés sur la même direction de propagation et distants de 3 cm, vibrent en phase ; aucun point situé entre eux ne vibre en phase avec eux.
 T: Ondes à la surface de l'eau | P: 1.5
 Q: La longueur d'onde et la célérité de l'onde valent :
 + λ = 3 cm et v = 1,5 m/s
@@ -147,14 +148,16 @@ Q: Un point Q, situé à 4,5 cm de M dans le sens de propagation, vibre :
 - avec une fréquence de 75 Hz
 E: MQ = 4,5 cm = 1,5 λ, un nombre impair de demi-longueurs d'onde : opposition de phase. La fréquence est la même partout (50 Hz).
 
-T: Ondes mécaniques | P: 1
-Q: Une onde mécanique progressive :
-+ transporte de l'énergie sans transport de matière
-- transporte de la matière
-- se propage dans le vide
-- a une célérité qui dépend de son amplitude
-- change de fréquence quand elle change de milieu
-E: Une onde mécanique a besoin d'un milieu matériel : elle ne se propage pas dans le vide. Chaque point du milieu oscille autour de sa position, sans se déplacer avec l'onde. La célérité dépend du milieu, la fréquence de la source.
+X: fin
+
+T: Ondes mécaniques et lumière | P: 1
+Q: Parmi ces ondes, celle qui peut se propager dans le vide est :
++ la lumière
+- le son
+- les ultrasons
+- une vague à la surface de l'eau
+- une onde le long d'une corde
+E: Le son, les ultrasons, les vagues et l'onde d'une corde sont des ondes mécaniques : elles ont besoin d'un milieu matériel. La lumière est une onde électromagnétique : elle se propage aussi dans le vide, à 3·10⁸ m/s.
 
 T: Isotopes et composition du noyau | P: 1 | CH: Radioactivité
 Q: Le carbone 12 (¹²₆C) et le carbone 14 (¹⁴₆C) sont deux isotopes. Leurs noyaux ont :
@@ -193,40 +196,44 @@ Q: Un oscillateur horizontal (k = 100 N/m ; m = 1 kg) oscille sans frottement av
 E: E = ½·k·Xm² = ½ × 100 × 0,01 = 0,5 J (Xm en mètres). Au passage par l'équilibre, toute l'énergie est cinétique : ½·m·v² = 0,5, donc v_max = 1 m/s.
 
 T: Circuit LC | P: 1.5
-Q: Dans un circuit LC idéal, l'énergie totale :
-+ se conserve et passe alternativement du condensateur à la bobine
-- diminue de façon exponentielle
-- est nulle
-- est uniquement stockée dans la bobine
-- augmente au cours du temps
-E: Sans résistance, aucune perte par effet Joule : E = ½Cu² + ½Li² = constante. Elle oscille entre énergie électrique (condensateur) et énergie magnétique (bobine), deux fois par période.
+Q: Dans un circuit LC idéal, la charge maximale du condensateur est de 2 µC et la pulsation propre vaut ω₀ = 5 000 rad/s. L'intensité maximale du courant est :
++ 10 mA
+- 2,5 mA
+- 0,4 nA
+- 50 mA
+- 10 A
+E: q(t) = Qm·cos(ω₀t + φ) et i = dq/dt, donc Im = ω₀·Qm = 5 000 × 2·10⁻⁶ = 1·10⁻² A = 10 mA.
+V: 5000*2e-6 = 0.01
 
 T: Circuit RLC | P: 1.5
-Q: Dans un circuit RLC série en régime libre, la résistance :
-+ amortit les oscillations, en dissipant l'énergie par effet Joule
-- augmente l'amplitude des oscillations
-- ne modifie rien
-- annule la période
-- fournit de l'énergie au circuit
-E: L'énergie diminue au cours du temps (dE/dt = −R·i² < 0). Selon la valeur de R, le régime est pseudo-périodique (oscillations amorties) ou apériodique (pas d'oscillation).
+Q: Un circuit RLC très peu amorti oscille avec une pseudo-période de 2 ms. On remplace le condensateur par un autre, de capacité 4 fois plus grande. La pseudo-période devient environ :
++ 4 ms
+- 1 ms
+- 2 ms
+- 8 ms
+- 16 ms
+E: Quand l'amortissement est faible, T ≈ T₀ = 2π√(LC). C est multipliée par 4, donc T est multipliée par √4 = 2 : 4 ms.
+V: 2*sqrt(4) = 4
 
-T: Énergie de liaison | P: 1.5
-Q: Le noyau le plus stable est celui qui a :
-+ la plus grande énergie de liaison par nucléon
-- la plus grande énergie de liaison totale
-- le plus grand nombre de nucléons
-- le plus petit défaut de masse
-- le plus grand nombre de neutrons
-E: On compare la stabilité avec E_l/A (courbe d'Aston). Les noyaux les plus stables sont autour du fer (A ≈ 56). Les noyaux lourds gagnent en stabilité en fissionnant, les noyaux légers en fusionnant.
+T: Fission et énergie de liaison | P: 1.5
+Q: L'énergie de liaison par nucléon vaut environ 7,6 MeV pour un noyau de 236 nucléons, et 8,5 MeV pour les deux noyaux formés par sa fission. L'énergie libérée par cette fission est proche de :
++ 210 MeV
+- 0,9 MeV
+- 105 MeV
+- 1 800 MeV
+- 2 000 MeV
+E: Chaque nucléon gagne 8,5 − 7,6 = 0,9 MeV. Pour 236 nucléons : 236 × 0,9 ≈ 212 MeV. 1 800 MeV et 2 000 MeV sont les énergies de liaison totales, avant et après la fission.
+V: round(236*(8.5-7.6)) = 212
 
 T: Énergie de liaison (défaut de masse) | P: 2
-Q: Le défaut de masse du noyau d'hélium ⁴₂He vaut 0,0304 u (1 u = 931,5 MeV/c² ; 0,0304 × 931,5 ≈ 28,3). Son énergie de liaison et son énergie de liaison par nucléon valent environ :
-+ 28,3 MeV, soit environ 7,1 MeV par nucléon
-- 28,3 MeV, soit environ 14,2 MeV par nucléon
-- 7,1 MeV, soit environ 1,8 MeV par nucléon
-- 2,83 MeV, soit environ 0,7 MeV par nucléon
-- 28,3 J, soit environ 7,1 J par nucléon
-E: E_l = Δm·c² = 0,0304 × 931,5 ≈ 28,3 MeV. L'hélium a A = 4 nucléons : 28,3/4 ≈ 7,1 MeV par nucléon (diviser par A, pas par Z).
+Q: Le défaut de masse du noyau de lithium ⁷₃Li vaut 0,042 u (1 u = 931,5 MeV/c² ; 0,042 × 931,5 ≈ 39). Son énergie de liaison et son énergie de liaison par nucléon valent environ :
++ 39 MeV et 5,6 MeV par nucléon
+- 39 MeV et 13 MeV par nucléon
+- 39 MeV et 9,8 MeV par nucléon
+- 5,6 MeV et 0,8 MeV par nucléon
+- 39 J et 5,6 J par nucléon
+E: E_l = Δm·c² ≈ 39 MeV. Le noyau a 7 nucléons : 39/7 ≈ 5,6 MeV par nucléon. Diviser par Z = 3 donne 13, diviser par le nombre de neutrons (4) donne 9,8 : ce sont les pièges.
+V: round(0.042*931.5/7, 1) = 5.6
 
 T: Fission nucléaire | P: 1
 Q: Dans la réaction ²³⁵₉₂U + ¹₀n → ⁹⁴₃₈Sr + ¹⁴⁰ₓXe + 2 ¹₀n, le nombre x vaut :
@@ -247,23 +254,23 @@ Q: Un ballon est lancé horizontalement depuis une hauteur h = 5 m, avec une vit
 E: Verticalement, c'est une chute libre sans vitesse initiale : h = ½gt², donc t = √(2 × 5/10) = 1 s. Horizontalement, le mouvement est uniforme : x = v₀·t = 8 m.
 
 T: Projectile | P: 1.5
-Q: Au sommet de sa trajectoire, un projectile lancé avec une vitesse v₀ faisant un angle α avec l'horizontale (frottements négligés) :
-+ a une vitesse horizontale égale à v₀·cos α et une accélération égale à g
-- a une vitesse nulle
-- a une accélération nulle
-- a une vitesse verticale égale à v₀·sin α
-- n'est soumis à aucune force
+Q: Un projectile est lancé avec une vitesse v₀ faisant un angle α avec l'horizontale (frottements négligés). Au sommet de sa trajectoire, sa vitesse a pour valeur :
++ v₀·cos α
+- v₀·sin α
+- v₀·tan α
+- v₀
+- 0
 E: Au sommet, seule la composante verticale de la vitesse est nulle ; la composante horizontale reste v₀·cos α. Le poids agit tout le temps : a = g, vertical vers le bas.
 
 ## Chimie
 T: Oxydoréduction | P: 1
-Q: Un oxydant est une espèce chimique capable :
-+ de capter un ou plusieurs électrons
-- de céder un ou plusieurs électrons
-- de céder un proton
-- de capter un proton
-- de céder des neutrons
-E: Oxydant + n e⁻ → réducteur. L'oxydant capte des électrons (il est réduit). Le réducteur cède des électrons (il est oxydé). Les échanges de protons concernent les acides et les bases.
+Q: Au cours d'une oxydation, une espèce chimique :
++ perd un ou plusieurs électrons
+- gagne un ou plusieurs électrons
+- perd un ou plusieurs protons
+- gagne un ou plusieurs protons
+- perd un ou plusieurs neutrons
+E: Oxydation : perte d'électrons. Réduction : gain d'électrons. L'espèce qui est oxydée est le réducteur. Les échanges de protons H⁺ concernent les acides et les bases.
 
 T: Dosage d'oxydoréduction (diiode et thiosulfate) | P: 2
 Q: On dose 10 mL d'une solution de diiode par une solution de thiosulfate de sodium à 0,1 mol/L (I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻). L'équivalence est obtenue pour 8 mL. La concentration en diiode vaut :
@@ -274,22 +281,22 @@ Q: On dose 10 mL d'une solution de diiode par une solution de thiosulfate de sod
 - 0,4 mol/L
 E: n(S₂O₃²⁻) = 0,1 × 8·10⁻³ = 8·10⁻⁴ mol. À l'équivalence, n(I₂) = n(S₂O₃²⁻)/2 = 4·10⁻⁴ mol, donc [I₂] = 4·10⁻⁴/0,010 = 0,04 mol/L. (0,08 si on oublie le coefficient 2.)
 
-T: Piles | P: 1
-Q: Dans une pile, le pont salin :
-+ maintient la neutralité électrique des solutions et ferme le circuit grâce au déplacement d'ions
-- transporte les électrons
-- fournit les électrons de la pile
-- est la cathode
-- ne sert à rien
-E: Les électrons circulent seulement dans les fils (de l'anode vers la cathode). Dans le pont salin et les solutions, ce sont les ions qui se déplacent.
+T: Pont salin | P: 1
+Q: Une pile débite un courant. On enlève le pont salin. Le courant :
++ s'annule, car le circuit est ouvert
+- ne change pas, car le fil est toujours relié
+- augmente, car les solutions sont séparées
+- change de sens dans le fil
+- diminue seulement de moitié
+E: Dans les solutions et le pont salin, ce sont les ions qui portent le courant. Sans pont, ils ne passent plus d'un bécher à l'autre : le circuit est ouvert, et les électrons ne circulent plus dans le fil.
 
 T: Piles (sens d'évolution) | P: 1.5
 Q: On réalise la pile Cu | Cu²⁺ || Ag⁺ | Ag avec [Cu²⁺] = [Ag⁺] = 0,1 mol/L. Pour Cu + 2 Ag⁺ ⇌ Cu²⁺ + 2 Ag, K = 2·10¹⁵. Alors :
-+ la réaction évolue dans le sens direct : le cuivre est oxydé et constitue le pôle −
-- la réaction évolue dans le sens inverse : l'argent est oxydé
-- la réaction évolue dans le sens direct : l'électrode d'argent est le pôle −
-- la pile est à l'équilibre et ne débite pas
-- Qr,i = 1, donc la pile ne débite pas
++ le cuivre est oxydé : c'est le pôle −
+- le cuivre est réduit : c'est le pôle +
+- l'argent est oxydé : c'est le pôle −
+- Qr,i = K : la pile ne débite pas
+- Qr,i = 1 : la pile ne débite pas
 E: Qr,i = [Cu²⁺]/[Ag⁺]² = 0,1/0,01 = 10, très inférieur à K : sens direct. Cu → Cu²⁺ + 2e⁻ : le cuivre est oxydé, c'est l'anode (pôle −). Ag⁺ est réduit sur l'électrode d'argent (cathode, pôle +).
 
 T: Capacité d'une pile | P: 2
@@ -301,14 +308,14 @@ Q: Une pile zinc-cuivre débite un courant I = 0,2 A pendant 9 650 s. La masse d
 - 13 g
 E: Q = 0,2 × 9 650 = 1 930 C, donc n(e⁻) = 1 930/96 500 = 0,02 mol. Zn → Zn²⁺ + 2e⁻ : n(Zn) = 0,01 mol, m = 0,01 × 65 = 0,65 g.
 
-T: Thermochimie | P: 1.5
-Q: Pour la réaction N₂O₄(g) ⇌ 2 NO₂(g), on a ΔH > 0 et ΔS > 0. Cette réaction :
-+ est spontanée seulement à haute température
-- est spontanée seulement à basse température
-- est spontanée à toute température
-- n'est jamais spontanée
-- a un ΔG qui ne dépend pas de la température
-E: ΔG = ΔH − TΔS : à haute T, le terme −TΔS (négatif) l'emporte sur ΔH > 0 et ΔG devient négatif. ΔS > 0, car 1 mole de gaz en donne 2.
+T: Entropie d'une réaction | P: 1.5
+Q: Au cours de la réaction N₂O₄(g) → 2 NO₂(g), l'entropie du système :
++ augmente, car il se forme plus de moles de gaz
+- diminue, car une molécule se casse en deux
+- diminue, car la réaction est endothermique
+- ne change pas, car tout reste à l'état gazeux
+- augmente, car la masse du système augmente
+E: Une mole de gaz en donne deux : le désordre augmente, donc ΔS > 0. La masse ne change pas. Le signe de ΔS ne dépend pas de celui de ΔH.
 
 T: Thermochimie (température d'inversion) | P: 2
 Q: Une réaction a ΔH = +20 kJ/mol et ΔS = +0,1 kJ·mol⁻¹·K⁻¹. À 400 K, ΔG vaut, et la réaction est spontanée :
@@ -402,13 +409,13 @@ Q: Les solutions sur ℝ de l'équation y'' + 4y = 0 sont les fonctions :
 E: L'équation caractéristique r² + 4 = 0 a pour racines ±2i, d'où y = A·cos(2x) + B·sin(2x) (ω² = 4, donc ω = 2). C'est la même équation que celle d'un oscillateur LC ou d'un ressort.
 
 T: Intégration par parties | P: 1.5 | CH: Intégrales
-Q: L'intégrale ∫₁^e ln x dx vaut :
-+ 1
-- e
-- e − 1
+Q: L'intégrale ∫₀¹ ln(1 + x) dx vaut :
++ 2 ln 2 − 1
+- ln 2
+- 2 ln 2
+- 1 − ln 2
 - 1/2
-- 1/e
-E: On pose u = ln x et v' = 1 : [x·ln x] − ∫ x × (1/x) dx = e − (e − 1) = 1. Une primitive de ln x est x·ln x − x.
+E: Par parties (u = ln(1 + x), v' = 1) : [x·ln(1 + x)] − ∫₀¹ x/(1 + x) dx = ln 2 − (1 − ln 2) = 2 ln 2 − 1 ≈ 0,39, car x/(1 + x) = 1 − 1/(1 + x).
 
 T: Intégrale et aire | P: 1.5
 Q: L'aire (en unités d'aire) du domaine limité par la courbe de f(x) = 1/x, l'axe des abscisses et les droites d'équations x = 1 et x = e² vaut :
@@ -429,13 +436,13 @@ Q: Soit f(x) = 2x + x²·sin(1/x) si x ≠ 0, et f(0) = 0. En 0, la fonction f e
 E: (f(x) − f(0))/x = 2 + x·sin(1/x). Comme |x·sin(1/x)| ≤ |x|, ce terme tend vers 0. Le taux d'accroissement tend vers 2 : f est dérivable et f'(0) = 2.
 
 T: Logarithme (inéquation) | P: 1.5
-Q: L'ensemble des solutions de l'inéquation ln(2x − 1) ≤ 0 est :
-+ ]1/2 ; 1]
-- ]−∞ ; 1]
-- [1/2 ; 1]
-- ]1/2 ; +∞[
-- ]0 ; 1]
-E: Il faut 2x − 1 > 0 (x > 1/2) et ln(2x − 1) ≤ ln 1, soit 2x − 1 ≤ 1 (x ≤ 1). Bilan : 1/2 < x ≤ 1. Ne pas oublier le domaine.
+Q: L'ensemble des solutions de l'inéquation ln(3 − x) ≥ 0 est :
++ ]−∞ ; 2]
+- ]−∞ ; 3[
+- [2 ; 3[
+- [2 ; +∞[
+- ]0 ; 2]
+E: Il faut 3 − x > 0 (x < 3). ln(3 − x) ≥ ln 1 équivaut à 3 − x ≥ 1, soit x ≤ 2, ce qui entraîne bien x < 3. Se tromper de sens en isolant x donne [2 ; 3[.
 
 T: Droite de l'espace | P: 1.5
 Q: Une représentation paramétrique de la droite passant par A(1 ; −1 ; 2) et de vecteur directeur u(2 ; 0 ; −1) est (t réel) :
@@ -455,7 +462,7 @@ Q: La droite (D) : x = 1 + 2t ; y = −1 ; z = 2 − t (t réel) coupe le plan (
 - (D) est parallèle à (P) et ne le coupe pas
 E: On remplace : (1 + 2t) + (−1) + (2 − t) − 3 = 0, soit t − 1 = 0, donc t = 1, d'où le point (3 ; −1 ; 1). Vérification : 3 − 1 + 1 − 3 = 0.
 
-C: Dans une population, 2 % des personnes sont atteintes d'une maladie. Un test de dépistage est positif chez 90 % des malades et chez 5 % des personnes non malades.
+X: Test de dépistage (Q51 et Q52) | Dans une population, 2 % des personnes sont atteintes d'une maladie. Un test de dépistage est positif chez 90 % des malades et chez 5 % des personnes non malades.
 T: Probabilités conditionnelles | P: 2
 Q: La probabilité qu'une personne prise au hasard ait un test positif vaut :
 + 0,067
@@ -463,7 +470,7 @@ Q: La probabilité qu'une personne prise au hasard ait un test positif vaut :
 - 0,95
 - 0,049
 - 0,0018
-E: Formule des probabilités totales : P(T) = P(M)·P_M(T) + P(non M)·P_non M(T) = 0,02 × 0,9 + 0,98 × 0,05 = 0,018 + 0,049 = 0,067.
+E: Formule des probabilités totales : P(T) = P(M)·P_M(T) + P(M̄)·P_M̄(T) = 0,02 × 0,9 + 0,98 × 0,05 = 0,018 + 0,049 = 0,067.
 
 T: Probabilités conditionnelles | P: 2
 Q: On sait que le test d'une personne est positif. La probabilité qu'elle soit malade vaut environ :
@@ -473,6 +480,8 @@ Q: On sait que le test d'une personne est positif. La probabilité qu'elle soit 
 - 0,018
 - 0,5
 E: P_T(M) = P(M ∩ T)/P(T) = 0,018/0,067 ≈ 0,27. Malgré un bon test, la plupart des positifs ne sont pas malades, car la maladie est rare. Il ne faut pas confondre P_T(M) avec P_M(T) = 0,9.
+
+X: fin
 
 T: Loi binomiale (espérance) | P: 1.5
 Q: On lance 20 fois un dé équilibré. X est le nombre de « 6 » obtenus. L'espérance et la variance de X valent :

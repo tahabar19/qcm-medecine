@@ -1,6 +1,7 @@
 TITRE: Test de niveau n°3
 DUREE: 40
 
+NOTIONS: S19 S30 S35,S34 S49 S40 P20 P10 P03 P25 P23 C05 C11 C25,C24 C20 C07 M35 M12 M18 M03 M07
 ## SVT
 C: Brin non transcrit (codant) d'un fragment de gène. Allèle normal : 5′-ATG GCA TGG CCA-3′. Allèle muté : 5′-ATG GCA TGA CCA-3′. Code génétique : AUG = Met ; GCA = Ala ; UGG = Trp ; CCA = Pro ; UGA = stop.
 T: Effet d'une mutation (séquences) | P: 1.5 | CH: Expression | TY: document
@@ -19,25 +20,25 @@ Q: Parmi les descendants du croisement AaBb × AaBb (gènes indépendants, domin
 - 1/16
 - 1/2
 - 3/16
-E: P(Aa) = 1/2 et P(Bb) = 1/2, donc P(AaBb) = 1/4 = 4/16. 9/16 est la proportion du phénotype [AB] (tous les génotypes A_B_), pas du génotype AaBb.
+E: P(Aa) = 1/2 et P(Bb) = 1/2, donc P(AaBb) = 1/4 = 4/16. 9/16 est la proportion du phénotype [AB] (tous les génotypes ayant au moins un A et un B), pas du génotype AaBb.
 
 T: Hémophilie | P: 1.5 | CH: Génétique humaine | TY: raisonnement
-Q: Une femme conductrice de l'hémophilie (allèle récessif lié à X) et un homme sain attendent un enfant. La probabilité que cet enfant soit un garçon hémophile est :
-+ 1/4
-- 1/2
+Q: Une femme conductrice de l'hémophilie (allèle récessif lié à X) et un homme sain ont déjà deux garçons hémophiles. La probabilité que leur prochain GARÇON soit hémophile est :
++ 1/2
 - 0
 - 1/8
+- 1/4
 - 3/4
-E: P(garçon) = 1/2. Un garçon reçoit le X de sa mère : P(Xʰ) = 1/2. P(garçon hémophile) = 1/2 × 1/2 = 1/4. Le résultat 1/2 répond à une autre question : « sachant que c'est un garçon, quelle est la probabilité qu'il soit hémophile ? ».
+E: On sait que c'est un garçon : il reçoit le Y de son père et l'un des deux X de sa mère, Xᴴ ou Xʰ, donc 1/2. Les naissances sont indépendantes : les deux premiers garçons ne changent rien. Le résultat 1/4 répond à une autre question : « quelle est la probabilité d'avoir un garçon hémophile ? », quand on ne connaît pas encore le sexe.
 
-T: Plasmocytes | P: 1 | CH: Immunologie | TY: cours
-Q: Les plasmocytes :
-+ dérivent de lymphocytes B activés et sécrètent des anticorps
-- dérivent de lymphocytes T4
-- détruisent par contact les cellules infectées
-- présentent l'antigène aux lymphocytes T
-- sécrètent l'interleukine 2 qui active les lymphocytes
-E: Après sélection par l'antigène et activation (aidée par l'interleukine 2 des LT4), les LB se multiplient et se différencient en plasmocytes, qui sécrètent des anticorps, et en LB mémoire. La destruction par contact est le rôle des LT cytotoxiques.
+T: Rôle des anticorps | P: 1 | CH: Immunologie | TY: cours
+Q: En se fixant sur une toxine, un anticorps :
++ la neutralise et facilite sa phagocytose
+- la digère grâce aux enzymes qu'il transporte
+- la détruit en libérant de la perforine
+- la transforme en vaccin
+- la présente aux lymphocytes T4
+E: La toxine liée à l'anticorps (complexe immun) ne peut plus agir. Les phagocytes reconnaissent la partie constante de l'anticorps, puis digèrent le tout. L'anticorps ne détruit donc rien tout seul. La perforine est l'arme des lymphocytes T cytotoxiques.
 
 T: Fréquence des hétérozygotes | P: 1.5 | CH: Génétique des populations | TY: application
 Q: Une maladie récessive autosomique touche 1 naissance sur 10 000 (population à l'équilibre de Hardy-Weinberg). La fréquence des porteurs sains hétérozygotes est d'environ :
@@ -77,14 +78,15 @@ Q: Une onde progressive de fréquence 20 Hz se propage à la surface de l'eau à
 - λ = 2 cm et M et N vibrent en quadrature
 E: λ = v/f = 0,40/20 = 0,02 m = 2 cm. MN/λ = 30/2 = 15, un nombre entier : MN est un multiple de λ, donc M et N vibrent en phase. L'opposition de phase correspondrait à un nombre demi-entier (15,5 par exemple).
 
-T: Rôle de la résistance (RLC) | P: 1 | CH: Circuits | TY: cours
-Q: Dans un circuit RLC série en oscillations libres, la résistance :
-+ dissipe de l'énergie par effet Joule, ce qui fait diminuer l'amplitude des oscillations
-- entretient les oscillations
-- permet à l'énergie totale du circuit de se conserver
-- divise la période par deux
-- n'a aucun effet sur les oscillations
-E: L'énergie totale (½Cu² + ½Li²) diminue à cause de l'effet Joule dans R : les oscillations sont amorties. Si l'amortissement est faible, la pseudo-période reste proche de T₀ = 2π√(LC). Si R est grande, le régime devient apériodique.
+T: Énergie d'un circuit amorti | P: 1 | CH: Circuits | TY: cours
+Q: Dans un circuit RLC en oscillations libres, l'amplitude de la tension du condensateur passe de 8 V à 4 V. L'énergie totale du circuit est alors :
++ divisée par 4
+- divisée par 2
+- divisée par √2
+- divisée par 8
+- inchangée
+E: Quand la tension du condensateur est maximale, i = 0 : toute l'énergie est dans le condensateur, E = ½·C·u². La tension est divisée par 2, donc l'énergie est divisée par 4. L'énergie perdue part en chaleur dans la résistance (effet Joule).
+V: (4/8)**2 = 0.25
 
 T: Bobine résistive | P: 1.5 | CH: Dipôle RL | TY: application
 Q: Une bobine (L = 0,5 H, r = 10 Ω) est en série avec R = 40 Ω sous E = 10 V. L'intensité en régime permanent et la constante de temps sont :
@@ -99,21 +101,22 @@ E: La résistance totale est R + r = 50 Ω. I = E/(R + r) = 0,2 A et τ = L/(R +
 C: Suivi d'une réaction totale : t (min) 0 / 5 / 10 / 20 / 30 / 40 / 60 ; x (mmol) 0 / 3,0 / 5,0 / 7,0 / 7,8 / 8,0 / 8,0. On a x_max = 8,0 mmol.
 T: Temps de demi-réaction | P: 1.5 | CH: Cinétique | TY: document
 Q: D'après ce tableau :
-+ t½ est compris entre 5 et 10 min et la réaction est pratiquement terminée vers 40 min
-- t½ = 20 min, soit la moitié de la durée de la réaction
-- t½ = 30 min
-- la réaction n'est terminée qu'à 60 min et t½ = 30 min
++ t½ est compris entre 5 et 10 min
+- t½ = 30 min, la moitié de la durée totale
+- t½ = 20 min
+- t½ = 40 min
 - t½ = 4 min
 E: t½ est la date à laquelle x = x_max/2 = 4,0 mmol. Ce point se situe entre 5 min (3,0) et 10 min (5,0). t½ n'est pas la moitié de la durée de la réaction, car la vitesse diminue au cours du temps.
 
-T: Effet d'une dilution | P: 1.5 | CH: Équilibre | TY: piège
-Q: On dilue une solution d'acide éthanoïque à l'équilibre, à température constante. Alors :
-+ la constante K ne change pas et le taux d'avancement final augmente
-- la constante K augmente
-- le taux d'avancement final diminue
-- le taux d'avancement final ne change pas
-- la constante K diminue
-E: K ne dépend que de la température. Une dilution fait passer Qr en dessous de K : le système évolue dans le sens direct, et l'acide faible se dissocie davantage. Plus un acide faible est dilué, plus son taux d'avancement final est grand.
+T: Taux d'avancement et concentration | P: 1.5 | CH: Équilibre | TY: piège
+Q: Une solution d'acide faible a un pH de 3,0. Le taux d'avancement final de sa réaction avec l'eau est de 2 %. La concentration de la solution est :
++ 5,0×10⁻² mol/L
+- 2,0×10⁻² mol/L
+- 2,0×10⁻⁵ mol/L
+- 5,0×10⁻⁴ mol/L
+- 1,0×10⁻³ mol/L
+E: [H₃O⁺] = 10⁻³ mol/L et τ = [H₃O⁺]/C, donc C = 10⁻³/0,02 = 5,0×10⁻² mol/L. Multiplier au lieu de diviser donne 2,0×10⁻⁵ : c'est impossible, car C doit être plus grande que [H₃O⁺].
+V: 10**-3/0.02 = 0.05
 
 T: Rendement avec un réactif en excès | P: 2 | CH: Esters | TY: raisonnement
 Q: On mélange 1 mol d'acide éthanoïque et 2 mol d'éthanol (K = 4). Le rendement de l'estérification à l'équilibre est d'environ :
@@ -126,9 +129,9 @@ E: x²/((1 − x)(2 − x)) = 4 donne 3x² − 12x + 8 = 0, d'où x = (12 − �
 
 T: Pôles et électrodes d'une pile | P: 1 | CH: Piles | TY: cours
 Q: Dans une pile en fonctionnement :
-+ l'anode est le siège d'une oxydation et constitue le pôle négatif
-- l'anode est le siège d'une réduction
-- la cathode constitue le pôle négatif
++ l'anode est le pôle négatif : une oxydation y a lieu
+- l'anode est le pôle positif : une réduction y a lieu
+- la cathode est le pôle négatif : une oxydation y a lieu
 - les électrons circulent dans le pont salin
 - les ions circulent dans les fils de connexion
 E: Dans une pile, l'oxydation à l'anode libère des électrons : c'est le pôle −. La réduction a lieu à la cathode (pôle +). Les électrons circulent dans les fils, de l'anode vers la cathode ; les ions circulent dans les solutions et le pont salin.

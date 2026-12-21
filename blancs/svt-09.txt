@@ -1,0 +1,174 @@
+TITRE: SVT 9 — Génétique humaine et populations
+DUREE: 40
+## SVT
+X: Exercice 1 (Q1 à Q3) | Cet arbre concerne une maladie héréditaire rare.
+F: arbre-1
+T: Mode de transmission (arbre 1) | P: 1.5 | N: S33 | NV: 2 | TY: document
+Q: Cette maladie est :
++ autosomique récessive
+- autosomique dominante
+- récessive liée à X
+- dominante liée à X
+- liée à Y
+E: Le couple I-1 et I-2, sain, a une fille atteinte : l'allèle est récessif. Si le gène était sur X, le père I-1 aurait donné son X à sa fille II-1 : il serait lui-même atteint. Le gène est donc sur un autosome.
+T: Risque pour l'enfant à naître | P: 1.5 | N: S35 | NV: 2 | TY: application
+Q: Le risque pour que l'enfant III-3 soit atteint est :
++ 1/4
+- 1/2
+- 1/3
+- 2/3
+- 1/8
+E: Le couple II-3 et II-4 a déjà un enfant atteint (III-2) : les deux parents sont sûrement hétérozygotes. Aa × Aa donne 1/4 de aa, à chaque naissance.
+T: Enfant sain porteur | P: 2 | N: S35 | NV: 3 | TY: raisonnement
+Q: Le garçon III-1 est sain. La probabilité qu'il soit porteur de l'allèle de la maladie est :
++ 2/3
+- 1/2
+- 1/4
+- 3/4
+- 1/3
+E: Aa × Aa donne 1 AA, 2 Aa, 1 aa. Comme il est sain, on élimine aa : il reste 3 cas, dont 2 porteurs. Le piège est de répondre 1/2 en oubliant qu'on sait déjà qu'il est sain.
+X: Exercice 2 (Q4 et Q5) | Cet arbre concerne une autre maladie héréditaire.
+F: arbre-2
+T: Mode de transmission (arbre 2) | P: 2 | N: S33 | NV: 3 | TY: document
+Q: Le couple II-3 et II-4 permet d'affirmer que cette maladie est :
++ autosomique dominante
+- autosomique récessive
+- dominante liée à X
+- récessive liée à X
+- liée à Y
+E: Deux parents atteints ont une fille saine (III-1) : l'allèle de la maladie est dominant. Si le gène était sur X, le père II-4, atteint, donnerait son X malade à toutes ses filles : III-1 serait atteinte. Le gène est donc autosomique.
+T: Prochain enfant du couple | P: 1.5 | N: S35 | NV: 2 | TY: application
+Q: Le risque pour que le prochain enfant de II-3 et II-4 soit atteint est :
++ 3/4
+- 1/2
+- 1/4
+- 2/3
+- 1
+E: Ils ont une fille saine (aa) : tous deux sont hétérozygotes Aa. Aa × Aa donne 1/4 AA + 1/2 Aa = 3/4 d'enfants atteints.
+X: Exercice 3 (Q6 et Q7) | L'hémophilie est une maladie récessive liée au chromosome X. III-5 est sain.
+F: arbre-3
+T: Probabilité d'être conductrice | P: 1.5 | N: S34,S35 | NV: 2 | TY: document
+Q: La probabilité que la femme III-4 soit conductrice est :
++ 1/2
+- 1/4
+- 2/3
+- 1
+- 0
+E: Son grand-père I-1 est atteint : sa mère II-4 est donc conductrice (elle a aussi un fils atteint). Elle a donné à III-4 soit son X normal, soit son X malade : 1/2. Le père II-5 est sain et donne un X normal.
+T: Risque pour IV-1 | P: 2 | N: S35,S34 | NV: 3 | TY: raisonnement
+Q: Sans connaître son sexe, le risque pour que l'enfant IV-1 soit hémophile est :
++ 1/8
+- 1/4
+- 1/2
+- 1/16
+- 1/6
+E: III-4 est conductrice avec la probabilité 1/2. Si elle l'est, elle a 1/4 de risque d'avoir un garçon atteint (1/2 garçon × 1/2 X malade) ; ses filles seront saines, car III-5 est sain. 1/2 × 1/4 = 1/8.
+X: fin
+F: arbre-4
+T: Mode de transmission (arbre 4) | P: 2 | N: S34 | NV: 3 | TY: document
+Q: Dans cette famille, le mode de transmission le plus probable est :
++ dominant lié à X
+- récessif lié à X
+- récessif autosomique
+- lié à Y
+- mitochondrial, par la mère
+E: Le père I-1, atteint, a transmis la maladie à toutes ses filles et à aucun de ses fils : c'est la signature d'un allèle dominant porté par X. Récessif lié à X est exclu : une mère atteinte comme II-5 aurait tous ses fils atteints, or III-4 est sain.
+T: Maladies et transmission | P: 1.5 | N: S36 | NV: 2 | TY: cours
+Q: L'association juste est :
++ mucoviscidose : autosomique récessive
+- hémophilie : autosomique dominante
+- myopathie de Duchenne : autosomique récessive
+- drépanocytose : récessive liée à X
+- daltonisme : dominant lié à X
+E: Mucoviscidose, drépanocytose, thalassémies, albinisme : autosomiques récessives. Hémophilie, daltonisme, myopathie de Duchenne : récessives liées à X.
+T: Mucoviscidose | P: 2 | N: S36,S19 | NV: 3 | TY: cours
+Q: La mutation la plus fréquente de la mucoviscidose (ΔF508) est :
++ la perte de 3 nucléotides du gène CFTR (chromosome 7)
+- la perte de 1 nucléotide du gène CFTR (chromosome 7)
+- le remplacement d'une base du gène CFTR (chromosome 11)
+- la perte du chromosome 7 entier dans les poumons
+- l'ajout de 3 nucléotides au gène CFTR (chromosome X)
+E: La protéine CFTR perd un acide aminé, la phénylalanine 508. Le cadre de lecture n'est pas décalé, mais la protéine n'arrive plus à la membrane : le mucus devient épais.
+F: caryotype-t21
+T: Lire un caryotype | P: 1.5 | N: S37 | NV: 2 | TY: document
+Q: Ce caryotype est celui :
++ d'un garçon atteint de trisomie 21
+- d'une fille atteinte de trisomie 21
+- d'un garçon atteint de trisomie 18
+- d'un garçon atteint du syndrome de Klinefelter
+- d'un garçon au caryotype normal
+E: Trois chromosomes 21 et les chromosomes sexuels XY : 47,XY,+21.
+F: caryotype-xxy
+T: Anomalie des chromosomes sexuels | P: 1.5 | N: S37 | NV: 2 | TY: document
+Q: Ce caryotype est celui :
++ d'un homme atteint du syndrome de Klinefelter
+- d'une femme atteinte du syndrome de Klinefelter
+- d'une femme atteinte du syndrome de Turner
+- d'un homme atteint de trisomie 21
+- d'une femme atteinte de trisomie X
+E: 47,XXY : le chromosome Y détermine un phénotype masculin ; l'homme est en général stérile. Turner : 45,X, phénotype féminin.
+T: Translocation équilibrée | P: 2 | N: S37 | NV: 3 | TY: raisonnement
+Q: Un homme en bonne santé a 45 chromosomes : l'un de ses chromosomes 21 est soudé à un chromosome 14. Le risque pour ses enfants est surtout :
++ une trisomie 21 avec 46 chromosomes
+- une trisomie 21 avec 48 chromosomes
+- un syndrome de Turner
+- une trisomie 14 sans conséquence
+- aucun, puisqu'il est en bonne santé
+E: Il a tout le matériel génétique (translocation équilibrée). Mais un gamète peut recevoir le 14-21 et le 21 normal : après fécondation, l'enfant a trois exemplaires du 21, pour 46 chromosomes au total.
+T: Limites du caryotype | P: 1.5 | N: S38 | NV: 2 | TY: piège
+Q: Le caryotype d'un fœtus ne permet pas de détecter :
++ la mucoviscidose
+- la trisomie 21
+- le syndrome de Turner
+- le sexe chromosomique
+- la perte d'un grand morceau de chromosome
+E: Le caryotype montre le nombre et la forme des chromosomes. Une mutation de quelques nucléotides est invisible : il faut analyser l'ADN.
+T: Étude de l'hérédité humaine | P: 1 | N: S39 | NV: 1 | TY: cours
+Q: L'hérédité humaine est difficile à étudier surtout parce que chez l'Homme :
++ les croisements dirigés sont impossibles
+- les générations se succèdent trop vite
+- les descendants sont trop nombreux
+- les gènes ne suivent pas les lois de Mendel
+- les chromosomes sont trop peu nombreux
+E: On ne peut pas organiser de croisements, il y a peu d'enfants par couple et les générations sont longues. On utilise donc les arbres, les caryotypes et l'analyse de l'ADN.
+T: Caractère récessif et hétérozygotes | P: 2 | N: S40 | NV: 3 | TY: application
+Q: Dans une population en équilibre, 16 % des personnes sont Rhésus négatif, un caractère autosomique récessif. La proportion de personnes hétérozygotes est :
++ 48 %
+- 24 %
+- 36 %
+- 40 %
+- 84 %
+E: q² = 0,16, donc q = 0,4 et p = 0,6. Hétérozygotes : 2pq = 2 × 0,6 × 0,4 = 0,48. 24 % oublie le facteur 2 ; 84 % regroupe toutes les personnes Rhésus positif (p² + 2pq).
+V: 2*0.6*0.4 = 0.48
+T: Fréquence avec codominance | P: 1.5 | N: S40 | NV: 2 | TY: application
+Q: Pour un gène à deux allèles codominants M et N, on compte 490 personnes MM, 420 MN et 90 NN. La fréquence de l'allèle M est :
++ 0,7
+- 0,49
+- 0,91
+- 0,3
+- 0,5
+E: 1 000 personnes = 2 000 allèles. M : 2 × 490 + 420 = 1 400, soit 1 400/2 000 = 0,7. On vérifie : 0,7² = 0,49, la population est en équilibre.
+T: Conditions d'équilibre | P: 1.5 | N: S41 | NV: 2 | TY: piège
+Q: La loi de Hardy-Weinberg demande toutes ces conditions, sauf une. Laquelle ?
++ une population de petite taille
+- des croisements au hasard
+- l'absence de mutation
+- l'absence de sélection
+- l'absence de migration
+E: La population doit être très grande. Dans une petite population, le hasard fait varier les fréquences des allèles : c'est la dérive génétique.
+T: Effet d'une migration | P: 2 | N: S42 | NV: 3 | TY: raisonnement
+Q: Deux populations d'une même espèce ont des fréquences alléliques différentes. Chaque année, des individus passent de l'une à l'autre et s'y reproduisent. Avec le temps, ces migrations :
++ rapprochent les fréquences des deux populations
+- éloignent les fréquences des deux populations
+- créent de nouveaux allèles dans les populations
+- font disparaître les allèles récessifs
+- ne changent rien aux fréquences alléliques
+E: La migration mélange les allèles des deux populations : elles se ressemblent de plus en plus. Seules les mutations créent de nouveaux allèles.
+T: Définition de l'espèce | P: 1 | N: S43 | NV: 1 | TY: cours
+Q: L'âne et la jument donnent un mulet, qui est stérile. L'âne et le cheval :
++ appartiennent à deux espèces différentes
+- appartiennent à une même espèce
+- sont deux races d'une même espèce
+- forment une seule population
+- ont le même nombre de chromosomes
+E: Une espèce réunit des individus qui peuvent se reproduire entre eux et donner des descendants fertiles. Le mulet est stérile : ce sont deux espèces (62 chromosomes chez l'âne, 64 chez le cheval).

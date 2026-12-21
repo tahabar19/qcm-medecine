@@ -1,22 +1,23 @@
 TITRE: Test de niveau n°2
 DUREE: 40
 
+NOTIONS: S41 S17 S11 S25,S24 S06,S05 P23 P07 P10 P34,P35 P32 C01 C22 C30 C29 C17 M06 M04 M29,M32 M20 M23
 ## SVT
 T: Conditions de Hardy-Weinberg | P: 1 | CH: Génétique des populations | TY: cours
-Q: Une population reste à l'équilibre de Hardy-Weinberg si :
-+ elle est de grande taille et panmictique, sans mutation, sans sélection et sans migration
-- elle est petite et isolée
-- elle est soumise à la sélection naturelle
-- les unions se font surtout entre apparentés
-- les mutations y sont fréquentes
+Q: L'équilibre de Hardy-Weinberg suppose que la population :
++ est très grande, avec des unions au hasard
+- est petite et isolée des autres populations
+- est soumise à une forte sélection naturelle
+- reçoit beaucoup d'immigrants à chaque génération
+- a surtout des unions entre individus apparentés
 E: Le modèle de Hardy-Weinberg suppose une population idéale : très grande (pas de dérive), unions au hasard (panmixie), aucune mutation, sélection ou migration. Les fréquences alléliques restent alors constantes de génération en génération.
 
 T: Expérience de Meselson et Stahl | P: 1.5 | CH: ADN | TY: application
 Q: Des bactéries dont l'ADN est entièrement marqué à l'azote lourd (¹⁵N) sont placées dans un milieu à ¹⁴N. Après deux réplications, les molécules d'ADN sont :
-+ pour 1/2 hybrides (¹⁵N-¹⁴N) et pour 1/2 légères (¹⁴N-¹⁴N)
++ 1/2 hybrides et 1/2 légères
 - toutes hybrides
-- pour 1/4 lourdes, 1/2 hybrides et 1/4 légères
-- pour 1/4 hybrides et 3/4 légères
+- 1/4 lourdes, 1/2 hybrides et 1/4 légères
+- 1/4 hybrides et 3/4 légères
 - toutes légères
 E: Réplication semi-conservative : après la 1re réplication, toutes les molécules sont hybrides. À la 2e, chaque brin ¹⁵N s'associe à un brin neuf ¹⁴N (hybride) et chaque brin ¹⁴N à un brin ¹⁴N (léger) : 1/2 hybrides, 1/2 légères. Le résultat 1/4 – 3/4 correspond à trois réplications.
 
@@ -32,11 +33,11 @@ E: Glycolyse et respiration sont bloquées (iodoacétate, pas d'O₂). L'ATP, qu
 
 T: ADNc et introns | P: 1.5 | CH: Génie génétique | TY: piège
 Q: Pour faire produire l'insuline humaine par une bactérie, on insère dans un plasmide :
-+ l'ADNc obtenu par transcription inverse de l'ARNm de l'insuline, car la bactérie ne sait pas éliminer les introns
-- le gène humain de l'insuline tel qu'il est dans le génome, avec ses introns
-- l'ARNm de l'insuline directement
-- un fragment coupé par une enzyme de restriction différente de celle utilisée pour ouvrir le plasmide
-- un fragment découpé par la ligase
++ l'ADNc obtenu à partir de l'ARNm de l'insuline
+- le gène humain de l'insuline, avec ses introns
+- l'ARNm de l'insuline, sans aucune transformation
+- l'insuline elle-même, extraite d'un pancréas
+- un chromosome humain entier qui porte le gène
 E: Les gènes eucaryotes contiennent des introns que les bactéries ne savent pas épisser. On utilise donc l'ADNc, copie sans introns de l'ARNm mature. Le gène et le plasmide sont coupés par la même enzyme de restriction (extrémités compatibles), puis la ligase les relie.
 
 T: Rendement comparé en ATP | P: 1 | CH: Énergie | TY: application
@@ -51,21 +52,21 @@ E: 36 / 2 = 18 glucoses. C'est pourquoi un organisme qui fermente consomme beauc
 ## Physique
 T: Établissement du courant (RL) | P: 1 | CH: Dipôle RL | TY: cours
 Q: Un circuit série (résistance R totale, bobine d'inductance L) est soumis à un échelon de tension E. Alors :
-+ l'intensité varie de façon continue et tend vers E/R avec la constante de temps τ = L/R
-- l'intensité prend instantanément sa valeur maximale E/R
-- c'est la tension aux bornes de la bobine qui varie toujours de façon continue
-- la constante de temps vaut τ = R·L
-- la constante de temps vaut τ = R/L
++ l'intensité augmente progressivement jusqu'à E/R
+- l'intensité atteint tout de suite sa valeur finale E/R
+- la tension de la bobine reste nulle à la fermeture
+- la constante de temps du circuit vaut τ = R·L
+- la constante de temps du circuit vaut τ = R/L
 E: La bobine s'oppose aux variations du courant : i(t) est continue et s'établit selon i = (E/R)(1 − e^(−t/τ)) avec τ = L/R. La tension aux bornes de la bobine, elle, peut sauter brusquement.
 
-T: Largeur de la tache centrale | P: 1.5 | CH: Ondes lumineuses | TY: application
-Q: Un laser (λ = 600 nm) éclaire une fente de largeur a = 0,1 mm. L'écran est à D = 2 m. La largeur de la tache centrale de diffraction vaut :
-+ 2,4 cm
-- 1,2 cm
-- 4,8 cm
-- 2,4 mm
-- 12 cm
-E: θ = λ/a = 6×10⁻⁷ / 10⁻⁴ = 6×10⁻³ rad. L = 2D·θ = 2 × 2 × 6×10⁻³ = 2,4×10⁻² m = 2,4 cm. Oublier le facteur 2 donne 1,2 cm.
+T: Largeur d'une fente | P: 1.5 | CH: Ondes lumineuses | TY: application
+Q: Un laser de longueur d'onde 500 nm éclaire une fente. Sur un écran placé à 1 m de la fente, la tache centrale de diffraction a une largeur de 2 cm. La largeur de la fente est :
++ 0,05 mm
+- 0,025 mm
+- 0,1 mm
+- 0,5 mm
+- 0,005 mm
+E: L = 2λD/a, donc a = 2λD/L = 2 × 5×10⁻⁷ × 1 / (2×10⁻²) = 5×10⁻⁵ m = 0,05 mm. Oublier le facteur 2 donne 0,025 mm.
 
 C: Deux radioéléments X et Y ont la même activité initiale : 640 MBq. Activité de X : 160 MBq à 6 jours, 40 MBq à 12 jours, 10 MBq à 18 jours. Activité de Y : 320 MBq à 6 jours, 160 MBq à 12 jours, 80 MBq à 18 jours.
 T: Comparer deux décroissances | P: 2 | CH: Radioactivité | TY: document
@@ -79,11 +80,11 @@ E: Demi-vies : 3 jours pour X, 6 jours pour Y. Le rapport vaut 1/2 à 6 jours, 1
 
 T: Amplitude et période | P: 1.5 | CH: Oscillateurs | TY: piège
 Q: On double l'amplitude des oscillations d'un pendule élastique horizontal sans frottement. Alors :
-+ la période ne change pas et l'énergie mécanique est multipliée par 4
-- la période double
-- l'énergie mécanique double
-- la période est multipliée par √2
-- la vitesse maximale ne change pas
++ la période ne change pas, l'énergie est multipliée par 4
+- la période ne change pas, l'énergie est multipliée par 2
+- la période est multipliée par 2, l'énergie par 4
+- la période est multipliée par √2, l'énergie par 2
+- la période et la vitesse maximale ne changent pas
 E: T₀ = 2π√(m/k) ne dépend pas de l'amplitude (isochronisme). Em = ½kXm² : si Xm double, Em est multipliée par 4. La vitesse maximale (ω₀Xm) double.
 
 T: Plan incliné sans frottement | P: 1.5 | CH: Mécanique | TY: application
@@ -125,13 +126,13 @@ Q: La concentration molaire en glucose de cette solution et la quantité de gluc
 E: c = 50/180 ≈ 0,28 mol/L. Dans 0,500 L : n = c·V = 0,28 × 0,5 = 0,14 mol (soit 25 g).
 
 T: Signe de ΔG et température | P: 1.5 | CH: Thermochimie | TY: piège
-Q: Une réaction a ΔH = −100 kJ/mol et ΔS = −200 J·mol⁻¹·K⁻¹ (supposés constants). Elle est spontanée :
-+ seulement pour T < 500 K
-- à toute température, puisque ΔH < 0
-- à aucune température
-- seulement pour T > 500 K
-- seulement pour T < 0,5 K
-E: ΔG = ΔH − TΔS = −100 000 + 200T, en J/mol. ΔG < 0 si T < 500 K. ΔH < 0 ne suffit pas : ici ΔS < 0 défavorise la réaction à haute température. Ne pas convertir les kJ en J donne 0,5 K.
+Q: Une réaction a ΔH = +50 kJ/mol et ΔS = +125 J·mol⁻¹·K⁻¹ (supposés constants). Elle est spontanée :
++ seulement pour T > 400 K
+- seulement pour T < 400 K
+- seulement pour T > 0,4 K
+- à toute température, puisque ΔS > 0
+- à aucune température, puisque ΔH > 0
+E: ΔG = ΔH − TΔS = 50 000 − 125T, en J/mol. ΔG < 0 si T > 400 K. La réaction est endothermique, mais l'augmentation du désordre (ΔS > 0) la rend possible à haute température. Ne pas convertir les kJ en J donne 0,4 K.
 
 T: Dosage d'un acide faible | P: 1.5 | CH: Acide-base | TY: application
 Q: On dose 20 mL d'acide éthanoïque (pKa = 4,8) par la soude à 0,10 mol/L ; l'équivalence est obtenue pour 15 mL. La concentration de l'acide et le pH à la demi-équivalence sont :
@@ -172,8 +173,8 @@ Q: Une équation du plan (ABC) est :
 E: AB(2 ; 1 ; −2) et AC(−1 ; 2 ; −1). Le vecteur n(3 ; 4 ; 5) leur est orthogonal : 6 + 4 − 10 = 0 et −3 + 8 − 5 = 0. Le plan a donc une équation 3x + 4y + 5z + d = 0, et A donne 3 + 10 + d = 0, soit d = −13. Vérification avec B : 9 + 4 + 0 = 13, et avec C : 0 + 8 + 5 = 13.
 
 T: y′ = ay + b | P: 1.5 | CH: Équations différentielles | TY: piège
-Q: Les solutions de l'équation y′ = 2y + 4 sont les fonctions :
-+ y = Ce^(2x) − 2 (C réel)
+Q: Les solutions de l'équation y′ = 2y + 4 sont les fonctions (C est un réel) :
++ y = Ce^(2x) − 2
 - y = Ce^(2x) + 2
 - y = Ce^(−2x) − 2
 - y = Ce^(2x) + 4
@@ -181,10 +182,10 @@ Q: Les solutions de l'équation y′ = 2y + 4 sont les fonctions :
 E: Les solutions de y′ = ay + b sont y = Ce^(ax) − b/a. Ici a = 2 et b = 4, donc y = Ce^(2x) − 2. Vérification : la constante −2 donne y′ = 0 = 2 × (−2) + 4. L'erreur classique est le signe de −b/a.
 
 T: Puissance d'un complexe | P: 1.5 | CH: Nombres complexes | TY: application
-Q: (1 + i)⁸ est égal à :
-+ 16
-- 16i
-- −16
-- 256
+Q: (1 − i√3)³ est égal à :
++ −8
 - 8
-E: (1 + i)² = 1 + 2i − 1 = 2i, donc (1 + i)⁸ = (2i)⁴ = 16·i⁴ = 16. On peut aussi écrire 1 + i = √2·e^(iπ/4) : (√2)⁸·e^(2iπ) = 16.
+- 8i
+- −8i
+- 1 + 3i√3
+E: 1 − i√3 = 2·e^(−iπ/3), donc son cube est 2³·e^(−iπ) = −8. On peut aussi développer : (1 − i√3)² = −2 − 2i√3, puis (−2 − 2i√3)(1 − i√3) = −8. Mettre chaque terme au cube séparément donne 1 + 3i√3, ce qui est faux.

@@ -1,6 +1,7 @@
 TITRE: Test de niveau n°7
 DUREE: 40
 
+NOTIONS: S35 S52 S42 S17 S09 P02 P25,P26 P22 P06 P28 C23 C20 C01 C22 C30 M17 M01 M06 M15 M29
 ## SVT
 T: Enfant sain de parents hétérozygotes | P: 1.5 | CH: Génétique humaine | TY: application
 Q: Deux parents sains sont hétérozygotes pour la mucoviscidose (allèle récessif autosomique). Leur premier enfant est sain. La probabilité qu'il soit porteur hétérozygote est :
@@ -14,11 +15,11 @@ E: Descendants possibles : 1/4 AA, 1/2 Aa, 1/4 aa. On sait que l'enfant est sain
 C: Dosage des anticorps anti-X dans le sang. 1re injection de l'antigène X au jour 0 : les anticorps apparaissent au jour 7 et culminent à 10 u.a. vers le jour 12. 2e injection au jour 30 : les anticorps apparaissent dès le jour 32 et culminent à 100 u.a.
 T: Réponse primaire et secondaire | P: 1 | CH: Immunologie | TY: document
 Q: Ces résultats montrent que :
-+ la réponse secondaire est plus rapide et plus ample, grâce aux lymphocytes B mémoire
-- les deux réponses sont identiques
++ la réponse secondaire est plus rapide et plus forte
+- la réponse secondaire est plus lente et plus forte
 - la réponse secondaire est due aux LT cytotoxiques
-- la réponse secondaire est plus lente
-- la 2e réponse vient des anticorps de la 1re qui sont restés dans le sang
+- les deux réponses ont la même vitesse et la même force
+- les anticorps du jour 32 sont ceux de la 1re injection
 E: Le délai passe de 7 à 2 jours et la quantité d'anticorps est multipliée par 10. La 1re réponse a formé des LB mémoire, plus nombreux et plus vite activables. C'est le principe de la vaccination.
 
 T: Dérive génétique | P: 1.5 | CH: Génétique des populations | TY: piège
@@ -39,14 +40,14 @@ Q: Des cellules répliquent leur ADN en présence de thymidine radioactive, puis
 - un quart des chromatides est radioactif
 E: Après la 1re réplication (milieu radioactif), chaque molécule d'ADN a un brin ancien non marqué et un brin neuf marqué. Lors de la 2e réplication (milieu froid), chacun de ces deux brins sert de matrice à un brin neuf non marqué. On obtient une molécule marquée/froide (chromatide radioactive) et une molécule froide/froide (chromatide non radioactive). C'est la réplication semi-conservative.
 
-T: Myofilaments | P: 1 | CH: Muscle | TY: cours
-Q: Dans une myofibrille :
-+ les filaments fins contiennent de l'actine, de la troponine et de la tropomyosine ; les filaments épais contiennent de la myosine
-- les filaments fins contiennent de la myosine et les filaments épais de l'actine
-- les filaments fins et épais sont tous formés d'actine
-- la troponine se trouve sur les têtes de myosine
-- la tropomyosine forme les filaments épais
-E: Filament fin : actine, tropomyosine (qui masque les sites de fixation au repos) et troponine (qui fixe le Ca²⁺). Filament épais : myosine, dont les têtes se fixent sur l'actine et hydrolysent l'ATP.
+T: Filaments du sarcomère | P: 1 | CH: Muscle | TY: cours
+Q: Dans un sarcomère au repos, vu au microscope électronique, les filaments d'actine et de myosine se trouvent côte à côte :
++ aux deux extrémités de la bande sombre
+- dans toute la bande claire
+- dans la zone H, au centre du sarcomère
+- seulement au niveau des stries Z
+- nulle part : ils se rejoignent à la contraction
+E: Bande claire : actine seule. Zone H, au centre de la bande sombre : myosine seule. Entre les deux, aux extrémités de la bande sombre, les deux types de filaments se chevauchent. Pendant la contraction, cette zone de chevauchement s'agrandit.
 
 ## Physique
 T: Écho ultrasonore | P: 1 | CH: Ondes mécaniques | TY: application
@@ -77,14 +78,14 @@ Q: La tension aux bornes d'une bobine idéale (résistance nulle) parcourue par 
 - L / I
 E: u_L = L·di/dt + r·i. Si i est constant, di/dt = 0, et si r = 0, alors u = 0. Une bobine ne s'oppose qu'aux variations du courant.
 
-T: Dispersion par un prisme | P: 1.5 | CH: Ondes lumineuses | TY: raisonnement
-Q: Un prisme de verre décompose la lumière blanche, parce que :
-+ l'indice du verre dépend de la longueur d'onde : le violet, d'indice plus grand, est plus dévié que le rouge
-- le rouge est plus dévié que le violet
-- la lumière est diffractée par les arêtes du prisme
-- la fréquence de chaque radiation change dans le verre
-- toutes les radiations ont le même indice
-E: Le verre est un milieu dispersif : n dépend de λ, et n(violet) > n(rouge). D'après la loi de Snell-Descartes, plus n est grand, plus la déviation est forte. La fréquence ne change pas d'un milieu à l'autre.
+T: Lumière dans le vide | P: 1.5 | CH: Ondes lumineuses | TY: raisonnement
+Q: Dans le vide, une lumière rouge et une lumière bleue ont :
++ la même vitesse, mais des fréquences différentes
+- la même fréquence, mais des vitesses différentes
+- la même vitesse et la même longueur d'onde
+- la même vitesse et la même fréquence
+- des vitesses différentes, comme dans le verre
+E: Le vide n'est pas un milieu dispersif : toutes les lumières y vont à c = 3×10⁸ m/s. La couleur dépend de la fréquence. Dans le verre, l'indice change avec la longueur d'onde : le bleu va un peu moins vite que le rouge.
 
 T: Mouvement accéléré ou retardé | P: 1 | CH: Mécanique | TY: cours
 Q: Le mouvement d'un solide est retardé (il ralentit) lorsque le produit scalaire de son accélération et de sa vitesse, a·v, est :
@@ -97,13 +98,13 @@ E: a·v > 0 : mouvement accéléré. a·v < 0 : mouvement retardé. a·v = 0 : l
 
 ## Chimie
 T: Nom d'un ester | P: 1 | CH: Esters | TY: application
-Q: L'ester obtenu à partir de l'acide propanoïque et du méthanol s'appelle :
-+ propanoate de méthyle
-- méthanoate de propyle
-- éthanoate de méthyle
+Q: L'ester obtenu à partir de l'acide éthanoïque et du propan-1-ol s'appelle :
++ éthanoate de propyle
 - propanoate d'éthyle
-- butanoate de méthyle
-E: Le nom de l'ester vient de l'acide (propanoïque → propanoate), puis de l'alcool (méthanol → méthyle) : CH₃CH₂COOCH₃, le propanoate de méthyle. Inverser les deux donne le méthanoate de propyle, qui est un autre ester.
+- éthanoate d'éthyle
+- méthanoate de propyle
+- propanoate de méthyle
+E: Le nom de l'ester vient de l'acide (éthanoïque → éthanoate), puis de l'alcool (propan-1-ol → propyle) : CH₃COOCH₂CH₂CH₃, l'éthanoate de propyle. Inverser les deux donne le propanoate d'éthyle, qui est un autre ester.
 
 C: Une pile zinc-cuivre a une f.é.m. de 1,10 V. Pendant son fonctionnement, l'électrode de cuivre grossit et la solution de sulfate de cuivre se décolore.
 T: Fonctionnement d'une pile | P: 1 | CH: Piles | TY: document
@@ -126,7 +127,7 @@ E: Un couple s'écrit toujours oxydant/réducteur. I₂ gagne des électrons (ox
 
 T: Durée d'une électrolyse | P: 1.5 | CH: Électrolyse | TY: raisonnement
 Q: On veut déposer 0,635 g de cuivre (M = 63,5 g/mol) par électrolyse d'une solution de Cu²⁺ avec I = 1,0 A (F = 96 500 C/mol). La durée nécessaire est :
-+ 1 930 s (environ 32 min)
++ 1 930 s
 - 965 s
 - 3 860 s
 - 193 s

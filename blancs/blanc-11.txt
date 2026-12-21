@@ -1,8 +1,9 @@
 TITRE: Concours blanc n°11 — SANS CALCULATRICE (calcul mental, ordres de grandeur, π² ≈ 10, log 2 ≈ 0,3)
+NOTIONS: S06,S03 S06 S21 S22,S21 S15 S28 S40 S35 S45 S51,S44 S52,S49 S13 S11,S05 S02 P10 P11 P15 P19 P26 P34 P07 P03 P31 P33 P10 P24 P35 P11 C30 C30 C10 C10 C14 C25 C22 C30 C12 C04 C18 C19,C18 C11 C30 M22 M22,M23 M13 M12 M03 M15 M08 M17 M17 M01 M34 M33 M29 M06
 ## SVT
 T: Bilan de la respiration | P: 1
 Q: L'équation globale de la respiration cellulaire d'une molécule de glucose est :
-+ C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O (+ énergie)
++ C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O
 - C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂
 - C₆H₁₂O₆ → 2 CH₃–CHOH–COOH
 - 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂
@@ -11,9 +12,9 @@ E: Oxydation complète du glucose. La 2ᵉ équation est la fermentation alcooli
 
 T: Origine de l'ATP en aérobiose | P: 1.5 | CH: Énergie
 Q: La respiration complète d'un glucose fournit 38 ATP, dont 34 grâce à la chaîne respiratoire. Le nombre d'ATP formés directement pendant la glycolyse et le cycle de Krebs est :
-+ 4 (2 pendant la glycolyse et 2 pendant le cycle de Krebs)
-- 0 : tout l'ATP vient de la chaîne respiratoire
-- 2, tous pendant la glycolyse
++ 4
+- 0
+- 2
 - 34
 - 36
 E: 38 − 34 = 4. Même en présence d'O₂, une petite partie de l'ATP est produite sans la chaîne respiratoire : 2 ATP dans le hyaloplasme (glycolyse) et 2 ATP dans la matrice (cycle de Krebs).
@@ -46,7 +47,7 @@ Q: Un ADN double brin contient 30 % de bases A. Le pourcentage de bases G est :
 E: Complémentarité : A = T = 30 %, donc G + C = 40 %, et G = C = 20 %.
 
 T: Méiose | P: 1
-Q: À partir d'une cellule mère de spermatocyte I, la méiose produit :
+Q: À partir d'un spermatocyte I, la méiose produit :
 + 4 spermatides haploïdes
 - 2 spermatides diploïdes
 - 4 cellules diploïdes
@@ -74,57 +75,57 @@ E: Les naissances sont indépendantes : 1/4 × 1/4 = 1/16.
 
 T: Groupes sanguins | P: 1
 Q: Un enfant de groupe O peut-il avoir un parent de groupe AB ?
-+ non, car le parent AB transmet forcément A ou B
-- oui, toujours
-- oui, si l'autre parent est O
-- oui, si les deux parents sont AB
++ non : ce parent transmet toujours A ou B
+- oui, si l'autre parent est de groupe O
+- oui, si les deux parents sont de groupe AB
+- oui, dans un cas sur quatre
 - seulement si l'enfant est une fille
 E: L'enfant O est OO : il a reçu un O de chaque parent. Un parent AB ne possède pas l'allèle O.
 
 T: Immunité | P: 1
 Q: Les cellules qui présentent l'antigène aux lymphocytes T4 sont principalement :
-+ les macrophages (et les cellules dendritiques)
++ les macrophages
 - les hématies
 - les plaquettes
 - les plasmocytes
-- les LTc
-E: Les CPA phagocytent l'antigène, le fragmentent et exposent des peptides associés au CMH II.
+- les LT cytotoxiques
+E: Les cellules présentatrices de l'antigène (macrophages, cellules dendritiques) phagocytent l'antigène, le fragmentent et exposent des peptides associés au CMH II.
 
 T: Réponse primaire | P: 1
 Q: Lors d'un premier contact avec un antigène, la quantité d'anticorps dans le sang :
-+ augmente seulement après une phase de latence de plusieurs jours
-- augmente immédiatement
-- reste nulle
++ augmente après quelques jours de latence
+- augmente tout de suite, sans latence
+- reste nulle pendant toute la réponse
 - est maximale dès le premier jour
-- diminue
+- diminue dès le premier jour
 E: Le temps de latence correspond à la sélection, la prolifération et la différenciation des lymphocytes.
 
-T: Phases de la mitose | P: 1 | CH: ADN
-Q: L'ordre des phases de la mitose est :
-+ prophase → métaphase → anaphase → télophase
-- métaphase → prophase → anaphase → télophase
-- prophase → anaphase → métaphase → télophase
-- télophase → métaphase → anaphase → prophase
-- anaphase → prophase → télophase → métaphase
-E: Prophase : condensation des chromosomes. Métaphase : alignement à l'équateur. Anaphase : séparation des chromatides. Télophase : reconstitution de deux noyaux.
+T: Télophase | P: 1 | CH: ADN
+Q: Pendant la télophase de la mitose :
++ deux noyaux se reforment
+- les chromatides sœurs se séparent
+- les chromosomes s'alignent à l'équateur
+- la molécule d'ADN se réplique
+- le fuseau de division se met en place
+E: Prophase : condensation des chromosomes, mise en place du fuseau. Métaphase : alignement à l'équateur. Anaphase : séparation des chromatides. Télophase : deux noyaux se reforment et les chromosomes se décondensent. La réplication a lieu avant, pendant la phase S.
 
 T: Fatigue musculaire | P: 1
 Q: Lors d'un effort intense et prolongé, l'acide lactique s'accumule parce que :
-+ l'apport de O₂ devient insuffisant et une partie du pyruvate est réduite en lactate
-- la respiration s'accélère trop
-- le muscle produit trop de O₂
++ une partie du pyruvate est réduite en lactate
 - la phosphocréatine se transforme en lactate
-- le glycogène est absent
+- le cycle de Krebs transforme le CO₂ en lactate
+- le muscle manque totalement de glycogène
+- la respiration utilise tout le pyruvate
 E: La fermentation lactique complète la respiration quand l'apport de O₂ est limitant ; elle régénère le NAD⁺ pour la glycolyse.
 
 T: Mitochondrie | P: 1
 Q: Une cellule très active (fibre cardiaque, par exemple) se caractérise par :
-+ un grand nombre de mitochondries riches en crêtes
++ de nombreuses mitochondries
 - l'absence de mitochondries
-- une absence de réticulum
 - l'absence de glycolyse
+- l'absence de réticulum
 - un noyau très petit
-E: Les besoins en ATP sont élevés : beaucoup de mitochondries, avec de nombreuses crêtes (grande surface de membrane interne).
+E: Les besoins en ATP sont élevés : beaucoup de mitochondries, avec de nombreuses crêtes, donc une grande surface de membrane interne.
 
 ## Physique
 T: Calcul mental — radioactivité | P: 1
@@ -160,7 +161,7 @@ Q: La constante de temps d'un circuit RC avec R = 4 kΩ et C = 25 µF est :
 - 0,01 s
 - 1 s
 - 100 s
-- 10 ms
+- 6,25 s
 E: τ = 4·10³ × 25·10⁻⁶ = 100·10⁻³ = 0,1 s.
 
 T: Calcul mental — LC | P: 1.5
@@ -282,13 +283,13 @@ Q: Le pH d'une solution d'acide fort à 2·10⁻³ mol/L est (log 2 ≈ 0,3) :
 E: pH = −log(2·10⁻³) = 3 − log 2 = 3 − 0,3 = 2,7.
 
 T: Calcul mental — concentration | P: 1.5
-Q: Une solution a un pH de 4,7. Sa concentration en ions H₃O⁺ est (10⁰·³ ≈ 2) :
+Q: Une solution a un pH de 4,7. Sa concentration en ions H₃O⁺ est (10^(0,3) ≈ 2) :
 + 2·10⁻⁵ mol/L
 - 5·10⁻⁵ mol/L
 - 4,7·10⁻⁵ mol/L
 - 2·10⁻⁴ mol/L
-- 10⁻⁴·⁷ = 0,47 mol/L
-E: 10⁻⁴·⁷ = 10⁰·³ × 10⁻⁵ = 2·10⁻⁵ mol/L.
+- 0,47 mol/L
+E: 10^(−4,7) = 10^(0,3) × 10⁻⁵ = 2·10⁻⁵ mol/L.
 
 T: Rapport des formes | P: 1.5
 Q: Pour un couple de pKₐ = 4,8, à pH = 5,8 le rapport [A⁻]/[AH] vaut :
@@ -300,13 +301,13 @@ Q: Pour un couple de pKₐ = 4,8, à pH = 5,8 le rapport [A⁻]/[AH] vaut :
 E: pH = pKₐ + log([A⁻]/[AH]) ⇒ log(rapport) = 1 ⇒ rapport = 10.
 
 T: Estérification avec excès | P: 2
-Q: On fait réagir 2 mol d'acide et 1 mol d'alcool primaire (K = 4). Le rendement (par rapport à l'alcool) est environ (√48 ≈ 6,9) :
-+ 85 %
+Q: On fait réagir 1 mol d'acide et 4 mol d'alcool primaire (K = 4 ; √208 ≈ 14,4). Le rendement de l'estérification est environ :
++ 93 %
+- 23 %
 - 67 %
+- 80 %
 - 100 %
-- 50 %
-- 95 %
-E: x²/((2 − x)(1 − x)) = 4 ⇒ 3x² − 12x + 8 = 0 ⇒ x = (12 − √48)/6 ≈ 0,85 mol.
+E: x²/((1 − x)(4 − x)) = 4 ⇒ 3x² − 20x + 16 = 0 ⇒ x = (20 − √208)/6 ≈ 0,93 mol. L'acide est limitant : 0,93/1 = 93 %. Avec 1 mol de chaque réactif, on aurait 67 % : l'excès d'alcool augmente le rendement.
 
 T: Électrolyse de l'argent | P: 1.5
 Q: Une quantité d'électricité de 965 C traverse une solution de nitrate d'argent. La masse d'argent déposée est (M(Ag) = 108 g/mol ; F = 96 500 C/mol) :
@@ -336,13 +337,13 @@ Q: Une solution ionique a une concentration c = 0,01 mol/L et une somme des cond
 E: Attention à l'unité : c = 0,01 mol/L = 10 mol/m³. σ = 15·10⁻³ × 10 = 0,15 S/m.
 
 T: Vitesse volumique | P: 1
-Q: Dans 200 mL de mélange, dx/dt = 4·10⁻⁴ mol/min. La vitesse volumique de réaction est :
-+ 2·10⁻³ mol·L⁻¹·min⁻¹
-- 8·10⁻⁵ mol·L⁻¹·min⁻¹
-- 2·10⁻⁶ mol·L⁻¹·min⁻¹
-- 0,08 mol·L⁻¹·min⁻¹
-- 4·10⁻⁴ mol·L⁻¹·min⁻¹
-E: v = (1/V)·dx/dt = 4·10⁻⁴/0,2 = 2·10⁻³.
+Q: Dans 500 mL de mélange, dx/dt = 6·10⁻⁴ mol/min. La vitesse volumique de réaction est :
++ 1,2·10⁻³ mol·L⁻¹·min⁻¹
+- 3·10⁻⁴ mol·L⁻¹·min⁻¹
+- 6·10⁻⁴ mol·L⁻¹·min⁻¹
+- 1,2·10⁻⁶ mol·L⁻¹·min⁻¹
+- 0,3 mol·L⁻¹·min⁻¹
+E: v = (1/V)·dx/dt = 6·10⁻⁴/0,5 = 1,2·10⁻³. Le volume doit être en litres : diviser par 500 donne 1,2·10⁻⁶.
 
 T: Sens d'évolution | P: 1.5
 Q: Pour A + B ⇌ C (K = 10), on a initialement [A] = 0,1 ; [B] = 0,2 ; [C] = 0,01 mol/L. Le système évolue :
@@ -476,7 +477,7 @@ Q: On lance deux fois un dé équilibré. La probabilité d'obtenir au moins un 
 + 11/36
 - 1/3
 - 1/36
-- 12/36
+- 1/6
 - 25/36
 E: Contraire « aucun 6 » : (5/6)² = 25/36 ; donc 1 − 25/36 = 11/36.
 

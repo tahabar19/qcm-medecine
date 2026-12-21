@@ -1,6 +1,7 @@
 TITRE: Test de niveau n°5
 DUREE: 40
 
+NOTIONS: S31 S37 S56,S55 S40,S41 S13 P12 P01 P26 P23,P22 P06,P03 C18 C27 C20,C18 C07 C22 M13 M16 M01 M08 M04
 ## SVT
 T: Gamètes recombinés | P: 1.5 | CH: Méiose | TY: raisonnement
 Q: Un individu de génotype AB/ab a ses deux gènes distants de 20 cM. La proportion de ses gamètes Ab est :
@@ -22,26 +23,26 @@ E: Le syndrome de Turner est une monosomie X : 45 chromosomes, un seul X, phéno
 
 T: Sérothérapie | P: 1.5 | CH: Immunologie | TY: application
 Q: Une personne mordue par un animal suspect de rage reçoit aussitôt du sérum antirabique, puis un vaccin. Le sérum :
-+ apporte des anticorps déjà fabriqués : protection immédiate mais de courte durée, sans mémoire
-- déclenche la production de lymphocytes B mémoire
-- assure une protection de plusieurs années
-- contient le virus atténué
-- contient des lymphocytes T cytotoxiques
++ apporte des anticorps : protection immédiate mais courte
+- fait fabriquer des anticorps : protection lente et durable
+- contient le virus atténué : protection de plusieurs années
+- active des lymphocytes B : protection avec mémoire
+- apporte des lymphocytes T cytotoxiques d'un donneur
 E: La sérothérapie est une immunité passive : les anticorps injectés agissent tout de suite puis sont éliminés, sans créer de mémoire. Le vaccin, qui contient l'antigène atténué, déclenche une réponse active et une mémoire durable.
 
 C: Dans une population de 1 000 individus, pour un gène à deux allèles codominants A et a : 490 AA, 420 Aa et 90 aa.
 T: Fréquences et équilibre | P: 1.5 | CH: Génétique des populations | TY: document
 Q: On en déduit que :
-+ f(A) = 0,7 et la population est à l'équilibre de Hardy-Weinberg
-- f(A) = 0,49
-- f(A) = 0,7 et la population n'est pas à l'équilibre
-- f(A) = 0,91
-- f(a) = 0,09
-E: f(A) = (2 × 490 + 420)/2 000 = 1 400/2 000 = 0,7 et f(a) = 0,3. Fréquences attendues : p² = 0,49, 2pq = 0,42, q² = 0,09. Elles correspondent aux fréquences observées : la population est à l'équilibre. 0,49 est la fréquence du génotype AA, pas de l'allèle A.
++ f(A) = 0,7 : population à l'équilibre
+- f(A) = 0,7 : population hors équilibre
+- f(A) = 0,49 : population à l'équilibre
+- f(A) = 0,91 : population hors équilibre
+- f(A) = 0,3 : population à l'équilibre
+E: f(A) = (2 × 490 + 420)/2 000 = 1 400/2 000 = 0,7 et f(a) = 0,3. Fréquences attendues : p² = 0,49, 2pq = 0,42, q² = 0,09. Elles correspondent aux fréquences observées : la population est à l'équilibre de Hardy-Weinberg. 0,49 est la fréquence du génotype AA, pas de l'allèle A.
 
 T: Anaphase de mitose | P: 1 | CH: ADN | TY: piège
 Q: Au cours de l'anaphase de mitose :
-+ les chromatides sœurs se séparent et migrent vers les pôles opposés
++ les chromatides sœurs se séparent
 - les chromosomes homologues se séparent
 - l'ADN se réplique
 - des crossing-over ont lieu
@@ -50,20 +51,21 @@ E: En mitose, il n'y a pas d'appariement des homologues : à l'anaphase, chaque 
 
 ## Physique
 T: Datation au carbone 14 | P: 1.5 | CH: Radioactivité | TY: raisonnement
-Q: L'activité en carbone 14 d'un bois ancien vaut 1/8 de celle d'un bois vivant (t½ = 5 730 ans). L'âge de ce bois est d'environ :
-+ 17 200 ans
+Q: L'activité en carbone 14 d'un bois ancien vaut 71 % de celle d'un bois vivant. On donne t½ = 5 730 ans et 1/√2 ≈ 0,71. L'âge de ce bois est d'environ :
++ 2 900 ans
+- 1 700 ans
+- 4 100 ans
 - 5 730 ans
-- 11 460 ans
-- 45 840 ans
-- 2 865 ans
-E: 1/8 = (1/2)³ : il s'est écoulé 3 demi-vies, soit 3 × 5 730 ≈ 17 190 ans. Le calcul 8 × 5 730 est faux, car la décroissance est exponentielle et non linéaire.
+- 8 100 ans
+E: Après une demi-vie, il reste 1/2. Après la moitié d'une demi-vie, il reste 1/√2 ≈ 0,71 (car 0,71 × 0,71 ≈ 0,5). L'âge est donc 5 730/2 ≈ 2 900 ans. Compter de façon proportionnelle (29 % de 5 730 ans ≈ 1 700 ans) est faux : la décroissance est exponentielle.
+V: 5730/2 = 2865
 
 T: Onde transversale ou longitudinale | P: 1 | CH: Ondes mécaniques | TY: cours
 Q: Une onde mécanique est transversale lorsque :
-+ la perturbation est perpendiculaire à la direction de propagation
-- la perturbation est parallèle à la direction de propagation
-- elle se propage dans le vide
-- elle transporte de la matière
++ la perturbation est perpendiculaire à la propagation
+- la perturbation est parallèle à la propagation
+- elle se propage aussi dans le vide
+- elle transporte de la matière sans énergie
 - sa célérité dépend de son amplitude
 E: Transversale : perturbation perpendiculaire à la propagation (corde, surface de l'eau). Longitudinale : perturbation parallèle (son, ressort comprimé).
 
@@ -86,14 +88,15 @@ Q: La résistance r et l'inductance L de la bobine valent :
 - r = 10 Ω et L = 50 H
 E: R + r = E/I = 6,0/0,060 = 100 Ω, donc r = 10 Ω. τ = L/(R + r), d'où L = τ × 100 = 2×10⁻³ × 100 = 0,20 H. Prendre R seul à la place de R + r donne 0,18 H.
 
-T: Changement de milieu | P: 1.5 | CH: Ondes lumineuses | TY: piège
-Q: Une lumière monochromatique passe de l'air dans un verre d'indice n = 1,5. Alors :
-+ sa fréquence ne change pas et sa longueur d'onde est divisée par 1,5
-- sa fréquence est divisée par 1,5
-- sa longueur d'onde est multipliée par 1,5
-- sa vitesse augmente
-- sa couleur change
-E: La fréquence est imposée par la source et ne change jamais. Dans le verre, v = c/n diminue, et λ = v/f est divisée par n. La couleur est liée à la fréquence : elle reste la même.
+T: Son qui change de milieu | P: 1.5 | CH: Ondes lumineuses | TY: piège
+Q: Un son de fréquence 1 000 Hz passe de l'air (340 m/s) dans l'eau (1 500 m/s). Dans l'eau, sa fréquence et sa longueur d'onde sont :
++ 1 000 Hz et 1,5 m
+- 1 000 Hz et 0,34 m
+- 4 400 Hz et 0,34 m
+- 227 Hz et 1,5 m
+- 1 000 Hz et 0,67 m
+E: La fréquence est imposée par la source : elle ne change pas. Dans l'eau, λ = v/f = 1 500/1 000 = 1,5 m, contre 0,34 m dans l'air. 0,67 vient du calcul inversé f/v.
+V: 1500/1000 = 1.5
 
 ## Chimie
 T: Sens d'évolution | P: 1 | CH: Équilibre | TY: raisonnement
@@ -105,14 +108,14 @@ Q: Une réaction a une constante K = 50. On prépare un mélange dont le quotien
 - voit sa constante K augmenter jusqu'à 200
 E: Le système évolue de façon que Qr tende vers K. Ici Qr,i > K : Qr doit diminuer, donc le système évolue dans le sens inverse. K ne dépend que de la température.
 
-T: Saponification | P: 1 | CH: Esters | TY: cours
-Q: L'hydrolyse basique d'un ester (saponification) :
-+ est totale et donne un ion carboxylate et un alcool
-- est limitée et donne un acide carboxylique et un alcool
-- est l'inverse de l'estérification et conduit à un équilibre
-- donne un ester et de l'eau
-- est lente et limitée
-E: Ester + HO⁻ → RCOO⁻ + R′OH. La réaction est totale car l'ion carboxylate ne réagit pas avec l'alcool. C'est la réaction de fabrication des savons. L'hydrolyse acide, elle, est lente et limitée.
+T: Saponification : quantité formée | P: 1 | CH: Esters | TY: cours
+Q: On chauffe 0,10 mol d'éthanoate d'éthyle avec 0,25 mol de soude jusqu'à la fin de la réaction. La quantité d'éthanol formée est :
++ 0,10 mol
+- 0,067 mol
+- 0,15 mol
+- 0,20 mol
+- 0,25 mol
+E: Ester + HO⁻ → ion éthanoate + éthanol : 1 mol pour 1 mol, et la réaction est totale. L'ester est le réactif limitant : il se forme 0,10 mol d'éthanol et il reste 0,15 mol de HO⁻. La valeur 0,067 mol (67 %) suppose à tort un équilibre avec K = 4.
 
 T: Pôles d'une pile | P: 1.5 | CH: Piles | TY: application
 Q: Pile cuivre-argent : Cu + 2Ag⁺ ⇌ Cu²⁺ + 2Ag, K = 2×10¹⁵. Au départ, [Cu²⁺] = [Ag⁺] = 0,10 mol/L. Alors :
@@ -133,14 +136,14 @@ Q: La concentration en diiode vaut :
 - 0,16 mol/L
 E: n(S₂O₃²⁻) = 0,10 × 0,016 = 1,6×10⁻³ mol. Il faut 2 ions thiosulfate pour un I₂, donc n(I₂) = 8,0×10⁻⁴ mol et c = 8,0×10⁻⁴/0,020 = 4,0×10⁻² mol/L. Oublier le coefficient 2 donne 8,0×10⁻².
 
-T: Électrolyse ou pile ? | P: 1.5 | CH: Électrolyse | TY: piège
-Q: Lors d'une électrolyse :
-+ l'anode, reliée au pôle + du générateur, est le siège d'une oxydation
-- l'anode est le pôle − et le siège d'une réduction
-- la transformation est spontanée
-- la cathode est le siège d'une oxydation
-- le système évolue spontanément vers l'équilibre (Qr → K)
-E: Que ce soit dans une pile ou un électrolyseur, l'anode est le siège de l'oxydation. Mais dans l'électrolyseur, elle est reliée au pôle + du générateur, alors que dans une pile, l'anode est le pôle −. L'électrolyse est forcée : elle éloigne le système de l'équilibre.
+T: Charge d'une batterie | P: 1.5 | CH: Électrolyse | TY: piège
+Q: Quand on recharge la batterie d'un téléphone, la réaction chimique dans la batterie est :
++ forcée, dans le sens inverse de la décharge
+- forcée, dans le même sens que la décharge
+- spontanée, dans le sens inverse de la décharge
+- spontanée, dans le même sens que la décharge
+- absente : la batterie stocke seulement des électrons
+E: Pendant la charge, le chargeur impose le courant : c'est une électrolyse. Le système s'éloigne de l'équilibre (Qr s'éloigne de K). Pendant la décharge, la batterie fonctionne comme une pile : la réaction est spontanée, dans l'autre sens.
 
 ## Maths
 T: Équation en eˣ | P: 1.5 | CH: Logarithme | TY: raisonnement

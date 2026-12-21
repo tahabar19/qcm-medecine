@@ -1,12 +1,13 @@
 TITRE: Concours blanc n°6 — brassages, groupes sanguins, LC, ressort, iodure/peroxodisulfate, pile, fonctions
+NOTIONS: S30 S31 S27,S26 S28 S13 S17 S01 S05 S06,S05 S45,S29 S45,S35 S49 S54 S57,S48 P10,P11 P11 P09 P15 P07 P07,P05 P22,P23 P22 P27 P26 P31 P34 P35 P35,P34 C03 C01 C05,C02 C10 C14 C10 C17 C17 C18,C20 C21 C08,C24 C23 C23 C29 M23,M22 M22 M28 M26 M15 M04 M04 M27 M07 M17 M19 M01 M35 M29
 ## SVT
 T: Test-cross | P: 1
 Q: Le croisement-test d'un dihybride F1 dont les deux gènes sont indépendants donne :
-+ 4 phénotypes en proportions égales (25 % chacun)
-- 2 phénotypes parentaux seulement
++ 4 phénotypes à 25 % chacun
+- 2 phénotypes à 50 % chacun
 - 4 phénotypes : 9/16, 3/16, 3/16, 1/16
-- 4 phénotypes, dont 80 % de parentaux
-- 3 phénotypes : 1/4, 1/2, 1/4
+- 4 phénotypes : 40 %, 40 %, 10 %, 10 %
+- 3 phénotypes : 25 %, 50 %, 25 %
 E: Le F1 produit 4 types de gamètes équiprobables (brassage interchromosomique) ; le parent récessif ne fournit que des gamètes ab, donc on observe 4 phénotypes à 25 %.
 
 T: Carte factorielle | P: 1.5
@@ -20,11 +21,11 @@ E: Recombinés = 10 + 10 = 20 % ; distance = 20 centimorgans (1 % de recombinés
 
 T: Méiose | P: 1
 Q: Le crossing-over (enjambement) se produit :
-+ en prophase I, entre chromatides non sœurs de chromosomes homologues
++ en prophase I, entre chromatides d'homologues
 - en anaphase I, entre chromosomes non homologues
 - en prophase II, entre chromatides sœurs
-- en métaphase de mitose
-- pendant la fécondation
+- en métaphase II, entre chromosomes homologues
+- en métaphase de mitose, entre homologues
 E: Les homologues appariés (tétrades) échangent des segments de chromatides : c'est le brassage intrachromosomique.
 
 T: Méiose | P: 1
@@ -37,57 +38,58 @@ Q: Une cellule 2n = 46 subit la méiose. Chaque cellule fille obtenue en fin de 
 E: La méiose I sépare les homologues (passage de 2n à n) ; la méiose II sépare les chromatides : 4 cellules à n = 23 chromosomes simples.
 
 T: Mitose animale et végétale | P: 1 | CH: ADN
-Q: À la fin de la mitose, la division du cytoplasme se fait :
-+ par étranglement chez la cellule animale et par formation d'une nouvelle paroi au centre chez la cellule végétale
-- par étranglement chez la cellule végétale et par formation d'une paroi chez la cellule animale
-- par étranglement dans les deux cas
-- avant la séparation des chromatides dans les deux cas
-- seulement chez la cellule animale : la cellule végétale garde deux noyaux
-E: La paroi rigide empêche la cellule végétale de s'étrangler : des vésicules se rassemblent à l'équateur et construisent une nouvelle paroi. Dans les deux cas, on obtient deux cellules filles identiques à la cellule mère.
+Q: Pendant la prophase, une cellule de racine d'oignon se distingue d'une cellule animale, car elle n'a pas :
++ de centrosomes
+- de fuseau de division
+- de chromosomes condensés
+- de chromosomes à deux chromatides
+- d'ADN répliqué
+E: Dans la cellule animale, le fuseau se forme entre deux centrosomes, entourés d'asters. Dans la cellule d'une plante à fleurs, il se forme sans centrosomes, à partir de deux calottes polaires. Les chromosomes se comportent de la même façon dans les deux cas.
 
 T: Réplication | P: 2
 Q: Des bactéries cultivées longtemps sur ¹⁵N (azote lourd) sont transférées sur ¹⁴N. Après 2 divisions, l'ADN extrait contient :
-+ 50 % d'ADN hybride (¹⁵N/¹⁴N) et 50 % d'ADN léger (¹⁴N/¹⁴N)
-- 100 % d'ADN hybride
-- 25 % d'ADN lourd et 75 % d'ADN léger
-- 100 % d'ADN léger
++ 50 % d'ADN hybride et 50 % d'ADN léger
+- 25 % d'ADN hybride et 75 % d'ADN léger
 - 50 % d'ADN lourd et 50 % d'ADN léger
-E: Réplication semi-conservative (Meselson et Stahl) : génération 1 = 100 % hybride ; génération 2 = 2 hybrides et 2 légers sur 4 molécules.
+- 25 % d'ADN lourd et 75 % d'ADN léger
+- 100 % d'ADN hybride
+E: Réplication semi-conservative (Meselson et Stahl) : après une division, 100 % d'ADN hybride (¹⁵N/¹⁴N) ; après deux divisions, 2 molécules hybrides et 2 légères (¹⁴N/¹⁴N) sur 4. Le résultat 25 % – 75 % correspond à 3 divisions.
 
 T: Glycolyse | P: 1
-Q: Le bilan net de la glycolyse d'une molécule de glucose est :
-+ 2 pyruvates, 2 ATP et 2 NADH,H⁺
-- 2 pyruvates, 4 ATP et 2 NADH,H⁺
-- 6 CO₂, 38 ATP
-- 2 lactates et 2 ATP
-- 2 acétyl-CoA et 2 CO₂
-E: 4 ATP formés − 2 ATP consommés = 2 ATP nets ; 2 NAD⁺ sont réduits. La glycolyse se fait dans le hyaloplasme, sans O₂.
+Q: Au début de la glycolyse, la cellule dépense 2 ATP. Ils servent à :
++ ajouter des phosphates au glucose
+- réduire le NAD⁺ en NADH,H⁺
+- faire entrer le pyruvate dans la mitochondrie
+- fabriquer l'acétyl-CoA
+- libérer le premier CO₂
+E: Le glucose reçoit deux groupes phosphate (phosphorylation), puis il est coupé en deux molécules à 3 carbones. La suite fabrique 4 ATP : le gain net est de 4 − 2 = 2 ATP par glucose.
 
 T: Fermentation | P: 1
-Q: La fermentation alcoolique produit :
-+ de l'éthanol et du CO₂
-- de l'acide lactique seulement
-- du CO₂ et de l'eau
-- de l'éthanol et du O₂
-- de l'acide pyruvique et de l'eau
-E: Pyruvate → éthanal + CO₂, puis éthanal + NADH,H⁺ → éthanol + NAD⁺ (levures, en anaérobiose).
+Q: Des levures font fermenter 90 g de glucose (M = 180 g/mol) sans dioxygène. La quantité de CO₂ libérée est :
++ 1 mol
+- 0,5 mol
+- 2 mol
+- 3 mol
+- 6 mol
+E: Fermentation alcoolique : C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂. On a 90/180 = 0,5 mol de glucose, donc 2 × 0,5 = 1 mol de CO₂. Par respiration, on aurait 6 × 0,5 = 3 mol.
+V: 90/180*2 = 1
 
 T: Respiration et fermentation | P: 1.5
 Q: Des levures cultivées en présence de dioxygène, par rapport à des levures privées de dioxygène :
-+ se multiplient davantage, car la respiration fournit beaucoup plus d'ATP
-- se multiplient moins, car le dioxygène est toxique
-- produisent plus d'éthanol
++ se multiplient plus vite et tirent plus d'ATP du glucose
+- se multiplient moins vite, car le dioxygène est toxique
+- produisent plus d'éthanol par molécule de glucose
 - consomment plus de glucose pour la même croissance
-- ne dégradent pas le glucose
+- ne dégradent plus du tout le glucose du milieu
 E: Respiration : 36 à 38 ATP par glucose, contre 2 pour la fermentation ; plus d'énergie, donc plus de croissance et moins de glucose consommé pour la même biomasse.
 
 T: Codominance | P: 1
 Q: Une personne de groupe sanguin AB illustre :
-+ la codominance des allèles A et B
-- la dominance de A sur B
-- la dominance de B sur A
++ la codominance
+- la dominance complète
 - l'hérédité liée au sexe
-- un allèle létal
+- la létalité d'un allèle
+- la liaison de deux gènes
 E: Les deux allèles s'expriment ensemble : les antigènes A et B sont présents sur les hématies.
 
 T: Groupes sanguins | P: 1.5
@@ -119,12 +121,12 @@ E: La séropositivité est la présence d'anticorps spécifiques (tests ELISA pu
 
 T: Greffe de moelle osseuse | P: 1.5 | CH: Immunologie
 Q: Un enfant est atteint d'un déficit immunitaire héréditaire grave. La greffe de moelle osseuse :
-+ apporte des cellules souches qui donneront des lymphocytes fonctionnels ; le CMH du donneur doit être le plus proche possible de celui du receveur
-- apporte des anticorps qui protègent l'enfant toute sa vie
-- fonctionne avec n'importe quel donneur, car la moelle ne porte pas de CMH
++ apporte des cellules souches qui donneront des lymphocytes
+- apporte des anticorps qui le protègent toute sa vie
 - modifie le génotype de toutes les cellules de l'enfant
-- remplace une vaccination, car elle contient l'antigène atténué
-E: Les cellules souches de la moelle osseuse sont à l'origine de toutes les cellules immunitaires. Si les CMH sont trop différents, il y a rejet, ou attaque du receveur par les lymphocytes greffés. Le donneur idéal est un frère ou une sœur au CMH identique.
+- marche avec n'importe quel donneur, même de CMH différent
+- remplace une vaccination, car elle contient des antigènes
+E: Les cellules souches de la moelle osseuse sont à l'origine de toutes les cellules immunitaires. Le CMH du donneur doit être le plus proche possible de celui du receveur : sinon, il y a rejet, ou attaque du receveur par les lymphocytes greffés. Le donneur idéal est un frère ou une sœur au CMH identique.
 
 ## Physique
 C: Le cobalt 60 (t½ = 5,3 ans) d'une source médicale a une activité initiale A₀ = 4·10¹⁰ Bq.
@@ -156,7 +158,7 @@ Q: Le radium ²²⁶₈₈Ra subit une désintégration α. Le noyau fils est :
 E: Émission de ⁴₂He : A − 4 = 222 et Z − 2 = 86 (radon).
 
 T: Énergie nucléaire | P: 1.5
-Q: Au cours de cette désintégration, la perte de masse est de 0,005 u (1 u ≈ 931,5 MeV/c²). L'énergie libérée est environ :
+Q: Au cours d'une désintégration nucléaire, la perte de masse est de 0,005 u (1 u ≈ 931,5 MeV/c²). L'énergie libérée est environ :
 + 4,7 MeV
 - 0,47 MeV
 - 47 MeV
@@ -164,7 +166,7 @@ Q: Au cours de cette désintégration, la perte de masse est de 0,005 u (1 u ≈
 - 4,7 J
 E: E = |Δm|·c² = 0,005 × 931,5 ≈ 4,66 MeV.
 
-C: Une fente de largeur a = 0,05 mm, éclairée par un laser, donne sur un écran situé à D = 1,5 m une tache centrale de largeur L = 3 cm.
+X: Diffraction (Q19 et Q20) | Une fente de largeur a = 0,05 mm, éclairée par un laser, donne sur un écran situé à D = 1,5 m une tache centrale de largeur L = 3 cm.
 T: Diffraction | P: 1.5
 Q: La longueur d'onde du laser est :
 + 500 nm
@@ -176,14 +178,16 @@ E: L = 2λD/a ⇒ λ = L·a/(2D) = 0,03 × 5·10⁻⁵ / 3 = 5·10⁻⁷ m = 500
 
 T: Diffraction | P: 1
 Q: Éclairée en lumière blanche, cette fente donne une tache centrale blanche bordée de couleurs, car :
-+ la largeur de la tache dépend de la longueur d'onde : le rouge est plus diffracté que le bleu
++ le rouge est plus diffracté que le bleu
 - le bleu est plus diffracté que le rouge
-- la fente absorbe certaines couleurs
-- la vitesse de la lumière dépend de la couleur dans l'air
+- la fente absorbe une partie des couleurs
 - la fréquence change à la traversée de la fente
+- le bleu va plus vite que le rouge dans l'air
 E: θ = λ/a : plus λ est grande (rouge ≈ 800 nm), plus la tache est large. Les bords sont donc irisés, rougeâtres à l'extérieur.
 
-C: Une bobine d'inductance L = 0,2 H et de résistance négligeable est placée en série avec un conducteur ohmique R. On ferme l'interrupteur à t = 0 ; le générateur fournit E = 12 V.
+X: fin
+
+X: Dipôle RL (Q21 et Q22) | Une bobine d'inductance L = 0,2 H et de résistance négligeable est placée en série avec un conducteur ohmique R. On ferme l'interrupteur à t = 0 ; le générateur fournit E = 12 V.
 T: Dipôle RL | P: 1.5
 Q: Juste après la fermeture (t = 0⁺), la vitesse de variation di/dt du courant vaut :
 + 60 A/s
@@ -202,24 +206,28 @@ Q: En régime permanent, la tension aux bornes de cette bobine (de résistance n
 - de plus en plus grande
 E: u_L = L·di/dt + r·i ; en régime permanent di/dt = 0 et r = 0, donc u_L = 0.
 
-C: Un circuit LC idéal comporte L = 0,1 H et C = 10 µF ; le condensateur est initialement chargé.
+X: fin
+
+X: Circuit LC (Q23 et Q24) | Un circuit LC idéal comporte L = 0,1 H et C = 10 µF ; le condensateur est initialement chargé.
 T: Circuit RLC entretenu | P: 1.5 | CH: Circuits LC
 Q: Dans la réalité, le circuit a une résistance R et les oscillations s'amortissent. On ajoute un générateur dont la tension est proportionnelle à l'intensité (u = k·i). Son rôle est :
-+ de fournir à chaque instant l'énergie dissipée par effet Joule, pour garder une amplitude constante
++ de compenser l'énergie dissipée par effet Joule
 - d'augmenter la période propre du circuit
-- de supprimer la bobine du circuit
+- d'augmenter sans cesse l'amplitude des oscillations
 - de charger le condensateur une seule fois
 - de transformer les oscillations en courant continu
 E: C'est l'entretien des oscillations. Avec k égal à la résistance totale du circuit, l'équation différentielle redevient celle du circuit LC idéal : les oscillations sont sinusoïdales, de période 2π√(LC).
 
 T: Circuit LC | P: 1
 Q: Dans ce circuit idéal (sans résistance) :
-+ l'énergie totale se conserve, échangée entre le condensateur et la bobine
-- l'énergie diminue exponentiellement
-- l'énergie est entièrement dissipée par effet Joule
-- l'énergie électrique et l'énergie magnétique sont toujours égales
-- les oscillations sont amorties
++ l'énergie totale se conserve
+- l'énergie totale diminue peu à peu
+- l'énergie est dissipée par effet Joule
+- l'énergie de la bobine est toujours nulle
+- l'amplitude des oscillations diminue
 E: E = ½Cu² + ½Li² = constante. Avec une résistance, on aurait des oscillations amorties (régime pseudo-périodique).
+
+X: fin
 
 T: Lancer vertical (chute libre) | P: 1.5 | CH: Mécanique
 Q: On lance une balle verticalement vers le haut avec v₀ = 12 m/s (g = 10 m/s², frottements négligés). Elle atteint son point le plus haut au bout de :
@@ -230,7 +238,7 @@ Q: On lance une balle verticalement vers le haut avec v₀ = 12 m/s (g = 10 m/s�
 - 12 s, à 72 m au-dessus du point de lancement
 E: Au sommet, v = v₀ − g·t = 0, donc t = 12/10 = 1,2 s. Hauteur : h = v₀²/(2g) = 144/20 = 7,2 m.
 
-C: Un oscillateur horizontal est formé d'un ressort (k = 20 N/m) et d'un solide (m = 200 g). On l'écarte de 5 cm puis on le lâche sans vitesse (π ≈ 3,14).
+X: Oscillateur horizontal (Q26 à Q28) | Un oscillateur horizontal est formé d'un ressort (k = 20 N/m) et d'un solide (m = 200 g). On l'écarte de 5 cm puis on le lâche sans vitesse (π ≈ 3,14).
 T: Oscillateur mécanique | P: 1
 Q: La période propre est environ :
 + 0,63 s
@@ -258,8 +266,10 @@ Q: La vitesse maximale du solide est :
 - 0,05 m/s
 E: Vₘ = Xₘ·ω₀ avec ω₀ = √(k/m) = 10 rad/s ; Vₘ = 0,05 × 10 = 0,5 m/s (ou ½mV² = E_m).
 
+X: fin
+
 ## Chimie
-C: On mélange une solution contenant n(I⁻) = 1,0·10⁻² mol avec une solution contenant n(S₂O₈²⁻) = 4,0·10⁻³ mol. Réaction lente et totale : 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻.
+X: Ions iodure et peroxodisulfate (Q29 à Q31) | On mélange une solution contenant n(I⁻) = 1,0·10⁻² mol avec une solution contenant n(S₂O₈²⁻) = 4,0·10⁻³ mol. Réaction lente et totale : 2 I⁻ + S₂O₈²⁻ → I₂ + 2 SO₄²⁻.
 T: Avancement | P: 1.5
 Q: Le réactif limitant et l'avancement maximal sont :
 + S₂O₈²⁻ ; x_max = 4,0·10⁻³ mol
@@ -287,6 +297,8 @@ Q: Si l'on réalise la même expérience à une température plus élevée :
 - la réaction devient instantanée et limitée
 E: La température est un facteur cinétique (chocs plus nombreux et plus efficaces) ; pour une réaction totale, l'état final ne change pas.
 
+X: fin
+
 T: Acide fort | P: 1
 Q: Le pH d'une solution d'acide chlorhydrique à 5,0·10⁻³ mol/L est (log 5 ≈ 0,7) :
 + 2,3
@@ -297,13 +309,13 @@ Q: Le pH d'une solution d'acide chlorhydrique à 5,0·10⁻³ mol/L est (log 5 �
 E: Acide fort : [H₃O⁺] = C ; pH = −log(5·10⁻³) = 3 − 0,7 = 2,3.
 
 T: Constante d'acidité | P: 2
-Q: Une solution d'acide faible AH à 0,10 mol/L a un pH = 2,9 (10⁻²·⁹ ≈ 1,26·10⁻³). Le pKₐ du couple est environ :
-+ 4,8
-- 2,9
-- 5,8
-- 1,0
-- 3,8
-E: [A⁻] = [H₃O⁺] = 1,26·10⁻³ ; Kₐ = (1,26·10⁻³)²/(0,1 − 0,00126) ≈ 1,6·10⁻⁵ ; pKₐ = 4,8 (acide éthanoïque).
+Q: Une solution d'acide faible AH à 0,010 mol/L a un pH = 3,0 (log 9 ≈ 0,95). Le pKₐ du couple est environ :
++ 3,95
+- 2,05
+- 3,0
+- 5,0
+- 6,0
+E: [A⁻] = [H₃O⁺] = 1,0·10⁻³ mol/L et [AH] = 0,010 − 0,001 = 9,0·10⁻³ mol/L. pKₐ = pH + log([AH]/[A⁻]) = 3,0 + log 9 ≈ 3,95. Se tromper de signe donne 2,05 ; oublier de diviser par [AH] donne 6,0.
 
 T: Produit ionique de l'eau | P: 1.5
 Q: À 60 °C, Kₑ = 1,0·10⁻¹³. Le pH de l'eau pure à cette température est :
@@ -312,7 +324,7 @@ Q: À 60 °C, Kₑ = 1,0·10⁻¹³. Le pH de l'eau pure à cette température e
 - 13
 - 7,5
 - 6,0
-E: Eau pure : [H₃O⁺] = [HO⁻] = √Kₑ = 10⁻⁶·⁵, donc pH = 6,5. L'eau reste neutre ([H₃O⁺] = [HO⁻]) même si pH ≠ 7.
+E: Eau pure : [H₃O⁺] = [HO⁻] = √Kₑ = 10^(−6,5), donc pH = 6,5. L'eau reste neutre ([H₃O⁺] = [HO⁻]) même si pH ≠ 7.
 
 T: Dosage acide-base | P: 1
 Q: Lors du dosage de l'acide chlorhydrique par la soude à 25 °C, le pH à l'équivalence vaut :
@@ -324,40 +336,42 @@ Q: Lors du dosage de l'acide chlorhydrique par la soude à 25 °C, le pH à l'é
 E: À l'équivalence on n'a que Na⁺ + Cl⁻ dans l'eau, des ions sans propriétés acido-basiques : la solution est neutre.
 
 T: Indicateur coloré | P: 1
-Q: Pour doser l'acide éthanoïque par la soude (pH à l'équivalence ≈ 8,7), l'indicateur le plus adapté est :
-+ la phénolphtaléine (zone de virage 8,2 – 10)
+Q: Pour doser l'ammoniac par l'acide chlorhydrique (pH à l'équivalence ≈ 5,4), l'indicateur le plus adapté est :
++ le rouge de méthyle (zone de virage 4,2 – 6,2)
+- la phénolphtaléine (zone de virage 8,2 – 10)
 - l'hélianthine (zone de virage 3,1 – 4,4)
-- le vert de bromocrésol (zone de virage 3,8 – 5,4)
-- le rouge de méthyle (zone de virage 4,2 – 6,2)
-- aucun indicateur ne convient
-E: La zone de virage doit contenir le pH à l'équivalence. Acide faible + base forte : l'équivalence est basique.
+- le bleu de thymol (zone de virage 8,0 – 9,6)
+- le jaune d'alizarine (zone de virage 10,1 – 12)
+E: La zone de virage doit contenir le pH à l'équivalence. Base faible + acide fort : l'équivalence est acide (ions NH₄⁺). La phénolphtaléine convient au dosage d'un acide faible par la soude.
 
-C: Pile cuivre-zinc ; la solution de Cu²⁺ contient 1,0·10⁻² mol d'ions Cu²⁺ (réactif limitant) ; F = 96 500 C/mol.
+X: Pile cuivre-zinc (Q37 et Q38) | Pile cuivre-zinc ; la solution de Cu²⁺ contient 1,0·10⁻² mol d'ions Cu²⁺ (réactif limitant) ; F = 96 500 C/mol.
 T: Piles | P: 1
 Q: La pile cesse de débiter (pile « usée ») lorsque :
-+ le quotient de réaction atteint la constante d'équilibre (Qr = K)
++ Qr devient égal à K
 - Qr devient nul
-- l'électrode de zinc devient positive
-- la force électromotrice devient maximale
+- K devient nulle
+- la f.é.m. devient maximale
 - le pont salin est plein d'électrons
 E: La pile est un système hors équilibre qui évolue spontanément (Qr < K) ; à l'équilibre, la f.é.m. s'annule.
 
 T: Capacité d'une pile | P: 1.5
-Q: La quantité maximale d'électricité que peut débiter cette pile est :
-+ 1 930 C
-- 965 C
-- 96 500 C
-- 3 860 C
-- 193 C
-E: Cu²⁺ + 2e⁻ → Cu : n(e⁻) = 2 × 10⁻² mol ; Q_max = n(e⁻)·F = 0,02 × 96 500 = 1 930 C.
+Q: La pile débite un courant constant de 0,10 A. Elle peut fonctionner au maximum pendant environ (19 300/3 600 ≈ 5,4) :
++ 5,4 h
+- 2,7 h
+- 10,7 h
+- 0,54 h
+- 54 h
+E: Cu²⁺ + 2e⁻ → Cu : n(e⁻) = 2 × 10⁻² mol, donc Q = 0,02 × 96 500 = 1 930 C. Δt = Q/I = 1 930/0,10 = 19 300 s ≈ 5,4 h. Oublier que Cu²⁺ capte deux électrons donne 2,7 h.
+
+X: fin
 
 T: Catalyse de l'estérification | P: 1
 Q: Quelques gouttes d'acide sulfurique concentré ajoutées au mélange acide + alcool :
-+ accélèrent la réaction sans modifier le rendement
-- augmentent le rendement jusqu'à 100 %
-- rendent la réaction totale
-- déplacent l'équilibre vers l'hydrolyse
-- diminuent la constante d'équilibre
++ accélèrent la réaction sans changer le rendement
+- accélèrent la réaction et augmentent le rendement
+- ralentissent la réaction et augmentent le rendement
+- déplacent l'équilibre vers l'hydrolyse de l'ester
+- augmentent la constante d'équilibre de la réaction
 E: H⁺ est un catalyseur : l'équilibre est atteint plus vite, mais la composition finale (K) ne change pas.
 
 T: Nomenclature (ester ramifié) | P: 1.5 | CH: Esters
@@ -479,13 +493,13 @@ Q: L'intégrale de 0 à ln 2 de eˣ dx vaut :
 E: [eˣ] de 0 à ln 2 = 2 − 1 = 1.
 
 T: Valeur moyenne | P: 1.5
-Q: La valeur moyenne de f(x) = x² sur [0 ; 3] est :
-+ 3
-- 9
-- 4,5
-- 1
-- 27
-E: (1/3) × intégrale de 0 à 3 de x² dx = (1/3) × 27/3 = 3.
+Q: La valeur moyenne de f(x) = eˣ sur [0 ; 2] est :
++ (e² − 1)/2
+- (e² + 1)/2
+- e² − 1
+- e²/2
+- e
+E: (1/2) × intégrale de 0 à 2 de eˣ dx = (e² − 1)/2 ≈ 3,2. Ce n'est ni la moyenne des valeurs aux bornes, (e² + 1)/2, ni la valeur au milieu, e.
 
 T: Suites géométriques | P: 1
 Q: Si uₙ = 3 × 2ⁿ, alors u₅ vaut :
@@ -505,11 +519,11 @@ Q: Trois événements indépendants ont pour probabilités 1/2, 1/3 et 1/4. La p
 - 23/24
 E: Pour des événements indépendants, on multiplie : 1/2 × 1/3 × 1/4 = 1/24. Additionner donnerait 13/12, impossible car supérieur à 1.
 
-T: Ensemble de points de l'espace (sphère) | P: 1.5 | CH: Géométrie
-Q: A et B sont deux points distincts de l'espace. L'ensemble des points M tels que le produit scalaire MA·MB soit nul est :
-+ la sphère de diamètre [AB]
-- la sphère de centre A et de rayon AB
-- le plan médiateur de [AB]
+T: Ensemble de points de l'espace (plan médiateur) | P: 1.5 | CH: Géométrie
+Q: A et B sont deux points distincts de l'espace. L'ensemble des points M tels que MA = MB est :
++ le plan médiateur de [AB]
+- la sphère de diamètre [AB]
+- la sphère de centre A passant par B
+- une droite perpendiculaire à (AB)
 - la droite (AB)
-- le segment [AB]
-E: MA·MB = 0 signifie que M = A, M = B ou que le triangle AMB est rectangle en M : M est sur la sphère de diamètre [AB]. Le plan médiateur est l'ensemble MA = MB.
+E: Dans l'espace, les points à égale distance de A et de B forment un plan : il passe par le milieu de [AB] et il est perpendiculaire à (AB). En géométrie plane, ce serait une droite, la médiatrice. L'ensemble des points tels que MA·MB = 0 (produit scalaire) est, lui, la sphère de diamètre [AB].

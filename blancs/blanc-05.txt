@@ -1,4 +1,5 @@
 TITRE: Concours blanc n°5 — traduction, muscle, RC, ondes, datation, cinétique, équilibres, ln
+NOTIONS: S22 S22,S21 S22 S20 S19 S35,S33 S19,S18 S37 S10 S10 S08 S47 S49 S47 P19 P19 P21 P19 P12 P10 P03 P03 P02 P29,P32 P30 P23 P23,P24 P14 C02 C04 C12 C19,C18 C19 C16 C15 C28 C20,C21 C25 C26 C26,C23 C22 C22 M22 M23 M25 M15 M04 M08 M17 M17 M01 M36 M33 M29 M29 M11
 ## SVT
 T: Traduction | P: 1
 Q: Au cours de la traduction, le ribosome se déplace sur l'ARNm :
@@ -20,10 +21,10 @@ E: 300/3 = 100 codons, dont le dernier est un codon stop qui ne code aucun acide
 
 T: Traduction | P: 1
 Q: Un polysome (polyribosome) est :
-+ un ensemble de ribosomes qui traduisent en même temps un même ARNm
-- un ribosome qui traduit plusieurs ARNm différents
-- un ensemble d'ARNt chargés d'acides aminés
-- une association de plusieurs chromosomes
++ un groupe de ribosomes qui traduisent le même ARNm
+- un groupe de ribosomes qui transcrivent le même gène
+- un ribosome qui traduit plusieurs ARNm à la fois
+- un groupe d'ARNt chargés du même acide aminé
 - une protéine formée de plusieurs chaînes
 E: Plusieurs ribosomes lisent le même ARNm l'un derrière l'autre : de nombreuses copies de la protéine sont produites rapidement.
 
@@ -54,80 +55,80 @@ Q: Une maladie est autosomique dominante. Un parent malade hétérozygote a un e
 - 0
 E: Mm × mm : enfants Mm (malades) 1/2 et mm (sains) 1/2.
 
-T: Mutation génique (définition) | P: 1 | CH: Expression
-Q: Une mutation génique est :
-+ une modification de la séquence des nucléotides d'un gène, qui peut créer un nouvel allèle
-- un changement du nombre de chromosomes
-- une modification de l'ordre des acides aminés sans changement de l'ADN
-- un échange de fragments entre chromosomes homologues
-- toujours une maladie visible dès la naissance
-E: Une mutation génique change la séquence d'ADN d'un gène. Elle est à l'origine des allèles. Elle peut être neutre, favorable ou défavorable. L'échange entre homologues est le crossing-over, qui réassocie des allèles déjà existants.
+T: Mutation et hérédité | P: 1 | CH: Expression
+Q: Une mutation apparaît dans une cellule de la peau d'un adulte. Cette mutation :
++ n'est pas transmise à ses enfants
+- est transmise à tous ses enfants
+- est transmise à la moitié de ses enfants
+- apparaît aussitôt dans toutes ses cellules
+- disparaît à la première mitose
+E: Une mutation est transmise aux enfants seulement si elle touche les cellules qui donnent les gamètes. Dans la peau, elle passe seulement aux cellules issues de la cellule mutée, par mitose.
 
 T: Anomalies chromosomiques | P: 1
-Q: La trisomie 21 libre résulte le plus souvent :
-+ d'une non-disjonction des chromosomes 21 au cours de la méiose
-- d'une mutation ponctuelle d'un gène du chromosome 21
-- de la perte d'un chromosome 21
-- d'une translocation entre les chromosomes X et Y
-- d'une erreur de la réplication de l'ADN
-E: Les deux chromosomes 21 (ou les chromatides) ne se séparent pas : un gamète porte 2 chromosomes 21, et l'embryon en a 3.
+Q: Le risque d'avoir un enfant atteint de trisomie 21 augmente surtout avec :
++ l'âge de la mère
+- le nombre d'enfants déjà nés
+- le groupe sanguin des parents
+- l'alimentation de la mère
+- le sexe de l'enfant attendu
+E: Environ 1 naissance sur 1 500 à 20 ans, mais environ 1 sur 100 à 40 ans. Les ovocytes restent bloqués en prophase I depuis la vie fœtale : avec le temps, les chromosomes 21 se séparent moins bien en méiose. C'est pourquoi on propose plus souvent un diagnostic prénatal aux femmes plus âgées.
 
 T: Contraction musculaire | P: 1
 Q: Lors de l'excitation d'une fibre musculaire, les ions Ca²⁺ :
-+ sont libérés par le réticulum sarcoplasmique et se fixent sur la troponine
-- sont libérés par les mitochondries et se fixent sur la myosine
-- sont pompés vers le réticulum sarcoplasmique
-- se fixent sur l'ATP pour l'hydrolyser
-- entrent dans le noyau de la fibre
++ sortent du réticulum et se fixent sur la troponine
+- sortent des mitochondries et se fixent sur la myosine
+- entrent dans le réticulum et quittent la troponine
+- entrent dans le noyau et activent la transcription
+- se fixent sur l'ATP et l'hydrolysent directement
 E: Le Ca²⁺ fixé sur la troponine déplace la tropomyosine et démasque les sites de fixation de la myosine sur l'actine.
 
 T: Contraction musculaire | P: 1.5
 Q: La rigidité cadavérique s'explique par :
-+ l'absence d'ATP, qui empêche le détachement des têtes de myosine de l'actine
-- un excès d'ATP, qui bloque les têtes de myosine
-- l'absence de Ca²⁺ dans le cytoplasme
-- la destruction des filaments d'actine
-- la fermentation lactique dans le muscle
++ le manque d'ATP : la myosine reste fixée à l'actine
+- l'excès d'ATP : la myosine reste fixée à l'actine
+- le manque de Ca²⁺ : les sites de l'actine sont masqués
+- la destruction des filaments d'actine et de myosine
+- l'accumulation d'acide lactique dans le sang
 E: C'est la fixation d'une nouvelle molécule d'ATP qui libère la tête de myosine. Sans ATP, les ponts actine-myosine restent fixés.
 
 T: Chaleur et contraction musculaire | P: 1.5 | CH: Muscle
-Q: Au cours d'une contraction, un muscle dégage de la chaleur. On distingue :
-+ une chaleur initiale, pendant la contraction et le relâchement, puis une chaleur retardée, liée à la régénération de l'ATP
-- une chaleur dégagée uniquement avant la contraction
-- une chaleur initiale liée à la respiration et une chaleur retardée liée à l'hydrolyse de l'ATP
-- une seule chaleur, dégagée quand le muscle est au repos complet
-- une absorption de chaleur pendant la contraction et un dégagement au repos
-E: La chaleur initiale accompagne la secousse (hydrolyse de l'ATP, phosphocréatine). La chaleur retardée se dégage ensuite plus lentement : elle accompagne les oxydations qui régénèrent les réserves et disparaît sans O₂.
+Q: Au cours d'une contraction, un muscle dégage une chaleur initiale, puis une chaleur retardée. La chaleur retardée est liée :
++ aux réactions qui régénèrent l'ATP
+- à l'hydrolyse de l'ATP pendant la contraction
+- au repompage du Ca²⁺ pendant le relâchement
+- à la stimulation électrique du nerf moteur
+- au frottement des tendons contre les os
+E: La chaleur initiale accompagne la secousse (hydrolyse de l'ATP, phosphocréatine). La chaleur retardée se dégage ensuite plus lentement, pendant quelques minutes : elle accompagne les oxydations qui régénèrent les réserves et disparaît sans O₂.
 
 T: Réaction inflammatoire (étapes de l'immunité) | P: 1.5 | CH: Immunologie
 Q: Après une blessure infectée, les étapes de la réaction inflammatoire se succèdent dans l'ordre :
-+ libération d'histamine → vasodilatation → sortie des phagocytes hors des vaisseaux (diapédèse) → phagocytose
++ libération d'histamine → vasodilatation → diapédèse → phagocytose
+- libération d'histamine → phagocytose → diapédèse → vasodilatation
 - phagocytose → diapédèse → libération d'histamine → vasodilatation
-- production d'anticorps → vasodilatation → libération d'histamine → phagocytose
+- vasodilatation → phagocytose → libération d'histamine → diapédèse
 - diapédèse → phagocytose → vasodilatation → libération d'histamine
-- vasodilatation → production d'anticorps → diapédèse → libération de perforine
-E: Les mastocytes libèrent des médiateurs chimiques (histamine). Les vaisseaux se dilatent (rougeur, chaleur, gonflement), les phagocytes en sortent par diapédèse, sont attirés vers les microbes et les phagocytent. Cette réponse est innée : ni anticorps ni perforine.
+E: Les mastocytes libèrent des médiateurs chimiques (histamine). Les vaisseaux se dilatent (rougeur, chaleur, gonflement), les phagocytes en sortent (c'est la diapédèse), sont attirés vers les microbes et les phagocytent. Cette réponse est innée : ni anticorps ni perforine.
 
 T: Anticorps | P: 1
 Q: Une molécule d'anticorps (immunoglobuline G) est formée de :
-+ deux chaînes lourdes et deux chaînes légères, avec deux sites de fixation de l'antigène
-- une chaîne lourde et une chaîne légère, avec un seul site de fixation
-- quatre chaînes identiques
-- deux chaînes lourdes seulement
-- une seule chaîne repliée
-E: Structure en Y : 2 chaînes H et 2 chaînes L reliées par des ponts disulfure ; les régions variables forment 2 sites anticorps identiques.
++ deux chaînes lourdes et deux chaînes légères
+- une chaîne lourde et une chaîne légère
+- quatre chaînes lourdes toutes identiques
+- quatre chaînes légères toutes identiques
+- une seule chaîne repliée sur elle-même
+E: Structure en Y : 2 chaînes lourdes (H) et 2 chaînes légères (L) reliées par des ponts disulfure ; les régions variables forment 2 sites de fixation de l'antigène, identiques.
 
 T: Phagocytose | P: 1
-Q: Les étapes de la phagocytose sont, dans l'ordre :
-+ adhésion, ingestion, digestion, rejet des déchets
-- ingestion, adhésion, digestion, rejet des déchets
-- digestion, adhésion, ingestion, rejet des déchets
-- adhésion, digestion, ingestion, rejet des déchets
-- ingestion, digestion, adhésion, rejet des déchets
-E: Le phagocyte adhère au microbe, l'englobe (phagosome), le digère grâce aux lysosomes, puis rejette les débris (exocytose).
+Q: Dans un phagocyte, le microbe ingéré est digéré par :
++ les enzymes des lysosomes
+- les anticorps de la membrane
+- les ribosomes du cytoplasme
+- l'histamine des mastocytes
+- l'ATP des mitochondries
+E: Le phagocyte adhère au microbe et l'englobe dans une vésicule (le phagosome). Les lysosomes y déversent leurs enzymes, qui digèrent le microbe. Les débris sont ensuite rejetés, ou présentés aux lymphocytes T4.
 
 ## Physique
-C: Un condensateur de capacité C = 5 µF, initialement déchargé, se charge à travers un conducteur ohmique R = 2 kΩ sous une tension E = 10 V. On donne e⁻¹ ≈ 0,37 et ln 100 ≈ 4,6.
+X: Dipôle RC (Q15 à Q18) | Un condensateur de capacité C = 5 µF, initialement déchargé, se charge à travers un conducteur ohmique R = 2 kΩ sous une tension E = 20 V. On donne e⁻¹ ≈ 0,37 et ln 100 ≈ 4,6.
 T: Dipôle RC | P: 1
 Q: La constante de temps du circuit vaut :
 + 10 ms
@@ -139,21 +140,21 @@ E: τ = RC = 2·10³ × 5·10⁻⁶ = 10⁻² s = 10 ms.
 
 T: Dipôle RC | P: 1
 Q: À la date t = τ, la tension aux bornes du condensateur est environ :
-+ 6,3 V
-- 3,7 V
++ 12,6 V
+- 7,4 V
+- 20 V
 - 10 V
-- 5 V
 - 0 V
-E: u_C = E(1 − e^(−t/τ)) ; à t = τ : 10 × (1 − 0,37) = 6,3 V (63 % de E).
+E: u_C = E(1 − e^(−t/τ)) ; à t = τ : 20 × (1 − 0,37) = 12,6 V (63 % de E).
 
 T: Dipôle RC | P: 1.5
 Q: L'énergie stockée dans le condensateur en fin de charge est :
-+ 0,25 mJ
-- 0,5 mJ
-- 25 mJ
++ 1 mJ
+- 2 mJ
+- 100 mJ
 - 50 µJ
-- 2,5 J
-E: E_e = ½·C·E² = 0,5 × 5·10⁻⁶ × 100 = 2,5·10⁻⁴ J = 0,25 mJ.
+- 10 J
+E: E_e = ½·C·E² = 0,5 × 5·10⁻⁶ × 400 = 1·10⁻³ J = 1 mJ. Oublier le ½ donne 2 mJ ; oublier le carré donne 50 µJ.
 
 T: Dipôle RC | P: 1.5
 Q: La durée nécessaire pour que le condensateur soit chargé à 99 % est environ :
@@ -164,15 +165,17 @@ Q: La durée nécessaire pour que le condensateur soit chargé à 99 % est envir
 - 4,6 ms
 E: 1 − e^(−t/τ) = 0,99 ⇒ e^(−t/τ) = 0,01 ⇒ t = τ·ln100 ≈ 4,6τ = 46 ms (on dit en pratique « 5τ »).
 
+X: fin
+
 C: La demi-vie du carbone 14 est t½ = 5 730 ans.
 T: Datation | P: 1
-Q: Un os ne contient plus que le quart du carbone 14 d'un os actuel. Son âge est environ :
-+ 11 460 ans
-- 5 730 ans
-- 22 920 ans
-- 1 432 ans
+Q: Un os ne contient plus que 1/16 du carbone 14 d'un os actuel. Son âge est environ :
++ 22 920 ans
+- 11 460 ans
 - 17 190 ans
-E: 1/4 = (1/2)² : 2 demi-vies, soit 2 × 5 730 = 11 460 ans.
+- 45 840 ans
+- 91 680 ans
+E: 1/16 = (1/2)⁴ : il s'est écoulé 4 demi-vies, soit 4 × 5 730 = 22 920 ans. Le calcul 16 × 5 730 est faux : la décroissance n'est pas proportionnelle au temps.
 
 T: Loi de décroissance (durée) | P: 2 | CH: Radioactivité
 Q: On prépare à 8 h une dose de technétium 99m (demi-vie 6 h). À quelle heure son activité est-elle égale à 70 % de l'activité initiale ? (ln 2 ≈ 0,70 ; ln(10/7) ≈ 0,35)
@@ -183,7 +186,7 @@ Q: On prépare à 8 h une dose de technétium 99m (demi-vie 6 h). À quelle heur
 - 12 h 12
 E: A = A₀·e^(−λt) = 0,7·A₀ donne t = ln(10/7)/λ = ln(10/7) × t½/ln 2 = 0,35 × 6/0,70 = 3 h. Il est donc 8 h + 3 h = 11 h.
 
-C: Une onde progressive sinusoïdale de fréquence N = 50 Hz se propage le long d'une corde à la célérité v = 10 m/s.
+X: Onde le long d'une corde (Q21 à Q23) | Une onde progressive sinusoïdale de fréquence N = 50 Hz se propage le long d'une corde à la célérité v = 10 m/s.
 T: Ondes mécaniques | P: 1
 Q: La longueur d'onde est :
 + 0,2 m
@@ -211,7 +214,9 @@ Q: Le retard du second point par rapport au premier est :
 - 20 ms
 E: τ = d/v = 0,3/10 = 0,03 s = 30 ms (c'est aussi 1,5 période, avec T = 20 ms).
 
-C: Un solide de masse m = 2 kg, au repos sur un plan horizontal, est tiré par une force horizontale F = 10 N. Il subit une force de frottement constante f = 2 N.
+X: fin
+
+X: Mouvement sur un plan horizontal (Q24 et Q25) | Un solide de masse m = 2 kg, au repos sur un plan horizontal, est tiré par une force horizontale F = 10 N. Il subit une force de frottement constante f = 2 N.
 T: Deuxième loi de Newton | P: 1
 Q: L'accélération du solide est :
 + 4 m/s²
@@ -229,6 +234,8 @@ Q: La vitesse du solide au bout de 3 s est :
 - 36 m/s
 - 15 m/s
 E: Mouvement rectiligne uniformément accéléré depuis le repos : v = a·t = 4 × 3 = 12 m/s.
+
+X: fin
 
 C: Une bobine d'inductance L et de résistance négligeable est en série avec R = 50 Ω. On ferme le circuit sur un générateur de tension E. La courbe donnant dU_R/dt en fonction de U_R est une droite d'ordonnée à l'origine 500 V/s et de pente −50 s⁻¹.
 T: Dipôle RL (exploiter une droite) | P: 2 | CH: Dipôle RL
@@ -269,13 +276,13 @@ Q: Pour une réaction entre deux espèces dissoutes dans l'eau, lequel de ces pa
 E: Les liquides et les solutions sont pratiquement incompressibles : la pression ne change pas les concentrations. La température, la concentration (donc la dilution) et le catalyseur modifient la vitesse.
 
 T: Vitesse de réaction | P: 1
-Q: Au cours d'une réaction à température constante, la vitesse volumique de réaction en général :
-+ diminue, car la concentration des réactifs diminue
-- augmente, car la concentration des produits augmente
-- reste constante
-- s'annule dès le temps de demi-réaction
-- augmente puis diminue toujours
-E: La concentration des réactifs est un facteur cinétique : quand elle baisse, la vitesse (pente de x(t)/V) diminue.
+Q: Sur la courbe x(t) d'une réaction, la tangente à la date t₂ est moins inclinée qu'à la date t₁ (t₁ < t₂). On en déduit qu'entre t₁ et t₂ :
++ la vitesse de la réaction a diminué
+- l'avancement de la réaction a diminué
+- la température du mélange a augmenté
+- la réaction est arrivée à son état final
+- la constante d'équilibre a diminué
+E: La vitesse volumique est v = (1/V)·dx/dt : elle est proportionnelle à la pente de la tangente. L'avancement, lui, continue d'augmenter, mais de moins en moins vite, car les réactifs sont consommés.
 
 T: Conductimétrie | P: 1.5
 Q: Une solution de chlorure de sodium a une concentration c = 1,0·10⁻³ mol/L. Données : λ(Na⁺) = 5,0 mS·m²/mol et λ(Cl⁻) = 7,6 mS·m²/mol. La conductivité de cette solution est :
@@ -284,35 +291,37 @@ Q: Une solution de chlorure de sodium a une concentration c = 1,0·10⁻³ mol/L
 - 1,26 mS/m
 - 126 mS/m
 - 2,6 mS/m
-E: c = 10⁻³ mol/L = 1 mol/m³. σ = (λ_Na⁺ + λ_Cl⁻)·c = 12,6·10⁻³ × 1 = 12,6·10⁻³ S/m.
+E: c = 10⁻³ mol/L = 1 mol/m³. σ = [λ(Na⁺) + λ(Cl⁻)]·c = 12,6·10⁻³ × 1 = 12,6·10⁻³ S/m.
 
-C: Synthèse de l'ammoniac : N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), réaction exothermique.
+X: Synthèse de l'ammoniac (Q32 et Q33) | Synthèse de l'ammoniac : N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g), réaction exothermique.
 T: Déplacement d'équilibre | P: 1.5 | CH: Équilibre
 Q: Le système est à l'équilibre. On ajoute du diazote, à température et volume constants. Alors :
-+ Qr devient inférieur à K : le système évolue dans le sens direct (formation de NH₃)
-- Qr devient supérieur à K : le système évolue dans le sens inverse
-- K augmente, donc le système évolue dans le sens direct
-- Qr ne change pas : le système reste à l'équilibre
-- K diminue, donc le système évolue dans le sens inverse
++ Qr < K : évolution dans le sens direct
+- Qr > K : évolution dans le sens inverse
+- Qr = K : aucune évolution du système
+- K augmente : évolution dans le sens direct
+- K diminue : évolution dans le sens inverse
 E: N₂ est au dénominateur de Qr : l'ajouter fait baisser Qr. Comme Qr < K, le système évolue dans le sens direct et consomme une partie du réactif ajouté. K ne change pas, car elle ne dépend que de la température.
 
 T: Déplacement d'équilibre | P: 1.5
 Q: Une augmentation de la température :
-+ déplace l'équilibre dans le sens inverse (décomposition de NH₃) et diminue K
++ déplace l'équilibre dans le sens inverse et diminue K
 - déplace l'équilibre dans le sens direct et augmente K
-- ne change ni l'équilibre ni K
-- augmente K sans déplacer l'équilibre
-- rend la réaction totale
+- déplace l'équilibre dans le sens inverse sans changer K
+- déplace l'équilibre dans le sens direct sans changer K
+- ne change ni la position de l'équilibre ni K
 E: Le système s'oppose à l'élévation de température en favorisant le sens endothermique, ici le sens inverse : K diminue.
 
+X: fin
+
 T: Constante d'équilibre acide-base | P: 2
-Q: La constante d'équilibre de la réaction CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺ (pKₐ₁ = 4,8 ; pKₐ₂ = 9,2) vaut :
-+ 10⁴·⁴
-- 10⁻⁴·⁴
-- 10¹⁴
-- 10⁻¹⁴
-- 10⁹·²
-E: K = Kₐ₁/Kₐ₂ = 10^(pKₐ₂ − pKₐ₁) = 10^(9,2 − 4,8) = 10⁴·⁴ ≈ 2,5·10⁴ : la réaction est pratiquement totale.
+Q: La constante d'équilibre de la réaction HCOOH + NH₃ ⇌ HCOO⁻ + NH₄⁺ (pKₐ₁ = 3,8 ; pKₐ₂ = 9,2) vaut :
++ 10^(5,4)
+- 10^(−5,4)
+- 10¹³
+- 10⁻¹³
+- 10^(9,2)
+E: K = Kₐ₁/Kₐ₂ = 10^(pKₐ₂ − pKₐ₁) = 10^(9,2 − 3,8) = 10^(5,4) ≈ 2,5·10⁵ : la réaction est pratiquement totale.
 
 T: Diagramme de prédominance | P: 1
 Q: Dans une solution de pH = 6, pour le couple CH₃COOH/CH₃COO⁻ (pKₐ = 4,8), l'espèce prédominante est :
@@ -325,10 +334,10 @@ E: pH > pKₐ : la base conjuguée prédomine.
 
 T: Montage de l'estérification | P: 1 | CH: Esters
 Q: On réalise une estérification avec un chauffage à reflux. L'intérêt de ce montage est :
-+ d'accélérer la réaction en chauffant, sans perdre de réactifs ni de produits, car les vapeurs se condensent et retombent dans le ballon
++ d'accélérer la réaction sans perdre de matière
 - d'augmenter la constante d'équilibre K
-- de rendre la réaction totale
-- de séparer l'ester au fur et à mesure de sa formation
+- de rendre la réaction totale et rapide
+- de séparer l'ester dès qu'il se forme
 - de refroidir le mélange pour arrêter la réaction
 E: Le réfrigérant condense les vapeurs, qui retombent dans le ballon. Le chauffage accélère la réaction. Pour séparer un produit, on utilise la distillation fractionnée.
 
@@ -370,10 +379,10 @@ E: Dans un chlorure d'acyle, le groupe –OH de l'acide est remplacé par –Cl 
 
 T: Électrolyse | P: 1
 Q: Au cours d'une électrolyse :
-+ une oxydation se produit à l'anode, reliée au pôle + du générateur
++ une oxydation se produit à l'anode
 - une réduction se produit à l'anode
-- la réaction est spontanée
-- l'anode est reliée au pôle − du générateur
+- une oxydation se produit à la cathode
+- la transformation est spontanée
 - aucun générateur n'est nécessaire
 E: L'électrolyse est une transformation forcée, imposée par un générateur. L'anode (+) est le siège d'une oxydation et la cathode (−) celui d'une réduction.
 
@@ -388,13 +397,13 @@ E: Q = I·Δt = 0,5 × 7 200 = 3 600 C ; n(e⁻) = Q/F = 3 600/96 500 ≈ 3,7·1
 
 ## Maths
 T: Complexes | P: 1
-Q: Le nombre complexe (1 + i)/(1 − i) est égal à :
-+ i
-- −i
-- 1
-- 1 + i
-- 2i
-E: On multiplie par le conjugué : (1 + i)²/((1 − i)(1 + i)) = 2i/2 = i.
+Q: Le nombre complexe (2 + i)/(1 − i) est égal à :
++ (1 + 3i)/2
+- (3 − i)/2
+- (1 − 3i)/2
+- (3 + i)/2
+- 1 + 3i
+E: On multiplie en haut et en bas par le conjugué 1 + i : (2 + i)(1 + i)/2 = (2 + 2i + i − 1)/2 = (1 + 3i)/2. 1 + 3i oublie de diviser par |1 − i|² = 2.
 
 T: Puissance d'un complexe | P: 1.5
 Q: i²⁰²³ est égal à :
@@ -407,12 +416,12 @@ E: Les puissances de i se répètent tous les 4 : 2023 = 4 × 505 + 3, donc i²�
 
 T: Ensemble de points | P: 1.5
 Q: L'ensemble des points M d'affixe z tels que |z − 2| = |z + 2i| est :
-+ une droite (la médiatrice du segment [AB] avec A(2) et B(−2i))
-- un cercle de centre A(2)
-- un cercle de centre B(−2i)
++ une droite
+- un cercle
+- un segment
 - un point
 - l'ensemble vide
-E: |z − 2| = AM et |z + 2i| = BM ; AM = BM : M est sur la médiatrice de [AB], c'est la droite y = −x.
+E: |z − 2| = AM et |z + 2i| = BM avec A(2) et B(−2i) ; AM = BM : M est sur la médiatrice de [AB], c'est la droite y = −x.
 
 T: Limites (forme puissance) | P: 2 | CH: Limites
 Q: lim (x → +∞) (3/x)ˣ est égale à :
@@ -442,13 +451,13 @@ Q: Sur ]0 ; +∞[, la fonction f(x) = x·ln x admet un minimum égal à :
 E: f'(x) = ln x + 1 = 0 ⇔ x = 1/e ; f(1/e) = (1/e)·(−1) = −1/e.
 
 T: Intégrales | P: 1
-Q: L'intégrale de 1 à e de (ln x)/x dx vaut :
-+ 1/2
+Q: L'intégrale de 1 à e de (ln x)²/x dx vaut :
++ 1/3
+- 1/2
 - 1
-- e
-- 0
+- e/3
 - 2
-E: Primitive : (ln x)²/2 ; de 1 à e : 1/2 − 0 = 1/2.
+E: (ln x)²/x = u'·u² avec u = ln x : une primitive est (ln x)³/3. De 1 à e : 1/3 − 0 = 1/3.
 
 T: Intégrales (reconnaître une dérivée) | P: 2 | CH: Intégrales
 Q: La dérivée de x/(1 + x²) est (1 − x²)/(1 + x²)². L'intégrale de 0 à 2 de (1 − x²)/(1 + x²)² dx vaut donc :
@@ -510,5 +519,5 @@ Q: La fonction f(x) = √(ln(x − 2) + 1) est définie sur :
 - ]2 ; +∞[
 - [3 ; +∞[
 - [2 + e ; +∞[
-- [1/e ; +∞[
+- [2 − 1/e ; +∞[
 E: Il faut x > 2 et ln(x − 2) ≥ −1, soit x − 2 ≥ e⁻¹. Donc x ≥ 2 + 1/e.

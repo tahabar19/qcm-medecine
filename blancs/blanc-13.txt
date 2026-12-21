@@ -1,41 +1,42 @@
 TITRE: Concours blanc n°13 — dernières années (2), esprit 2026 : période effective, freinage, électrolyse du plomb, chlorure d'acyle, symétrie de courbe
 
+NOTIONS: S05 S05,S06 S07 S11 S12 S35,S34 S15 S22,S21 S19,S22 S35,S33 S24 S23 S51,S49 S52 P07 P07 P06,P07 P30 P30 P29 P09 P10 P13 P13 P11 P20 P20 P20,P21 C02 C02 C04 C11 C13 C14 C17 C23 C26 C27 C29 C22 C22 C22 M06 M06 M09 M15 M31 M12 M11 M16 M13 M23 M25 M02 M34,M36 M33
 ## SVT
 T: Fermentation alcoolique | P: 1
-Q: La fermentation alcoolique :
-+ produit de l'éthanol et du CO₂, et réoxyde le NADH,H⁺ dans le hyaloplasme
-- a lieu dans la mitochondrie
-- produit 36 ATP par molécule de glucose
-- nécessite du dioxygène
-- produit de l'acide lactique
-E: Pyruvate → éthanal + CO₂, puis éthanal + NADH,H⁺ → éthanol + NAD⁺. Cette réoxydation du NADH permet à la glycolyse de continuer : 2 ATP par glucose seulement, dans le hyaloplasme.
+Q: Une pâte à pain gonfle grâce aux levures. Ce gonflement vient :
++ du CO₂ de la fermentation alcoolique
+- du CO₂ de la fermentation lactique
+- de l'éthanol, qui reste dans la pâte
+- du dioxygène rejeté par les levures
+- de l'ATP produit par la glycolyse
+E: Dans la pâte, le dioxygène manque : les levures transforment le glucose en éthanol et en CO₂. Le gaz reste piégé dans la pâte et la fait gonfler. La fermentation lactique ne libère pas de CO₂.
 
 T: Respiration cellulaire | P: 1.5
 Q: Des levures vivent dans un milieu riche en glucose, d'abord sans dioxygène. Quand on ajoute du dioxygène :
-+ la production d'éthanol cesse et la consommation de glucose diminue, car la respiration fournit beaucoup plus d'ATP par glucose
++ la consommation de glucose diminue
+- la consommation de glucose augmente
 - la production d'éthanol augmente
-- la consommation de glucose augmente fortement
-- les levures meurent, car le dioxygène est toxique pour elles
-- les levures arrêtent de produire de l'ATP
+- la synthèse d'ATP s'arrête aussitôt
+- la multiplication des levures s'arrête
 E: Avec O₂, les levures respirent : environ 36 à 38 ATP par glucose contre 2 en fermentation. Pour le même besoin en énergie, elles consomment donc moins de glucose, et elles se multiplient davantage.
 
 T: Tétanos musculaire | P: 1.5
-Q: On stimule un muscle avec des excitations de fréquence croissante. On obtient un tétanos parfait lorsque :
-+ chaque nouvelle excitation arrive pendant la phase de contraction de la secousse précédente
-- chaque nouvelle excitation arrive pendant la phase de relâchement
-- chaque nouvelle excitation arrive après la fin de la secousse précédente
-- les excitations ont une intensité décroissante
-- le muscle n'a plus d'ATP
-E: Pendant la contraction, les secousses fusionnent complètement : plateau lisse (tétanos parfait). Pendant le relâchement, la fusion est partielle (tétanos imparfait, tracé dentelé). Sans ATP, la myosine reste accrochée à l'actine : c'est la rigidité, pas le tétanos.
+Q: On stimule un muscle avec des excitations de fréquence croissante. On obtient un tétanos IMPARFAIT lorsque chaque nouvelle excitation arrive :
++ pendant la phase de relâchement de la secousse précédente
+- pendant la phase de contraction de la secousse précédente
+- longtemps après la fin de la secousse précédente
+- avec une intensité inférieure au seuil d'excitation
+- alors que le muscle n'a plus du tout d'ATP
+E: Pendant le relâchement, la fusion est partielle : tétanos imparfait (tracé dentelé). Pendant la contraction, les secousses fusionnent complètement : plateau lisse (tétanos parfait). Après la fin de la secousse précédente, on a des secousses isolées. Sans ATP, la myosine reste accrochée à l'actine : c'est la rigidité, pas le tétanos.
 
-T: Fatigue musculaire | P: 1
-Q: Lors d'un effort intense prolongé, l'acide lactique qui s'accumule dans le muscle provient :
-+ de la fermentation lactique, qui réduit le pyruvate pour réoxyder le NADH,H⁺
-- du cycle de Krebs
-- de l'hydrolyse de la phosphocréatine
-- de la chaîne respiratoire
-- de la contraction, sans lien avec le métabolisme
-E: Quand l'apport en O₂ ne suffit plus, le pyruvate est réduit en lactate dans le hyaloplasme. Ce rendement faible (2 ATP) et l'acidification participent à la fatigue.
+T: Récupération après l'effort | P: 1
+Q: Après un effort intense, la consommation de dioxygène reste élevée pendant plusieurs minutes. Ce dioxygène sert surtout à :
++ refaire les réserves et éliminer l'acide lactique
+- produire encore plus d'acide lactique
+- détruire la phosphocréatine qui reste
+- former du glycogène sans dépense d'ATP
+- refroidir directement le muscle
+E: Pendant l'effort, le muscle a vidé ses réserves de phosphocréatine et a produit de l'acide lactique. Au repos, la respiration fournit l'ATP qui reforme la phosphocréatine, et l'acide lactique est oxydé, ou changé en glucose par le foie.
 
 T: ADN : rôle du noyau | P: 1
 Q: On coupe une amibe en deux fragments, l'un avec noyau, l'autre sans noyau. Le fragment sans noyau :
@@ -66,11 +67,11 @@ E: Complémentaire et antiparallèle : 3'-TACGGATCG-5', qu'on relit de 5' vers 3
 
 T: Traduction | P: 1.5
 Q: Pendant la traduction :
-+ le ribosome lit l'ARNm de 5' vers 3', du codon AUG jusqu'à un codon stop qui n'est reconnu par aucun ARNt
++ le ribosome lit l'ARNm de 5' vers 3'
 - le ribosome lit l'ARNm de 3' vers 5'
-- chaque codon stop apporte un acide aminé particulier
-- l'ARNt reconnaît le codon grâce à son acide aminé
-- la traduction a lieu dans le noyau
+- chaque codon stop apporte un acide aminé
+- l'ARNt reconnaît le codon par son acide aminé
+- l'ADN sert directement de matrice
 E: Le ribosome avance de codon en codon, de 5' vers 3'. L'ARNt reconnaît le codon par son anticodon (complémentaire). Les codons stop (UAA, UAG, UGA) ne correspondent à aucun ARNt : la chaîne est libérée.
 
 T: Longueur d'un gène et d'une protéine | P: 2
@@ -93,42 +94,42 @@ E: Un enfant sain (aa) prouve que les deux parents sont hétérozygotes (Aa). Aa
 
 T: Plasmide recombinant | P: 1
 Q: Un plasmide recombinant est :
-+ un plasmide dans lequel on a inséré un fragment d'ADN étranger (le gène d'intérêt)
++ un plasmide qui porte un gène étranger
 - un plasmide qui a perdu tous ses gènes
 - le chromosome principal de la bactérie
-- un ARN messager circulaire
+- un ARN messager de forme circulaire
 - un virus qui infecte les bactéries
 E: Le plasmide, petite molécule d'ADN circulaire, sert de vecteur. Ouvert par une enzyme de restriction, il reçoit le gène d'intérêt, puis la ligase referme le tout : on obtient de l'ADN recombinant.
 
 T: Galle du collet (transfert naturel de gènes) | P: 1.5 | CH: Génie génétique
 Q: Dans la galle du collet, les cellules végétales infectées par Agrobacterium tumefaciens :
-+ ont reçu l'ADN-T du plasmide Ti ; elles se multiplient et fabriquent des opines utilisées par la bactérie
-- fabriquent des opines pour détruire la bactérie
++ ont reçu un fragment du plasmide Ti
 - ont intégré le chromosome entier de la bactérie
-- se multiplient seulement tant que la bactérie reste présente
-- perdent leurs propres gènes, remplacés par ceux de la bactérie
-E: L'ADN-T s'intègre au génome de la plante : la cellule végétale est transformée. Elle se multiplie sans contrôle (tumeur), même sans la bactérie, et produit des opines, qui nourrissent Agrobacterium. C'est un transfert naturel de gènes.
+- ont perdu leurs gènes, remplacés par ceux de la bactérie
+- se multiplient seulement si la bactérie reste présente
+- fabriquent des opines pour détruire la bactérie
+E: Ce fragment, l'ADN-T, s'intègre au génome de la plante : la cellule végétale est transformée. Elle se multiplie sans contrôle (tumeur), même sans la bactérie, et produit des opines, qui nourrissent Agrobacterium. C'est un transfert naturel de gènes.
 
 T: Immunité humorale | P: 1.5
-Q: L'activation et la différenciation d'un lymphocyte B nécessitent :
-+ la reconnaissance de l'antigène par ses anticorps membranaires et des interleukines sécrétées par les LT4
-- uniquement la présence de l'antigène
-- un contact direct avec les LTc
-- la présentation de l'antigène par le CMH I aux LT8
-- la destruction préalable des macrophages
+Q: Pour s'activer complètement et donner des plasmocytes, un lymphocyte B a besoin de l'antigène et :
++ des interleukines sécrétées par les LT4
+- des perforines sécrétées par les LT8
+- de l'histamine libérée par les mastocytes
+- des anticorps sécrétés par les plasmocytes
+- du complément fabriqué par les hématies
 E: Le LB reconnaît l'antigène grâce à ses anticorps de membrane (BCR). Pour proliférer et se différencier en plasmocytes, il lui faut aussi les interleukines des LT4 activés. Sans LT4 (VIH), la réponse humorale s'effondre.
 
 T: Mémoire immunitaire | P: 1.5
-Q: Lors d'un second contact avec le même antigène, la réponse humorale :
-+ est plus rapide, plus intense et plus durable, grâce aux lymphocytes mémoire
-- est identique à la première
-- est plus lente que la première
-- ne produit plus d'anticorps
-- ne fait plus intervenir les LT4
-E: La première réponse laisse des LB et LT mémoire, plus nombreux et plus vite activables. Au second contact, les anticorps apparaissent plus tôt et en plus grande quantité. C'est le principe des rappels de vaccin.
+Q: Une personne a eu la rougeole à 5 ans. À 30 ans, elle rencontre encore le virus, mais ne tombe pas malade, parce que :
++ ses cellules mémoire réagissent très vite
+- ses phagocytes ont appris à reconnaître ce virus
+- ses mastocytes portent des IgE contre ce virus
+- les cellules d'un adulte résistent à ce virus
+- le sérum reçu à 5 ans la protège encore
+E: À 5 ans, la première réponse a laissé des lymphocytes B et T mémoire, qui vivent des dizaines d'années. Au second contact, ils se multiplient vite : le virus est éliminé avant l'apparition des symptômes. Les phagocytes, eux, n'ont pas de mémoire.
 
 ## Physique
-C: Un laser éclaire un fil fin de diamètre a = 0,12 mm, placé à D = 3 m d'un écran. La tache centrale de diffraction mesure L = 3 cm.
+X: Diffraction par un fil (Q15 à Q17) | Un laser éclaire un fil fin de diamètre a = 0,12 mm, placé à D = 3 m d'un écran. La tache centrale de diffraction mesure L = 3 cm.
 T: Diffraction (contexte) | P: 1.5
 Q: La longueur d'onde du laser vaut :
 + 600 nm
@@ -156,7 +157,9 @@ Q: On plonge tout le dispositif (fil de 0,12 mm, écran) dans de l'eau d'indice 
 - 2,5 cm
 E: Dans l'eau, λ' = λ/n (la fréquence ne change pas). L' = 2λ'D/a = L/n = 3 × 3/4 = 2,25 cm.
 
-C: Une voiture de masse m = 1 000 kg roule sur une route horizontale. Elle freine entre A et B : sa vitesse passe de v_A = 30 m/s à v_B = 10 m/s sur la distance AB = 100 m. La force de freinage f est constante (les autres frottements sont négligés).
+X: fin
+
+X: Freinage d'une voiture (Q18 à Q20) | Une voiture de masse m = 1 000 kg roule sur une route horizontale. Elle freine entre A et B : sa vitesse passe de v_A = 30 m/s à v_B = 10 m/s sur la distance AB = 100 m. La force de freinage f est constante (les autres frottements sont négligés).
 T: Mouvement rectiligne (contexte) | P: 1.5
 Q: La durée du freinage entre A et B vaut :
 + 5 s
@@ -184,53 +187,57 @@ Q: La valeur de la force de freinage vaut :
 - 2 000 N
 E: Sur l'horizontale, seule f agit dans la direction du mouvement (le poids et la réaction se compensent) : f = m·|a| = 1 000 × 4 = 4 000 N.
 
-C: L'iode 131 (¹³¹₅₃I, demi-vie physique 8 jours, émetteur β⁻) sert à traiter la thyroïde. Un patient reçoit une activité A₀ = 3 200 MBq. Sa période biologique (élimination par l'organisme) vaut 24 jours. On prend 2¹⁰ ≈ 10³.
+X: fin
+
+X: Iode 131 et thyroïde (Q21 à Q24) | L'iode 131 (¹³¹₅₃I, demi-vie physique 8 jours, émetteur β⁻) sert à traiter la thyroïde. Un patient reçoit une activité A₀ = 3 200 MBq. Sa période biologique (élimination par l'organisme) vaut 56 jours. On prend 2¹⁰ ≈ 10³.
 T: Radioactivité (contexte) | P: 1
-Q: Le noyau fils de l'iode 131 est :
-+ ¹³¹₅₄Xe
-- ¹³¹₅₂Te
-- ¹²⁷₅₁Sb
-- ¹³⁰₅₃I
-- ¹³¹₅₃I
-E: β⁻ : ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e. A se conserve, Z augmente de 1 (53 → 54, le xénon).
+Q: Pendant la désintégration β⁻, dans le noyau d'iode 131 :
++ un neutron se transforme en proton
+- un proton se transforme en neutron
+- un neutron est éjecté du noyau
+- un noyau d'hélium est éjecté
+- un électron du nuage est capturé
+E: n → p + e⁻ : le nombre de masse ne change pas (131) et Z augmente de 1. Le noyau fils est le xénon ¹³¹₅₄Xe. L'électron émis vient du noyau, pas du nuage électronique. Un proton qui devient neutron, c'est la radioactivité β⁺.
 
 T: Loi de décroissance | P: 1.5
 Q: Sans élimination biologique, l'activité tomberait à 100 MBq au bout de :
 + 40 jours
 - 32 jours
 - 5 jours
-- 24 jours
+- 56 jours
 - 80 jours
 E: 3 200/100 = 32 = 2⁵ : il faut 5 demi-vies, soit 5 × 8 = 40 jours.
 
 T: Période effective | P: 1.5
 Q: La période effective de l'iode 131 dans l'organisme du patient vaut :
-+ 6 jours
-- 16 jours
++ 7 jours
+- 4 jours
 - 32 jours
-- 3 jours
-- 12 jours
-E: 1/T_eff = 1/T_phys + 1/T_bio = 1/8 + 1/24 = 3/24 + 1/24 = 4/24 = 1/6, donc T_eff = 6 jours. On ne fait jamais la moyenne : T_eff est plus courte que les deux.
+- 48 jours
+- 64 jours
+E: 1/T_eff = 1/T_phys + 1/T_bio = 1/8 + 1/56 = 7/56 + 1/56 = 8/56 = 1/7, donc T_eff = 7 jours. On ne fait jamais la moyenne (32 jours) : T_eff est plus courte que les deux.
 
 T: Période effective | P: 2
 Q: Le nombre de noyaux d'iode 131 présents dans l'organisme est divisé par environ 1 000 au bout de :
-+ 60 jours
++ 70 jours
+- 7 jours
+- 35 jours
 - 80 jours
-- 240 jours
-- 30 jours
-- 6 jours
-E: 1 000 ≈ 2¹⁰ : il faut 10 périodes effectives, soit 10 × 6 = 60 jours. (80 jours si on oublie l'élimination biologique.)
+- 560 jours
+E: 1 000 ≈ 2¹⁰ : il faut 10 périodes effectives, soit 10 × 7 = 70 jours. (80 jours si on oublie l'élimination biologique.)
+
+X: fin
 
 T: Activité | P: 1.5
 Q: L'activité A d'un échantillon et le nombre N de noyaux radioactifs qu'il contient sont liés par :
-+ A = λ·N, avec λ = ln 2/t½
++ A = λ·N
 - A = N/λ
 - A = λ/N
 - A = N·t½
-- A = N·ln 2·t½
+- A = N/t½
 E: A = −dN/dt = λN. λ (en s⁻¹) = ln 2/t½, donc A = N·ln 2/t½. A en Bq (désintégrations par seconde).
 
-C: Un condensateur C = 100 µF, chargé sous E = 50 V, se décharge à partir de t = 0 dans un conducteur ohmique R = 2 kΩ. On prend e⁻¹ ≈ 0,37.
+X: Décharge d'un condensateur (Q26 à Q28) | Un condensateur C = 100 µF, chargé sous E = 50 V, se décharge à partir de t = 0 dans un conducteur ohmique R = 2 kΩ. On prend e⁻¹ ≈ 0,37.
 T: Décharge RC | P: 1
 Q: Pendant la décharge, la tension uC vérifie l'équation différentielle :
 + RC·duC/dt + uC = 0
@@ -258,6 +265,8 @@ Q: Juste après le début de la décharge, l'intensité du courant (en valeur ab
 - 40 mA et 0,125 J
 E: |i(0)| = E/R = 50/2 000 = 0,025 A = 25 mA. W = ½·C·E² = ½ × 10⁻⁴ × 2 500 = 0,125 J.
 
+X: fin
+
 ## Chimie
 T: Cinétique : transformations lentes et rapides | P: 1
 Q: Parmi ces transformations, laquelle est lente ?
@@ -270,21 +279,22 @@ E: Une transformation est lente quand on peut suivre son évolution à l'œil nu
 
 T: Facteurs cinétiques | P: 1
 Q: On fait subir une trempe à un prélèvement (on le verse dans de l'eau glacée). Le but est :
-+ de ralentir fortement la réaction, pour figer la composition au moment du prélèvement
-- d'accélérer la réaction
++ de ralentir fortement la réaction
+- d'accélérer fortement la réaction
 - de déplacer l'équilibre
 - de catalyser la réaction
 - d'augmenter le rendement
 E: Le froid et la dilution diminuent fortement la vitesse : la composition ne bouge presque plus pendant qu'on fait le dosage. C'est indispensable pour suivre une cinétique par prélèvements.
 
-T: Vitesse de réaction | P: 1.5
-Q: Pour une transformation à volume et température constants, la vitesse volumique de réaction :
-+ diminue en général au cours du temps, car la concentration des réactifs diminue
-- augmente constamment
-- reste constante
-- est maximale à l'état final
-- ne dépend que du catalyseur
-E: v = (1/V)·dx/dt est la pente de x(t) divisée par V. Les réactifs s'épuisent, donc la pente diminue et devient nulle à l'état final. La vitesse est maximale au début.
+T: Vitesse et coefficient | P: 1.5
+Q: Pour la réaction 2 A → B, la concentration de A passe de 0,50 à 0,20 mol/L en 10 min. La vitesse volumique moyenne de la réaction est :
++ 1,5·10⁻² mol·L⁻¹·min⁻¹
+- 3,0·10⁻² mol·L⁻¹·min⁻¹
+- 6,0·10⁻² mol·L⁻¹·min⁻¹
+- 2,0·10⁻² mol·L⁻¹·min⁻¹
+- 1,5·10⁻¹ mol·L⁻¹·min⁻¹
+E: [A] = [A]₀ − 2x/V, donc x/V = 0,30/2 = 0,15 mol/L en 10 min : v = 0,015 mol·L⁻¹·min⁻¹. Oublier le coefficient 2 donne 3,0·10⁻².
+V: (0.50-0.20)/2/10 = 0.015
 
 T: Taux d'avancement | P: 1.5
 Q: Pour une réaction d'avancement maximal x_max = 5 mmol, on mesure un avancement final x_f = 2 mmol. Le taux d'avancement final et la nature de la transformation sont :
@@ -297,21 +307,21 @@ E: τ = x_f / x_max = 2/5 = 0,4 < 1 : transformation limitée (équilibre chimiq
 
 T: Constante d'équilibre | P: 1
 Q: Une constante d'équilibre K très grande (K > 10⁴) signifie que :
-+ la réaction est pratiquement totale dans le sens direct
++ la réaction est presque totale
 - la réaction est très rapide
 - la réaction ne se fait presque pas
-- l'équilibre est atteint instantanément
-- le système évolue toujours dans le sens inverse
+- l'équilibre est atteint tout de suite
+- le système évolue dans le sens inverse
 E: Si K est très grand, à l'équilibre les produits l'emportent largement : la réaction est quasi totale. K ne dit rien de la vitesse (cinétique).
 
 T: Constante d'acidité | P: 2
-Q: Une solution d'acide méthanoïque HCOOH de concentration C = 1,0·10⁻¹ mol/L a un pH de 2,4. On néglige la quantité d'acide dissocié devant C. Le pKa du couple HCOOH/HCOO⁻ vaut environ :
-+ 3,8
-- 2,4
-- 4,8
-- 1,4
-- 7,4
-E: [H₃O⁺] = [HCOO⁻] = 10⁻²·⁴ et [HCOOH] ≈ C = 10⁻¹. Ka = (10⁻²·⁴)²/10⁻¹ = 10⁻⁴·⁸/10⁻¹ = 10⁻³·⁸, donc pKa = 3,8.
+Q: Une solution d'acide fluorhydrique HF de concentration C = 1,0·10⁻¹ mol/L a un pH de 2,1. On néglige la quantité d'acide dissocié devant C. Le pKa du couple HF/F⁻ vaut environ :
++ 3,2
+- 1,1
+- 2,1
+- 4,2
+- 5,2
+E: [H₃O⁺] = [F⁻] = 10^(−2,1) et [HF] ≈ C = 10⁻¹. Ka = (10^(−2,1))²/10⁻¹ = 10^(−4,2)/10⁻¹ = 10^(−3,2), donc pKa = 3,2. Oublier de diviser par C donne 4,2.
 
 T: Dosage acide-base | P: 2
 Q: On dose 20 mL d'acide éthanoïque par de la soude à 0,1 mol/L. L'équivalence est obtenue pour V_E = 10 mL et le pH vaut 4,8 après ajout de 5 mL de soude. Alors :
@@ -333,47 +343,47 @@ E: Chaîne principale de 3 carbones avec le carbone 1 dans –COOH (propanoïque
 
 T: Chlorure d'acyle | P: 1.5
 Q: Pour préparer un ester avec un rendement proche de 100 %, on remplace l'acide carboxylique par :
-+ son chlorure d'acyle (ou son anhydride) : la réaction avec l'alcool est alors rapide et totale
++ son chlorure d'acyle
 - l'ester lui-même
-- de l'eau
+- un alcool tertiaire
 - un autre acide carboxylique
 - de l'acide sulfurique seul
-E: Acide + alcool : lent et limité (67 % pour un alcool primaire). Chlorure d'acyle R–COCl + alcool → ester + HCl : rapide et totale. L'acide sulfurique n'est qu'un catalyseur : il accélère, mais n'augmente pas le rendement.
+E: Acide + alcool : lent et limité (67 % pour un alcool primaire). Chlorure d'acyle R–COCl + alcool → ester + HCl : rapide et totale (l'anhydride d'acide convient aussi). L'acide sulfurique n'est qu'un catalyseur : il accélère, mais n'augmente pas le rendement.
 
 T: Hydrolyse et saponification | P: 1.5
-Q: La saponification d'un ester par la soude :
-+ est totale, et donne un ion carboxylate et un alcool
-- est lente et limitée
-- donne un acide carboxylique et de l'eau
-- est l'inverse de l'estérification et a le même rendement
-- ne se fait qu'en présence d'acide sulfurique
-E: Ester + HO⁻ → R–COO⁻ + R'–OH. L'ion carboxylate ne réagit pas avec l'alcool : la réaction est totale (on chauffe pour l'accélérer). C'est ainsi qu'on fabrique le savon.
+Q: Après la saponification d'un ester, on ajoute un acide fort au mélange. L'ion carboxylate R–COO⁻ :
++ se transforme en acide R–COOH
+- réagit avec l'alcool et redonne l'ester
+- se transforme en anhydride d'acide
+- est oxydé en dioxyde de carbone
+- reste en solution sans réagir
+E: R–COO⁻ est la base conjuguée de l'acide carboxylique : R–COO⁻ + H₃O⁺ → R–COOH + H₂O. On récupère ainsi l'acide, souvent solide et peu soluble, qu'on sépare par filtration. La saponification est totale : l'ion carboxylate ne réagit pas avec l'alcool.
 
 T: Thermochimie | P: 1.5
 Q: Une réaction endothermique (ΔH > 0) qui s'accompagne d'une diminution d'entropie (ΔS < 0) est :
-+ non spontanée, quelle que soit la température
-- toujours spontanée
-- spontanée seulement à haute température
-- spontanée seulement à basse température
-- spontanée seulement à 298 K
++ non spontanée, à toute température
+- spontanée, à toute température
+- spontanée à haute température seulement
+- spontanée à basse température seulement
+- spontanée à 298 K seulement
 E: ΔG = ΔH − TΔS. ΔH > 0 et −TΔS > 0 : ΔG > 0 pour toute T. La réaction n'est jamais spontanée. (Question tombée en 2026.)
 
-T: Électrolyse | P: 1
-Q: L'électrolyse est une transformation :
-+ forcée, imposée par un générateur, qui se fait dans le sens inverse de l'évolution spontanée
-- spontanée
-- qui produit de l'énergie électrique
-- qui se fait sans échange d'électrons
-- identique au fonctionnement d'une pile
-E: Dans une pile, la réaction spontanée fournit de l'énergie électrique. Dans une électrolyse, le générateur fournit l'énergie pour forcer la réaction inverse (Qr s'éloigne de K).
+T: Pile et électrolyse | P: 1
+Q: Du point de vue de l'énergie, une électrolyse fait l'inverse d'une pile. Elle transforme :
++ de l'énergie électrique en énergie chimique
+- de l'énergie chimique en énergie électrique
+- de l'énergie chimique en énergie nucléaire
+- de l'énergie lumineuse en énergie chimique
+- de l'énergie mécanique en énergie électrique
+E: Dans une pile, la réaction spontanée fournit du courant. Dans une électrolyse, le générateur fournit de l'énergie électrique pour forcer la réaction. Cette énergie est stockée sous forme chimique, par exemple dans une batterie en charge.
 
 T: Électrolyse (électrodes) | P: 1.5
 Q: On électrolyse une solution de nitrate de plomb Pb(NO₃)₂. Du plomb se dépose sur l'électrode (A) et du dioxygène se dégage sur l'électrode (B). Alors :
-+ (A) est la cathode, reliée au pôle − du générateur, où les ions Pb²⁺ sont réduits
-- (A) est l'anode, où les ions Pb²⁺ sont oxydés
-- (B) est la cathode, où l'eau est réduite
++ (A) est la cathode : Pb²⁺ y est réduit
+- (A) est l'anode : Pb²⁺ y est oxydé
+- (B) est la cathode : l'eau y est réduite
 - (A) est reliée au pôle + du générateur
-- les électrons traversent la solution de (A) vers (B)
+- les électrons traversent la solution
 E: Pb²⁺ + 2e⁻ → Pb est une réduction : (A) est la cathode, reliée au pôle −. En (B), anode reliée au pôle +, l'eau est oxydée : 2 H₂O → O₂ + 4 H⁺ + 4 e⁻. Dans la solution, ce sont les ions qui se déplacent, pas les électrons.
 
 T: Électrolyse | P: 2
@@ -468,22 +478,22 @@ Q: L'équation 4^(x − x²) = 1/16 a pour ensemble de solutions :
 E: 1/16 = 4⁻², donc x − x² = −2, soit x² − x − 2 = 0 : (x + 1)(x − 2) = 0, d'où x = −1 ou x = 2.
 
 T: Puissance d'un complexe | P: 1.5
-Q: Le nombre ((1 + i)/(1 − i))²⁰²⁷ vaut :
-+ −i
-- i
+Q: Le nombre ((1 − i)/(1 + i))²⁰²⁶ vaut :
++ −1
 - 1
-- −1
-- 2²⁰²⁷
-E: (1 + i)/(1 − i) = (1 + i)²/((1 − i)(1 + i)) = 2i/2 = i. 2027 = 4 × 506 + 3, donc i²⁰²⁷ = i³ = −i.
+- i
+- −i
+- 2²⁰²⁶
+E: (1 − i)/(1 + i) = (1 − i)²/((1 + i)(1 − i)) = −2i/2 = −i. Ensuite (−i)² = −1 et 2026 = 2 × 1013, donc (−i)²⁰²⁶ = (−1)¹⁰¹³ = −1.
 
 T: Complexes et géométrie | P: 2
-Q: Les points A, B, C ont pour affixes a = 1 + i, b = 3 + i et c = 1 + 3i. Le triangle ABC est :
-+ rectangle et isocèle en A
-- équilatéral
-- rectangle en B
-- isocèle en B, sans angle droit
-- aplati (A, B et C sont alignés)
-E: (c − a)/(b − a) = 2i/2 = i = e^(iπ/2) : AC = AB (module 1) et (AB, AC) = π/2 (argument). Le triangle est rectangle isocèle en A.
+Q: Les points O, A et B ont pour affixes 0, 2 et 1 + i√3. Le triangle OAB est :
++ équilatéral
+- rectangle en O
+- rectangle isocèle en A
+- isocèle en O, mais pas équilatéral
+- aplati (O, A et B sont alignés)
+E: b/a = (1 + i√3)/2 = e^(iπ/3) : OB = OA et l'angle (OA, OB) vaut π/3, donc le triangle est équilatéral. On vérifie : AB = |−1 + i√3| = 2 = OA.
 
 T: Suite auxiliaire | P: 2
 Q: On pose u₀ = e⁵ et uₙ₊₁ = e²·√uₙ. On admet que la suite vₙ = ln(uₙ) − 4 est géométrique. La limite de (uₙ) est :
@@ -504,10 +514,10 @@ Q: On lance 3 fois une pièce équilibrée. La probabilité d'obtenir au moins u
 E: L'événement contraire est « trois fois face », de probabilité (1/2)³ = 1/8 (lancers indépendants). P = 1 − 1/8 = 7/8.
 
 T: Dénombrement (permutations) | P: 1
-Q: Le nombre de façons d'asseoir 5 élèves sur 5 chaises alignées est :
-+ 120
-- 25
-- 5
-- 3 125
-- 60
-E: Ce sont les permutations de 5 éléments : 5! = 5 × 4 × 3 × 2 × 1 = 120. 3 125 = 5⁵ autoriserait plusieurs élèves sur la même chaise.
+Q: Le nombre de façons d'asseoir 4 élèves sur 6 chaises alignées (une chaise par élève) est :
++ 360
+- 15
+- 24
+- 720
+- 1 296
+E: Les élèves sont différents : l'ordre compte. Le premier a 6 choix, puis 5, 4 et 3 : 6 × 5 × 4 × 3 = 360. 15 = C(6,4) compte seulement les groupes de 4 chaises ; 6⁴ = 1 296 permet à deux élèves de prendre la même chaise.

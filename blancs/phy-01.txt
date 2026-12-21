@@ -1,0 +1,180 @@
+TITRE: Physique 1 — Ondes mécaniques et lumineuses
+DUREE: 40
+## Physique
+T: Définition d'une onde mécanique | P: 1 | N: P01 | NV: 1 | TY: cours
+Q: Une onde mécanique progressive transporte :
++ de l'énergie, sans transport de matière
+- de la matière, sans transport d'énergie
+- de la matière et de l'énergie
+- de l'énergie, seulement dans le vide
+- ni matière ni énergie
+E: Les points du milieu vibrent autour de leur position puis y reviennent : seule l'énergie se propage. Une onde mécanique a besoin d'un milieu matériel, elle ne se propage pas dans le vide.
+T: Onde longitudinale | P: 1 | N: P01 | NV: 1 | TY: cours
+Q: Le son dans l'air est une onde longitudinale parce que les couches d'air vibrent :
++ dans la direction de propagation
+- perpendiculairement à la propagation
+- toujours dans la direction verticale
+- en tournant autour de la source
+- avec une amplitude constante
+E: Longitudinale : vibration parallèle à la propagation (son, ressort comprimé). Transversale : vibration perpendiculaire (corde, surface de l'eau).
+T: Célérité le long d'une corde | P: 1.5 | N: P01 | NV: 2 | TY: piège
+Q: On secoue l'extrémité d'une corde tendue avec une amplitude deux fois plus grande, sans rien changer d'autre. La célérité de l'onde :
++ ne change pas
+- est multipliée par 2
+- est divisée par 2
+- est multipliée par 4
+- est multipliée par $\sqrt{2}$
+E: Dans un milieu donné, la célérité dépend du milieu (tension et masse par unité de longueur de la corde), pas de l'amplitude.
+T: Relation entre deux points | P: 1.5 | N: P02 | NV: 2 | TY: application
+Q: Une onde se propage à 4 m/s d'une source S vers un point M situé à 1,2 m. On a :
++ $y_M(t) = y_S(t - 0,3)$
+- $y_M(t) = y_S(t + 0,3)$
+- $y_M(t) = y_S(t - 3,3)$
+- $y_M(t) = y_S(t - 4,8)$
+- $y_M(t) = 0,3 × y_S(t)$
+E: Retard : τ = SM/v = 1,2/4 = 0,3 s. M refait au temps t ce que S faisait 0,3 s plus tôt.
+V: 1.2/4 = 0.3
+T: Éclair et tonnerre | P: 1 | N: P02 | NV: 1 | TY: application
+Q: On entend le tonnerre 5 s après avoir vu l'éclair. La vitesse du son dans l'air est de 340 m/s. L'orage est à environ :
++ 1,7 km
+- 68 m
+- 0,85 km
+- 3,4 km
+- 17 km
+E: La lumière arrive presque tout de suite. d = v·τ = 340 × 5 = 1 700 m.
+V: 340*5 = 1700
+T: Échographie | P: 2 | N: P02 | NV: 3 | TY: piège
+Q: Une sonde d'échographie envoie des ultrasons vers un os et reçoit l'écho 40 µs plus tard. Les ultrasons vont à 1 500 m/s dans le corps. L'os est à une profondeur de :
++ 3 cm
+- 6 cm
+- 1,5 cm
+- 3 mm
+- 30 cm
+E: Pendant 40 µs, les ultrasons font l'aller et le retour : 2d = 1 500 × 40 × 10⁻⁶ = 0,06 m = 6 cm, donc d = 3 cm.
+V: 1500*40e-6/2 = 0.03
+X: Exercice 1 (Q7 et Q8) | Un claquement est produit devant deux microphones M₁ et M₂ alignés avec la source et distants de 1,70 m. L'écran montre les deux signaux.
+F: deux-micros
+T: Retard lu sur l'écran | P: 1.5 | N: P02 | NV: 2 | TY: document
+Q: Le retard du signal de M₂ sur celui de M₁ est :
++ 5 ms
+- 2 ms
+- 2,5 ms
+- 7 ms
+- 10 ms
+E: Le second signal commence 2,5 divisions après le premier : 2,5 × 2 ms = 5 ms.
+V: 2.5*2 = 5
+T: Célérité du son | P: 1.5 | N: P02 | NV: 2 | TY: application
+Q: La célérité du son obtenue avec cette mesure est :
++ 340 m/s
+- 170 m/s
+- 680 m/s
+- 294 m/s
+- 8,5 m/s
+E: v = d/τ = 1,70/(5 × 10⁻³) = 340 m/s.
+V: 1.70/5e-3 = 340
+X: fin
+T: Longueur d'onde | P: 1 | N: P03 | NV: 1 | TY: application
+Q: Une onde sinusoïdale de fréquence 50 Hz se propage à 10 m/s. Sa longueur d'onde est :
++ 20 cm
+- 5 m
+- 50 cm
+- 2 cm
+- 500 m
+E: λ = v·T = v/f = 10/50 = 0,20 m = 20 cm.
+V: 10/50 = 0.2
+F: corde
+T: Lire une longueur d'onde | P: 1.5 | N: P03 | NV: 2 | TY: document
+Q: Cette corde est parcourue par une onde de fréquence 25 Hz. La célérité de l'onde est :
++ 10 m/s
+- 1,6 m/s
+- 5 m/s
+- 20 m/s
+- 62,5 m/s
+E: La distance entre deux crêtes voisines est la longueur d'onde : λ = 40 cm. v = λ·f = 0,40 × 25 = 10 m/s.
+V: 0.40*25 = 10
+T: Condition de diffraction | P: 1.5 | N: P04 | NV: 2 | TY: raisonnement
+Q: Des vagues de longueur d'onde 2 m arrivent devant l'entrée d'un port. La diffraction est la plus nette si l'ouverture mesure :
++ 1 m
+- 10 m
+- 20 m
+- 50 m
+- 200 m
+E: Une onde mécanique est nettement diffractée quand l'ouverture est inférieure ou égale à la longueur d'onde : a ≤ λ. Plus l'ouverture est grande devant λ, moins on voit la diffraction.
+T: Propriétés de l'onde diffractée | P: 1.5 | N: P04 | NV: 2 | TY: cours
+Q: Par rapport à l'onde incidente, une onde diffractée par une ouverture a :
++ la même fréquence et la même longueur d'onde
+- la même fréquence et une longueur d'onde plus petite
+- une fréquence plus grande et la même longueur d'onde
+- une fréquence et une célérité plus petites
+- la même fréquence et une célérité plus grande
+E: Le milieu est le même, donc v, f et λ ne changent pas. Seules la direction de propagation et l'amplitude changent.
+T: Milieu dispersif | P: 1 | N: P04 | NV: 1 | TY: cours
+Q: Un milieu est dispersif si la célérité de l'onde y dépend :
++ de sa fréquence
+- de son amplitude
+- de la distance parcourue
+- de la durée du mouvement
+- de la position de la source
+E: L'air n'est pas dispersif pour le son. Le verre est dispersif pour la lumière : l'indice dépend de la couleur, donc le prisme sépare les couleurs.
+T: Fréquence d'une radiation | P: 1.5 | N: P05 | NV: 2 | TY: application
+Q: Une lumière a une longueur d'onde de 500 nm dans le vide (c = 3 × 10⁸ m/s). Sa fréquence est :
++ 6 × 10¹⁴ Hz
+- 6 × 10¹¹ Hz
+- 1,5 × 10¹⁴ Hz
+- 1,7 × 10⁻¹⁵ Hz
+- 1,5 × 10² Hz
+E: ν = c/λ = 3 × 10⁸ / (5 × 10⁻⁷) = 6 × 10¹⁴ Hz. Le piège est d'oublier que 1 nm = 10⁻⁹ m.
+V: 3e8/500e-9 = 6e14
+T: Couleurs et longueurs d'onde | P: 1 | N: P05 | NV: 1 | TY: cours
+Q: Une radiation de longueur d'onde 650 nm dans le vide est :
++ rouge
+- violette
+- bleue
+- infrarouge
+- ultraviolette
+E: Le visible va de 400 nm environ (violet) à 800 nm environ (rouge). En dessous de 400 nm : ultraviolet. Au-dessus de 800 nm : infrarouge.
+T: Indice d'un milieu | P: 1.5 | N: P06 | NV: 2 | TY: piège
+Q: La lumière se propage à 2,25 × 10⁸ m/s dans l'eau et à 3,00 × 10⁸ m/s dans le vide. L'indice de l'eau est proche de :
++ 1,33
+- 0,75
+- 1,50
+- 2,25
+- 6,75
+E: n = c/v = 3,00/2,25 = 1,33. L'indice n'a pas d'unité et il est toujours supérieur ou égal à 1 : la lumière va moins vite dans la matière que dans le vide. 0,75 est le rapport inversé.
+V: round(3.00/2.25, 2) = 1.33
+T: Indice et dispersion | P: 2 | N: P06 | NV: 3 | TY: raisonnement
+Q: Dans un verre, l'indice vaut 1,51 pour le rouge et 1,53 pour le violet. Dans ce verre, la lumière violette :
++ va moins vite que la rouge et est plus déviée
+- va plus vite que la rouge et est plus déviée
+- va moins vite que la rouge et est moins déviée
+- va plus vite que la rouge et est moins déviée
+- va à la même vitesse que la rouge
+E: v = c/n : plus l'indice est grand, plus la vitesse est petite et plus la déviation par le prisme est grande. Le violet est donc le plus dévié.
+F: diffraction
+T: Distance entre la fente et l'écran | P: 1.5 | N: P07 | NV: 2 | TY: application
+Q: Un laser de longueur d'onde 500 nm éclaire une fente de largeur 0,10 mm. Sur l'écran, la tache centrale mesure 2,0 cm. La distance entre la fente et l'écran est :
++ 2,0 m
+- 1,0 m
+- 4,0 m
+- 0,20 m
+- 20 m
+E: L = 2λD/a, donc D = L·a/(2λ) = 0,020 × 10⁻⁴/(2 × 500 × 10⁻⁹) = 2,0 m. Oublier le facteur 2 donne 4,0 m.
+V: 0.020*1e-4/(2*500e-9) = 2.0
+T: Changer la fente et l'écran | P: 2 | N: P07 | NV: 3 | TY: raisonnement
+Q: Dans une expérience de diffraction par une fente, on double la largeur a de la fente et on double la distance D entre la fente et l'écran. La largeur de la tache centrale :
++ ne change pas
+- est multipliée par 2
+- est multipliée par 4
+- est divisée par 2
+- est divisée par 4
+E: L = 2λD/a : si D et a doublent tous les deux, leur rapport reste le même. L'angle θ = λ/a, lui, est divisé par 2.
+F: L-et-1-sur-a
+T: Exploiter une droite | P: 2 | N: P07 | NV: 3 | TY: document
+Q: On mesure L pour plusieurs fentes, avec un écran placé à D = 2,0 m. D'après la droite obtenue, la longueur d'onde de la lumière est :
++ 600 nm
+- 300 nm
+- 480 nm
+- 650 nm
+- 1 200 nm
+E: L = 2λD × (1/a) : la pente vaut 2λD. Pente = 2,4 × 10⁻² / 10⁴ = 2,4 × 10⁻⁶ m². λ = 2,4 × 10⁻⁶ / (2 × 2) = 6 × 10⁻⁷ m.
+V: 2.4e-2/1e4/(2*2) = 6e-7

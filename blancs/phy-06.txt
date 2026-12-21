@@ -1,0 +1,184 @@
+TITRE: Physique 6 — Projectile, oscillateur à ressort, énergies
+DUREE: 40
+## Physique
+T: Accélération d'un projectile | P: 1 | N: P33 | NV: 1 | TY: piège
+Q: Une balle est lancée en oblique dans l'air, dont on néglige l'action. Au sommet de sa trajectoire, son accélération est :
++ verticale, vers le bas, de valeur g
+- nulle, comme sa vitesse verticale
+- horizontale, dans le sens du mouvement
+- verticale, vers le haut, de valeur g
+- tangente à la trajectoire, de valeur g
+E: Pendant tout le vol, la seule force est le poids : l'accélération est toujours le vecteur g, même au sommet.
+X: Exercice 1 (Q2 à Q6) | Un ballon est lancé depuis le sol, au point O, avec une vitesse v₀ = 20 m/s faisant un angle α = 30° avec l'horizontale. On néglige l'air. (Schéma sans échelle.)
+On donne : g = 10 m/s² ; sin 30° = 0,5 ; cos 30° ≈ 0,87 ; sin 60° ≈ 0,87 ; 0,87 × 20 = 17,4.
+F: projectile
+T: Équations horaires | P: 1.5 | N: P33 | NV: 2 | TY: application
+Q: Avec l'axe Oy dirigé vers le haut, l'équation horaire de y est (en mètres) :
++ $y = -5t^{2} + 10t$
+- $y = 5t^{2} + 10t$
+- $y = -10t^{2} + 20t$
+- $y = -5t^{2} + 17,4t$
+- $y = -5t^{2} + 20t$
+E: a_y = –g = –10, v_y = –10t + v₀·sin α = –10t + 10, donc y = –5t² + 10t.
+V: 20*0.5 = 10
+T: Flèche | P: 1.5 | N: P33 | NV: 2 | TY: application
+Q: La hauteur maximale (flèche) atteinte par le ballon est :
++ 5 m
+- 10 m
+- 15 m
+- 17,4 m
+- 20 m
+E: Au sommet v_y = 0 : t = 1 s, et y = –5 + 10 = 5 m. Formule : h = v₀²·sin²α/(2g) = 400 × 0,25/20 = 5 m.
+V: 400*0.25/20 = 5
+T: Portée | P: 2 | N: P33 | NV: 2 | TY: application
+Q: La portée OP est proche de :
++ 35 m
+- 17 m
+- 20 m
+- 40 m
+- 70 m
+E: Le ballon retombe au bout de 2 s (deux fois la durée de la montée). x = v₀·cos α·t = 17,4 × 2 = 35 m. Formule : v₀²·sin(2α)/g = 400 × 0,87/10.
+V: 400*0.87/10 ~ 34.8
+T: Vitesse au sommet | P: 2 | N: P33 | NV: 3 | TY: piège
+Q: Au sommet S de la trajectoire, la vitesse du ballon vaut :
++ 17,4 m/s
+- 0 m/s
+- 7,4 m/s
+- 10 m/s
+- 20 m/s
+E: Seule la composante verticale s'annule au sommet. La composante horizontale est constante : v = v₀·cos α = 17,4 m/s. La vitesse est minimale au sommet, mais pas nulle.
+V: 20*0.87 = 17.4
+T: Changer l'angle de tir | P: 2 | N: P33 | NV: 3 | TY: raisonnement
+Q: Avec la même vitesse v₀, on obtient la même portée OP en lançant le ballon avec un angle de :
++ 60°
+- 15°
+- 45°
+- 75°
+- 90°
+E: La portée dépend de sin(2α), et sin(2 × 60°) = sin 120° = sin 60°. Deux angles complémentaires donnent la même portée. À 45°, la portée est maximale.
+V: sin(radians(120)) = sin(radians(60))
+X: fin
+T: Lancer horizontal | P: 1.5 | N: P33 | NV: 2 | TY: piège
+Q: Deux billes partent en même temps de la même hauteur : la bille 1 est lâchée, la bille 2 est lancée horizontalement. On néglige l'air. Au niveau du sol :
++ elles arrivent en même temps, la bille 2 est plus rapide
+- elles arrivent en même temps, avec la même vitesse
+- la bille 1 arrive la première, la bille 2 est plus rapide
+- la bille 2 arrive la première, elle est aussi plus rapide
+- la bille 1 arrive la première, avec la même vitesse
+E: Le mouvement vertical est le même pour les deux (vitesse verticale nulle au départ, accélération g) : même durée. La bille 2 a en plus une vitesse horizontale.
+T: Distance d'un lancer horizontal | P: 2 | N: P33 | NV: 3 | TY: application
+Q: Du haut d'une falaise de 45 m, on lance une pierre horizontalement à 12 m/s (g = 10 m/s²). Elle touche l'eau à une distance horizontale du pied de la falaise égale à :
++ 36 m
+- 54 m
+- 60 m
+- 108 m
+- 540 m
+E: Durée de chute : t = √(2 × 45/10) = 3 s. Distance horizontale : 12 × 3 = 36 m.
+V: 12*sqrt(2*45/10) = 36
+T: Force exercée par un ressort | P: 1 | N: P34 | NV: 1 | TY: cours
+Q: Un solide est accroché à un ressort horizontal. Quand il oscille, la force exercée par le ressort sur le solide est toujours :
++ dirigée vers la position d'équilibre
+- dirigée dans le sens du mouvement
+- dirigée dans le sens opposé au mouvement
+- maximale au passage par l'équilibre
+- constante en valeur
+E: Force de rappel : F = –K·x. Elle ramène le solide vers la position d'équilibre. Elle est nulle à l'équilibre (x = 0) et maximale quand |x| = X_m.
+X: Exercice 2 (Q10 à Q14) | Un solide de masse m = 0,20 kg, accroché à un ressort horizontal de raideur K, oscille sans frottement. La courbe donne son abscisse x(t).
+On prend π² = 10.
+F: ressort-x-t
+T: Équation horaire sur la courbe | P: 2 | N: P34 | NV: 2 | TY: document
+Q: L'équation du mouvement est (x en cm, t en s) :
++ $x = 4cos(5πt)$
+- $x = 4cos(2,5πt)$
+- $x = 4cos(5πt + π)$
+- $x = 8cos(5πt)$
+- $x = 4cos(0,4πt)$
+E: Amplitude 4 cm. T₀ = 0,4 s, donc 2π/T₀ = 5π rad/s. À t = 0, x = +4 cm : cos φ = 1, φ = 0.
+V: 2/0.4 = 5
+T: Raideur du ressort | P: 2 | N: P34 | NV: 2 | TY: application
+Q: La raideur K du ressort est :
++ 50 N/m
+- 5 N/m
+- 12,5 N/m
+- 20 N/m
+- 80 N/m
+E: K = m·(2π/T₀)² = 0,20 × (5π)² = 0,20 × 25 × 10 = 50 N/m.
+V: 0.2*25*10 = 50
+T: Vitesse maximale | P: 1.5 | N: P34 | NV: 2 | TY: application
+Q: La vitesse maximale du solide est proche de :
++ 0,63 m/s
+- 0,10 m/s
+- 0,20 m/s
+- 6,3 m/s
+- 63 m/s
+E: v_max = X_m·(2π/T₀) = 0,04 × 5 × 3,14 = 0,63 m/s, au passage par l'équilibre. Avec l'amplitude en cm, on trouve 63 cm/s, pas 63 m/s.
+V: 0.04*5*pi ~ 0.628
+T: Énergie mécanique | P: 1.5 | N: P35 | NV: 2 | TY: application
+Q: L'énergie mécanique de cet oscillateur est :
++ 40 mJ
+- 20 mJ
+- 80 mJ
+- 1 J
+- 400 J
+E: Quand x = X_m, la vitesse est nulle : E = ½·K·X_m² = ½ × 50 × (0,04)² = 0,04 J.
+V: 0.5*50*0.04**2 = 0.04
+T: Partage de l'énergie | P: 2 | N: P35 | NV: 3 | TY: raisonnement
+Q: Quand le solide passe par x = 2 cm, son énergie cinétique est :
++ 30 mJ
+- 10 mJ
+- 20 mJ
+- 25 mJ
+- 40 mJ
+E: E_p = ½ × 50 × (0,02)² = 10 mJ : à la moitié de l'amplitude, l'énergie potentielle est le quart du total. E_c = 40 – 10 = 30 mJ.
+V: 0.04-0.5*50*0.02**2 = 0.03
+X: fin
+T: Période et masse | P: 2 | N: P34 | NV: 2 | TY: raisonnement
+Q: On remplace le solide d'un oscillateur à ressort par un solide 4 fois plus lourd, et on double l'amplitude. La période propre est :
++ multipliée par 2
+- inchangée
+- multipliée par 4
+- multipliée par 8
+- divisée par 2
+E: T₀ = 2π√(m/K) : la période est multipliée par √4 = 2. Elle ne dépend pas de l'amplitude.
+V: sqrt(4) = 2
+T: Travail de la force du ressort | P: 2 | N: P35 | NV: 3 | TY: raisonnement
+Q: Le solide s'éloigne de la position d'équilibre (x = 0) jusqu'à x = X_m. Le travail de la force exercée par le ressort est :
++ $-\frac{1}{2}KX_{m}^{2}$
+- $+\frac{1}{2}KX_{m}^{2}$
+- $-KX_{m}^{2}$
+- $-KX_{m}$
+- 0
+E: W = ½·K·(x₁² – x₂²) = 0 – ½·K·X_m² : travail résistant, car la force s'oppose au déplacement. L'énergie potentielle élastique augmente d'autant.
+T: Accélération du solide | P: 1.5 | N: P34 | NV: 2 | TY: piège
+Q: Pour un solide relié à un ressort et qui oscille sans frottement, la valeur de l'accélération est maximale :
++ quand la vitesse est nulle
+- quand la vitesse est maximale
+- quand l'abscisse est nulle
+- quand l'énergie cinétique est maximale
+- à tout instant, car elle est constante
+E: a = –(K/m)·x : la valeur est maximale pour |x| = X_m, là où le solide s'arrête avant de repartir. Au passage par l'équilibre, a = 0 et v est maximale.
+T: Amortissement | P: 1.5 | N: P36 | NV: 2 | TY: cours
+Q: Un oscillateur est soumis à un frottement fluide FAIBLE. Par rapport aux oscillations sans frottement :
++ l'amplitude diminue, la période reste presque la même
+- l'amplitude diminue, la période devient deux fois plus petite
+- l'amplitude reste la même, la période augmente beaucoup
+- l'amplitude et l'énergie mécanique restent les mêmes
+- l'amplitude augmente, la période reste presque la même
+E: Régime pseudo-périodique : l'énergie mécanique diminue, l'amplitude aussi. La pseudo-période est voisine de la période propre. Si l'amortissement est très fort, le mouvement devient apériodique.
+T: Résonance | P: 1.5 | N: P36 | NV: 2 | TY: cours
+Q: Un excitateur impose des oscillations à un résonateur peu amorti. L'amplitude du résonateur est maximale quand la fréquence de l'excitateur est :
++ voisine de la fréquence propre du résonateur
+- la plus grande possible
+- la plus petite possible
+- le double de la fréquence propre du résonateur
+- la moitié de la fréquence propre du résonateur
+E: C'est la résonance. Si l'amortissement augmente, l'amplitude à la résonance diminue et le pic s'élargit (résonance floue).
+T: Fréquence de résonance | P: 2 | N: P36,P34 | NV: 3 | TY: application
+Q: Une machine de masse 100 kg est posée sur des ressorts de raideur totale 4 × 10⁴ N/m. Son moteur la fait vibrer. Pour éviter la résonance, il faut éviter une fréquence proche de :
++ 3,2 Hz
+- 0,3 Hz
+- 6,3 Hz
+- 20 Hz
+- 400 Hz
+E: f₀ = (1/2π)·√(K/m) = √400/(2 × 3,14) = 20/6,28 = 3,2 Hz. 20 est la pulsation en rad/s, pas la fréquence.
+V: sqrt(4e4/100)/(2*pi) ~ 3.18

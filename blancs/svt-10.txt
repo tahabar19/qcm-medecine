@@ -1,0 +1,175 @@
+TITRE: SVT 10 — Immunologie : le soi, l'immunité naturelle, les anticorps
+DUREE: 40
+## SVT
+T: Soi modifié | P: 1 | N: S46 | NV: 1 | TY: cours
+Q: Un exemple de « soi modifié » est :
++ une cellule de l'organisme infectée par un virus
+- une bactérie entrée par une blessure
+- un globule rouge normal du même groupe
+- un pollen déposé sur le nez
+- une toxine produite par une bactérie
+E: Soi modifié : cellule de l'organisme qui présente des peptides anormaux (cellule infectée ou cancéreuse). Bactérie, toxine et pollen sont du non-soi.
+T: Caractéristiques du CMH | P: 1.5 | N: S44 | NV: 2 | TY: piège
+Q: À propos des gènes du CMH (HLA) humain :
++ ils sont polyalléliques et leurs allèles sont codominants
+- ils sont portés par deux chromosomes sexuels différents
+- ils n'existent que sous deux allèles, un dominant et un récessif
+- ils sont exprimés par les hématies et pas par les cellules nucléées
+- ils sont identiques chez tous les individus d'une population
+E: Plusieurs gènes proches sur le chromosome 6, chacun avec de très nombreux allèles, tous exprimés. C'est pourquoi deux personnes ont très rarement le même CMH, sauf les vrais jumeaux.
+T: Compatibilité entre frères et sœurs | P: 2 | N: S44,S57 | NV: 3 | TY: raisonnement
+Q: Les gènes du CMH se transmettent en bloc, sans crossing-over. Le père a les blocs a et b, la mère les blocs c et d. La probabilité que deux de leurs enfants aient le même CMH est :
++ 1/4
+- 1/2
+- 1/8
+- 1/16
+- 3/4
+E: Enfants possibles : ac, ad, bc, bd, chacun 1/4. Quel que soit le CMH du premier enfant, le second a 1 chance sur 4 d'avoir le même. C'est pourquoi on cherche d'abord un donneur parmi les frères et sœurs.
+T: CMH de classe II | P: 1.5 | N: S44 | NV: 2 | TY: cours
+Q: Les molécules du CMH de classe II sont portées par :
++ les macrophages, les cellules dendritiques et les lymphocytes B
+- les hématies, les plaquettes et les cellules de la peau
+- toutes les cellules nucléées de l'organisme, sans exception
+- les bactéries, les virus et les cellules infectées
+- les lymphocytes T8, les neurones et les fibres musculaires
+E: Ce sont les cellules présentatrices d'antigène (CPA). Le CMH II présente les peptides aux lymphocytes T4, le CMH I aux lymphocytes T8.
+T: Groupes des enfants | P: 1.5 | N: S45 | NV: 2 | TY: application
+Q: Une mère de groupe O et un père de groupe AB peuvent avoir des enfants :
++ de groupe A ou B
+- de groupe O ou AB
+- de groupe AB seulement
+- de groupe A, B ou O
+- des quatre groupes
+E: La mère OO donne toujours l'allèle O, le père donne A ou B : enfants AO (groupe A) ou BO (groupe B). A et B sont codominants, O est récessif.
+T: Lecture d'un test de groupe | P: 1.5 | N: S45 | NV: 2 | TY: document
+C: On mélange une goutte de sang de trois personnes avec un sérum anti-A, puis avec un sérum anti-B.
+| personne | anti-A | anti-B |
+| 1 | agglutination | rien |
+| 2 | rien | rien |
+| 3 | agglutination | agglutination |
+Q: Les groupes des personnes 1, 2 et 3 sont dans l'ordre :
++ A, O, AB
+- B, O, AB
+- A, AB, O
+- B, AB, O
+- O, A, AB
+E: L'agglutination avec l'anti-A révèle l'antigène A. Personne 1 : A seulement. Personne 2 : aucun antigène, groupe O. Personne 3 : A et B.
+T: Transfusion | P: 1.5 | N: S45 | NV: 2 | TY: raisonnement
+Q: En tenant compte seulement du système ABO, un malade du groupe B peut recevoir des hématies :
++ des groupes B et O
+- des groupes B et AB
+- des groupes A et O
+- du groupe B seulement
+- de tous les groupes
+E: Son plasma contient des anti-A : il ne doit pas recevoir d'hématies portant l'antigène A (groupes A et AB). Les hématies O ne portent ni A ni B.
+T: Étapes de la phagocytose | P: 1 | N: S47 | NV: 1 | TY: cours
+Q: Les étapes de la phagocytose se succèdent dans l'ordre :
++ adhésion, ingestion, digestion, rejet des débris
+- ingestion, adhésion, digestion, rejet des débris
+- adhésion, digestion, ingestion, rejet des débris
+- digestion, adhésion, ingestion, rejet des débris
+- adhésion, rejet des débris, ingestion, digestion
+E: La bactérie se fixe à la membrane du phagocyte, est entourée (ingestion), digérée par les enzymes des lysosomes, puis les débris sont rejetés (exocytose). Le macrophage garde des peptides pour les présenter.
+T: Diapédèse | P: 1 | N: S47 | NV: 1 | TY: cours
+Q: La diapédèse est :
++ le passage de leucocytes à travers la paroi des capillaires
+- la digestion d'une bactérie par un macrophage
+- la dilatation des vaisseaux sanguins près d'une blessure
+- la multiplication des lymphocytes dans un ganglion
+- la fixation d'un anticorps sur son antigène
+E: Attirés par des substances chimiques (chimiotactisme), les granulocytes et les monocytes quittent le sang pour gagner le tissu infecté. La vasodilatation, elle, cause la rougeur et la chaleur.
+T: Rôles du complément | P: 1.5 | N: S47 | NV: 2 | TY: piège
+Q: Le complément est un ensemble de protéines du plasma. Il ne peut pas :
++ produire des anticorps contre une bactérie
+- perforer la membrane d'une bactérie
+- attirer les phagocytes vers le foyer infectieux
+- faciliter la phagocytose d'une bactérie
+- être activé par un complexe antigène-anticorps
+E: Seuls les plasmocytes produisent des anticorps. Le complément forme des pores (complexe d'attaque membranaire), attire les phagocytes et facilite la phagocytose (opsonisation).
+T: À propos de l'immunité naturelle | P: 2 | N: S47 | NV: 3 | TY: piège
+Q: À propos de l'immunité naturelle (innée) :
++ Aucune de ces propositions n'est juste
+- elle demande plusieurs jours pour se mettre en place
+- elle est plus forte à la seconde rencontre avec l'antigène
+- elle est assurée surtout par les plasmocytes
+- elle est différente pour chaque antigène
+E: Elle est immédiate, identique quel que soit l'agent, sans mémoire. Ses acteurs sont la peau et les muqueuses, les phagocytes, les mastocytes et le complément. Les quatre propositions décrivent l'immunité acquise.
+T: Lots de souris | P: 2 | N: S48 | NV: 3 | TY: document
+C: L'irradiation détruit les cellules qui se divisent, donc les cellules de la moelle osseuse et les lymphocytes.
+| lot | traitement |
+| A | irradiation |
+| B | irradiation, puis greffe de moelle osseuse |
+| C | ablation du thymus, irradiation, puis greffe de moelle osseuse |
+Q: Quelques semaines plus tard, les souris du lot C possèdent :
++ des lymphocytes B mais pas de lymphocytes T
+- des lymphocytes T mais pas de lymphocytes B
+- des lymphocytes B et des lymphocytes T
+- ni lymphocytes B ni lymphocytes T
+- des lymphocytes T8 mais pas de lymphocytes T4
+E: La moelle greffée fournit les cellules souches de tous les lymphocytes. Les B mûrissent dans la moelle ; les T ont besoin du thymus, absent ici. Lot A : aucun des deux. Lot B : les deux.
+T: Organes lymphoïdes | P: 1.5 | N: S48 | NV: 2 | TY: cours
+Q: Les organes lymphoïdes où les lymphocytes rencontrent l'antigène sont surtout :
++ les ganglions et la rate
+- la moelle osseuse et le thymus
+- le foie et les reins
+- le thymus et la rate
+- la moelle osseuse et le foie
+E: Organes centraux (moelle osseuse, thymus) : naissance et maturation. Organes périphériques (ganglions, rate, amygdales) : rencontre avec l'antigène et multiplication.
+F: anticorps
+T: Structure de l'anticorps | P: 1.5 | N: S49 | NV: 2 | TY: document
+Q: Sur ce schéma, les repères 1, 2, 3 et 4 désignent dans l'ordre :
++ site de fixation de l'antigène, chaîne légère, chaîne lourde, pont disulfure
+- site de fixation de l'antigène, chaîne lourde, chaîne légère, pont disulfure
+- partie constante, chaîne légère, chaîne lourde, liaison hydrogène
+- pont disulfure, chaîne légère, chaîne lourde, site de fixation de l'antigène
+- site de fixation du complément, chaîne lourde, chaîne légère, liaison peptidique
+E: Un anticorps a 2 chaînes lourdes et 2 chaînes légères, reliées par des ponts disulfures. Les parties variables, au bout des deux bras, forment deux sites identiques de fixation de l'antigène.
+T: Limites des anticorps | P: 1.5 | N: S49 | NV: 2 | TY: raisonnement
+Q: Les anticorps circulants sont peu efficaces contre un virus déjà installé dans une cellule parce qu'ils :
++ n'entrent pas dans les cellules
+- ne reconnaissent que les bactéries
+- sont détruits par les virus libres
+- sont produits par la cellule infectée
+- se fixent seulement sur le CMH
+E: Les anticorps neutralisent les antigènes qui circulent (virus libres, toxines, bactéries). Contre une cellule infectée, il faut la réponse à médiation cellulaire (LT cytotoxiques).
+T: Sélection clonale | P: 2 | N: S49,S52 | NV: 3 | TY: document
+C: Des lymphocytes B de souris passent sur des billes couvertes de l'antigène X. Une partie reste fixée. On injecte les cellules non fixées à une souris irradiée, avec des lymphocytes T, puis on lui injecte les antigènes X et Y.
+Q: Cette souris produit :
++ des anticorps anti-Y seulement
+- des anticorps anti-X seulement
+- des anticorps anti-X et anti-Y
+- ni anti-X ni anti-Y
+- des anticorps qui fixent à la fois X et Y
+E: Les LB capables de reconnaître X sont restés sur les billes. Chaque lymphocyte B porte des récepteurs d'une seule spécificité, qui existent avant l'arrivée de l'antigène : c'est l'antigène qui sélectionne le bon clone.
+T: Phases de la réponse spécifique | P: 1.5 | N: S51 | NV: 2 | TY: cours
+Q: Les trois phases de la réponse immunitaire spécifique sont, dans l'ordre :
++ induction, amplification, phase effectrice
+- amplification, induction, phase effectrice
+- induction, phase effectrice, amplification
+- phase effectrice, induction, amplification
+- amplification, phase effectrice, induction
+E: Induction : reconnaissance de l'antigène et sélection des clones. Amplification : multiplication et différenciation. Phase effectrice : élimination de l'antigène par les anticorps ou les LTc.
+T: Ce que reconnaît un lymphocyte T | P: 1.5 | N: S46,S50 | NV: 2 | TY: piège
+Q: Le récepteur d'un lymphocyte T reconnaît :
++ un peptide présenté par une molécule du CMH
+- un antigène entier, libre dans le plasma
+- un anticorps fixé sur une bactérie
+- une molécule du CMH sans aucun peptide
+- l'ADN du virus dans le noyau de la cellule
+E: Le lymphocyte T a une double reconnaissance : le peptide étranger et le CMH du soi. Le lymphocyte B, au contraire, reconnaît directement l'antigène libre grâce à ses anticorps membranaires.
+T: Plasmocyte | P: 1.5 | N: S49 | NV: 2 | TY: raisonnement
+Q: Au microscope, un plasmocyte se distingue d'un lymphocyte B au repos par son réticulum granuleux très développé. C'est parce qu'il :
++ fabrique et exporte beaucoup de protéines
+- se divise sans arrêt dans le sang
+- digère les bactéries dans ses lysosomes
+- stocke l'histamine dans des vésicules
+- a perdu son noyau pendant la maturation
+E: Les anticorps sont des protéines fabriquées par les ribosomes du réticulum granuleux puis exportées par l'appareil de Golgi. Un plasmocyte en sécrète des milliers par seconde.
+T: Deux immunités comparées | P: 2 | N: S47,S52 | NV: 3 | TY: raisonnement
+Q: Une réponse qui se déclenche en quelques heures, avec la même intensité à chaque contact et contre n'importe quelle bactérie, est :
++ une réponse naturelle, sans mémoire
+- une réponse acquise, avec mémoire
+- une réponse acquise, sans mémoire
+- une réponse humorale secondaire
+- une réponse cellulaire primaire
+E: Rapidité, absence de spécificité et intensité constante sont les trois signes de l'immunité naturelle.

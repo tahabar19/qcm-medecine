@@ -1,0 +1,194 @@
+TITRE: Physique 7 — Façon concours 2024-2026 (exercices enchaînés)
+DUREE: 45
+## Physique
+X: Exercice 1 (Q1 à Q3) | On éclaire une fente de largeur a avec un laser. Sur un écran placé à D = 1,5 m, on mesure une tache centrale de largeur L = 24 mm. Pour des angles petits : tan θ ≈ θ.
+On donne : a = 80 µm ; 24 × 80/3 = 640 ; 640/1,6 = 400 ; c = 3 × 10⁸ m/s.
+F: diffraction
+T: Relation de la diffraction | P: 1 | N: P07 | NV: 2 | TY: application
+Q: La longueur d'onde du laser s'écrit :
++ $λ = \frac{aL}{2D}$
+- $λ = \frac{2aL}{D}$
+- $λ = \frac{aL}{D}$
+- $λ = \frac{2D}{aL}$
+- $λ = \frac{LD}{2a}$
+E: θ = λ/a et θ = (L/2)/D, donc λ = a·L/(2D). Une réponse comme 2D/(aL) est impossible : elle est en m⁻¹.
+T: Calcul de λ et couleur | P: 1.5 | N: P07,P05 | NV: 2 | TY: application
+Q: La longueur d'onde et la couleur de ce laser sont :
++ 640 nm, rouge
+- 640 nm, bleu
+- 1 280 nm, infrarouge
+- 320 nm, ultraviolet
+- 64 nm, violet
+E: λ = 80 × 10⁻⁶ × 24 × 10⁻³/(2 × 1,5) = 640 × 10⁻⁹ m. C'est du rouge (entre 620 et 750 nm environ).
+V: 80e-6*24e-3/3 = 640e-9
+T: Laser dans l'eau ou le verre | P: 1.5 | N: P06 | NV: 2 | TY: piège
+Q: Cette lumière entre dans un verre d'indice 1,6. Dans le verre, sa longueur d'onde et sa fréquence sont :
++ 400 nm et 4,7 × 10¹⁴ Hz
+- 400 nm et 7,5 × 10¹⁴ Hz
+- 640 nm et 4,7 × 10¹⁴ Hz
+- 640 nm et 2,9 × 10¹⁴ Hz
+- 1 024 nm et 4,7 × 10¹⁴ Hz
+E: λ′ = λ/n = 640/1,6 = 400 nm. La fréquence ne change pas : ν = c/λ = 3 × 10⁸/(640 × 10⁻⁹) = 4,7 × 10¹⁴ Hz, à calculer avec la longueur d'onde DANS LE VIDE. Le piège 7,5 × 10¹⁴ utilise 400 nm avec c.
+V: 640/1.6 = 400
+V: 3e8/640e-9 ~ 4.69e14
+X: Exercice 2 (Q4 à Q8) | Pour un traitement, un patient reçoit de l'iode 131, émetteur β⁻, d'activité A₀ = 3,2 GBq. La période physique de l'iode 131 est de 8 jours. Dans le corps, sa période biologique est de 24 jours.
+On donne : ₅₂Te ; ₅₃I ; ₅₄Xe ; 0,7/6,9 ≈ 0,10 ; 8 jours ≈ 6,9 × 10⁵ s ; ln 2 ≈ 0,7.
+T: Équation de désintégration | P: 1 | N: P09 | NV: 1 | TY: application
+Q: La désintégration de l'iode 131 donne le noyau :
++ ¹³¹₅₄Xe
+- ¹³¹₅₂Te
+- ¹³⁰₅₃I
+- ¹³²₅₄Xe
+- ¹²⁷₅₁Sb
+E: ¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e : A ne change pas et Z augmente de 1.
+T: Nombre de noyaux injectés | P: 2 | N: P11 | NV: 3 | TY: application
+Q: Le nombre de noyaux d'iode 131 reçus est proche de :
++ 3,2 × 10¹⁵
+- 3,2 × 10³
+- 2,2 × 10¹⁵
+- 3,7 × 10¹⁰
+- 2,6 × 10¹⁰
+E: λ = ln 2/t½ = 0,7/(6,9 × 10⁵) = 1,0 × 10⁻⁶ s⁻¹. N₀ = A₀/λ = 3,2 × 10⁹/10⁻⁶ = 3,2 × 10¹⁵ noyaux. Le piège 3,7 × 10¹⁰ garde λ en jour⁻¹ ; 2,2 × 10¹⁵ oublie ln 2.
+V: 3.2e9/(0.7/6.9e5) ~ 3.15e15
+V: 3.2e9/(0.7/8) ~ 3.66e10
+T: Période effective | P: 1.5 | N: P13 | NV: 2 | TY: application
+Q: La période effective de l'iode 131 dans le corps est :
++ 6 jours
+- 4 jours
+- 8 jours
+- 16 jours
+- 32 jours
+E: 1/T(eff) = 1/8 + 1/24 = 4/24 = 1/6, donc 6 jours.
+V: 1/(1/8+1/24) = 6
+T: Activité restante | P: 2 | N: P13 | NV: 3 | TY: application
+Q: Au bout de 24 jours, l'activité présente dans le corps est :
++ 0,2 GBq
+- 0,4 GBq
+- 0,8 GBq
+- 1,6 GBq
+- 0,1 GBq
+E: 24 jours = 4 périodes effectives : 3,2/2⁴ = 3,2/16 = 0,2 GBq. Avec la seule période physique (3 demi-vies), on trouve 0,4 GBq.
+V: 3.2/2**(24/6) = 0.2
+T: Sortie du patient | P: 2 | N: P13 | NV: 3 | TY: raisonnement
+Q: Le patient peut sortir de sa chambre protégée quand l'activité est inférieure à 0,8 GBq, soit après :
++ 12 jours
+- 6 jours
+- 16 jours
+- 18 jours
+- 24 jours
+E: 3,2/0,8 = 4 = 2² : deux périodes effectives, 2 × 6 = 12 jours. Le piège 16 jours utilise la période physique.
+V: 2*6 = 12
+X: Exercice 3 (Q9 à Q13) | Le condensateur d'un flash a une capacité C = 200 µF. On le charge avec un générateur E = 300 V à travers une résistance R = 5 kΩ. Il est déchargé à t = 0. (K est d'abord en position 1.)
+On donne : e⁻¹ ≈ 0,37 ; e⁻³ ≈ 0,05 ; 300 × 0,37 = 111.
+F: circuit-rc
+T: Constante de temps du flash | P: 1 | N: P19 | NV: 1 | TY: application
+Q: La constante de temps de la charge est :
++ 1 s
+- 1 ms
+- 0,1 s
+- 25 s
+- 40 ms
+E: τ = R·C = 5 × 10³ × 200 × 10⁻⁶ = 1 s.
+V: 5e3*200e-6 = 1
+T: Tension pendant la charge | P: 2 | N: P19 | NV: 3 | TY: application
+Q: La tension atteint 95 % de E au bout de :
++ 3 s
+- 0,95 s
+- 1 s
+- 2 s
+- 10 s
+E: 1 – e^(–t/τ) = 0,95 donne e^(–t/τ) = 0,05 = e⁻³, donc t = 3τ = 3 s.
+V: 1-exp(-3) ~ 0.95
+T: Énergie du flash | P: 1.5 | N: P21 | NV: 2 | TY: application
+Q: L'énergie stockée à la fin de la charge est :
++ 9 J
+- 18 J
+- 30 mJ
+- 60 mJ
+- 9 kJ
+E: E = ½·C·E² = ½ × 200 × 10⁻⁶ × (300)² = ½ × 2 × 10⁻⁴ × 9 × 10⁴ = 9 J.
+V: 0.5*200e-6*300**2 = 9
+T: Décharge du condensateur | P: 1.5 | N: P20 | NV: 2 | TY: application
+Q: On passe K en position 2 à une nouvelle date t = 0. La tension vérifie alors :
++ $RC\frac{du_{C}}{dt} + u_{C} = 0$
+- $RC\frac{du_{C}}{dt} + u_{C} = E$
+- $RC\frac{du_{C}}{dt} - u_{C} = 0$
+- $\frac{du_{C}}{dt} + RCu_{C} = 0$
+- $RC\frac{du_{C}}{dt} = E$
+E: Le générateur est hors du circuit : u_R + u_C = 0, avec u_R = R·C·du_C/dt.
+T: Tension à la date τ | P: 1.5 | N: P20 | NV: 2 | TY: application
+Q: Pendant cette décharge, à la date t = τ, la tension vaut environ :
++ 111 V
+- 0 V
+- 150 V
+- 189 V
+- 300 V
+E: u_C(τ) = E·e⁻¹ = 300 × 0,37 = 111 V. 189 V est la valeur à t = τ pendant la CHARGE.
+V: 300*0.37 = 111
+X: Exercice 4 (Q14 à Q17) | Un skieur et son équipement (m = 80 kg) partent sans vitesse du haut A d'une piste rectiligne AB, inclinée d'un angle α. Ils arrivent en B, 100 m plus loin, à 20 m/s. Ils continuent ensuite sur un plan horizontal et s'arrêtent en C. Les frottements sont une force constante f sur chaque partie.
+On donne : g = 10 m/s² ; sin α = 0,30.
+T: Accélération sur la pente | P: 1.5 | N: P30 | NV: 2 | TY: application
+Q: L'accélération entre A et B est :
++ 2 m/s²
+- 0,2 m/s²
+- 3 m/s²
+- 4 m/s²
+- 10 m/s²
+E: v_B² = 2·a·AB, donc a = 400/200 = 2 m/s².
+V: 20**2/(2*100) = 2
+T: Durée de la descente | P: 1.5 | N: P30 | NV: 2 | TY: application
+Q: La durée de la descente AB est :
++ 10 s
+- 5 s
+- 7 s
+- 20 s
+- 50 s
+E: v_B = a·t donne t = 20/2 = 10 s. Le piège 5 s prend 20 m/s sur tout le trajet, alors que la vitesse moyenne n'est que 10 m/s.
+V: 20/2 = 10
+T: Frottements sur la pente | P: 2 | N: P32 | NV: 3 | TY: application
+Q: La force de frottement entre A et B vaut :
++ 80 N
+- 160 N
+- 240 N
+- 400 N
+- 640 N
+E: m·g·sin α – f = m·a : f = 80 × (10 × 0,30 – 2) = 80 N.
+V: 80*(10*0.30-2) = 80
+T: Arrêt sur le plan horizontal | P: 2 | N: P30,P32 | NV: 3 | TY: application
+Q: Sur le plan horizontal, la force de frottement vaut 160 N. La distance BC est :
++ 100 m
+- 10 m
+- 50 m
+- 200 m
+- 400 m
+E: |a| = f/m = 160/80 = 2 m/s², puis BC = v_B²/(2·|a|) = 400/4 = 100 m.
+V: 400/(2*160/80) = 100
+X: Exercice 5 (Q18 à Q20) | Un condensateur C = 1 µF, chargé, est relié à une bobine d'inductance L et de résistance négligeable. On mesure la période propre T₀ = 2 ms.
+On donne : π² = 10.
+T: Inductance | P: 1.5 | N: P26 | NV: 2 | TY: application
+Q: L'inductance de la bobine est :
++ 0,1 H
+- 10 mH
+- 0,2 H
+- 0,4 H
+- 1 H
+E: L = T₀²/(4π²C) = 4 × 10⁻⁶/(40 × 10⁻⁶) = 0,1 H.
+V: 4e-6/(4*10*1e-6) = 0.1
+T: Changer la période | P: 2 | N: P26 | NV: 3 | TY: raisonnement
+Q: Pour doubler la période propre avec la même bobine, on doit utiliser une capacité de :
++ 4 µF
+- 0,25 µF
+- 0,5 µF
+- 1,4 µF
+- 2 µF
+E: T₀ = 2π√(LC) : pour multiplier T₀ par 2, il faut multiplier C par 4.
+V: sqrt(4) = 2
+T: Date où le condensateur est vide | P: 2 | N: P26 | NV: 3 | TY: raisonnement
+Q: Avec T₀ = 2 ms, le condensateur est complètement déchargé pour la première fois à :
++ t = 0,5 ms
+- t = 0,25 ms
+- t = 1 ms
+- t = 1,5 ms
+- t = 2 ms
+E: u_C = U·cos(2πt/T₀) s'annule pour la première fois à T₀/4 = 0,5 ms. À T₀/2 = 1 ms, il est de nouveau chargé, avec des signes inversés.
+V: 2/4 = 0.5

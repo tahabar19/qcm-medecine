@@ -1,0 +1,179 @@
+TITRE: Chimie 6 — Façon concours 2024-2026
+DUREE: 40
+## Chimie
+T: Vitesse au cours du temps | P: 1.5 | N: C04,C05 | NV: 2 | TY: raisonnement
+Q: Pour une réaction lente et totale, on note V₀ la vitesse à t = 0, V₁ la vitesse à t = t½ et V₂ la vitesse à la fin. On a :
++ V₀ > V₁ > V₂ et V₂ = 0
+- V₀ < V₁ < V₂
+- V₀ = V₁ = V₂
+- V₁ = V₀/2 dans tous les cas
+- Aucune de ces propositions n'est juste.
+E: Les réactifs sont de moins en moins concentrés : la vitesse diminue, puis s'annule. V₁ n'est pas forcément la moitié de V₀ : à t½, c'est l'avancement qui est la moitié de sa valeur finale.
+T: Énergie d'activation | P: 1 | N: C08 | NV: 1 | TY: cours
+Q: À propos du rôle d'un catalyseur :
++ il abaisse l'énergie d'activation de la réaction
+- il augmente l'énergie d'activation de la réaction
+- il augmente l'enthalpie de la réaction
+- il augmente la constante d'équilibre
+- Aucune de ces propositions n'est juste.
+E: Le catalyseur ouvre un chemin plus facile, avec une énergie d'activation plus faible. ΔH° et K ne changent pas.
+T: Agir sur la vitesse | P: 1.5 | N: C02 | NV: 2 | TY: piège
+Q: Pour une réaction en solution, laquelle de ces actions DIMINUE la vitesse ?
++ Ajouter de l'eau distillée au mélange.
+- Augmenter la température du mélange.
+- Ajouter un catalyseur adapté.
+- Augmenter la concentration d'un réactif.
+- Agiter un mélange qui contient un réactif solide.
+E: L'eau distillée fait baisser la concentration des réactifs. L'agitation facilite le contact entre un solide et la solution.
+T: Interpréter une petite constante | P: 1.5 | N: C13 | NV: 2 | TY: raisonnement
+Q: Une réaction a une constante d'équilibre K = 10⁻⁸. On part des réactifs seuls. À l'équilibre :
++ il reste presque tous les réactifs
+- il reste très peu de réactifs
+- il y a autant de réactifs que de produits
+- la réaction a été très lente
+- Aucune de ces propositions n'est juste.
+E: K très petite : les produits sont très minoritaires, la réaction avance à peine. K ne dit rien de la vitesse.
+T: K après une perturbation | P: 1.5 | N: C19,C13 | NV: 2 | TY: piège
+Q: On retire un produit d'un mélange à l'équilibre, à température constante. À propos de ce système :
++ il évolue dans le sens direct et K reste la même
+- il évolue dans le sens direct et K augmente
+- il évolue dans le sens inverse et K diminue
+- il n'évolue pas, car il était à l'équilibre
+- Aucune de ces propositions n'est juste.
+E: Q_r devient plus petit que K : le système évolue dans le sens direct, jusqu'à Q_r = K. C'est l'intérêt d'éliminer l'eau pendant une estérification. Seule la température peut changer K.
+T: Refroidir un équilibre | P: 2 | N: C19 | NV: 3 | TY: raisonnement
+Q: La dissociation N₂O₄ (incolore) ⇌ 2 NO₂ (brun) est endothermique. On refroidit le mélange à l'équilibre. À propos de la couleur brune :
++ elle devient plus pâle
+- elle devient plus foncée
+- elle ne change pas
+- elle devient plus foncée, puis plus pâle
+- Aucune de ces propositions n'est juste.
+E: Refroidir favorise le sens exothermique, ici le sens inverse : NO₂ brun est transformé en N₂O₄ incolore.
+T: Calcul de ΔG | P: 2 | N: C29 | NV: 3 | TY: application
+Q: Une réaction a ΔH° = –40 kJ/mol et ΔS° = –0,10 kJ·K⁻¹·mol⁻¹. À 300 K, ΔG° et la réaction sont :
++ –10 kJ/mol, spontanée
+- –70 kJ/mol, spontanée
+- +10 kJ/mol, non spontanée
+- –10 kJ/mol, non spontanée
+- Aucune de ces propositions n'est juste.
+E: ΔG° = –40 – 300 × (–0,10) = –40 + 30 = –10 kJ/mol < 0 : spontanée à 300 K. Au-dessus de 400 K, elle ne le serait plus.
+V: -40+300*0.10 = -10
+T: Spontanée et rapide | P: 1.5 | N: C29,C02 | NV: 2 | TY: piège
+Q: À propos d'une réaction dont ΔG° est très négatif :
++ elle peut être spontanée et très lente
+- elle est toujours très rapide
+- elle est toujours endothermique
+- elle demande toujours un générateur
+- Aucune de ces propositions n'est juste.
+E: ΔG° donne le sens spontané, pas la vitesse. Exemple : la combustion du papier dans l'air est spontanée, mais sans flamme elle est extrêmement lente.
+T: Sens d'évolution | P: 1.5 | N: C18 | NV: 2 | TY: application
+Q: Pour A + 2 B ⇌ C + D, K = 5. À un instant : [A] = 0,1 ; [B] = 0,2 ; [C] = 0,1 ; [D] = 0,2 (en mol/L). À propos du système :
++ il est à l'équilibre
+- il évolue dans le sens direct
+- il évolue dans le sens inverse
+- il contient trop de réactif A
+- Aucune de ces propositions n'est juste.
+E: Q_r = [C][D]/([A][B]²) = (0,1 × 0,2)/(0,1 × 0,04) = 5 = K. Le piège est d'oublier le carré de [B] : on trouverait 1.
+V: 0.1*0.2/(0.1*0.2**2) = 5
+X: Exercice 1 (Q10 à Q13) | L'acide lactique, noté AH, se forme dans le muscle pendant un effort intense. Une solution d'acide lactique de concentration C = 0,10 mol/L a un pH de 2,4.
+On donne : $10^{-2,4}$ ≈ 4,0 × 10⁻³ ; 16/0,96 ≈ 16,7 ; log 1,67 ≈ 0,22.
+T: Force de l'acide lactique | P: 1.5 | N: C11 | NV: 2 | TY: application
+Q: Le taux d'avancement final et la force de l'acide lactique sont :
++ τ = 4 %, acide faible
+- τ = 4 %, acide fort
+- τ = 0,4 %, acide faible
+- τ = 40 %, acide faible
+- τ = 100 %, acide fort
+E: τ = [H₃O⁺]/C = 4,0 × 10⁻³/0,10 = 0,04. Un acide fort aurait τ = 1 et un pH de 1,0.
+V: 4.0e-3/0.10 = 0.04
+T: pKA de l'acide lactique | P: 2 | N: C14 | NV: 3 | TY: application
+Q: Le pK_A du couple AH/A⁻ est proche de :
++ 3,8
+- 1,4
+- 2,4
+- 4,8
+- 5,4
+E: K_A = (4,0 × 10⁻³)²/(0,10 – 0,004) = 1,6 × 10⁻⁵/0,096 = 1,67 × 10⁻⁴. pK_A = 4 – 0,22 = 3,8.
+V: -log10((4.0e-3)**2/(0.10-4.0e-3)) ~ 3.78
+T: Lactate dans le sang | P: 1.5 | N: C15 | NV: 2 | TY: application
+Q: Dans le sang (pH = 7,4), l'espèce qui prédomine largement est :
++ l'ion lactate A⁻
+- l'acide lactique AH
+- l'ion H₃O⁺
+- AH et A⁻ en quantités égales
+- Aucune de ces propositions n'est juste.
+E: pH = 7,4 > pK_A = 3,8 : la forme basique A⁻ prédomine, avec un rapport [A⁻]/[AH] d'environ $10^{3,6}$, soit 4 000. C'est pour cela qu'on parle de « lactates » dans une prise de sang.
+V: 7.4-3.8 = 3.6
+T: Dosage de l'acide lactique | P: 2 | N: C17 | NV: 3 | TY: application
+Q: On dose 20 mL de cette solution (0,10 mol/L) par de la soude à 0,20 mol/L. Quand on a versé 5 mL de soude, le pH est proche de :
++ 3,8
+- 2,4
+- 5,4
+- 7,0
+- 8,2
+E: Équivalence : V_E = 0,10 × 20/0,20 = 10 mL. À 5 mL, on est à la demi-équivalence, donc pH = pK_A.
+V: 0.10*20/0.20/2 = 5
+X: Exercice 2 (Q14 à Q17) | On chauffe à reflux 0,20 mol d'acide propanoïque avec 0,20 mol d'éthanol. À l'équilibre, on dose l'acide restant : 0,07 mol.
+On donne : 13/7 ≈ 1,86 ; 1,86² ≈ 3,5.
+T: Formule de l'ester | P: 1.5 | N: C23,C24 | NV: 2 | TY: application
+Q: La formule de l'ester formé est :
++ CH₃–CH₂–COO–CH₂–CH₃
+- CH₃–COO–CH₂–CH₂–CH₃
+- CH₃–CH₂–CH₂–COO–CH₃
+- CH₃–CH₂–CO–CH₂–CH₃
+- CH₃–CH₂–COO–CH₃
+E: L'acide apporte CH₃–CH₂–CO– (3 carbones) et l'éthanol –O–CH₂–CH₃ (2 carbones). C'est le propanoate d'éthyle.
+T: Rendement à partir du dosage | P: 1.5 | N: C24 | NV: 2 | TY: application
+Q: Le rendement de cette synthèse est :
++ 65 %
+- 7 %
+- 13 %
+- 35 %
+- 67 %
+E: n(ester) = 0,20 – 0,07 = 0,13 mol sur 0,20 mol au maximum : 65 %. 35 % est la proportion d'acide restant.
+V: (0.20-0.07)/0.20 = 0.65
+T: Constante de cette estérification | P: 2 | N: C24 | NV: 3 | TY: application
+Q: La constante d'équilibre K est proche de :
++ 3,5
+- 0,29
+- 1,9
+- 2,7
+- 18,6
+E: K = (0,13 × 0,13)/(0,07 × 0,07) = 1,86² = 3,5. Le volume se simplifie, on peut donc utiliser directement les quantités de matière.
+V: (0.13/0.07)**2 ~ 3.45
+T: Choisir un meilleur réactif | P: 1.5 | N: C26 | NV: 2 | TY: raisonnement
+Q: Pour obtenir le même ester avec une réaction rapide et totale, on remplace l'acide propanoïque par :
++ CH₃–CH₂–CO–O–CO–CH₂–CH₃
+- CH₃–CO–O–CO–CH₃
+- CH₃–CH₂–COO⁻
+- CH₃–CH₂–CH₂–OH
+- CH₃–CH₂–CO–O–CH₂–CH₂–CH₃
+E: Il faut l'anhydride correspondant à l'acide : l'anhydride propanoïque. L'anhydride éthanoïque donnerait un autre ester, l'éthanoate d'éthyle.
+X: Exercice 3 (Q18 à Q20) | On fait passer un courant I = 0,50 A pendant 32 min 10 s (1 930 s) dans une solution de sulfate de zinc, avec deux électrodes de graphite. À l'électrode (A), du zinc se dépose. À l'électrode (B), l'eau est oxydée : 2 H₂O → O₂ + 4 H⁺ + 4 e⁻.
+On donne : F ≈ 96 500 C/mol ; V_m = 24 L/mol ; M(Zn) = 65 g/mol.
+T: Rôle des électrodes | P: 1.5 | N: C22 | NV: 2 | TY: application
+Q: À propos des électrodes :
++ (A) est la cathode, reliée au pôle – du générateur
+- (A) est l'anode, reliée au pôle – du générateur
+- (A) est la cathode, reliée au pôle + du générateur
+- (B) est la cathode, reliée au pôle + du générateur
+- Aucune de ces propositions n'est juste.
+E: En (A), Zn²⁺ + 2 e⁻ → Zn : réduction, donc cathode, reliée au pôle – qui fournit les électrons. (B) est l'anode.
+T: Masse de zinc | P: 2 | N: C22 | NV: 3 | TY: application
+Q: La masse de zinc déposée est proche de :
++ 0,33 g
+- 0,16 g
+- 0,65 g
+- 1,3 g
+- 3,3 g
+E: n(e⁻) = 0,50 × 1 930/96 500 = 0,010 mol, n(Zn) = 0,0050 mol, m = 0,0050 × 65 = 0,33 g.
+V: 0.50*1930/96500/2*65 = 0.325
+T: Volume de dioxygène | P: 2 | N: C22 | NV: 3 | TY: application
+Q: Le volume de dioxygène dégagé en (B) est :
++ 60 mL
+- 15 mL
+- 120 mL
+- 240 mL
+- 960 mL
+E: Une mole de O₂ correspond à 4 moles d'électrons : n(O₂) = 0,010/4 = 0,0025 mol, V = 0,0025 × 24 = 0,060 L.
+V: 0.50*1930/96500/4*24 = 0.06

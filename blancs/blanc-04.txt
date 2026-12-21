@@ -1,17 +1,18 @@
-TITRE: Concours blanc n°4 — génie génétique, diffraction (droite L = f(1/a)), chute avec frottement, acide-base, pile, complexes
+TITRE: Concours blanc n°4 — génie génétique, diffraction (droite L = f(1/a)), décharge d'un condensateur, acide-base, pile, complexes
+NOTIONS: S25 S24 S24 S25,S23 S20 S19,S21 S04 S05 S04 S39 S37 S48 S49,S52 S44,S51 P07 P05 P07 P05,P06 P10 P11 P11 P20 P21 P32 P33 P33 P23,P37 P24 C03 C03,C30 C08 C14,C11 C14,C15 C17 C17 C14 C24 C27 C18 C20 C21 C29 M28 M23 M24 M10 M15 M06 M17 M17 M02 M01 M34 M35 M32 M29
 ## SVT
 T: Insuline humaine | P: 1.5 | CH: Génie génétique
 Q: L'insuline, produite aujourd'hui par génie génétique, est :
-+ une hormone protéique formée de deux chaînes (A et B), sécrétée par les cellules β du pancréas et qui fait baisser la glycémie
-- une hormone protéique sécrétée par les cellules α du pancréas et qui fait monter la glycémie
++ une hormone du pancréas qui fait baisser la glycémie
+- une hormone du pancréas qui fait monter la glycémie
+- une hormone du foie qui fait baisser la glycémie
 - un glucide de réserve stocké dans le foie
-- une hormone formée d'une seule chaîne et qui fait monter la glycémie
 - une enzyme de restriction produite par les bactéries
 E: L'insuline est hypoglycémiante. Ses 51 acides aminés sont répartis en deux chaînes, A (21) et B (30), reliées par des ponts disulfure. Les cellules α sécrètent le glucagon, qui est hyperglycémiant.
 
 T: Génie génétique | P: 1
 Q: Lors de la fabrication d'un plasmide recombinant, l'ADN ligase sert à :
-+ souder le fragment d'ADN étranger dans le plasmide ouvert
++ souder le fragment d'ADN dans le plasmide
 - couper le plasmide au site de restriction
 - copier l'ARNm en ADN complémentaire
 - séparer les deux brins de l'ADN
@@ -20,39 +21,39 @@ E: L'enzyme de restriction coupe (bouts cohésifs), la ligase rétablit les liai
 
 T: Génie génétique | P: 1
 Q: Un plasmide porte un gène de résistance à l'ampicilline. Après transformation, on cultive les bactéries sur un milieu contenant de l'ampicilline afin de :
-+ sélectionner les bactéries qui ont intégré le plasmide
-- tuer les bactéries qui ont intégré le plasmide
-- augmenter la vitesse de réplication du plasmide
++ sélectionner les bactéries qui ont le plasmide
+- tuer les bactéries qui ont le plasmide
+- accélérer la réplication du plasmide
 - faire exprimer le gène d'intérêt
 - couper le plasmide au bon endroit
 E: Seules les bactéries transformées (qui possèdent le plasmide, donc le gène de résistance) survivent : c'est un gène marqueur de sélection.
 
 T: Plantes résistantes aux insectes | P: 1.5 | CH: Génie génétique
 Q: Le maïs Bt résiste à la pyrale (chenille nuisible). Pour l'obtenir, on a transféré dans ses cellules :
-+ un gène de la bactérie Bacillus thuringiensis, qui code une protéine toxique pour l'insecte
-- un gène humain qui code l'insuline
-- la protéine toxique elle-même, injectée dans chaque graine
++ un gène bactérien qui code une protéine toxique
 - un gène de la pyrale qui bloque sa reproduction
-- le chromosome entier de la bactérie Agrobacterium tumefaciens
-E: On isole le gène de la toxine chez B. thuringiensis, on l'insère dans le plasmide Ti modifié d'Agrobacterium tumefaciens, puis la bactérie le transfère aux cellules végétales. La plante transgénique fabrique alors elle-même la toxine.
+- la protéine toxique, injectée dans chaque graine
+- un chromosome entier d'Agrobacterium tumefaciens
+- un gène humain qui code une enzyme digestive
+E: On isole le gène de la toxine chez la bactérie Bacillus thuringiensis (Bt), on l'insère dans le plasmide Ti modifié d'Agrobacterium tumefaciens, puis cette bactérie le transfère aux cellules végétales. La plante transgénique fabrique alors elle-même la toxine.
 
 T: Transcription | P: 1
-Q: Le brin transcrit d'un gène porte la séquence 3'-TAC GGA TTT-5'. L'ARNm correspondant est :
-+ 5'-AUG CCU AAA-3'
-- 5'-ATG CCT AAA-3'
-- 3'-AUG CCU AAA-5'
-- 5'-UAC GGA UUU-3'
-- 5'-AAA UCC GUA-3'
-E: L'ARNm est complémentaire et antiparallèle au brin transcrit, avec U à la place de T : 3'-TAC-5' → 5'-AUG-3' (codon d'initiation).
+Q: Un ARNm commence par 5'-AUG GCU UAC-3'. Le brin d'ADN qui a été transcrit est :
++ 3'-TAC CGA ATG-5'
+- 5'-TAC CGA ATG-3'
+- 5'-ATG GCT TAC-3'
+- 3'-UAC CGA AUG-5'
+- 3'-ATG GCT TAC-5'
+E: Le brin transcrit est complémentaire de l'ARNm (A–T, U–A, G–C, C–G) et orienté en sens inverse : en face de 5'-AUG-3', on a 3'-TAC-5'. 5'-ATG GCT TAC-3' est le brin non transcrit. L'ADN ne contient pas d'uracile.
 
 T: Mutations | P: 1.5
 Q: Une substitution touchant la 3ᵉ base d'un codon n'a souvent aucune conséquence sur la protéine, car :
-+ le code génétique est redondant (plusieurs codons pour un même acide aminé)
++ le code génétique est redondant
 - le code génétique est chevauchant
+- le code génétique est universel
 - la 3ᵉ base n'est jamais transcrite
-- l'ARNt corrige l'erreur lors de la traduction
-- la substitution crée toujours un codon stop
-E: C'est une mutation silencieuse (synonyme). Exemple : GCU, GCC, GCA, GCG codent tous l'alanine.
+- l'ARNt corrige l'erreur à la traduction
+E: C'est une mutation silencieuse (synonyme) : plusieurs codons désignent le même acide aminé. Exemple : GCU, GCC, GCA et GCG codent tous l'alanine.
 
 T: Chaîne respiratoire (gradient de protons) | P: 1.5 | CH: Énergie
 Q: Lorsque la chaîne respiratoire fonctionne, le pompage des protons à travers la membrane interne de la mitochondrie fait que :
@@ -74,7 +75,7 @@ E: Pyruvate + NADH,H⁺ → lactate + NAD⁺. Le NAD⁺ régénéré permet à l
 
 T: Chaîne respiratoire | P: 1
 Q: Si l'on bloque la chaîne respiratoire (par le cyanure par exemple) :
-+ le gradient de protons disparaît et la synthèse d'ATP mitochondriale s'arrête
++ la synthèse d'ATP mitochondriale s'arrête
 - la synthèse d'ATP mitochondriale augmente
 - le NADH,H⁺ est réoxydé plus rapidement
 - la consommation de dioxygène augmente
@@ -82,40 +83,40 @@ Q: Si l'on bloque la chaîne respiratoire (par le cyanure par exemple) :
 E: Sans transfert d'électrons vers O₂, plus de pompage de H⁺ : l'ATP synthase n'a plus de gradient. Le NADH s'accumule et la consommation d'O₂ s'arrête.
 
 T: Étude de l'hérédité humaine | P: 1 | CH: Génétique humaine
-Q: L'hérédité est plus difficile à étudier chez l'Homme que chez la drosophile, car chez l'Homme :
-+ les croisements dirigés sont impossibles, les générations sont longues et les descendants peu nombreux
-- les gènes ne suivent pas les lois de Mendel
-- les chromosomes sont trop peu nombreux
-- les caractères ne dépendent pas des gènes
-- il n'existe pas de maladies héréditaires
-E: On ne peut pas organiser de croisements, il faut environ 25 ans par génération, les familles sont petites et les chromosomes sont nombreux (46). On utilise donc d'autres outils : arbres généalogiques, caryotypes, analyse de l'ADN.
+Q: Chez l'Homme, l'étude d'un arbre généalogique permet surtout de trouver :
++ le mode de transmission d'une maladie
+- la séquence de l'allèle responsable
+- le nombre de chromosomes des malades
+- la distance entre deux gènes, en cM
+- la cause de la mutation d'origine
+E: On ne peut pas organiser de croisements chez l'Homme. L'arbre généalogique montre si l'allèle est dominant ou récessif, et s'il est porté par un autosome ou par un chromosome sexuel. La séquence demande une analyse d'ADN, et le nombre de chromosomes un caryotype.
 
 T: Anomalies chromosomiques | P: 1
-Q: Le caryotype 45,X correspond :
-+ au syndrome de Turner
-- au syndrome de Klinefelter
-- à la trisomie 21
-- au syndrome de Down
-- à une femme normale
-E: Turner : un seul X (monosomie), phénotype féminin. Klinefelter : 47,XXY. Trisomie 21 (syndrome de Down) : 47, +21.
+Q: Dans la maladie du cri du chat, l'un des deux chromosomes 5 a perdu un morceau. Le caryotype montre :
++ 46 chromosomes, dont un plus court
+- 45 chromosomes, dont un seul chromosome 5
+- 47 chromosomes, dont trois chromosomes 5
+- 46 chromosomes, tous d'aspect normal
+- 23 chromosomes, dont un plus court
+E: C'est une anomalie de structure (délétion), pas de nombre : il y a toujours 46 chromosomes, mais l'un des chromosomes 5 est plus court que l'autre. Une grande perte se voit sur un caryotype ; une mutation ponctuelle ne se voit pas.
 
 T: Organes lymphoïdes (immunité) | P: 1 | CH: Immunologie
 Q: Laquelle de ces associations est exacte ?
-+ moelle osseuse et thymus : organes centraux, où les lymphocytes se forment et deviennent matures
-- ganglions et rate : organes centraux, où naissent toutes les cellules du sang
-- thymus : lieu de maturation des lymphocytes B
++ moelle osseuse : lieu de maturation des lymphocytes B
 - moelle osseuse : lieu de maturation des lymphocytes T
-- foie : lieu de maturation des lymphocytes T cytotoxiques
+- thymus : lieu de maturation des lymphocytes B
+- rate : lieu de naissance de tous les lymphocytes
+- ganglions : lieu de maturation des lymphocytes T
 E: Tous les lymphocytes naissent dans la moelle osseuse. Les LB y deviennent matures, les LT migrent dans le thymus. Les ganglions, la rate et les amygdales sont des organes périphériques : c'est là que les lymphocytes rencontrent l'antigène.
 
-T: Immunité humorale | P: 1
-Q: Un plasmocyte est une cellule :
-+ riche en réticulum endoplasmique granuleux, qui sécrète des anticorps
-- issue de la différenciation d'un lymphocyte T4
-- qui présente l'antigène aux LT4
-- qui détruit directement les cellules infectées
-- qui mûrit dans le thymus
-E: Le LB activé (avec l'aide de l'IL2 des LT4) prolifère puis se différencie en plasmocytes. Leur REG très développé fabrique les anticorps.
+T: Sélection clonale | P: 1
+Q: Un antigène sélectionne un lymphocyte B, qui se divise ensuite de nombreuses fois. Les cellules obtenues :
++ reconnaissent toutes le même antigène
+- reconnaissent chacune un antigène différent
+- reconnaissent n'importe quel antigène
+- perdent toutes leurs récepteurs
+- deviennent des lymphocytes T cytotoxiques
+E: Elles forment un clone : la mitose transmet la même information génétique, donc le même récepteur. Une partie devient des plasmocytes, qui sécrètent les anticorps ; l'autre partie devient des cellules mémoire.
 
 T: CMH | P: 1.5
 Q: Le lymphocyte T4 reconnaît, grâce à son récepteur TCR :
@@ -127,7 +128,7 @@ Q: Le lymphocyte T4 reconnaît, grâce à son récepteur TCR :
 E: Double reconnaissance : LT4 → CMH II (sur les cellules présentatrices : macrophages, LB). LT8 → CMH I (toutes les cellules nucléées).
 
 ## Physique
-C: Diffraction. On fait varier la largeur a d'une fente éclairée par un laser, l'écran étant placé à D = 4 m. La largeur L de la tache centrale en fonction de 1/a est représentée par une droite passant par l'origine, de pente P = 5,2·10⁻⁶ m².
+X: Diffraction (Q15 à Q17) | On fait varier la largeur a d'une fente éclairée par un laser, l'écran étant placé à D = 4 m. La largeur L de la tache centrale en fonction de 1/a est représentée par une droite passant par l'origine, de pente P = 5,2·10⁻⁶ m².
 T: Diffraction (exploiter une droite) | P: 2 | CH: Ondes lumineuses
 Q: La longueur d'onde du laser vaut :
 + λ = P/(2D) = 650 nm
@@ -155,6 +156,8 @@ Q: La même installation donne, avec un fil fin de diamètre d, une tache centra
 - 0,1 mm
 E: Un fil diffracte comme une fente de même largeur : d = P/L = 5,2·10⁻⁶ / 2,6·10⁻² = 2·10⁻⁴ m = 0,2 mm.
 
+X: fin
+
 T: Ondes lumineuses (fréquence) | P: 1.5 | CH: Ondes lumineuses
 Q: Un autre laser émet une radiation violette de longueur d'onde 400 nm dans le vide (c = 3·10⁸ m/s). Sa fréquence vaut :
 + 7,5·10¹⁴ Hz, dans l'air comme dans le verre
@@ -164,7 +167,7 @@ Q: Un autre laser émet une radiation violette de longueur d'onde 400 nm dans le
 - 1,3·10¹⁵ Hz dans l'air et une valeur plus grande dans le verre
 E: ν = c/λ = 3·10⁸ / 4·10⁻⁷ = 7,5·10¹⁴ Hz. La fréquence d'une radiation ne change pas quand elle change de milieu : seules la célérité et la longueur d'onde changent.
 
-C: Un patient reçoit une dose d'iode 131 (demi-vie physique 8 jours) d'activité initiale A₀ = 8·10⁶ Bq. On prend ln 2 ≈ 0,69 et 1 jour = 86 400 s.
+X: Dose d'iode 131 (Q19 et Q20) | Un patient reçoit une dose d'iode 131 (demi-vie physique 8 jours) d'activité initiale A₀ = 8·10⁶ Bq. On prend ln 2 ≈ 0,69 et 1 jour = 86 400 s.
 T: Radioactivité | P: 1
 Q: Sans élimination biologique, l'activité au bout de 24 jours serait :
 + 1·10⁶ Bq
@@ -183,6 +186,8 @@ Q: Le nombre initial de noyaux d'iode 131 est environ :
 - 6,9·10¹⁴
 E: λ = ln2/t½ = 0,69/(8 × 86 400) ≈ 1,0·10⁻⁶ s⁻¹. N₀ = A₀/λ ≈ 8·10⁶ / 10⁻⁶ = 8·10¹².
 
+X: fin
+
 T: Filiation radioactive | P: 2 | CH: Radioactivité
 Q: Le molybdène 99 (demi-vie 66 h) se désintègre en technétium 99m (demi-vie 6 h), lui-même radioactif. Au départ, il n'y a que du molybdène. L'activité du technétium augmente, passe par un maximum, puis diminue. Au moment du maximum :
 + les activités du molybdène et du technétium sont égales
@@ -192,24 +197,26 @@ Q: Le molybdène 99 (demi-vie 66 h) se désintègre en technétium 99m (demi-vie
 - le technétium cesse de se désintégrer
 E: dN₂/dt = (noyaux formés) − (noyaux désintégrés) = λ₁N₁ − λ₂N₂ = A₁ − A₂. Au maximum, dN₂/dt = 0, donc A₁ = A₂ : il se forme autant de technétium qu'il s'en désintègre.
 
-C: Une bille de masse m = 50 g tombe verticalement dans un liquide. Elle subit une force de frottement f = k·v avec k = 0,1 kg/s. On néglige la poussée d'Archimède ; g = 10 m/s².
-T: Chute avec frottement (filière PC) | P: 1.5
-Q: La vitesse limite atteinte par la bille est :
-+ 5 m/s
-- 0,5 m/s
-- 50 m/s
-- 2 m/s
-- 10 m/s
-E: Au régime permanent, a = 0 : mg = k·v_lim, donc v_lim = mg/k = 0,05 × 10 / 0,1 = 5 m/s.
+X: Décharge d'un condensateur (Q22 et Q23) | Un condensateur chargé sous U₀ = 20 V se décharge dans un conducteur ohmique R = 100 kΩ. À t = 2,0 s, la tension à ses bornes vaut 7,4 V. On donne e⁻¹ ≈ 0,37.
+T: Décharge d'un condensateur | P: 1.5
+Q: La capacité C du condensateur vaut :
++ 20 µF
+- 2 µF
+- 50 µF
+- 200 µF
+- 5 µF
+E: 7,4 / 20 = 0,37 = e⁻¹ : la tension est tombée à 37 % de sa valeur initiale, donc τ = 2,0 s. Comme τ = RC, C = 2,0 / 10⁵ = 2·10⁻⁵ F = 20 µF.
 
-T: Chute avec frottement (filière PC) | P: 1
-Q: Le temps caractéristique τ de ce mouvement (dv/dt + v/τ = g) vaut :
-+ 0,5 s
-- 2 s
-- 5 s
-- 0,05 s
-- 0,1 s
-E: m·dv/dt = mg − kv ⇒ dv/dt + (k/m)v = g, donc τ = m/k = 0,05/0,1 = 0,5 s. On a bien v_lim = g·τ = 5 m/s.
+T: Énergie d'un condensateur | P: 1
+Q: L'énergie dissipée par effet Joule pendant toute la décharge vaut :
++ 4,0 mJ
+- 8,0 mJ
+- 0,55 mJ
+- 0,20 mJ
+- 40 mJ
+E: Toute l'énergie du condensateur est dissipée dans R : E = ½·C·U₀² = ½ × 2·10⁻⁵ × 400 = 4·10⁻³ J. La valeur 0,55 mJ est l'énergie qui reste à t = τ.
+
+X: fin
 
 T: Plan incliné | P: 1
 Q: Un solide part du repos et glisse sans frottement sur un plan incliné de 30° (g = 10 m/s²). La distance parcourue en 2 s est :
@@ -220,7 +227,7 @@ Q: Un solide part du repos et glisse sans frottement sur un plan incliné de 30�
 - 2,5 m
 E: a = g·sin30° = 5 m/s². d = ½at² = ½ × 5 × 4 = 10 m.
 
-C: Un projectile est lancé depuis le sol avec v₀ = 20 m/s, à 45° au-dessus de l'horizontale. On néglige l'air ; g = 10 m/s².
+X: Projectile (Q25 et Q26) | Un projectile est lancé depuis le sol avec v₀ = 20 m/s, à 45° au-dessus de l'horizontale. On néglige l'air ; g = 10 m/s².
 T: Projectile | P: 1.5
 Q: La portée horizontale (retour au niveau du sol) est :
 + 40 m
@@ -239,27 +246,31 @@ Q: La hauteur maximale atteinte est :
 - 40 m
 E: h = (v₀·sinα)²/(2g) = 400 × 0,5 / 20 = 10 m.
 
-C: Une bobine (L = 0,5 H) est en série avec un conducteur ohmique. La résistance totale du circuit est R = 50 Ω, et le générateur fournit E = 6 V.
-T: Dipôle RL (oscilloscope) | P: 1 | CH: Dipôle RL
-Q: Pour visualiser l'allure de l'intensité i(t) à l'oscilloscope, on branche une voie aux bornes :
-+ du conducteur ohmique, car sa tension est proportionnelle à l'intensité (u = R·i)
-- du générateur, car sa tension est égale à l'intensité
-- de la bobine, car sa tension est toujours proportionnelle à l'intensité
-- de l'interrupteur
-- d'un ampèremètre : l'oscilloscope mesure directement des intensités
-E: Un oscilloscope affiche des tensions, jamais des intensités. Aux bornes d'un conducteur ohmique, u_R = R·i : la courbe de u_R(t) a la même allure que celle de i(t).
+X: fin
+
+X: Dipôle RL (Q27 et Q28) | Une bobine (L = 0,5 H) est en série avec un conducteur ohmique. La résistance totale du circuit est R = 50 Ω, et le générateur fournit E = 10 V.
+T: Établissement du courant (oscilloscope) | P: 1 | CH: Dipôle RL
+Q: Un oscilloscope montre la tension aux bornes du conducteur ohmique. Quand on ferme l'interrupteur, cette tension :
++ augmente peu à peu, puis devient constante
+- prend tout de suite sa valeur maximale
+- part de son maximum, puis diminue jusqu'à 0
+- oscille autour de 0 V avant de se stabiliser
+- reste nulle, car la bobine bloque le courant
+E: u_R = R·i : cette courbe a la même allure que celle de i(t). La bobine s'oppose à l'établissement du courant : i part de 0 et tend vers E/R. C'est la tension de la bobine qui part de son maximum, puis diminue.
 
 T: Dipôle RL | P: 2
 Q: En régime permanent, l'énergie stockée dans la bobine vaut :
-+ 3,6 mJ
-- 7,2 mJ
-- 1,8 mJ
-- 36 mJ
-- 0,12 J
-E: I = E/R = 6/50 = 0,12 A. Eₘ = ½·L·I² = 0,5 × 0,5 × 0,0144 = 3,6·10⁻³ J.
++ 10 mJ
+- 20 mJ
+- 5 mJ
+- 50 mJ
+- 100 mJ
+E: I = E/R = 10/50 = 0,2 A. Eₘ = ½·L·I² = 0,5 × 0,5 × 0,04 = 1·10⁻² J = 10 mJ. Oublier le ½ donne 20 mJ ; oublier le carré donne 50 mJ.
+
+X: fin
 
 ## Chimie
-C: On décompose n₀ = 0,02 mol d'eau oxygénée : 2 H₂O₂ → 2 H₂O + O₂. On prend V_m = 24 L/mol.
+X: Décomposition de l'eau oxygénée (Q29 à Q31) | On décompose n₀ = 0,02 mol d'eau oxygénée : 2 H₂O₂ → 2 H₂O + O₂. On prend V_m = 24 L/mol.
 T: Avancement | P: 1
 Q: L'avancement maximal est :
 + 0,01 mol
@@ -280,14 +291,16 @@ E: n(O₂) = x_max = 0,01 mol ; V = n·V_m = 0,01 × 24 = 0,24 L.
 
 T: Catalyse | P: 1
 Q: On ajoute quelques gouttes d'une solution d'ions Fe³⁺ (catalyseur). Alors :
-+ la réaction est plus rapide, mais le volume final de O₂ est le même
++ la réaction est plus rapide et donne autant de O₂
 - la réaction est plus rapide et donne plus de O₂
-- la constante d'équilibre augmente
-- l'avancement maximal augmente
+- la réaction est plus lente et donne autant de O₂
+- l'avancement maximal de la réaction augmente
 - le temps de demi-réaction augmente
 E: Un catalyseur accélère la réaction (t½ diminue) sans modifier l'état final ni la constante d'équilibre.
 
-C: Solution d'acide éthanoïque de concentration C = 1,0·10⁻² mol/L ; pKₐ(CH₃COOH/CH₃COO⁻) = 4,8 ; 10⁻¹·⁴ ≈ 0,04.
+X: fin
+
+X: Acide éthanoïque (Q32 à Q35) | Solution d'acide éthanoïque de concentration C = 1,0·10⁻² mol/L ; pKₐ(CH₃COOH/CH₃COO⁻) = 4,8 ; 10^(−1,4) ≈ 0,04.
 T: Acide faible | P: 1.5
 Q: Le pH de cette solution (acide peu dissocié) est environ :
 + 3,4
@@ -297,14 +310,14 @@ Q: Le pH de cette solution (acide peu dissocié) est environ :
 - 2,4
 E: pH ≈ ½(pKₐ − log C) = ½(4,8 + 2) = 3,4.
 
-T: Taux d'avancement | P: 1.5
-Q: Le taux d'avancement final de la dissociation de l'acide est environ :
-+ 4 %
-- 40 %
-- 0,4 %
-- 34 %
-- 100 %
-E: τ = [H₃O⁺]/C = 10⁻³·⁴/10⁻² = 10⁻¹·⁴ ≈ 0,04 = 4 % : l'acide est faible.
+T: Rapport des deux espèces | P: 1.5
+Q: Dans cette solution, le rapport [CH₃COO⁻]/[CH₃COOH] vaut environ :
++ 0,04
+- 25
+- 1
+- 0,4
+- 1,4
+E: pH − pKₐ = 3,4 − 4,8 = −1,4 = log([CH₃COO⁻]/[CH₃COOH]), donc le rapport vaut 10^(−1,4) ≈ 0,04. L'acide domine, car pH < pKₐ. 25 est le rapport inverse.
 
 T: Dosage acide-base | P: 1
 Q: On dose 20 mL de cette solution par de la soude à 2,0·10⁻² mol/L. Le volume équivalent est :
@@ -324,6 +337,8 @@ Q: Pour un volume de soude versé de 5 mL, le pH du mélange vaut :
 - 2,4
 E: 5 mL = V_E/2 : demi-équivalence, [CH₃COOH] = [CH₃COO⁻], donc pH = pKₐ = 4,8.
 
+X: fin
+
 T: Base faible | P: 1.5
 Q: Le pH d'une solution d'ammoniac à 1,0·10⁻² mol/L (pKₐ NH₄⁺/NH₃ = 9,2) est environ :
 + 10,6
@@ -335,7 +350,7 @@ E: Pour une base faible peu protonée : pH ≈ 7 + ½(pKₐ + log C) = 7 + ½(9,
 
 T: Estérification | P: 1
 Q: On mélange 1 mol d'acide éthanoïque et 1 mol d'éthanol (alcool primaire). À l'équilibre (K = 4), la quantité d'ester formée est :
-+ environ 0,67 mol
++ 0,67 mol
 - 1 mol
 - 0,5 mol
 - 0,33 mol
@@ -360,14 +375,14 @@ Q: Dans un système chimique, le quotient de réaction initial vaut Qr,i = 10⁻
 - on ne peut pas savoir sans la température
 E: Qr,i < K : le système évolue dans le sens direct jusqu'à Qr = K.
 
-C: Pile Daniell : Zn | Zn²⁺ || Cu²⁺ | Cu. Elle débite I = 0,2 A pendant Δt = 965 s. Données : F = 96 500 C/mol ; M(Zn) = 65,4 g/mol.
+X: Pile Daniell (Q40 et Q41) | Pile Daniell : Zn | Zn²⁺ || Cu²⁺ | Cu. Elle débite I = 0,2 A pendant Δt = 965 s. Données : F = 96 500 C/mol ; M(Zn) = 65,4 g/mol.
 T: Piles | P: 1
 Q: Pendant le fonctionnement de cette pile :
-+ les électrons vont de l'électrode de zinc vers l'électrode de cuivre par le circuit extérieur
-- le zinc est le pôle positif
-- les ions Cu²⁺ sont oxydés
-- la masse de l'électrode de cuivre diminue
++ les électrons vont du zinc vers le cuivre dans le fil
+- les électrons vont du cuivre vers le zinc dans le fil
 - les électrons traversent le pont salin
+- la masse de l'électrode de cuivre diminue
+- les ions Cu²⁺ sont oxydés en cuivre
 E: Zn est oxydé (anode, pôle −) : Zn → Zn²⁺ + 2e⁻. Cu²⁺ est réduit sur la cathode (pôle +), dont la masse augmente. Dans le pont salin circulent des ions, jamais des électrons.
 
 T: Piles | P: 2
@@ -379,14 +394,16 @@ Q: La perte de masse de l'électrode de zinc est :
 - 654 mg
 E: Q = I·Δt = 0,2 × 965 = 193 C ; n(e⁻) = 193/96 500 = 2·10⁻³ mol ; n(Zn) = n(e⁻)/2 = 10⁻³ mol ; Δm = 10⁻³ × 65,4 g = 65,4 mg.
 
+X: fin
+
 T: Thermochimie | P: 2
-Q: Pour une réaction, ΔH = −100 kJ/mol et ΔS = −200 J/(mol·K). Elle est spontanée (ΔG < 0) :
-+ seulement pour T < 500 K
-- seulement pour T > 500 K
-- à toute température
-- à aucune température
-- seulement pour T < 50 K
-E: ΔG = ΔH − TΔS = −100 000 + 200T < 0 ⇔ T < 500 K. ΔH < 0 favorise, mais ΔS < 0 défavorise à haute température.
+Q: La fusion de la glace a ΔH = +6,0 kJ/mol et ΔS = +22 J·mol⁻¹·K⁻¹ (6 000/22 ≈ 273). Elle est spontanée (ΔG < 0) :
++ au-dessus de 273 K (0 °C)
+- au-dessous de 273 K (0 °C)
+- au-dessus de 0,27 K
+- à toute température, car ΔS > 0
+- à aucune température, car ΔH > 0
+E: ΔG = ΔH − TΔS = 6 000 − 22T < 0 ⇔ T > 273 K. À 273 K, ΔG = 0 : la glace et l'eau liquide sont en équilibre.
 
 ## Maths
 T: Complexes (somme géométrique) | P: 2 | CH: Nombres complexes
@@ -426,13 +443,13 @@ Q: La fonction f(x) = x³ + x est une bijection de ℝ sur ℝ, et f(1) = 2. Le 
 E: (f⁻¹)'(b) = 1/f'(a) avec b = f(a). Ici b = 2 et a = 1. f'(x) = 3x² + 1, donc f'(1) = 4 et (f⁻¹)'(2) = 1/4. Le piège est de calculer f'(2) = 13.
 
 T: Limites | P: 1
-Q: lim (x → 0) (e^(2x) − 1)/x est égale à :
-+ 2
-- 1
+Q: lim (x → +∞) (x − ln x)/(x + 1) est égale à :
++ 1
 - 0
-- 1/2
+- −1
 - +∞
-E: (e^(2x) − 1)/x = 2·(e^(2x) − 1)/(2x) → 2 × 1 = 2 (nombre dérivé de e^(2x) en 0).
+- −∞
+E: On divise par x : (1 − ln(x)/x)/(1 + 1/x). Comme ln(x)/x → 0, la limite est 1.
 
 T: Dérivation | P: 1
 Q: Si f(x) = ln(x² + 1), alors f'(1) vaut :

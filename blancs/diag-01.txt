@@ -3,15 +3,16 @@ DUREE: 40
 // 5 questions par matière. Chaque question porte un chapitre (CH) et un type (TY) :
 // cours, application, document, piège, raisonnement. Le bilan par type montre d'où viennent les erreurs.
 
+NOTIONS: S05 S22,S21 S31 S33 S57,S50 P31 P19 P10 P03,P01 P26 C14,C17 C04 C11 C08,C24 C21 M23 M34 M08 M19 M02
 ## SVT
-T: Fermentation lactique | P: 1 | CH: Énergie | TY: cours
-Q: Dans une cellule musculaire privée de dioxygène, la fermentation lactique :
-+ réduit le pyruvate en lactate, ce qui régénère le NAD⁺ nécessaire à la glycolyse ; le bilan reste de 2 ATP par glucose
-- produit 36 ATP par molécule de glucose
-- se déroule dans la matrice mitochondriale
-- libère du CO₂ et de l'éthanol
-- utilise le dioxygène comme accepteur final d'électrons
-E: Sans O₂, la chaîne respiratoire est bloquée. Le pyruvate est réduit en lactate dans le hyaloplasme, ce qui réoxyde le NADH,H⁺ en NAD⁺ et permet à la glycolyse de continuer. Seule la glycolyse produit de l'ATP : 2 ATP par glucose. L'éthanol et le CO₂ sont les produits de la fermentation alcoolique (levures).
+T: Les deux fermentations | P: 1 | CH: Énergie | TY: cours
+Q: La fermentation lactique et la fermentation alcoolique ont en commun :
++ un gain de 2 ATP par glucose
+- la libération de CO₂
+- la production d'éthanol
+- l'utilisation du dioxygène
+- un passage par la mitochondrie
+E: Les deux commencent par la glycolyse, la seule étape qui donne de l'ATP : 2 ATP par glucose. Elles se font dans le hyaloplasme, sans dioxygène. Seule la fermentation alcoolique libère du CO₂ et de l'éthanol ; l'autre donne de l'acide lactique.
 
 T: Longueur d'une protéine | P: 1.5 | CH: Expression | TY: application
 Q: Un ARNm mature compte 1 503 nucléotides du codon initiateur AUG (inclus) jusqu'au codon stop (inclus). Le polypeptide traduit contient :
@@ -43,12 +44,12 @@ E: Parents sains et enfant atteint : l'allèle est récessif. S'il était lié �
 
 C: Trois lots de souris irradiées (elles n'ont plus de lymphocytes) reçoivent une greffe de peau d'une souris d'une autre lignée. Lot 1 : injection de lymphocytes B → greffe acceptée. Lot 2 : injection de lymphocytes T → greffe rejetée. Lot 3 : injection de sérum d'une souris ayant déjà rejeté ce type de greffe → greffe acceptée.
 T: Rejet de greffe | P: 1.5 | CH: Immunologie | TY: raisonnement
-Q: Ces résultats montrent que le rejet de greffe :
-+ est une réponse à médiation cellulaire assurée par les lymphocytes T
-- est une réponse à médiation humorale assurée par des anticorps
-- nécessite uniquement des lymphocytes B
-- est provoqué par des anticorps présents dans le sérum
-- est dû à l'irradiation, qui détruit la greffe
+Q: Ces résultats montrent que le rejet de greffe est dû :
++ aux lymphocytes T (réponse cellulaire)
+- aux anticorps du sérum (réponse humorale)
+- aux lymphocytes B (réponse humorale)
+- à la fois aux lymphocytes B et au sérum
+- à l'irradiation, qui détruit la greffe
 E: Seuls les LT permettent le rejet (lot 2). Les LB (lot 1) et le sérum, donc les anticorps (lot 3), ne suffisent pas. Le rejet est une réponse à médiation cellulaire : ce sont les LT cytotoxiques (LT8) qui détruisent les cellules greffées.
 
 ## Physique
@@ -117,23 +118,23 @@ Q: Dans un volume V = 200 mL, la tangente à la courbe x(t) à t = 0 a pour pent
 - 8×10⁻² mol·L⁻¹·min⁻¹
 E: v = (1/V)·dx/dt = 4×10⁻⁴ / 0,200 = 2×10⁻³ mol·L⁻¹·min⁻¹. Erreur fréquente : multiplier par V au lieu de diviser (8×10⁻⁵).
 
-C: Une solution d'acide éthanoïque de concentration c = 1,0×10⁻² mol/L a un pH mesuré de 3,4 (10⁻³·⁴ ≈ 4×10⁻⁴).
+C: Une solution d'acide méthanoïque de concentration c = 1,0×10⁻² mol/L a un pH mesuré de 2,9 (10^(−2,9) ≈ 1,3×10⁻³).
 T: Taux d'avancement final | P: 1.5 | CH: Équilibre | TY: document
 Q: Le taux d'avancement final de la réaction de l'acide avec l'eau vaut environ :
-+ 4 % : la réaction est très limitée
-- 100 % : la réaction est totale
-- 40 %
-- 0,4 %
-- 34 %
-E: τ = [H₃O⁺]f / c = 4×10⁻⁴ / 1,0×10⁻² = 0,04 = 4 %. Seuls 4 % des molécules d'acide ont réagi : c'est un acide faible.
++ 13 %
+- 100 %
+- 29 %
+- 1,3 %
+- 0,13 %
+E: τ = [H₃O⁺]f / c = 1,3×10⁻³ / 1,0×10⁻² = 0,13 = 13 %. Seuls 13 % des molécules d'acide ont réagi : c'est un acide faible.
 
 T: Rôle du catalyseur | P: 1.5 | CH: Esters | TY: piège
 Q: On ajoute quelques gouttes d'acide sulfurique concentré à un mélange équimolaire d'acide éthanoïque et d'éthanol. Alors :
-+ l'équilibre est atteint plus vite, mais le rendement final reste d'environ 67 %
-- le rendement final devient 100 %
-- le rendement final passe à environ 90 %
-- la réaction devient totale et rapide
-- la réaction est ralentie
++ l'équilibre est atteint plus vite, avec le même rendement
+- l'équilibre est atteint plus vite, avec un rendement de 90 %
+- la réaction devient totale, avec un rendement de 100 %
+- l'équilibre est atteint moins vite, avec le même rendement
+- la constante d'équilibre K augmente, donc le rendement aussi
 E: L'acide sulfurique est un catalyseur : il accélère la réaction sans changer l'état final. Pour un mélange équimolaire avec un alcool primaire, le rendement reste d'environ 67 %. Pour l'augmenter, il faut un réactif en excès ou éliminer l'eau ou l'ester.
 
 T: Perte de masse d'une électrode | P: 2 | CH: Piles | TY: raisonnement
@@ -147,13 +148,13 @@ E: Q = I·Δt = 0,2 × 965 = 193 C, donc n(e⁻) = 193/96 500 = 2×10⁻³ mol. 
 
 ## Maths
 T: Forme exponentielle | P: 1 | CH: Nombres complexes | TY: cours
-Q: La forme exponentielle de z = 1 + i√3 est :
-+ 2e^(iπ/3)
-- 2e^(iπ/6)
+Q: La forme exponentielle de z = −2 + 2i√3 est :
++ 4e^(2iπ/3)
 - 4e^(iπ/3)
-- √2 e^(iπ/4)
-- 2e^(−iπ/3)
-E: |z| = √(1 + 3) = 2. cos θ = 1/2 et sin θ = √3/2, donc θ = π/3. z = 2e^(iπ/3).
+- 2e^(2iπ/3)
+- 4e^(−iπ/3)
+- 4e^(5iπ/6)
+E: |z| = √(4 + 12) = 4. cos θ = −1/2 et sin θ = √3/2 : le point est en haut à gauche, donc θ = 2π/3. z = 4e^(2iπ/3).
 
 T: Tirage simultané | P: 1.5 | CH: Probabilités | TY: application
 Q: Une urne contient 4 boules rouges et 6 noires. On tire simultanément 2 boules. La probabilité d'obtenir 2 rouges est :
@@ -167,11 +168,11 @@ E: Nombre de tirages : C(10,2) = 45. Tirages de 2 rouges : C(4,2) = 6. P = 6/45 
 C: Sur ]0 ; +∞[, la fonction h(x) = ln x − x/e est croissante sur ]0 ; e], décroissante sur [e ; +∞[, et h(e) = 0.
 T: Lecture d'un tableau de variations | P: 1.5 | CH: Logarithme | TY: document
 Q: On peut en déduire que :
-+ pour tout x > 0, ln x ≤ x/e, avec égalité seulement pour x = e
-- pour tout x > 0, ln x ≥ x/e
-- l'équation ln x = x/e a deux solutions
-- h(x) > 0 pour tout x > e
++ ln x ≤ x/e pour tout x > 0
+- ln x ≥ x/e pour tout x > 0
 - ln x < x/e pour tout x > 0
+- h(x) > 0 pour tout x > e
+- ln x = x/e a deux solutions
 E: h atteint son maximum en e, et ce maximum vaut 0 : donc h(x) ≤ 0, soit ln x ≤ x/e, avec égalité seulement en x = e (une seule solution). L'inégalité n'est donc pas stricte partout.
 
 T: Intégrale et aire | P: 1.5 | CH: Intégrales | TY: piège

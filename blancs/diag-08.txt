@@ -1,33 +1,34 @@
 TITRE: Test de niveau n°8
 DUREE: 40
 
+NOTIONS: S24,S25 S04 S20 S30 S34 P34,P35 P33 P21 P09 P03 C29 C14 C05 C14,C11 C25 M20 M24 M33 M12 M19
 ## SVT
 T: Étapes du transfert d'un gène | P: 1 | CH: Génie génétique | TY: application
 Q: Pour faire produire une protéine humaine par une bactérie, l'ordre correct des étapes est :
-+ isoler le gène → l'insérer dans un plasmide → introduire le plasmide dans des bactéries → sélectionner et cultiver les bactéries transformées
-- cultiver les bactéries → isoler la protéine → insérer la protéine dans un plasmide → sélectionner
-- introduire un plasmide vide → isoler le gène → cultiver → insérer le gène dans la protéine
-- sélectionner les bactéries transformées → isoler le gène → l'insérer dans le plasmide → cultiver
-- insérer le gène dans un ribosome → introduire le ribosome dans la bactérie → cultiver
++ isoler le gène → l'insérer dans un plasmide → transformer des bactéries → les cultiver
+- cultiver des bactéries → isoler le gène → transformer des bactéries → insérer le plasmide
+- isoler la protéine → l'insérer dans un plasmide → transformer des bactéries → les cultiver
+- transformer des bactéries → isoler le gène → l'insérer dans un plasmide → les cultiver
+- isoler le gène → l'insérer dans un ribosome → transformer des bactéries → les cultiver
 E: Le plasmide recombinant sert de vecteur. Un gène marqueur (résistance à un antibiotique) permet de repérer les bactéries transformées. Leur culture (clonage) donne de grandes quantités de la protéine.
 
 C: Des mitochondries isolées sont placées avec du pyruvate, de l'ADP et du phosphate. On ajoute du DNP, une molécule qui rend la membrane interne perméable aux protons. La consommation d'O₂ continue, et même augmente, mais la synthèse d'ATP s'arrête.
 T: Couplage respiration-ATP | P: 2 | CH: Énergie | TY: raisonnement
 Q: Cette expérience montre que :
-+ la synthèse d'ATP dépend du gradient de protons, et non directement du transfert d'électrons
-- le DNP bloque la chaîne respiratoire
++ l'ATP synthase utilise le gradient de protons
 - l'ATP synthase utilise directement le dioxygène
+- l'ATP peut se former sans gradient de protons
+- le DNP bloque le transfert des électrons
 - le DNP bloque le cycle de Krebs
-- l'ATP est formé dans la matrice sans gradient de protons
 E: Les électrons circulent toujours jusqu'à O₂, puisque l'O₂ est consommé : la chaîne fonctionne. Mais les protons pompés reviennent dans la matrice à travers la membrane rendue perméable, sans passer par l'ATP synthase. Sans gradient de protons, il n'y a plus d'ATP : c'est le couplage chimio-osmotique.
 
 T: Transcription chez les eucaryotes | P: 1 | CH: Expression | TY: cours
 Q: Chez les eucaryotes, la transcription :
-+ a lieu dans le noyau et produit un pré-ARNm, qui est ensuite maturé par épissage des introns
-- a lieu dans le cytoplasme, au niveau des ribosomes
-- est réalisée par l'ADN polymérase
-- produit directement une protéine
-- utilise les deux brins de l'ADN comme matrice
++ a lieu dans le noyau et produit un pré-ARNm
+- a lieu dans le cytoplasme, sur les ribosomes
+- est réalisée par l'ADN polymérase, en phase S
+- produit directement une chaîne d'acides aminés
+- copie les deux brins de l'ADN en même temps
 E: L'ARN polymérase copie un seul brin (le brin transcrit) dans le noyau. Le pré-ARNm est maturé (les introns sont éliminés) avant de sortir dans le cytoplasme, où il est traduit par les ribosomes.
 
 T: Croisement-test (gènes indépendants) | P: 1.5 | CH: Méiose | TY: application
@@ -51,13 +52,14 @@ E: Le père atteint transmet son X à toutes ses filles, qui sont toutes atteint
 
 ## Physique
 T: Période et vitesse maximale | P: 1.5 | CH: Oscillateurs | TY: application
-Q: Un pendule élastique horizontal (k = 40 N/m, m = 100 g) oscille avec une amplitude de 5 cm. Sa période propre et sa vitesse maximale sont :
-+ T₀ ≈ 0,31 s et v_max = 1 m/s
-- T₀ ≈ 0,31 s et v_max = 2 m/s
-- T₀ ≈ 3,1 s et v_max = 1 m/s
-- T₀ ≈ 0,31 s et v_max = 0,05 m/s
-- T₀ ≈ 0,05 s et v_max = 1 m/s
-E: ω₀ = √(k/m) = √(40/0,1) = 20 rad/s, donc T₀ = 2π/20 ≈ 0,31 s. v_max = ω₀·Xm = 20 × 0,05 = 1 m/s. Attention à convertir les grammes en kilogrammes.
+Q: Un pendule élastique horizontal (k = 90 N/m, m = 100 g) oscille avec une amplitude de 2 cm. Sa période propre et sa vitesse maximale sont :
++ T₀ ≈ 0,21 s et v_max = 0,6 m/s
+- T₀ ≈ 0,21 s et v_max = 60 m/s
+- T₀ ≈ 0,21 s et v_max = 18 m/s
+- T₀ ≈ 2,1 s et v_max = 0,6 m/s
+- T₀ ≈ 0,03 s et v_max = 0,6 m/s
+E: ω₀ = √(k/m) = √(90/0,1) = 30 rad/s, donc T₀ = 2π/30 ≈ 0,21 s. v_max = ω₀·Xm = 30 × 0,02 = 0,6 m/s. Attention : la masse en kilogrammes et l'amplitude en mètres. 18 est l'accélération maximale (ω₀²·Xm), en m/s².
+V: sqrt(90/0.1)*0.02 = 0.6
 
 T: Tir horizontal | P: 1.5 | CH: Mécanique | TY: raisonnement
 Q: Une bille est lancée horizontalement à 10 m/s d'une hauteur de 20 m (g = 10 m/s², sans frottement). Elle touche le sol à une distance horizontale de :
@@ -115,32 +117,32 @@ Q: On dissout 0,01 mol d'acide éthanoïque et 0,1 mol d'éthanoate de sodium da
 - 8,8
 E: pH = pKa + log([A⁻]/[AH]) = 4,8 + log(0,1/0,01) = 4,8 + 1 = 5,8. La base conjuguée est majoritaire, donc pH > pKa.
 
-T: Temps de demi-réaction | P: 1 | CH: Cinétique | TY: cours
-Q: Le temps de demi-réaction t½ est :
-+ la durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale
-- la moitié de la durée totale de la réaction
-- la date à laquelle la vitesse est divisée par deux
-- la durée nécessaire pour consommer la moitié de tous les réactifs présents
-- la durée de vie d'une molécule de réactif
-E: Par définition, x(t½) = x_f/2. Comme la réaction ralentit, t½ est bien plus court que la moitié de la durée totale.
+T: Temps de demi-réaction | P: 1 | CH: Cinétique | TY: application
+Q: Une réaction totale et lente a un avancement final de 8 mmol. On mesure x = 4 mmol à t = 20 min et x = 6 mmol à t = 40 min. La réaction est terminée à t = 120 min. Le temps de demi-réaction est :
++ 20 min
+- 10 min
+- 40 min
+- 60 min
+- 120 min
+E: t½ est la durée au bout de laquelle l'avancement atteint la moitié de sa valeur finale : x_f/2 = 4 mmol, donc 20 min. Ce n'est pas la moitié de la durée totale (60 min) : la réaction ralentit, la première moitié va donc plus vite que la seconde.
 
 T: pKa à partir du pH | P: 2 | CH: Équilibre | TY: application
-Q: Une solution d'acide faible HA à 0,10 mol/L a un pH de 2,9 (10⁻²·⁹ ≈ 1,26×10⁻³). Le pKa du couple HA/A⁻ vaut environ :
-+ 4,8
-- 2,9
-- 5,8
-- 3,8
-- 1,0
-E: [H₃O⁺] = [A⁻] = 1,26×10⁻³ mol/L et [HA] ≈ 0,10 − 0,00126 ≈ 0,0987 mol/L. Ka = (1,26×10⁻³)²/0,0987 ≈ 1,6×10⁻⁵, d'où pKa ≈ 4,8. C'est l'acide éthanoïque.
+Q: Une solution d'acide faible HA à 0,050 mol/L a un pH de 2,7 (10^(−2,7) ≈ 2,0×10⁻³ ; log 24 ≈ 1,4). Le pKa du couple HA/A⁻ vaut environ :
++ 4,1
+- 1,3
+- 1,4
+- 2,7
+- 5,4
+E: [H₃O⁺] = [A⁻] = 0,002 mol/L et [HA] = 0,050 − 0,002 = 0,048 mol/L, donc [HA]/[A⁻] = 24. pKa = pH + log([HA]/[A⁻]) = 2,7 + 1,4 = 4,1. Se tromper de signe donne 1,3 ; oublier de diviser par [HA] donne 2 × 2,7 = 5,4.
 
 C: Estérification à 60 °C avec 1 mol d'acide éthanoïque. Expérience 1 : 1 mol d'éthanol → 0,67 mol d'ester à l'équilibre. Expérience 2 : 3 mol d'éthanol → 0,90 mol d'ester à l'équilibre.
 T: Effet d'un excès de réactif | P: 1.5 | CH: Esters | TY: document
 Q: On en déduit que :
-+ l'excès d'éthanol augmente le rendement (de 67 % à 90 %) sans changer la constante K
-- l'excès d'éthanol accélère la réaction sans changer le rendement
-- l'excès d'éthanol augmente la constante K
++ l'excès d'éthanol augmente le rendement, mais pas K
+- l'excès d'éthanol augmente K, mais pas le rendement
+- l'excès d'éthanol augmente à la fois K et le rendement
 - le rendement reste de 67 % dans les deux cas
-- la réaction devient totale
+- la réaction est totale avec 3 mol d'éthanol
 E: Avec K = 4 : x²/((1 − x)(3 − x)) = 4 donne x ≈ 0,90. K n'a pas changé : c'est l'excès d'un réactif qui déplace l'équilibre dans le sens direct. Le rendement se calcule par rapport au réactif limitant, l'acide (1 mol).
 
 ## Maths

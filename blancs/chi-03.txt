@@ -1,0 +1,176 @@
+TITRE: Chimie 3 — Équilibre, sens d'évolution, Le Chatelier, ΔH et ΔS
+DUREE: 40
+## Chimie
+T: Équilibre dynamique | P: 1 | N: C13 | NV: 1 | TY: cours
+Q: Dans un système chimique à l'équilibre :
++ les deux réactions, directe et inverse, ont la même vitesse
+- les deux réactions, directe et inverse, sont arrêtées
+- la réaction directe est plus rapide que l'inverse
+- les réactifs et les produits ont la même concentration
+- le réactif limitant a complètement disparu
+E: L'équilibre est dynamique : les deux réactions continuent à la même vitesse, donc les quantités ne changent plus. Les concentrations sont constantes, mais pas forcément égales.
+T: Quotient de réaction | P: 1.5 | N: C13 | NV: 2 | TY: application
+Q: Pour 2 Ag⁺(aq) + Cu(s) ⇌ 2 Ag(s) + Cu²⁺(aq), le quotient de réaction est :
++ $\ch{\frac{[Cu^{2+}]}{[Ag^{+}]^{2}}}$
+- $\ch{\frac{[Cu^{2+}]}{[Ag^{+}]}}$
+- $\ch{\frac{[Ag^{+}]^{2}}{[Cu^{2+}]}}$
+- $\ch{\frac{[Cu^{2+}][Ag]^{2}}{[Ag^{+}]^{2}[Cu]}}$
+- $\ch{\frac{[Cu^{2+}]}{2[Ag^{+}]}}$
+E: Produits au numérateur, réactifs au dénominateur, chaque concentration à la puissance de son coefficient. Les solides et le solvant (eau) n'apparaissent pas.
+T: De quoi dépend K | P: 1 | N: C13 | NV: 1 | TY: cours
+Q: La constante d'équilibre K d'une réaction dépend :
++ de la température
+- des concentrations initiales
+- du volume de la solution
+- de la présence d'un catalyseur
+- de la durée de la réaction
+E: Pour une réaction donnée, K ne dépend que de la température. L'état initial change la composition à l'équilibre, mais pas K.
+T: Constante de la réaction inverse | P: 1.5 | N: C13 | NV: 2 | TY: application
+Q: La constante d'une réaction est K = 4. La constante de la réaction écrite dans l'autre sens est :
++ 0,25
+- –4
+- 0,50
+- 4
+- 16
+E: Inverser l'équation échange numérateur et dénominateur : K′ = 1/K = 1/4.
+V: 1/4 = 0.25
+X: Exercice 1 (Q5 à Q7) | On étudie la réaction HCOOH + CH₃COO⁻ ⇌ HCOO⁻ + CH₃COOH, de constante K = 10. On prépare deux mélanges (concentrations en mol/L) :
+| n° | [HCOOH] | [CH₃COO⁻] | [HCOO⁻] | [CH₃COOH] |
+| 1 | 0,20 | 0,20 | 0,10 | 0,10 |
+| 2 | 0,10 | 0,10 | 0,50 | 0,40 |
+T: Évolution du mélange 1 | P: 1.5 | N: C18 | NV: 2 | TY: application
+Q: Le mélange 1 :
++ évolue dans le sens direct, car Q_r = 0,25
+- évolue dans le sens inverse, car Q_r = 0,25
+- évolue dans le sens direct, car Q_r = 4
+- évolue dans le sens inverse, car Q_r = 4
+- est à l'équilibre, car Q_r = 10
+E: Q_r = [HCOO⁻][CH₃COOH]/([HCOOH][CH₃COO⁻]) = (0,10 × 0,10)/(0,20 × 0,20) = 0,25 < K = 10 : évolution dans le sens direct, jusqu'à Q_r = K. Mettre les réactifs en haut donne 4.
+V: 0.1*0.1/(0.2*0.2) = 0.25
+T: Évolution du mélange 2 | P: 1.5 | N: C18 | NV: 2 | TY: application
+Q: Le mélange 2 :
++ évolue dans le sens inverse, car Q_r = 20
+- évolue dans le sens direct, car Q_r = 20
+- évolue dans le sens direct, car Q_r = 0,05
+- est à l'équilibre, car Q_r = 10
+- évolue dans le sens inverse, car Q_r = 9
+E: Q_r = (0,50 × 0,40)/(0,10 × 0,10) = 20 > K : évolution dans le sens inverse. Des réactifs se reforment.
+V: 0.5*0.4/(0.1*0.1) = 20
+T: Composition à l'équilibre | P: 3 | N: C13 | NV: 3 | TY: raisonnement
+Q: Le mélange 1 évolue de x mol/L dans le sens direct. On donne √10 ≈ 3,2 et 0,54/4,2 ≈ 0,13. À l'équilibre, la concentration de HCOO⁻ est proche de :
++ 0,23 mol/L
+- 0,07 mol/L
+- 0,13 mol/L
+- 0,27 mol/L
+- 0,30 mol/L
+E: (0,1 + x)²/(0,2 – x)² = 10, donc (0,1 + x)/(0,2 – x) = 3,2 et x = (0,64 – 0,1)/4,2 = 0,13. [HCOO⁻] = 0,10 + 0,13 = 0,23 mol/L. Le piège 0,13 est la valeur de x ; 0,27 oublie la racine carrée.
+V: 0.1+(0.2*sqrt(10)-0.1)/(1+sqrt(10)) ~ 0.23
+X: fin
+T: Taux d'avancement final | P: 1 | N: C11 | NV: 1 | TY: cours
+Q: Le taux d'avancement final d'une transformation est τ = 0,30. On peut dire que cette transformation est :
++ limitée
+- totale
+- impossible
+- rapide
+- lente
+E: τ = x_f/x_max. τ = 1 : totale. τ < 1 : limitée (non totale). τ ne donne aucune information sur la vitesse.
+T: K et état initial | P: 2 | N: C11,C13 | NV: 3 | TY: raisonnement
+Q: On réalise la même réaction limitée, à la même température, avec deux états initiaux différents. Alors :
++ K est la même, mais τ peut être différent
+- τ est le même, mais K peut être différente
+- K et τ sont les mêmes dans tous les cas
+- K et τ sont différents dans tous les cas
+- K est la même, et τ est égal à 1
+E: K ne dépend que de la température. Le taux d'avancement final dépend de K ET de l'état initial (par exemple un réactif en excès, ou une dilution).
+T: Taux d'avancement par conductivité | P: 3 | N: C12,C11 | NV: 3 | TY: application
+Q: Une solution d'acide éthanoïque à 1,0 × 10⁻² mol/L a une conductivité de 16 mS/m. On donne, en mS·m²·mol⁻¹ : λ(H₃O⁺) = 35 ; λ(CH₃COO⁻) = 4 ; et 16/39 ≈ 0,41. Le taux d'avancement final est :
++ 4,1 %
+- 0,41 %
+- 1,6 %
+- 16 %
+- 41 %
+E: σ = (35 + 4)·[H₃O⁺], donc [H₃O⁺] = 16/39 = 0,41 mol/m³ = 4,1 × 10⁻⁴ mol/L. τ = 4,1 × 10⁻⁴/1,0 × 10⁻² = 4,1 %. Le piège 41 % oublie de convertir les mol/m³.
+V: 16/39/1000/1e-2 ~ 0.041
+T: Principe de Le Chatelier | P: 1 | N: C19 | NV: 1 | TY: cours
+Q: Quand on perturbe un système à l'équilibre, il évolue dans le sens qui :
++ s'oppose à la perturbation
+- renforce la perturbation
+- consomme toujours les réactifs
+- forme toujours les produits
+- augmente toujours la température
+E: C'est la loi de modération de Le Chatelier. Exemple : si on retire un produit, le système en reforme.
+T: Déplacer un équilibre coloré | P: 1.5 | N: C19 | NV: 2 | TY: raisonnement
+Q: Les ions Fe³⁺ (jaune pâle) et SCN⁻ (incolore) donnent FeSCN²⁺ (rouge) : Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺. On ajoute quelques cristaux contenant SCN⁻ à la solution à l'équilibre. La couleur rouge :
++ devient plus intense, et K ne change pas
+- devient plus intense, et K augmente
+- devient plus pâle, et K ne change pas
+- devient plus pâle, et K diminue
+- ne change pas, et K ne change pas
+E: Ajouter un réactif fait baisser Q_r sous K : évolution dans le sens direct, donc plus de FeSCN²⁺. La température est constante, K aussi.
+T: Température et équilibre | P: 2 | N: C19 | NV: 2 | TY: application
+Q: La réaction N₂ + 3 H₂ ⇌ 2 NH₃ est exothermique dans le sens direct. Si on augmente la température d'un mélange à l'équilibre, la quantité de NH₃ :
++ diminue, et K diminue
+- diminue, et K ne change pas
+- augmente, et K augmente
+- augmente, et K ne change pas
+- ne change pas, et K augmente
+E: Chauffer favorise le sens endothermique, ici le sens inverse : NH₃ est consommé. Avec la température, la constante K elle-même change : elle diminue pour une réaction exothermique.
+T: Catalyseur et équilibre | P: 1.5 | N: C19,C08 | NV: 2 | TY: piège
+Q: On ajoute un catalyseur à un système DÉJÀ à l'équilibre. Alors :
++ la composition du système ne change pas
+- l'équilibre se déplace dans le sens direct
+- l'équilibre se déplace dans le sens inverse
+- la constante d'équilibre augmente
+- les réactions directe et inverse s'arrêtent
+E: Un catalyseur accélère autant la réaction directe que la réaction inverse. Il permet d'arriver plus vite à l'équilibre, mais ne le déplace pas.
+T: Signe de ΔH | P: 1 | N: C29 | NV: 1 | TY: cours
+Q: La combustion du butane a une enthalpie de réaction négative (ΔH° < 0). Cette réaction :
++ libère de la chaleur
+- absorbe de la chaleur
+- ne fait pas varier la température
+- est forcément très lente
+- est forcément limitée
+E: ΔH° < 0 : exothermique, elle donne de la chaleur au milieu. ΔH° > 0 : endothermique. ΔH° ne renseigne ni sur la vitesse ni sur le taux d'avancement.
+T: Signe de ΔS | P: 1.5 | N: C29 | NV: 2 | TY: application
+Q: La transformation qui s'accompagne d'une DIMINUTION du désordre (ΔS° < 0) est :
++ N₂(g) + 3 H₂(g) → 2 NH₃(g)
+- CaCO₃(s) → CaO(s) + CO₂(g)
+- H₂O(l) → H₂O(g)
+- 2 H₂O₂(l) → 2 H₂O(l) + O₂(g)
+- NaCl(s) → Na⁺(aq) + Cl⁻(aq)
+E: 4 moles de gaz deviennent 2 moles de gaz : le désordre diminue. Dans les autres cas, un gaz se forme ou un solide se dissout : le désordre augmente.
+T: Température d'inversion | P: 2 | N: C29 | NV: 3 | TY: application
+Q: Pour CaCO₃(s) → CaO(s) + CO₂(g) : ΔH° = +176 kJ/mol et ΔS° = +0,160 kJ·K⁻¹·mol⁻¹. On donne 176/0,16 = 1 100. Cette réaction est spontanée :
++ au-dessus de 1 100 K
+- en dessous de 1 100 K
+- à toute température
+- à aucune température
+- seulement à 298 K
+E: ΔG° = ΔH° – T·ΔS° < 0 donne T > ΔH°/ΔS° = 1 100 K (environ 830 °C). À température ordinaire, le calcaire ne se décompose pas.
+V: 176/0.160 = 1100
+T: Signe de ΔG | P: 1.5 | N: C29 | NV: 2 | TY: raisonnement
+Q: Une réaction est spontanée à toute température si :
++ ΔH° < 0 et ΔS° > 0
+- ΔH° < 0 et ΔS° < 0
+- ΔH° > 0 et ΔS° > 0
+- ΔH° > 0 et ΔS° < 0
+- ΔH° = ΔS° = 0
+E: ΔG° = ΔH° – T·ΔS° : avec ΔH° < 0 et ΔS° > 0, les deux termes sont négatifs, donc ΔG° < 0 quel que soit T. Avec ΔH° > 0 et ΔS° < 0, elle n'est jamais spontanée.
+T: Concentration après dilution | P: 1 | N: C30 | NV: 1 | TY: application
+Q: On prélève 20 mL d'une solution à 0,30 mol/L et on complète à 100 mL avec de l'eau distillée. La concentration finale est :
++ 0,060 mol/L
+- 0,015 mol/L
+- 0,050 mol/L
+- 0,075 mol/L
+- 1,5 mol/L
+E: La quantité de soluté ne change pas : 0,30 × 20 = C × 100, donc C = 0,060 mol/L (dilution 5 fois). « Compléter à 100 mL » veut dire que le volume final est 100 mL : on ajoute 80 mL d'eau. Ajouter 100 mL d'eau donnerait 0,050.
+V: 0.30*20/100 = 0.06
+T: Sérum physiologique | P: 1.5 | N: C30 | NV: 2 | TY: application
+Q: Le sérum physiologique contient 9,0 g de chlorure de sodium par litre. On donne M(NaCl) = 58,5 g/mol et 9/58,5 ≈ 0,154. La concentration en ions Na⁺ est :
++ 154 mmol/L
+- 15,4 mmol/L
+- 77 mmol/L
+- 308 mmol/L
+- 527 mmol/L
+E: C = 9,0/58,5 = 0,154 mol/L, et chaque NaCl donne un ion Na⁺ : 154 mmol/L. 308 mmol/L est la concentration totale en ions (Na⁺ et Cl⁻).
+V: 9.0/58.5*1000 ~ 153.8

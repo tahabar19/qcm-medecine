@@ -1,0 +1,179 @@
+TITRE: Maths 1 — Limites, continuité, domaines, asymptotes
+DUREE: 40
+## Maths
+T: Limite d'un quotient à l'infini | P: 1 | N: M04 | NV: 1 | TY: application
+Q: $\lim_{x\to +\inf} \frac{3x^{2} - x + 1}{2x^{2} + 5}$ est égale à :
++ $\frac{3}{2}$
+- $\frac{1}{5}$
+- 0
+- 3
+- $+\inf$
+E: À l'infini, on garde les termes de plus haut degré : 3x²/(2x²) = 3/2.
+V: lim(lambda x: (3*x*x-x+1)/(2*x*x+5), INF) ~ 1.5
+T: Forme 0/0 | P: 1.5 | N: M04 | NV: 2 | TY: application
+Q: $\lim_{x\to 2} \frac{x^{2} - 3x + 2}{x^{2} - 4}$ est égale à :
++ $\frac{1}{4}$
+- 0
+- 1
+- $-\frac{1}{2}$
+- $+\inf$
+E: On factorise : (x – 1)(x – 2)/[(x – 2)(x + 2)] = (x – 1)/(x + 2), qui tend vers 1/4.
+V: lim(lambda x: (x*x-3*x+2)/(x*x-4), 2) ~ 0.25
+T: Racines à l'infini | P: 1.5 | N: M04 | NV: 2 | TY: application
+Q: $\lim_{x\to +\inf} (\sqrt{x^{2} + 4x} - x)$ est égale à :
++ 2
+- 0
+- 4
+- $+\inf$
+- $-\inf$
+E: Quantité conjuguée : 4x/(√(x² + 4x) + x) = 4/(√(1 + 4/x) + 1), qui tend vers 4/2 = 2. Le piège est de croire que ∞ – ∞ = 0.
+V: lim(lambda x: sqrt(x*x+4*x)-x, INF) ~ 2
+T: Limite avec sinus | P: 1.5 | N: M04 | NV: 2 | TY: application
+Q: $\lim_{x\to 0} \frac{sin(3x)}{5x}$ est égale à :
++ $\frac{3}{5}$
+- $\frac{5}{3}$
+- $\frac{1}{5}$
+- 1
+- 0
+E: sin(3x)/(3x) tend vers 1, donc sin(3x)/(5x) = (3/5) × sin(3x)/(3x) tend vers 3/5.
+V: lim(lambda x: sin(3*x)/(5*x), 0) ~ 0.6
+T: Limite avec cosinus | P: 2 | N: M04 | NV: 3 | TY: application
+Q: $\lim_{x\to 0} \frac{1 - cos(3x)}{x^{2}}$ est égale à :
++ $\frac{9}{2}$
+- 0
+- $\frac{1}{2}$
+- $\frac{3}{2}$
+- 9
+E: (1 – cos u)/u² tend vers 1/2. Avec u = 3x : (1 – cos 3x)/x² = 9 × (1 – cos u)/u², qui tend vers 9/2.
+V: lim(lambda x: (1-cos(3*x))/x**2, 0) ~ 4.5
+T: Encadrement | P: 2 | N: M04 | NV: 3 | TY: raisonnement
+Q: $\lim_{x\to 0} x\,sin\pa{\frac{1}{x}}$ :
++ est égale à 0
+- est égale à 1
+- est égale à $+\inf$
+- est égale à –1
+- n'existe pas
+E: sin(1/x) n'a pas de limite, mais il reste entre –1 et 1 : |x·sin(1/x)| ≤ |x|, qui tend vers 0. Le piège 1 confond avec sin(x)/x.
+T: Limite à gauche | P: 1.5 | N: M04 | NV: 2 | TY: piège
+Q: Quand x tend vers 1 par valeurs INFÉRIEURES, $\frac{x + 1}{x - 1}$ tend vers :
++ $-\inf$
+- $+\inf$
+- 0
+- 1
+- 2
+E: Le numérateur tend vers 2 et le dénominateur vers 0 en restant négatif : la limite est –∞. À droite de 1, ce serait +∞.
+V: 1/lim(lambda x: (x+1)/(x-1), 1, -1) ~ -5e-6
+T: Limite de ln(x)/x en 0 | P: 1 | N: M15 | NV: 1 | TY: piège
+Q: $\lim_{x\to 0^{+}} \frac{ln(x)}{x}$ est égale à :
++ $-\inf$
+- 0
+- 1
+- –1
+- $+\inf$
+E: En 0⁺, ln x tend vers –∞ et 1/x tend vers +∞ : le produit tend vers –∞, sans forme indéterminée. Le piège est la limite de cours ln(x)/x → 0, qui est vraie en +∞ seulement.
+T: Limite et nombre dérivé | P: 1.5 | N: M15 | NV: 2 | TY: application
+Q: $\lim_{x\to 1} \frac{e^{x} - e}{x - 1}$ est égale à :
++ e
+- 0
+- 1
+- e – 1
+- $+\inf$
+E: C'est le nombre dérivé en 1 de la fonction eˣ, dont la dérivée est eˣ : la limite est e¹ = e.
+V: lim(lambda x: (exp(x)-e)/(x-1), 1) ~ e
+T: Exponentielle et puissance | P: 1.5 | N: M15 | NV: 2 | TY: application
+Q: $\lim_{x\to +\inf} (x^{2} - e^{x})$ est égale à :
++ $-\inf$
+- $+\inf$
+- 0
+- 1
+- –1
+E: On factorise par eˣ : eˣ(x²/eˣ – 1). Comme x²/eˣ tend vers 0, l'expression tend vers –∞ : l'exponentielle l'emporte sur les puissances.
+T: Limite d'une puissance variable | P: 2 | N: M15 | NV: 3 | TY: raisonnement
+Q: $\lim_{x\to +\inf} \pa{1 + \frac{2}{x}}^{x}$ est égale à :
++ $e^{2}$
+- 1
+- 2
+- $\sqrt{e}$
+- $+\inf$
+E: On écrit e^(x·ln(1 + 2/x)). Avec u = 2/x : x·ln(1 + 2/x) = 2·ln(1 + u)/u, qui tend vers 2. La limite est e². Le piège 1 oublie que l'exposant tend vers +∞.
+V: (1+2/1e6)**1e6 ~ e**2
+T: Prolongement par continuité | P: 1.5 | N: M05 | NV: 2 | TY: application
+Q: f est définie par $f(x) = \frac{x^{2} - 1}{x - 1}$ si $x \ne 1$, et f(1) = m. f est continue en 1 si :
++ m = 2
+- m = 0
+- m = 1
+- m = –1
+- m n'existe pas
+E: Pour x ≠ 1, f(x) = x + 1, qui tend vers 2 en 1. Il faut f(1) = 2.
+V: lim(lambda x: (x*x-1)/(x-1), 1) ~ 2
+T: Valeurs intermédiaires | P: 1.5 | N: M05 | NV: 2 | TY: raisonnement
+Q: L'équation $x^{3} + x - 1 = 0$ admet dans ℝ :
++ une seule solution, dans ]0 ; 1[
+- une seule solution, dans ]1 ; 2[
+- une seule solution, dans ]–1 ; 0[
+- trois solutions
+- aucune solution
+E: f(x) = x³ + x – 1 a pour dérivée 3x² + 1 > 0 : elle est strictement croissante. f(0) = –1 < 0 et f(1) = 1 > 0 : une seule solution, entre 0 et 1.
+V: (0**3+0-1)*(1**3+1-1) = -1
+T: Tableau de variations | P: 2 | N: M05,M08 | NV: 3 | TY: document
+Q: Une fonction f, continue sur ℝ, a le tableau de variations suivant :
+| x | –∞ | | 0 | | 2 | | +∞ |
+| f(x) | –∞ | ↗ | 3 | ↘ | –1 | ↗ | +∞ |
+Le nombre de solutions de l'équation f(x) = 0 est :
++ 3
+- 0
+- 1
+- 2
+- 4
+E: 0 est compris entre –∞ et 3, entre –1 et 3, puis entre –1 et +∞ : une solution dans chacun des trois intervalles. Pour f(x) = 4, il n'y en aurait qu'une.
+T: Image d'un intervalle | P: 1.5 | N: M05 | NV: 2 | TY: piège
+Q: L'image de l'intervalle [–1 ; 2] par la fonction $f(x) = x^{2}$ est :
++ [0 ; 4]
+- [1 ; 4]
+- [–1 ; 4]
+- [–1 ; 2]
+- [0 ; 2]
+E: f n'est pas monotone sur [–1 ; 2] : elle décroît jusqu'à f(0) = 0, puis croît jusqu'à f(2) = 4. Le piège [1 ; 4] ne regarde que les deux bornes.
+T: Domaine d'une racine | P: 1 | N: M11 | NV: 1 | TY: application
+Q: L'ensemble de définition de $f(x) = \sqrt{4 - x^{2}}$ est :
++ [–2 ; 2]
+- ]–2 ; 2[
+- ]–∞ ; 2]
+- [2 ; +∞[
+- ]–∞ ; –2] ∪ [2 ; +∞[
+E: Il faut 4 – x² ≥ 0, donc x² ≤ 4, soit –2 ≤ x ≤ 2. Les bornes conviennent, car √0 = 0 existe.
+T: Domaine d'un logarithme | P: 1.5 | N: M11 | NV: 2 | TY: application
+Q: L'ensemble de définition de $f(x) = ln\pa{\frac{x - 1}{x + 2}}$ est :
++ ]–∞ ; –2[ ∪ ]1 ; +∞[
+- ]–2 ; 1[
+- ]1 ; +∞[
+- ]0 ; +∞[
+- ℝ privé de –2 et de 1
+E: Il faut (x – 1)/(x + 2) > 0 : signes égaux, donc x > 1 ou x < –2. Le piège ]1 ; +∞[ est le domaine de ln(x – 1) – ln(x + 2).
+T: Domaine avec plusieurs conditions | P: 2 | N: M11 | NV: 3 | TY: raisonnement
+Q: L'ensemble de définition de $f(x) = \frac{\sqrt{ln(x) - 1}}{x - 5}$ est :
++ [e ; 5[ ∪ ]5 ; +∞[
+- [1 ; 5[ ∪ ]5 ; +∞[
+- ]0 ; 5[ ∪ ]5 ; +∞[
+- ]0 ; +∞[
+- [e ; +∞[
+E: Il faut x > 0, ln x ≥ 1 (donc x ≥ e ≈ 2,7) et x ≠ 5.
+F: homographique
+T: Lire des asymptotes | P: 1.5 | N: M09 | NV: 2 | TY: document
+Q: Cette courbe est celle de la fonction :
++ $f(x) = \frac{2x - 1}{x - 1}$
+- $f(x) = \frac{x - 2}{x - 1}$
+- $f(x) = \frac{2x + 1}{x + 1}$
+- $f(x) = \frac{x - 1}{x - 2}$
+- $f(x) = \frac{2x - 3}{x - 1}$
+E: Asymptote verticale x = 1 : dénominateur x – 1. Asymptote horizontale y = 2 : rapport des coefficients de x égal à 2. Et f(0) = 1 : (–1)/(–1) = 1. Pour (2x – 3)/(x – 1), f(0) = 3.
+V: (2*0-1)/(0-1) = 1
+T: Asymptote oblique | P: 2 | N: M09 | NV: 3 | TY: application
+Q: La courbe de $f(x) = \frac{x^{2} + 1}{x - 1}$ admet en +∞ l'asymptote :
++ y = x + 1
+- y = x – 1
+- y = x
+- y = 1
+- x = 1
+E: x² + 1 = (x – 1)(x + 1) + 2, donc f(x) = x + 1 + 2/(x – 1), et 2/(x – 1) tend vers 0. x = 1 est une asymptote verticale, pas en +∞.
+V: lim(lambda x: (x*x+1)/(x-1)-x, INF) ~ 1

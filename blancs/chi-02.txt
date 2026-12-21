@@ -1,0 +1,184 @@
+TITRE: Chimie 2 — Acides, bases, pH et dosages
+DUREE: 40
+## Chimie
+T: Base de Brønsted | P: 1 | N: C09 | NV: 1 | TY: cours
+Q: Selon Brønsted, une base est une espèce capable :
++ de capter un proton H⁺
+- de céder un proton H⁺
+- de capter un électron
+- de céder un électron
+- de céder une molécule d'eau
+E: Acide : cède H⁺. Base : capte H⁺. Les électrons concernent l'oxydoréduction, pas les acides et les bases.
+T: Base conjuguée | P: 1.5 | N: C09 | NV: 2 | TY: piège
+Q: La base conjuguée de l'ion HCO₃⁻ est :
++ CO₃²⁻
+- H₂CO₃
+- CO₂
+- HO⁻
+- H₃O⁺
+E: L'acide HCO₃⁻ perd un H⁺ et donne CO₃²⁻. HCO₃⁻ est aussi la base du couple CO₂,H₂O/HCO₃⁻ : c'est un ampholyte, important dans le sang.
+T: pH après dilution | P: 1.5 | N: C10 | NV: 2 | TY: application
+Q: On verse 10 mL d'acide chlorhydrique (acide fort) à 0,10 mol/L dans une fiole et on complète à 1,0 L avec de l'eau. Le pH de la solution obtenue est :
++ 3
+- 1
+- 2
+- 4
+- 7
+E: Dilution par 100 : C = 0,10/100 = 10⁻³ mol/L. Acide fort : [H₃O⁺] = C et pH = 3.
+V: -log10(0.10*10/1000) = 3
+T: Concentration d'une base forte | P: 1.5 | N: C10 | NV: 2 | TY: application
+Q: Une solution de soude NaOH (base forte) a un pH de 11 à 25 °C. Sa concentration est :
++ 1,0 × 10⁻³ mol/L
+- 1,0 × 10⁻¹¹ mol/L
+- 1,0 × 10⁻⁴ mol/L
+- 1,0 × 10⁻² mol/L
+- 3,0 mol/L
+E: [H₃O⁺] = 10⁻¹¹ mol/L, donc [HO⁻] = 10⁻¹⁴/10⁻¹¹ = 10⁻³ mol/L. La soude est totalement dissociée : sa concentration est égale à [HO⁻]. Le piège 10⁻¹¹ est la concentration des ions H₃O⁺.
+V: 10**(11-14) = 0.001
+T: Neutralité à 37 °C | P: 2 | N: C10 | NV: 3 | TY: raisonnement
+Q: À 37 °C, le produit ionique de l'eau correspond à pK_e = 13,6. À cette température, une solution de pH = 7,0 est :
++ légèrement basique
+- neutre
+- légèrement acide
+- très acide
+- impossible à classer
+E: Solution neutre : [H₃O⁺] = [HO⁻], donc pH = pK_e/2 = 6,8 à 37 °C. pH = 7,0 est au-dessus : la solution est basique. La limite 7 n'est vraie qu'à 25 °C.
+V: 13.6/2 = 6.8
+T: Comparer des acides | P: 1.5 | N: C14 | NV: 2 | TY: raisonnement
+Q: Trois acides ont la même concentration : HCOOH (pK_A = 3,8), CH₃COOH (pK_A = 4,8) et NH₄⁺ (pK_A = 9,2). Le pH le plus bas est celui de la solution de :
++ HCOOH
+- CH₃COOH
+- NH₄⁺
+- HCOOH et CH₃COOH, à égalité
+- on ne peut pas savoir
+E: À concentration égale, plus le pK_A est petit, plus l'acide réagit avec l'eau : [H₃O⁺] est plus grande et le pH plus bas.
+T: Le tampon du sang | P: 2 | N: C14 | NV: 3 | TY: application
+Q: Dans le sang, pH = 7,4 et le couple CO₂,H₂O/HCO₃⁻ a un pK_A de 6,1 à 37 °C. On donne $10^{1,3}$ ≈ 20. Le rapport [HCO₃⁻]/[CO₂] est :
++ 20
+- 0,05
+- 1,3
+- 13
+- 200
+E: pH = pK_A + log([base]/[acide]), donc log(rapport) = 7,4 – 6,1 = 1,3 et le rapport vaut 20. La base prédomine car pH > pK_A.
+V: 10**1.3 ~ 19.95
+X: Exercice 1 (Q8 et Q9) | Le diagramme donne le pourcentage des deux espèces du couple CH₃COOH/CH₃COO⁻ selon le pH.
+F: distribution
+T: Lire un diagramme de distribution | P: 1.5 | N: C15 | NV: 2 | TY: document
+Q: La courbe 1 et le pK_A du couple sont :
++ CH₃COOH et 4,8
+- CH₃COO⁻ et 4,8
+- CH₃COOH et 2
+- CH₃COO⁻ et 7
+- CH₃COOH et 9,2
+E: Aux pH acides, la forme acide prédomine : courbe 1 = CH₃COOH. Les deux courbes se croisent à 50 % quand pH = pK_A = 4,8.
+T: Espèce prédominante | P: 2 | N: C15 | NV: 3 | TY: application
+Q: À pH = 6,8, le rapport [CH₃COO⁻]/[CH₃COOH] est égal à :
++ 100
+- 0,01
+- 1
+- 2
+- 20
+E: log(rapport) = pH – pK_A = 6,8 – 4,8 = 2, donc rapport = 10² = 100. Le piège 2 oublie de passer à la puissance de 10.
+V: 10**(6.8-4.8) = 100
+X: Exercice 2 (Q10 à Q12) | Une solution d'acide éthanoïque de concentration C = 0,10 mol/L a un pH de 2,9.
+On donne : $10^{-2,9}$ ≈ 1,3 × 10⁻³ ; 1,3² ≈ 1,6.
+T: Taux d'avancement final | P: 1.5 | N: C11 | NV: 2 | TY: application
+Q: Le taux d'avancement final de la réaction de l'acide avec l'eau est :
++ 1,3 %
+- 0,13 %
+- 2,9 %
+- 13 %
+- 29 %
+E: τ = [H₃O⁺]/C = 1,3 × 10⁻³/0,10 = 1,3 × 10⁻² = 1,3 %. La réaction est très limitée : c'est un acide faible.
+V: 1.3e-3/0.10 = 0.013
+T: Calcul du pKA | P: 2 | N: C14 | NV: 3 | TY: application
+Q: Le pK_A du couple est proche de :
++ 4,8
+- 1,9
+- 2,9
+- 3,8
+- 5,8
+E: K_A = [H₃O⁺]²/(C – [H₃O⁺]) ≈ 1,6 × 10⁻⁶/0,10 = 1,6 × 10⁻⁵, donc pK_A = 5 – log 1,6 = 4,8.
+V: -log10((10**-2.9)**2/(0.10-10**-2.9)) ~ 4.79
+T: Diluer un acide faible | P: 2 | N: C11 | NV: 3 | TY: piège
+Q: On dilue cette solution 10 fois. Alors :
++ τ augmente et K_A ne change pas
+- τ augmente et K_A augmente
+- τ diminue et K_A ne change pas
+- τ diminue et K_A diminue
+- τ et K_A ne changent pas
+E: La dilution favorise la réaction de l'acide avec l'eau : τ augmente. K_A ne dépend que de la température. Le pH monte de moins de 1 unité (environ 0,5).
+X: Exercice 3 (Q13 à Q17) | On dose 20 mL d'une solution de vinaigre diluée 10 fois par une solution d'hydroxyde de sodium à 0,10 mol/L. E est le point d'équivalence.
+On donne : M(CH₃COOH) = 60 g/mol.
+F: dosage-acide-faible
+T: Concentration à l'équivalence | P: 1.5 | N: C17 | NV: 2 | TY: document
+Q: La concentration en acide de la solution dosée est :
++ 0,10 mol/L
+- 0,010 mol/L
+- 0,050 mol/L
+- 0,20 mol/L
+- 1,0 mol/L
+E: À l'équivalence : C_A·V_A = C_B·V_E, donc C_A = 0,10 × 20/20 = 0,10 mol/L.
+V: 0.10*20/20 = 0.10
+T: Demi-équivalence | P: 1.5 | N: C17 | NV: 2 | TY: document
+Q: La courbe permet aussi de lire le pK_A du couple :
++ 4,8, pour V_B = 10 mL
+- 8,7, pour V_B = 20 mL
+- 2,9, pour V_B = 0 mL
+- 7,0, au milieu du saut de pH
+- 12, pour V_B = 30 mL
+E: À la demi-équivalence, la moitié de l'acide a été transformée en base : [CH₃COOH] = [CH₃COO⁻], donc pH = pK_A = 4,8.
+T: Choix de l'indicateur | P: 1.5 | N: C17 | NV: 2 | TY: application
+Q: L'indicateur coloré le mieux adapté à ce dosage est celui dont la zone de virage est :
++ 8,2 – 10
+- 1,2 – 2,8
+- 3,1 – 4,4
+- 4,2 – 6,2
+- 11 – 13
+E: La zone de virage doit contenir le pH à l'équivalence, ici 8,7 : la phénolphtaléine convient. L'hélianthine (3,1 – 4,4) changerait de couleur bien trop tôt.
+T: pH à l'équivalence | P: 2 | N: C17 | NV: 3 | TY: raisonnement
+Q: À l'équivalence, la solution est basique parce qu'elle contient surtout des ions Na⁺ et :
++ CH₃COO⁻, qui est une base
+- HO⁻ en excès
+- H₃O⁺ en excès
+- CH₃COOH, qui n'a pas réagi
+- Cl⁻, qui est une base
+E: Acide et soude ont réagi dans les proportions de l'équation. Il reste la base conjuguée CH₃COO⁻. Pour un acide fort dosé par une base forte, le pH serait 7 à 25 °C.
+T: Masse d'acide dans le vinaigre | P: 2 | N: C17,C30 | NV: 3 | TY: application
+Q: La masse d'acide éthanoïque dans 1 litre de vinaigre du commerce (non dilué) est :
++ 60 g
+- 0,6 g
+- 6 g
+- 12 g
+- 600 g
+E: Vinaigre non dilué : C = 10 × 0,10 = 1,0 mol/L, soit 1,0 × 60 = 60 g par litre. Le piège 6 g oublie la dilution.
+V: 10*0.10*60 = 60
+X: fin
+T: Constante d'une réaction acide-base | P: 2 | N: C16 | NV: 2 | TY: application
+Q: On mélange CH₃COOH (pK_A1 = 4,8) et NH₃ (couple NH₄⁺/NH₃ : pK_A2 = 9,2). La constante de la réaction CH₃COOH + NH₃ ⇌ CH₃COO⁻ + NH₄⁺ est :
++ $10^{4,4}$
+- $10^{-4,4}$
+- $10^{14}$
+- $10^{2}$
+- 4,4
+E: K = K_A1/K_A2 = $10^{9,2 - 4,8} = 10^{4,4}$ ≈ 2,5 × 10⁴. K est grande : la réaction est presque totale.
+V: 9.2-4.8 = 4.4
+T: Conductivité d'une solution | P: 2 | N: C12 | NV: 3 | TY: piège
+Q: On donne λ(K⁺) = 7,4 et λ(Cl⁻) = 7,6 mS·m²·mol⁻¹. La conductivité d'une solution de chlorure de potassium à 2,0 × 10⁻³ mol/L est :
++ 30 mS/m
+- 0,030 mS/m
+- 15 mS/m
+- 7,5 mS/m
+- 60 mS/m
+E: σ = λ(K⁺)[K⁺] + λ(Cl⁻)[Cl⁻], avec les concentrations en mol/m³ : 2,0 × 10⁻³ mol/L = 2,0 mol/m³. σ = (7,4 + 7,6) × 2,0 = 30 mS/m.
+V: (7.4+7.6)*2.0 = 30
+F: conductance-dosage
+T: Dosage suivi par conductimétrie | P: 2 | N: C17,C12 | NV: 3 | TY: document
+Q: On dose 10 mL d'acide chlorhydrique par de la soude à 0,050 mol/L et on suit la conductance G. La concentration de l'acide est :
++ 0,060 mol/L
+- 0,042 mol/L
+- 0,050 mol/L
+- 0,100 mol/L
+- 0,60 mol/L
+E: L'équivalence est au changement de pente : V_E = 12 mL. C_A = 0,050 × 12/10 = 0,060 mol/L. Avant E, G baisse car H₃O⁺, très conducteur, est remplacé par Na⁺. Après E, HO⁻ en excès la fait remonter.
+V: 0.050*12/10 = 0.060

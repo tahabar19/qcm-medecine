@@ -1,6 +1,7 @@
 TITRE: Test de niveau n°10
 DUREE: 40
 
+NOTIONS: S06 S22 S30 S37 S45 P29,P30 P18 P11 P01 P26 C10,C11 C04 C14,C11 C26 C21 M26 M34 M12 M19 M01
 ## SVT
 C: L'oxydation complète d'une mole de glucose libère 2 860 kJ, et sa fermentation alcoolique 234 kJ. L'hydrolyse d'une mole d'ATP libère 30,5 kJ. La respiration produit 36 ATP par glucose, la fermentation 2 ATP.
 T: Rendement énergétique | P: 2 | CH: Énergie | TY: document
@@ -30,14 +31,14 @@ Q: Dans la F2 d'un dihybridisme (AaBb × AaBb, gènes indépendants, dominance c
 - 4/9
 E: Sur 16 cases de l'échiquier, 9 donnent le phénotype [AB], dont une seule est AABB. Sachant que l'individu est [AB], la probabilité est 1/9. Le piège est de répondre 1/16 (probabilité sur toute la F2).
 
-T: Origine de la trisomie 21 | P: 1 | CH: Génétique humaine | TY: cours
-Q: La trisomie 21 résulte le plus souvent :
-+ d'une non-disjonction des chromosomes 21 lors de la méiose, le plus souvent chez la mère
-- d'une mutation ponctuelle d'un gène du chromosome 21
-- d'un crossing-over inégal
-- d'une anomalie du chromosome X
-- d'une mutation transmise par le père seulement
-E: Lorsque les chromosomes 21 ne se séparent pas en méiose (anaphase I ou II), un gamète reçoit deux chromosomes 21. La fécondation donne alors 47 chromosomes. Le risque augmente avec l'âge de la mère.
+T: Non-disjonction des chromosomes sexuels | P: 1 | CH: Génétique humaine | TY: cours
+Q: Chez un homme, les chromosomes X et Y ne se séparent pas en anaphase I. Un spermatozoïde qui porte X et Y féconde un ovule normal. L'enfant a pour caryotype :
++ 47,XXY
+- 47,XYY
+- 47,XXX
+- 46,XY
+- 45,X
+E: Ovule normal : 22 autosomes + X. Ce spermatozoïde : 22 autosomes + X + Y. Total : 44 autosomes + XXY, soit 47,XXY (syndrome de Klinefelter). 47,XYY demande une non-disjonction de Y en anaphase II ; 45,X vient d'un gamète sans chromosome sexuel.
 
 T: Transfusion sanguine | P: 1 | CH: Immunologie | TY: application
 Q: Une personne de groupe AB peut recevoir des globules rouges :
@@ -52,10 +53,10 @@ E: Une personne du groupe AB porte les antigènes A et B sur ses hématies et n'
 C: Courbe v(t) d'un solide sur une route horizontale rectiligne : de 0 à 3 s, v augmente régulièrement de 0 à 6 m/s ; de 3 s à 8 s, v reste égale à 6 m/s ; de 8 s à 10 s, v diminue régulièrement jusqu'à 0.
 T: Lire une courbe v(t) | P: 1.5 | CH: Mécanique | TY: document
 Q: La somme des forces exercées sur le solide est :
-+ nulle entre 3 s et 8 s, et opposée au mouvement entre 8 s et 10 s
-- maximale entre 3 s et 8 s, car la vitesse est maximale
++ nulle entre 3 s et 8 s
+- nulle entre 0 et 3 s
+- maximale entre 3 s et 8 s
 - constante et non nulle de 0 à 10 s
-- nulle entre 0 et 3 s, car le solide part du repos
 - dans le sens du mouvement entre 8 s et 10 s
 E: ΣF = m·a, et a est la pente de v(t) : +2 m/s² au départ, 0 quand v est constante, −3 m/s² pendant le freinage. Une vitesse constante en ligne droite signifie des forces qui se compensent.
 
@@ -79,10 +80,10 @@ E: A = λN avec λ = ln 2/t½, où t½ doit être en secondes : 8 × 86 400 = 6,
 
 T: Nature du son | P: 1 | CH: Ondes mécaniques | TY: cours
 Q: Le son :
-+ est une onde mécanique longitudinale, qui ne se propage pas dans le vide
-- est une onde transversale
-- se propage dans le vide
++ est une onde mécanique longitudinale
+- est une onde mécanique transversale
 - est une onde électromagnétique
+- se propage aussi dans le vide
 - se propage à 3×10⁸ m/s dans l'air
 E: Le son est une suite de compressions et de dilatations du milieu, dans la direction de propagation : c'est une onde longitudinale. Il lui faut un milieu matériel. Sa célérité est d'environ 340 m/s dans l'air.
 
@@ -99,11 +100,11 @@ E: Conservation de l'énergie : ½C·Um² = ½C·u² + ½L·i². D'où i² = C(U
 C: pH mesurés pour des solutions de même concentration, c = 1,0×10⁻² mol/L : acide chlorhydrique 2,0 ; acide éthanoïque 3,4 ; acide méthanoïque 2,9.
 T: Comparer des acides | P: 1 | CH: Acide-base | TY: document
 Q: On en déduit que :
-+ l'acide méthanoïque est plus fort que l'acide éthanoïque, et tous deux sont des acides faibles
++ l'acide méthanoïque est plus fort que l'acide éthanoïque
 - l'acide éthanoïque est plus fort que l'acide méthanoïque
-- les trois acides sont des acides forts
-- l'acide méthanoïque est un acide fort
-- l'acide chlorhydrique est un acide faible
+- l'acide méthanoïque est un acide fort, comme HCl
+- les trois acides ont exactement la même force
+- l'acide chlorhydrique est le plus faible des trois
 E: À concentration égale, l'acide le plus fort donne le pH le plus bas. HCl : pH = −log c = 2, il est totalement dissocié (acide fort). Les deux autres ont un pH supérieur à 2 : ce sont des acides faibles, et l'acide méthanoïque (2,9) est plus dissocié que l'acide éthanoïque (3,4).
 
 T: Pourquoi la vitesse diminue | P: 1 | CH: Cinétique | TY: piège
@@ -124,14 +125,14 @@ Q: Une solution d'acide éthanoïque a une concentration de 0,10 mol/L et Ka = 1
 - 3,9
 E: L'acide étant peu dissocié, [H₃O⁺]² ≈ Ka·c = 1,6×10⁻⁶, d'où [H₃O⁺] ≈ 1,26×10⁻³ mol/L et pH ≈ 2,9. pH = 1 serait le pH d'un acide fort à la même concentration.
 
-T: Anhydride d'acide | P: 1 | CH: Esters | TY: cours
-Q: Pour obtenir un ester avec un rendement proche de 100 %, on peut remplacer l'acide carboxylique par :
-+ son anhydride d'acide
-- un alcool tertiaire
-- de l'eau
-- une base forte
-- une solution plus diluée
-E: L'anhydride d'acide réagit avec l'alcool de façon rapide et totale : (RCO)₂O + R′OH → RCOOR′ + RCOOH. Il ne se forme pas d'eau, donc pas d'hydrolyse de l'ester. Un alcool tertiaire donnerait au contraire un très mauvais rendement.
+T: Synthèse avec un anhydride | P: 1 | CH: Esters | TY: cours
+Q: La synthèse d'un ester est limitée avec un acide carboxylique, mais totale avec un anhydride d'acide. C'est parce qu'avec l'anhydride :
++ il ne se forme pas d'eau
+- l'alcool est toujours en excès
+- l'ester formé est un gaz
+- la réaction est plus lente
+- la constante K est nulle
+E: Acide + alcool ⇌ ester + eau : l'eau hydrolyse l'ester, d'où un équilibre. Anhydride + alcool → ester + acide carboxylique : sans eau, pas d'hydrolyse. La réaction est totale, et aussi plus rapide.
 
 T: Durée de fonctionnement d'une pile | P: 2 | CH: Piles | TY: application
 Q: Dans une pile, 0,65 g de zinc (M = 65 g/mol, Zn → Zn²⁺ + 2e⁻) est le réactif limitant. La pile débite 50 mA (F = 96 500 C/mol). Elle peut fonctionner pendant environ :
@@ -173,11 +174,11 @@ E: (1/2)ⁿ < 10⁻³ équivaut à 2ⁿ > 1 000, soit n > 3 ln 10 / ln 2 ≈ 9,9
 
 T: Intégrale et aire | P: 1 | CH: Intégrales | TY: cours
 Q: Si f est continue et positive sur [a ; b], avec a < b, alors ∫ₐᵇ f(x) dx :
-+ est l'aire, en unités d'aire, du domaine limité par la courbe, l'axe des abscisses et les droites x = a et x = b
-- est toujours nulle
-- est négative
-- est égale à f(b) − f(a)
-- est égale à la valeur moyenne de f sur [a ; b]
++ est l'aire comprise entre la courbe et l'axe des abscisses
+- est toujours égale à f(b) − f(a)
+- est la valeur moyenne de f sur l'intervalle [a ; b]
+- est toujours négative ou nulle
+- est la longueur de la courbe entre x = a et x = b
 E: C'est l'interprétation géométrique de l'intégrale d'une fonction positive. F(b) − F(a) fait intervenir une primitive F, pas f. La valeur moyenne vaut (1/(b − a)) × ∫ₐᵇ f.
 
 T: Somme d'une suite géométrique | P: 1.5 | CH: Suites | TY: application

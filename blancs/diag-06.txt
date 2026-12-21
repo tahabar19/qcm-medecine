@@ -1,32 +1,34 @@
 TITRE: Test de niveau n°6
 DUREE: 40
 
+NOTIONS: S09,S10 S24 S04 S21,S22 S27 P31 P35 P33 P19 P09 C03,C06 C29 C10 C06,C05 C13 M31 M20 M23 M36 M15
 ## SVT
-T: Bandes du sarcomère | P: 2 | CH: Muscle | TY: raisonnement
-Q: Au repos, un sarcomère mesure 2,4 µm et sa bande A 1,6 µm. Après contraction, il mesure 2,0 µm. La bande A et chaque demi-bande I mesurent alors :
-+ bande A = 1,6 µm et demi-bande I = 0,2 µm
-- bande A = 1,6 µm et demi-bande I = 0,4 µm
-- bande A = 1,2 µm et demi-bande I = 0,4 µm
-- bande A = 1,4 µm et demi-bande I = 0,3 µm
-- bande A = 1,6 µm et demi-bande I = 0
-E: La bande A (longueur des filaments de myosine) ne change pas : 1,6 µm. Sarcomère = bande A + 2 demi-bandes I. Après contraction : 2,0 − 1,6 = 0,4 µm, soit 0,2 µm par demi-bande (contre 0,4 µm au repos). Ce sont les bandes I et H qui raccourcissent, parce que les filaments glissent.
+T: Zone H et contraction | P: 2 | CH: Muscle | TY: raisonnement
+Q: Dans un sarcomère au repos, la zone H mesure 0,4 µm. Pendant la contraction, le sarcomère se raccourcit de 0,3 µm. La zone H mesure alors :
++ 0,1 µm
+- 0,25 µm
+- 0,3 µm
+- 0,4 µm
+- 0,7 µm
+E: Les filaments d'actine, fixés aux deux stries Z, s'avancent l'un vers l'autre : la zone sans actine (zone H) diminue autant que le sarcomère, donc 0,4 − 0,3 = 0,1 µm. La bande sombre ne change pas ; les bandes claires et la zone H diminuent.
+V: 0.4-0.3 = 0.1
 
 T: Enzymes de restriction | P: 1 | CH: Génie génétique | TY: cours
 Q: Une enzyme de restriction :
-+ coupe l'ADN double brin au niveau d'une courte séquence spécifique, souvent palindromique
-- relie deux fragments d'ADN
-- copie un ARN en ADN
-- coupe l'ADN au hasard
++ coupe l'ADN au niveau d'une séquence précise
+- coupe l'ADN à n'importe quel endroit
+- relie deux fragments d'ADN entre eux
+- copie un ARN en ADN complémentaire
 - synthétise un brin d'ADN complémentaire
 E: Chaque enzyme de restriction (EcoRI, par exemple) reconnaît une séquence précise (GAATTC) et coupe à cet endroit. La ligase relie les fragments, la transcriptase inverse copie un ARN en ADN et l'ADN polymérase synthétise de l'ADN.
 
 T: Devenir du dioxygène | P: 1.5 | CH: Énergie | TY: piège
 Q: Les atomes d'oxygène du dioxygène respiré se retrouvent :
-+ dans l'eau formée à la fin de la chaîne respiratoire
-- dans le CO₂ rejeté
-- dans le glucose
-- dans l'ATP
-- dans le pyruvate
++ dans l'eau formée par la chaîne respiratoire
+- dans le CO₂ rejeté par la cellule
+- dans le glucose consommé par la cellule
+- dans l'ATP formé par l'ATP synthase
+- dans le pyruvate formé par la glycolyse
 E: O₂ est l'accepteur final des électrons de la chaîne respiratoire : ½O₂ + 2H⁺ + 2e⁻ → H₂O. Le CO₂ rejeté provient de la décarboxylation du pyruvate et du cycle de Krebs, c'est-à-dire des molécules organiques. Le piège est d'associer « O₂ inspiré » et « CO₂ expiré ».
 
 C: Brin transcrit d'un fragment de gène : 3′-TAC GGA ATA ACT-5′. Code génétique : AUG = Met ; CCU = Pro ; UAU = Tyr ; UGA = stop ; UAC = Tyr ; GGA = Gly ; AUA = Ile ; ACU = Thr.
@@ -39,14 +41,14 @@ Q: Le peptide codé par ce fragment est :
 - Tyr–Pro–Met
 E: L'ARNm est complémentaire du brin transcrit : 5′-AUG CCU UAU UGA-3′, soit Met–Pro–Tyr, puis stop. Lire directement le brin transcrit (TAC = Tyr…) est l'erreur classique.
 
-T: Brassage interchromosomique | P: 1 | CH: Méiose | TY: cours
-Q: Au cours de la méiose, le brassage interchromosomique résulte :
-+ de la répartition au hasard des chromosomes homologues de chaque paire lors de l'anaphase I
-- des crossing-over de la prophase I
-- de la séparation des chromatides à l'anaphase II
-- de la fécondation
-- de la réplication de l'ADN
-E: À l'anaphase I, chaque paire d'homologues se sépare indépendamment des autres : 2ⁿ combinaisons possibles de chromosomes. Les crossing-over (prophase I) réalisent le brassage intrachromosomique.
+T: Crossing-over sans effet | P: 1 | CH: Méiose | TY: cours
+Q: Un individu a le génotype AB//aB (gènes liés). Un crossing-over se produit entre les deux gènes. Les gamètes obtenus sont :
++ AB et aB seulement, comme sans crossing-over
+- AB, aB, Ab et ab, en quantités égales
+- AB, aB, Ab et ab, avec peu de recombinés
+- Ab et ab seulement
+- AB et ab seulement
+E: L'individu est homozygote pour B : les deux chromatides échangent un morceau qui porte le même allèle B. On obtient toujours AB et aB. Un crossing-over ne crée de nouvelles combinaisons que si l'individu est hétérozygote pour les DEUX gènes.
 
 ## Physique
 T: Vitesse initiale et hauteur atteinte | P: 1.5 | CH: Mécanique | TY: raisonnement
@@ -60,38 +62,38 @@ E: Durée de montée : t = v₀/g, proportionnelle à v₀. Hauteur : h = v₀²
 
 T: Énergie d'un pendule élastique | P: 1 | CH: Oscillateurs | TY: cours
 Q: L'énergie mécanique d'un pendule élastique horizontal non amorti :
-+ se conserve : elle se transforme sans cesse d'énergie cinétique en énergie potentielle élastique, et inversement
-- diminue au cours du temps
-- est maximale à la position d'équilibre
-- est égale à l'énergie potentielle élastique, qui est maximale à l'équilibre
++ reste constante, sous forme cinétique et potentielle
+- diminue peu à peu, sous l'effet du ressort
+- est maximale au passage par la position d'équilibre
+- est égale à l'énergie potentielle, qui est constante
 - est égale à l'énergie cinétique, qui est constante
 E: Sans frottement, Em = ½mv² + ½kx² = ½kXm² reste constante. À l'équilibre (x = 0), l'énergie est entièrement cinétique ; aux positions extrêmes, elle est entièrement potentielle.
 
 T: Sommet de la trajectoire | P: 1.5 | CH: Mécanique | TY: piège
 Q: Un projectile est lancé avec une vitesse oblique, sans frottement. Au sommet de sa trajectoire :
-+ sa vitesse est horizontale et non nulle, et son accélération vaut g
-- sa vitesse est nulle
-- son accélération est nulle
++ sa vitesse est horizontale et son accélération vaut g
+- sa vitesse est horizontale et son accélération est nulle
 - sa vitesse est nulle et son accélération vaut g
-- sa vitesse est verticale
+- sa vitesse et son accélération sont nulles
+- sa vitesse est verticale et son accélération vaut g
 E: La composante horizontale de la vitesse, v₀·cos α, est constante : elle n'est jamais nulle. Au sommet, seule la composante verticale s'annule. L'accélération vaut g en tout point.
 
 T: Temps pour atteindre E/2 | P: 1.5 | CH: Dipôle RC | TY: raisonnement
 Q: Lors de la charge d'un condensateur (τ = 10 ms), la date à laquelle uC atteint E/2 est :
-+ t = τ·ln 2 ≈ 6,9 ms
-- t = τ/2 = 5 ms
-- t = τ = 10 ms
-- t = 5τ = 50 ms
-- t ≈ 3,5 ms
++ 6,9 ms
+- 5 ms
+- 10 ms
+- 50 ms
+- 3,5 ms
 E: uC = E(1 − e^(−t/τ)) = E/2 donne e^(−t/τ) = 1/2, donc t = τ ln 2 ≈ 0,69 × 10 = 6,9 ms. La courbe n'est pas une droite : on ne peut pas prendre τ/2.
 
 T: Désintégration β⁻ | P: 1 | CH: Radioactivité | TY: cours
 Q: Lors d'une désintégration β⁻ :
-+ un neutron se transforme en proton : Z augmente de 1 et A ne change pas
-- un proton se transforme en neutron
-- A diminue de 4
-- Z diminue de 1
-- un noyau d'hélium est émis
++ Z augmente de 1 et A ne change pas
+- Z diminue de 1 et A ne change pas
+- Z diminue de 2 et A diminue de 4
+- Z ne change pas et A diminue de 1
+- Z et A ne changent pas
 E: β⁻ : n → p + e⁻ + antineutrino. Le noyau fils a pour numéro atomique Z + 1 et garde le même nombre de masse A. C'est en β⁺ que le proton se transforme en neutron ; en α, un noyau d'hélium est émis et A diminue de 4.
 
 ## Chimie
@@ -142,17 +144,17 @@ E: Produits au numérateur, réactifs au dénominateur, chacun avec son coeffici
 
 ## Maths
 T: Distance d'un point à un plan | P: 1.5 | CH: Géométrie | TY: raisonnement
-Q: La distance du point A(1 ; 2 ; 3) au plan P : 2x − y + 2z + 1 = 0 vaut :
-+ 7/3
-- 2
-- 7/9
-- 7
-- 1/3
-E: d = |2×1 − 2 + 2×3 + 1| / √(4 + 1 + 4) = 7/3.
+Q: La distance du point A(3 ; −1 ; 2) au plan P : 2x + y − 2z + 4 = 0 vaut :
++ 5/3
+- 5
+- 5/9
+- 13/3
+- 1
+E: d = |2×3 + (−1) − 2×2 + 4| / √(4 + 1 + 4) = 5/3. Oublier de diviser par la norme donne 5 ; une erreur de signe sur −2z donne 13/3.
 
 T: y′ = ay + b | P: 1 | CH: Équations différentielles | TY: cours
-Q: Soient a ≠ 0 et b deux réels. Les solutions de l'équation y′ = ay + b sont les fonctions :
-+ x ↦ Ce^(ax) − b/a, C réel
+Q: Soient a ≠ 0, b et C trois réels. Les solutions de l'équation y′ = ay + b sont les fonctions :
++ x ↦ Ce^(ax) − b/a
 - x ↦ Ce^(ax) + b/a
 - x ↦ Ce^(−ax) − b/a
 - x ↦ Ce^(ax) + b
@@ -177,11 +179,11 @@ Q: On répète 5 fois, de façon indépendante, une épreuve dont la probabilit�
 - 2/5
 E: P(X = 2) = C(5,2)·(1/3)²·(2/3)³ = 10 × 1/9 × 8/27 = 80/243. Oublier le coefficient C(5,2) = 10 donne 8/243.
 
-T: Croissances comparées | P: 1 | CH: Logarithme | TY: cours
-Q: Les limites lim (x→+∞) ln(x)/x et lim (x→0⁺) x·ln x valent respectivement :
-+ 0 et 0
-- +∞ et 0
+T: Limites avec ln | P: 1 | CH: Logarithme | TY: cours
+Q: Les limites lim (x→0) ln(1 + x)/x et lim (x→+∞) (ln x − x) valent respectivement :
++ 1 et −∞
 - 0 et −∞
-- 1 et 0
-- 0 et 1
-E: Ce sont des croissances comparées : x l'emporte sur ln x. ln(x)/x → 0 en +∞ et x·ln x → 0 en 0⁺.
+- 1 et +∞
+- 0 et 0
+- +∞ et 0
+E: ln(1 + x)/x → 1 : c'est le nombre dérivé de ln(1 + x) en 0. ln x − x = x·(ln(x)/x − 1) et ln(x)/x → 0, donc la limite est −∞ : x l'emporte sur ln x.

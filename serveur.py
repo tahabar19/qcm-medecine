@@ -7,7 +7,7 @@
 La clé service reste sur le PC (~/.config/achat-revente/). La page admin et /api/admin ne répondent qu'à ce PC.
 donnees/etat.json : anciennes épreuves faites sur le PC avant la mise en ligne (affichées aussi dans l'admin).
 """
-import json, os, pathlib, threading, time, urllib.error, urllib.parse, urllib.request
+import json, os, pathlib, re, threading, time, urllib.error, urllib.parse, urllib.request
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 
 ICI = os.path.dirname(os.path.abspath(__file__))
@@ -15,7 +15,7 @@ DONNEES = os.path.join(ICI, "donnees")
 ETAT = os.path.join(DONNEES, "etat.json")
 PORT = int(os.environ.get("QCM_PORT", "8790"))
 CONF = pathlib.Path.home() / ".config/achat-revente"
-ACCES_DEFAUT = {"ouverts": ["blanc-00", "diag-01", "diag-02", "diag-03", "diag-04", "diag-05", "diag-06", "diag-07", "diag-08", "diag-09", "diag-10"], "maj": 0}
+ACCES_DEFAUT = {"ouverts": json.loads(re.search(r"ouverts: (\[[^\]]*\])", pathlib.Path(ICI, "config.js").read_text(encoding="utf-8"))[1]), "maj": 0}
 verrou = threading.Lock()
 
 

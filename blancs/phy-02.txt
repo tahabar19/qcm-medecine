@@ -1,0 +1,192 @@
+TITRE: Physique 2 — Radioactivité, énergie nucléaire et médecine nucléaire
+DUREE: 40
+## Physique
+T: Composition d'un noyau | P: 1 | N: P08 | NV: 1 | TY: application
+Q: Le noyau de technétium ⁹⁹₄₃Tc contient :
++ 43 protons et 56 neutrons
+- 56 protons et 43 neutrons
+- 43 protons et 99 neutrons
+- 99 protons et 43 neutrons
+- 43 protons et 43 neutrons
+E: Z = 43 donne le nombre de protons. N = A – Z = 99 – 43 = 56 neutrons.
+V: 99-43 = 56
+T: Isotopes | P: 1 | N: P08 | NV: 1 | TY: cours
+Q: Deux isotopes d'un même élément ont toujours :
++ le même nombre de protons
+- le même nombre de neutrons
+- le même nombre de nucléons
+- la même demi-vie
+- la même masse
+E: Isotopes : même Z, mais A différent, donc N différent. Leur stabilité et leur demi-vie peuvent être très différentes (¹²C est stable, ¹⁴C est radioactif).
+F: diagramme-nz
+T: Diagramme (N, Z) | P: 2 | N: P08,P09 | NV: 3 | TY: document
+Q: Le noyau A de ce diagramme est instable. On peut prévoir qu'il a :
++ trop de neutrons et qu'il émet un électron
+- trop de neutrons et qu'il émet un positon
+- trop de protons et qu'il émet un électron
+- trop de protons et qu'il émet un positon
+- autant de neutrons que les noyaux stables voisins
+E: A est au-dessus des noyaux stables : trop de neutrons. La radioactivité β⁻ change un neutron en proton (N baisse de 1, Z augmente de 1) et rapproche le noyau de la stabilité. Le noyau B, lui, a trop de protons : il est plutôt β⁺.
+T: Désintégration β⁺ | P: 1.5 | N: P09 | NV: 2 | TY: application
+Q: Le fluor 18 (¹⁸₉F), utilisé en imagerie médicale (TEP), est émetteur β⁺. Le noyau formé est :
++ ¹⁸₈O
+- ¹⁸₁₀Ne
+- ¹⁷₈O
+- ¹⁴₇N
+- ¹⁷₉F
+E: ¹⁸₉F → ¹⁸₈O + ⁰₊₁e. A se conserve (18 = 18 + 0) et Z aussi (9 = 8 + 1).
+V: 9-1 = 8
+T: Suite de désintégrations | P: 2 | N: P09 | NV: 3 | TY: raisonnement
+Q: L'uranium ²³⁸₉₂U devient du plomb stable ²⁰⁶₈₂Pb après une suite de désintégrations α et β⁻. Leurs nombres sont :
++ 8 α et 6 β⁻
+- 6 α et 8 β⁻
+- 8 α et 10 β⁻
+- 16 α et 6 β⁻
+- 32 α et 10 β⁻
+E: Seules les α changent A : (238 – 206)/4 = 8 α. Elles feraient passer Z de 92 à 92 – 16 = 76. Il faut arriver à 82 : 6 β⁻, qui ajoutent chacune 1 à Z.
+V: (238-206)/4 = 8
+V: 82-(92-2*8) = 6
+X: Exercice 1 (Q6 à Q8) | L'iode 131 sert à traiter la thyroïde. La courbe donne le nombre N de noyaux d'iode 131 qui restent dans un échantillon.
+On donne : ln 2 ≈ 0,7 ; 1 jour ≈ 8,6 × 10⁴ s ; 0,7/(8 × 8,6) ≈ 0,010.
+F: decroissance
+T: Demi-vie sur une courbe | P: 1 | N: P10 | NV: 1 | TY: document
+Q: La demi-vie de l'iode 131 est :
++ 8 jours
+- 4 jours
+- 16 jours
+- 20 jours
+- 40 jours
+E: La demi-vie est la durée au bout de laquelle il reste la moitié des noyaux : N passe de 8 à 4 (× 10²⁰) en 8 jours.
+T: Noyaux désintégrés | P: 1.5 | N: P10 | NV: 2 | TY: piège
+Q: Au bout de 24 jours, la proportion de noyaux déjà désintégrés est :
++ 7/8
+- 1/8
+- 3/4
+- 1/3
+- 2/3
+E: 24 jours = 3 demi-vies : il RESTE 1/2³ = 1/8 des noyaux. Les noyaux désintégrés sont donc 1 – 1/8 = 7/8.
+V: 1-0.5**3 = 7/8
+T: Activité initiale | P: 2 | N: P11 | NV: 3 | TY: application
+Q: L'activité de cet échantillon à t = 0 est proche de :
++ 8 × 10¹⁴ Bq
+- 1,2 × 10¹⁵ Bq
+- 7 × 10¹⁹ Bq
+- 8 × 10¹⁸ Bq
+- 8 × 10²⁶ Bq
+E: A₀ = λ·N₀ avec λ en s⁻¹ : λ = 0,7/(8 × 8,6 × 10⁴) = 1,0 × 10⁻⁶ s⁻¹. A₀ = 10⁻⁶ × 8 × 10²⁰ = 8 × 10¹⁴ Bq. Avec λ en jour⁻¹, on trouve 7 × 10¹⁹ : ce ne sont pas des becquerels.
+V: 0.7/(8*8.6e4)*8e20 ~ 8.1e14
+X: fin
+T: Constante de temps | P: 1.5 | N: P10 | NV: 2 | TY: piège
+Q: À la date t = τ (constante de temps), la proportion de noyaux radioactifs qui restent est environ :
++ 37 %
+- 50 %
+- 63 %
+- 25 %
+- 13 %
+E: N(τ) = N₀·e⁻¹ = 0,37·N₀. Il ne faut pas confondre τ et t½ = τ·ln 2, où il reste 50 %. À t = τ, 63 % des noyaux sont désintégrés.
+V: exp(-1) ~ 0.368
+X: Exercice 2 (Q10 et Q11) | On mesure l'activité A d'une source radioactive (en Bq). La droite représente ln(A) en fonction du temps.
+On donne : ln 2 ≈ 0,7 ; e¹⁰ ≈ 2,2 × 10⁴.
+F: ln-activite
+T: Demi-vie avec ln(A) | P: 2 | N: P10 | NV: 3 | TY: document
+Q: La demi-vie de cette source est :
++ 1,4 h
+- 0,35 h
+- 0,5 h
+- 2 h
+- 10 h
+E: ln A = ln A₀ – λt : la pente est –λ. λ = (10 – 5)/10 = 0,5 h⁻¹, donc t½ = 0,7/0,5 = 1,4 h.
+V: 0.7/((10-5)/10) = 1.4
+T: Nombre de noyaux | P: 2 | N: P11 | NV: 3 | TY: piège
+Q: Le nombre de noyaux radioactifs présents à t = 0 est proche de :
++ 1,6 × 10⁸
+- 7,9 × 10⁷
+- 4,4 × 10⁴
+- 2,2 × 10⁴
+- 1,1 × 10⁴
+E: A₀ = e¹⁰ = 2,2 × 10⁴ Bq (par seconde !), donc λ doit être en s⁻¹ : 0,5/3 600. N₀ = A₀/λ = 2,2 × 10⁴ × 7 200 = 1,6 × 10⁸.
+V: 2.2e4/(0.5/3600) ~ 1.6e8
+X: fin
+T: Datation au carbone 14 | P: 1.5 | N: P12 | NV: 2 | TY: application
+Q: L'activité en carbone 14 d'un bois ancien est le huitième de celle d'un bois récent de même masse. La demi-vie du carbone 14 est d'environ 5 600 ans. L'âge du bois ancien est :
++ 16 800 ans
+- 11 200 ans
+- 22 400 ans
+- 44 800 ans
+- 700 ans
+E: 1/8 = 1/2³ : trois demi-vies se sont écoulées, soit 3 × 5 600 = 16 800 ans. Le piège est de multiplier par 8.
+V: 3*5600 = 16800
+T: Choisir le bon radioélément | P: 1.5 | N: P12 | NV: 2 | TY: raisonnement
+Q: Pour dater une roche d'environ 2 milliards d'années, on choisit un élément de demi-vie :
++ 1,3 × 10⁹ ans (potassium 40)
+- 5,7 × 10³ ans (carbone 14)
+- 1,6 × 10³ ans (radium 226)
+- 30 ans (césium 137)
+- 8 jours (iode 131)
+E: La demi-vie doit être du même ordre que l'âge à mesurer. Avec le carbone 14, il ne reste presque plus rien à mesurer après une dizaine de demi-vies (environ 50 000 ans).
+X: Exercice 3 (Q14 et Q15) | On injecte à un patient un produit marqué au technétium 99m, de période physique 6 h. Le corps élimine ce produit avec une période biologique de 30 h.
+On donne : 2¹⁰ ≈ 1 000.
+T: Période effective | P: 2 | N: P13 | NV: 2 | TY: application
+Q: La période effective du produit dans le corps est :
++ 5 h
+- 6 h
+- 18 h
+- 36 h
+- 0,2 h
+E: Les deux disparitions s'ajoutent : 1/T(eff) = 1/T(phys) + 1/T(bio) = 1/6 + 1/30 = 6/30 = 1/5, donc 5 h. La période effective est toujours plus petite que les deux autres : la moyenne (18 h) et la somme (36 h) sont impossibles.
+V: 1/(1/6+1/30) = 5
+T: Durée d'élimination | P: 2 | N: P13 | NV: 3 | TY: raisonnement
+Q: L'activité présente dans le corps est divisée par 1 000 environ au bout de :
++ 50 h
+- 10 h
+- 60 h
+- 300 h
+- 5 000 h
+E: 1 000 ≈ 2¹⁰ : il faut 10 périodes effectives, soit 10 × 5 h = 50 h. 60 h oublie l'élimination par le corps ; 5 000 h croit que la baisse est proportionnelle au temps.
+V: 10*5 = 50
+X: fin
+T: Énergie de liaison | P: 2 | N: P14 | NV: 2 | TY: application
+Q: On donne : m(⁴₂He) = 4,0015 u ; m(proton) = 1,0073 u ; m(neutron) = 1,0087 u ; 0,0305 × 931,5 ≈ 28,4. L'énergie de liaison par nucléon de ⁴₂He est :
++ 7,1 MeV
+- 28,4 MeV
+- 14,2 MeV
+- 4,7 MeV
+- 113,6 MeV
+E: Défaut de masse : Δm = 2 × 1,0073 + 2 × 1,0087 – 4,0015 = 0,0305 u. Avec 1 u = 931,5 MeV/c², E = 28,4 MeV pour 4 nucléons, soit 7,1 MeV par nucléon.
+V: (2*1.0073+2*1.0087-4.0015)*931.5/4 ~ 7.1
+T: Stabilité des noyaux | P: 1.5 | N: P14 | NV: 2 | TY: raisonnement
+Q: Le noyau A a une énergie de liaison de 492 MeV pour 56 nucléons. Le noyau B a une énergie de liaison de 1 790 MeV pour 235 nucléons. On donne 492/56 ≈ 8,8 et 1 790/235 ≈ 7,6. Alors :
++ A est plus stable que B
+- B est plus stable que A
+- A et B ont la même stabilité
+- A n'a pas de défaut de masse
+- on ne peut pas comparer sans connaître Z
+E: On compare l'énergie de liaison PAR NUCLÉON, pas l'énergie totale : 8,8 MeV pour A (fer 56) contre 7,6 MeV pour B (uranium 235). A est le plus stable.
+V: 492/56 ~ 8.8
+V: 1790/235 ~ 7.6
+F: aston
+T: Courbe d'Aston | P: 1.5 | N: P15,P14 | NV: 2 | TY: document
+Q: D'après la courbe d'Aston, les noyaux qui peuvent donner de l'énergie par fusion et par fission sont ceux des zones :
++ 1 (fusion) et 3 (fission)
+- 3 (fusion) et 1 (fission)
+- 1 (fusion) et 2 (fission)
+- 2 (fusion) et 3 (fission)
+- 2 (fusion) et 1 (fission)
+E: Les noyaux les plus stables sont au plus bas de la courbe (zone 2, A ≈ 56). Les noyaux légers (1) s'en rapprochent en fusionnant, les noyaux lourds (3) en se cassant en deux.
+T: Énergie libérée par une fusion | P: 2 | N: P15 | NV: 3 | TY: application
+Q: Pour ²₁H + ³₁H → ⁴₂He + ¹₀n, les énergies de liaison sont : ²₁H : 2,2 MeV ; ³₁H : 8,5 MeV ; ⁴₂He : 28,3 MeV. L'énergie libérée est :
++ 17,6 MeV
+- 39,0 MeV
+- 28,3 MeV
+- 10,7 MeV
+- 22,0 MeV
+E: Énergie libérée = énergies de liaison des produits – énergies de liaison des réactifs = 28,3 – (2,2 + 8,5) = 17,6 MeV. Le neutron seul n'a pas d'énergie de liaison.
+V: 28.3-2.2-8.5 = 17.6
+T: Radioactivité en médecine | P: 1.5 | N: P16 | NV: 2 | TY: raisonnement
+Q: Pour une scintigraphie, on choisit un radioélément qui émet :
++ des rayons γ, avec une demi-vie de quelques heures
+- des rayons γ, avec une demi-vie de plusieurs années
+- des particules α, avec une demi-vie de quelques heures
+- des particules α, avec une demi-vie de plusieurs années
+- des particules β⁻, avec une demi-vie de quelques secondes
+E: Les rayons γ traversent le corps et sont détectés dehors. Une demi-vie courte limite l'irradiation, mais elle doit laisser le temps de faire l'examen : technétium 99m, 6 h.

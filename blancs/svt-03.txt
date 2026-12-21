@@ -1,0 +1,163 @@
+TITRE: SVT 3 — Protéines, génie génétique et immunologie (les bases)
+DUREE: 40
+## SVT
+T: Gène et allèle | P: 1 | N: S18 | NV: 1 | TY: cours
+Q: Un allèle est :
++ une version d'un gène
+- un caractère visible
+- une protéine du noyau
+- un chromosome entier
+- un triplet de bases
+E: Un gène est un segment d'ADN qui code une protéine. Il existe sous plusieurs versions, les allèles, qui diffèrent par leur séquence. Un individu diploïde en possède deux, au même emplacement (locus) sur les deux homologues.
+T: Transcription | P: 1 | N: S20 | NV: 1 | TY: cours
+Q: La transcription est la fabrication :
++ d'un ARN à partir d'un brin d'ADN
+- d'une protéine à partir d'un ARN
+- d'un ADN à partir d'un autre ADN
+- d'un ADN à partir d'un ARN
+- d'un acide aminé à partir d'un gène
+E: Transcription : ADN → ARN, dans le noyau, par l'ARN polymérase. Traduction : ARNm → protéine, dans le cytoplasme. Réplication : ADN → ADN.
+T: Écrire un ARNm | P: 1.5 | N: S20 | NV: 2 | TY: application
+Q: Le brin d'ADN transcrit 3'-TACGGA-5' donne l'ARNm :
++ 5'-AUGCCU-3'
+- 5'-ATGCCT-3'
+- 5'-UACGGA-3'
+- 3'-AUGCCU-5'
+- 5'-UGGCAU-3'
+E: En face de T on place A, en face de A on place U, en face de C on place G. L'ARNm est antiparallèle au brin transcrit : 5'-AUG CCU-3'. Il n'y a pas de T dans l'ARN.
+T: Codon | P: 1 | N: S21 | NV: 1 | TY: cours
+Q: Un codon est une suite de trois :
++ nucléotides de l'ARNm
+- acides aminés de la protéine
+- gènes d'un chromosome
+- nucléotides de l'ARNt
+- chaînes de polypeptides
+E: Chaque codon de l'ARNm correspond à un acide aminé, ou à la fin de la traduction pour UAA, UAG et UGA. Le triplet de l'ARNt s'appelle l'anticodon.
+T: Taille d'un ARNm codant | P: 1.5 | N: S21 | NV: 2 | TY: application
+Q: Une chaîne de 100 acides aminés vient d'être traduite (la méthionine de départ est comptée). Du codon initiateur au codon stop compris, l'ARNm compte :
++ 303 nucléotides
+- 300 nucléotides
+- 306 nucléotides
+- 103 nucléotides
+- 100 nucléotides
+E: 100 codons pour les acides aminés + 1 codon stop, qui ne code aucun acide aminé = 101 codons, soit 101 × 3 = 303 nucléotides.
+T: Lieu de la traduction | P: 1 | N: S22 | NV: 1 | TY: cours
+Q: La traduction de l'ARNm en protéine se fait :
++ sur les ribosomes, dans le cytoplasme
+- sur les histones, dans le noyau
+- sur les chromosomes, dans le noyau
+- sur les crêtes, dans la mitochondrie
+- sur la face externe de la membrane plasmique
+E: L'ARNm sort du noyau et est lu par les ribosomes, libres dans le cytoplasme ou fixés au réticulum endoplasmique granuleux.
+T: Rôle de l'ARNt | P: 1.5 | N: S22 | NV: 2 | TY: cours
+Q: L'ARN de transfert (ARNt) sert à :
++ apporter au ribosome l'acide aminé qui correspond au codon
+- copier l'information du gène et la porter hors du noyau
+- lier entre eux les acides aminés sans aide du ribosome
+- former avec des protéines les deux sous-unités du ribosome
+- reconnaître le brin d'ADN à transcrire dans le noyau
+E: Chaque ARNt porte un acide aminé et un anticodon complémentaire d'un codon. C'est l'ARNm qui porte l'information du gène, et l'ARNr qui forme le ribosome.
+T: Type de mutation | P: 1.5 | N: S19,S36 | NV: 2 | TY: application
+Q: Dans la drépanocytose, le triplet GAG du gène de la bêta-globine devient GTG : un acide glutamique est remplacé par une valine. C'est une mutation par :
++ substitution
+- délétion
+- insertion
+- duplication
+- inversion
+E: Une base (A) est remplacée par une autre (T) sans changer le nombre de nucléotides : substitution faux-sens. Une délétion ou une insertion d'une base aurait décalé tout le cadre de lecture.
+T: Transfert naturel de gènes | P: 1 | N: S23 | NV: 1 | TY: cours
+Q: La bactérie qui transfère naturellement une partie de son ADN à une plante est :
++ Agrobacterium tumefaciens
+- Escherichia coli
+- Bacillus thuringiensis
+- Streptococcus pneumoniae
+- Mycobacterium tuberculosis
+E: Agrobacterium tumefaciens transfère l'ADN-T de son plasmide Ti à la plante, ce qui provoque la galle du collet (crown-gall). On l'utilise pour créer des plantes transgéniques.
+T: Enzymes du génie génétique | P: 1 | N: S24 | NV: 1 | TY: cours
+Q: Pour souder un gène humain à un plasmide ouvert, on utilise :
++ l'ADN ligase
+- l'ARN polymérase
+- la transcriptase inverse
+- une enzyme de restriction
+- la troponine
+E: L'enzyme de restriction coupe l'ADN à un site précis, la ligase soude les morceaux, la transcriptase inverse fabrique un ADN (ADNc) à partir d'un ARNm.
+T: Insuline humaine produite par des bactéries | P: 1 | N: S25 | NV: 1 | TY: cours
+Q: Pour que des bactéries produisent de l'insuline humaine, on leur introduit :
++ le gène humain de l'insuline, porté par un plasmide
+- des molécules d'insuline extraites du pancréas
+- des cellules humaines du pancréas entières
+- des anticorps dirigés contre l'insuline humaine
+- les ribosomes des cellules du pancréas humain
+E: La bactérie qui a reçu le gène le transcrit et le traduit, car le code génétique est universel. On la cultive en grande quantité, puis on extrait et on purifie l'insuline.
+T: CMH de classe I | P: 1 | N: S44 | NV: 1 | TY: cours
+Q: Les molécules du CMH de classe I se trouvent à la surface :
++ de toutes les cellules nucléées de l'organisme
+- des macrophages et des lymphocytes B seulement
+- des globules rouges seulement
+- des bactéries et des cellules étrangères
+- des lymphocytes T auxiliaires seulement
+E: CMH I : toutes les cellules nucléées (donc pas les hématies). CMH II : seulement certaines cellules immunitaires (macrophages, cellules dendritiques, lymphocytes B). Chez l'Homme, on l'appelle HLA.
+T: Groupes sanguins | P: 1.5 | N: S45 | NV: 2 | TY: application
+Q: Le sang d'une personne du groupe A contient :
++ des hématies à antigène A et des anticorps anti-B
+- des hématies à antigène A et des anticorps anti-A
+- des hématies à antigène B et des anticorps anti-A
+- des hématies sans antigène et les deux anticorps
+- des hématies à antigènes A et B, sans anticorps
+E: On ne fabrique pas d'anticorps contre ses propres antigènes. Groupe A : antigène A, anti-B. Groupe B : antigène B, anti-A. Groupe AB : deux antigènes, aucun des deux anticorps. Groupe O : aucun antigène, les deux anticorps.
+T: Réaction inflammatoire | P: 1 | N: S47 | NV: 1 | TY: cours
+Q: La réaction inflammatoire (rougeur, chaleur, gonflement, douleur) est une réponse :
++ immédiate et non spécifique
+- immédiate et spécifique
+- lente et non spécifique
+- lente et spécifique
+- spécifique, avec mémoire
+E: Elle est innée : elle se déclenche vite et de la même façon quel que soit l'agent. Elle ne garde pas de mémoire.
+T: Maturation des lymphocytes | P: 1 | N: S48 | NV: 1 | TY: cours
+Q: Les lymphocytes T deviennent immunocompétents dans :
++ le thymus
+- la moelle osseuse
+- la rate
+- les ganglions
+- le foie
+E: Tous les lymphocytes naissent dans la moelle osseuse. Les B y mûrissent, les T vont mûrir dans le thymus. La rate et les ganglions sont des organes périphériques, où les lymphocytes rencontrent l'antigène.
+T: Nature d'un anticorps | P: 1 | N: S49 | NV: 1 | TY: cours
+Q: Un anticorps est :
++ une protéine qui se fixe sur un antigène précis
+- une protéine qui se fixe sur n'importe quel microbe
+- une cellule qui digère les microbes
+- une enzyme qui coupe l'ADN des virus
+- un médicament qui tue les bactéries
+E: Un anticorps (immunoglobuline) est une protéine sécrétée par les plasmocytes. Il reconnaît un seul antigène : il est spécifique. Un médicament qui tue les bactéries est un antibiotique : ne pas confondre les deux mots.
+T: Destruction des cellules infectées | P: 1 | N: S50 | NV: 1 | TY: cours
+Q: Une cellule infectée par un virus est détruite, par contact direct, par :
++ un lymphocyte T cytotoxique
+- un plasmocyte
+- un lymphocyte B
+- un anticorps circulant
+- un lymphocyte T4 au repos
+E: Le LTc, issu d'un LT8 activé, reconnaît le peptide viral présenté par le CMH I et libère de la perforine et des granzymes. Les anticorps agissent sur les antigènes circulants.
+T: Coopération cellulaire | P: 1.5 | N: S51 | NV: 2 | TY: cours
+Q: Les lymphocytes T4 activés stimulent les lymphocytes B et T8 en sécrétant :
++ des interleukines
+- des anticorps
+- de l'histamine
+- de la perforine
+- du complément
+E: Les LT4 deviennent des LTh (auxiliaires) qui sécrètent l'interleukine 2. Sans eux, les deux réponses spécifiques sont très faibles : c'est ce qui se passe dans le SIDA.
+T: Cible du VIH | P: 1 | N: S54 | NV: 1 | TY: cours
+Q: Le VIH affaiblit l'immunité parce qu'il détruit surtout :
++ les lymphocytes T4
+- les globules rouges
+- les cellules du thymus
+- les plasmocytes
+- les plaquettes
+E: La protéine gp120 du virus se fixe sur le récepteur CD4 des lymphocytes T4 (et des macrophages). Leur disparition ouvre la porte aux maladies opportunistes.
+T: Vaccin ou sérum | P: 1.5 | N: S56,S55 | NV: 2 | TY: raisonnement
+Q: Un blessé jamais vacciné risque le tétanos. Pour le protéger tout de suite, on lui injecte :
++ un sérum qui contient des anticorps antitétaniques
+- la toxine tétanique active, pour réveiller sa mémoire
+- le vaccin seul, dont l'effet est immédiat et durable
+- des lymphocytes T8 d'une personne guérie
+- des antibiotiques, qui neutralisent la toxine
+E: Le sérum apporte des anticorps tout faits : protection immédiate, mais passagère. Le vaccin (anatoxine) fait fabriquer ses propres anticorps : protection durable, mais après plusieurs jours. En pratique, on fait les deux.

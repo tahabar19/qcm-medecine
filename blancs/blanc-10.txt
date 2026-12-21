@@ -1,50 +1,57 @@
 TITRE: Concours blanc n°10 — exercices à documents (expériences, contextes longs)
+NOTIONS: S10 S10 S10 S30,S29 S30 S30 S32 S32 S20,S22 S20 S57,S48 S56,S49 S49,S47 S56 P09 P10 P11 P07 P07 P17 P17 P32 P29,P32 P30 P01,P02 P03 P34 P34 C03 C06,C03 C05 C02 C11 C14 C15 C16 C24 C08,C24 C26 C21 C21 C22 M22 M25 M22,M23 M24 M06 M08 M15 M18,M17 M02 M02,M03 M36 M36 M29 M31
 ## SVT
-C: Expérience : des fibres musculaires « démembranées » sont placées dans différents milieux. Milieu 1 : ATP + Ca²⁺ → contraction. Milieu 2 : ATP sans Ca²⁺ → pas de contraction (fibre relâchée). Milieu 3 : Ca²⁺ + un analogue de l'ATP non hydrolysable → fibre rigide, bloquée.
+X: Fibres musculaires isolées (Q1 à Q3) | Des fibres musculaires « démembranées » (on a enlevé leur membrane) sont placées dans trois milieux.
+| Milieu | Contenu | Résultat |
+| 1 | ATP + Ca²⁺ | contraction |
+| 2 | ATP, sans Ca²⁺ | pas de contraction |
+| 3 | ATP + Ca²⁺ + salyrgan (bloque l'hydrolyse de l'ATP) | pas de contraction |
 T: Contraction (document) | P: 1.5
 Q: La comparaison des milieux 1 et 2 montre que :
-+ les ions Ca²⁺ sont indispensables au déclenchement de la contraction
-- l'ATP seul suffit à déclencher la contraction
++ les ions Ca²⁺ sont nécessaires à la contraction
 - les ions Ca²⁺ fournissent l'énergie de la contraction
-- l'ATP empêche la contraction
+- l'ATP suffit à déclencher la contraction
+- l'ATP empêche la contraction des fibres
 - la contraction ne dépend d'aucun ion
 E: Seul le Ca²⁺ diffère entre les deux milieux : sans lui, les sites de fixation de la myosine sur l'actine restent masqués par la tropomyosine.
 
 T: Contraction (document) | P: 1.5
-Q: Le résultat du milieu 3 s'explique par le fait que :
-+ l'hydrolyse de l'ATP fournit l'énergie du pivotement des têtes, et la fixation d'un ATP permet leur détachement
-- la fixation de l'ATP suffit pour faire pivoter les têtes de myosine
-- le calcium empêche le détachement des têtes
-- l'analogue de l'ATP détruit les filaments d'actine
-- la fibre manque de calcium
-E: Avec un ATP non hydrolysable, le cycle des ponts actine-myosine est bloqué : il ressemble à la rigidité cadavérique.
+Q: La comparaison des milieux 1 et 3 montre que :
++ l'hydrolyse de l'ATP est nécessaire à la contraction
+- la présence d'ATP suffit, même sans hydrolyse
+- les ions Ca²⁺ suffisent à eux seuls
+- la contraction se fait sans dépense d'énergie
+- les ions Ca²⁺ ne jouent aucun rôle
+E: Seule l'hydrolyse de l'ATP diffère entre les deux milieux : sans elle, pas de contraction. L'énergie qu'elle libère permet aux têtes de myosine de pivoter et de faire glisser l'actine.
 
 T: Contraction (document) | P: 1
 Q: Dans la fibre vivante, les ions Ca²⁺ qui déclenchent la contraction proviennent :
-+ du réticulum sarcoplasmique, après l'arrivée d'un potentiel d'action
-- des mitochondries
-- du noyau
++ du réticulum sarcoplasmique
+- de la matrice des mitochondries
+- du noyau de la fibre
 - des filaments de myosine
-- du sang, directement sur la myosine
-E: Le message nerveux → potentiel d'action musculaire → libération du Ca²⁺ stocké dans le réticulum sarcoplasmique.
+- du plasma sanguin
+E: Message nerveux → potentiel d'action musculaire → libération du Ca²⁺ stocké dans le réticulum sarcoplasmique.
 
-C: Chez la drosophile, on croise une lignée pure aux ailes vestigiales et au corps ébène [vg e] avec une lignée pure sauvage [vg⁺ e⁺]. Tous les F1 sont sauvages. Le croisement-test des femelles F1 donne 251 [vg⁺ e⁺], 249 [vg e], 248 [vg⁺ e] et 252 [vg e⁺].
+X: fin
+
+X: Deux caractères de la drosophile (Q4 à Q6) | Chez la drosophile, on croise une lignée pure aux ailes vestigiales et au corps ébène [vg e] avec une lignée pure sauvage [vg⁺ e⁺]. Tous les F1 sont sauvages. Le croisement-test des femelles F1 donne 251 [vg⁺ e⁺], 249 [vg e], 248 [vg⁺ e] et 252 [vg e⁺].
 T: Dihybridisme (document) | P: 1
 Q: Les résultats de F1 montrent que :
-+ les allèles sauvages vg⁺ et e⁺ sont dominants
++ les allèles vg⁺ et e⁺ sont dominants
 - les allèles vg et e sont dominants
-- il y a codominance
-- les gènes sont liés au sexe
+- les allèles vg⁺ et vg sont codominants
+- les deux gènes sont liés au sexe
 - les parents étaient hétérozygotes
 E: Les F1, hétérozygotes, expriment le phénotype sauvage : vg⁺ > vg et e⁺ > e.
 
 T: Dihybridisme (document) | P: 1.5
 Q: Les résultats du croisement-test montrent que :
-+ les deux gènes sont indépendants (4 phénotypes équiprobables)
++ les deux gènes sont indépendants
 - les deux gènes sont totalement liés
-- les deux gènes sont liés et distants de 25 cM
-- les gènes sont sur le chromosome X
-- il y a eu une mutation
+- les deux gènes sont distants de 25 cM
+- les deux gènes sont portés par X
+- une mutation s'est produite en F1
 E: Environ 25 % pour chaque phénotype, soit 50 % de recombinés : brassage interchromosomique, les gènes sont sur des chromosomes différents.
 
 T: Dihybridisme (document) | P: 1
@@ -56,7 +63,9 @@ Q: Si l'on croisait les F1 entre eux, la proportion attendue de drosophiles [vg 
 - 0
 E: Deux gènes indépendants : 1/4 (vg vg) × 1/4 (e e) = 1/16.
 
-C: Chez la drosophile, le gène de la couleur des yeux (rouge dominant, blanc récessif) est porté par le chromosome X. Croisement A : femelle rouge (lignée pure) × mâle blanc. Croisement B : femelle blanche × mâle rouge.
+X: fin
+
+X: Croisements réciproques (Q7 et Q8) | Chez la drosophile, le gène de la couleur des yeux (rouge dominant, blanc récessif) est porté par le chromosome X. Croisement A : femelle rouge (lignée pure) × mâle blanc. Croisement B : femelle blanche × mâle rouge.
 T: Hérédité liée au sexe (document) | P: 1.5
 Q: En F1 du croisement B, on obtient :
 + des femelles toutes rouges et des mâles tous blancs
@@ -68,58 +77,65 @@ E: XᵇXᵇ × XᴿY : filles XᴿXᵇ (rouges), fils XᵇY (blancs). Le croisem
 
 T: Hérédité liée au sexe (document) | P: 1
 Q: La différence entre les résultats des croisements A et B (croisements réciproques) indique :
-+ que le gène est porté par un chromosome sexuel (X)
-- que le gène est autosomique
-- que l'allèle blanc est dominant
-- que les gènes sont liés sur un autosome
-- une erreur expérimentale
++ que le gène est porté par le chromosome X
+- que le gène est porté par un autosome
+- que l'allèle « blanc » est dominant
+- que deux gènes sont liés sur un autosome
+- que les femelles rouges étaient hétérozygotes
 E: Pour un gène autosomique, les croisements réciproques donnent les mêmes résultats. Ici ils diffèrent selon le sexe du parent : le gène est lié à X.
 
-C: L'actinomycine D bloque la transcription. On cultive des cellules avec des acides aminés radioactifs : en présence d'actinomycine D, la synthèse de protéines continue un moment puis s'arrête.
+X: fin
+
+X: Actinomycine D (Q9 et Q10) | L'actinomycine D bloque la transcription. On cultive des cellules avec des acides aminés radioactifs : en présence d'actinomycine D, la synthèse de protéines continue un moment puis s'arrête.
 T: Expression génétique (document) | P: 1.5
 Q: L'arrêt progressif (et non immédiat) de la synthèse des protéines s'explique par le fait que :
-+ les ARNm déjà formés avant le traitement sont encore traduits jusqu'à leur dégradation
-- l'actinomycine D bloque directement les ribosomes
++ les ARNm déjà formés sont encore traduits
+- les ribosomes sont bloqués dès le départ
 - les protéines sont fabriquées sans ARNm
-- l'ADN est traduit directement
-- l'actinomycine D détruit les acides aminés
+- l'ADN est traduit directement en protéines
+- les acides aminés sont peu à peu détruits
 E: La traduction utilise des ARNm, qui ont une durée de vie limitée. Sans nouvelle transcription, ils ne sont plus remplacés.
 
 T: Expression génétique (document) | P: 1
 Q: Cette expérience montre que :
-+ la synthèse des protéines dépend d'une transcription préalable de l'ADN en ARN
-- les protéines sont synthétisées dans le noyau
-- la réplication précède la traduction
-- les acides aminés sont synthétisés par l'ADN
-- l'ARN est inutile
++ la synthèse des protéines dépend de la transcription
+- la synthèse des protéines a lieu dans le noyau
+- la réplication doit précéder la traduction
+- les acides aminés sont fabriqués par l'ADN
+- l'ARN ne joue aucun rôle dans cette synthèse
 E: ADN → (transcription) ARNm → (traduction) protéine.
 
-C: Expériences sur des souris de même lignée. Exp. 1 : une souris thymectomisée à la naissance ne rejette pas une greffe de peau étrangère. Exp. 2 : on injecte à une souris neuve le sérum d'une souris immunisée contre la toxine tétanique, puis la toxine : elle survit. Exp. 3 : avec le sérum d'une souris non immunisée, elle meurt.
+X: fin
+
+X: Expériences sur des souris (Q11 à Q14) | Toutes les souris utilisées sont de la même lignée.
+Expérience 1 : une souris privée de thymus à la naissance ne rejette pas une greffe de peau étrangère.
+Expérience 2 : on injecte à une souris neuve le sérum d'une souris immunisée contre la toxine tétanique, puis la toxine. Elle survit.
+Expérience 3 : avec le sérum d'une souris non immunisée, elle meurt.
 T: Immunologie (document) | P: 1.5
 Q: L'expérience 1 montre que le rejet de greffe :
-+ fait intervenir des lymphocytes T, qui mûrissent dans le thymus
++ dépend des lymphocytes T
+- dépend seulement des lymphocytes B
 - est assuré par les anticorps seuls
 - ne fait intervenir aucune cellule
-- dépend uniquement des lymphocytes B
-- est indépendant du système immunitaire
-E: Sans thymus, pas de LT matures : le rejet de greffe est une réponse à médiation cellulaire (LT).
+- ne dépend pas du système immunitaire
+E: Sans thymus, pas de lymphocytes T matures : le rejet de greffe est une réponse à médiation cellulaire.
 
 T: Immunologie (document) | P: 1.5
 Q: Les expériences 2 et 3 montrent que la protection contre la toxine :
-+ est transférable par le sérum, donc assurée par des anticorps (immunité humorale)
-- est assurée par des lymphocytes T cytotoxiques
-- n'est pas spécifique
++ est assurée par des anticorps du sérum
+- est assurée par des lymphocytes T
+- n'est pas spécifique de la toxine
 - existe chez toutes les souris
-- est due au thymus
+- est due à des cellules du thymus
 E: Le sérum contient des anticorps anti-toxine, qui la neutralisent. Il n'y a pas de cellules dans le sérum.
 
 T: Immunologie (document) | P: 1
 Q: Le complexe formé par la toxine et l'anticorps :
-+ neutralise la toxine, puis il est éliminé par phagocytose
++ est éliminé par phagocytose
 - est détruit par les lymphocytes T8
-- devient plus toxique
-- active la transcription de la toxine
+- est plus toxique que la toxine seule
 - reste indéfiniment dans le sang
+- se transforme en anticorps libre
 E: Neutralisation par l'anticorps, puis élimination du complexe immun par les phagocytes.
 
 T: Immunologie (document) | P: 1
@@ -131,8 +147,10 @@ Q: La protection obtenue dans l'expérience 2 est :
 - non spécifique
 E: C'est le principe de la sérothérapie : les anticorps reçus finissent par disparaître, sans mémoire.
 
+X: fin
+
 ## Physique
-C: Le radon 222 (²²²₈₆Rn, t½ = 3,8 jours) est un gaz radioactif α. Dans une cave, l'activité est de 4 000 Bq par m³. On prend ln 2 ≈ 0,69 et 1 jour = 86 400 s.
+X: Radon dans une cave (Q15 à Q17) | Le radon 222 (²²²₈₆Rn, t½ = 3,8 jours) est un gaz radioactif α. Dans une cave, l'activité est de 4 000 Bq par m³. On prend ln 2 ≈ 0,69 et 1 jour = 86 400 s.
 T: Radioactivité (contexte) | P: 1
 Q: Le noyau fils de cette désintégration est :
 + ²¹⁸₈₄Po
@@ -160,13 +178,15 @@ Q: Le nombre de noyaux de radon par m³ correspondant à 4 000 Bq est environ :
 - 1,9·10⁶
 E: λ = 0,69/(3,8 × 86 400) ≈ 2,1·10⁻⁶ s⁻¹ ; N = A/λ ≈ 4 000/2,1·10⁻⁶ ≈ 1,9·10⁹.
 
-C: Un faisceau laser (λ = 500 nm) traverse une fente. L'écart angulaire mesuré de la tache centrale est θ = 5·10⁻³ rad.
+X: fin
+
+X: Diffraction par une fente (Q18 et Q19) | Un faisceau laser (λ = 500 nm) traverse une fente. L'écart angulaire mesuré de la tache centrale est θ = 5·10⁻³ rad.
 T: Diffraction (contexte) | P: 1.5
 Q: La largeur de la fente est :
 + 0,1 mm
 - 1 mm
 - 10 µm
-- 0,01 mm
+- 0,4 mm
 - 2,5 µm
 E: θ = λ/a ⇒ a = λ/θ = 5·10⁻⁷/5·10⁻³ = 10⁻⁴ m = 0,1 mm.
 
@@ -179,7 +199,9 @@ Q: On remplace le laser par un laser rouge (λ = 700 nm). L'écart angulaire :
 - devient négatif
 E: θ = λ/a augmente avec λ.
 
-C: Un condensateur (C = 1 µF), initialement déchargé, est chargé par un générateur de courant d'intensité constante I = 10 µA.
+X: fin
+
+X: Charge à courant constant (Q20 et Q21) | Un condensateur (C = 1 µF), initialement déchargé, est chargé par un générateur de courant d'intensité constante I = 10 µA.
 T: Charge à courant constant | P: 1.5
 Q: La tension aux bornes du condensateur au bout de 2 s est :
 + 20 V
@@ -195,10 +217,12 @@ Q: La durée nécessaire pour que la tension atteigne 5 V est :
 - 5 s
 - 2 s
 - 50 ms
-- 0,05 s
+- 50 s
 E: t = C·u/I = 10⁻⁶ × 5/10⁻⁵ = 0,5 s.
 
-C: Un skieur (m = 80 kg) part sans vitesse du haut d'une piste ; il descend une dénivellation h = 5 m sans frottement, puis arrive sur une piste horizontale où il subit une force de frottement constante f = 160 N (g = 10 m/s²).
+X: fin
+
+X: Skieur (Q22 à Q24) | Un skieur (m = 80 kg) part sans vitesse du haut d'une piste ; il descend une dénivellation h = 5 m sans frottement, puis arrive sur une piste horizontale où il subit une force de frottement constante f = 160 N (g = 10 m/s²).
 T: Énergie (contexte) | P: 1.5 | CH: Mécanique : lois de Newton, chute, plan incliné
 Q: La vitesse du skieur en bas de la pente est :
 + 10 m/s
@@ -226,7 +250,9 @@ Q: La distance parcourue sur la piste horizontale avant l'arrêt est :
 - 100 m
 E: v² = 2·|a|·d ⇒ d = 100/(2 × 2) = 25 m.
 
-C: Deux microphones placés à 0,68 m l'un de l'autre sur la direction de propagation d'un son détectent le même signal avec un décalage de 2 ms.
+X: fin
+
+X: Célérité du son (Q25 et Q26) | Deux microphones placés à 0,68 m l'un de l'autre sur la direction de propagation d'un son détectent le même signal avec un décalage de 2 ms.
 T: Ondes sonores (contexte) | P: 1
 Q: La célérité du son est :
 + 340 m/s
@@ -245,7 +271,9 @@ Q: Pour un son de fréquence 850 Hz, la longueur d'onde est :
 - 289 m
 E: λ = v/N = 340/850 = 0,4 m.
 
-C: Enregistrement du mouvement d'un pendule élastique horizontal de masse m = 200 g, sans frottement : à t = 0, le solide est à x = −4 cm, sans vitesse ; il atteint x = +4 cm pour la première fois à t = 0,5 s. On prend π² = 10.
+X: fin
+
+X: Pendule élastique horizontal (Q27 et Q28) | Enregistrement du mouvement d'un pendule élastique horizontal de masse m = 200 g, sans frottement : à t = 0, le solide est à x = −4 cm, sans vitesse ; il atteint x = +4 cm pour la première fois à t = 0,5 s. On prend π² = 10.
 T: Oscillateur (équation horaire) | P: 2 | CH: Oscillateurs
 Q: L'équation horaire du mouvement (x en cm, t en s) est :
 + x(t) = 4·cos(2πt + π)
@@ -264,8 +292,10 @@ Q: La raideur du ressort de ce pendule vaut :
 - 8 000 N/m
 E: T₀ = 1 s, donc ω₀ = 2π rad/s. k = m·ω₀² = 0,2 × (2π)² = 0,2 × 4 × 10 = 8 N/m. Il faut convertir la masse en kg, sinon on trouve 8 000.
 
+X: fin
+
 ## Chimie
-C: On introduit m = 0,12 g de magnésium (M = 24 g/mol) dans 50 mL d'acide chlorhydrique à 0,50 mol/L. Réaction : Mg + 2H⁺ → Mg²⁺ + H₂. On suit le volume de H₂ dégagé (V_m = 24 L/mol).
+X: Magnésium et acide chlorhydrique (Q29 à Q32) | On introduit m = 0,12 g de magnésium (M = 24 g/mol) dans 50 mL d'acide chlorhydrique à 0,50 mol/L. Réaction : Mg + 2H⁺ → Mg²⁺ + H₂. On suit le volume de H₂ dégagé (V_m = 24 L/mol).
 T: Cinétique (contexte) | P: 1.5
 Q: Le réactif limitant et l'avancement maximal sont :
 + Mg ; x_max = 5·10⁻³ mol
@@ -296,13 +326,15 @@ E: x(t½) = x_max/2, donc V(t½) = 120/2 = 60 mL.
 T: Cinétique (contexte) | P: 1
 Q: On refait l'expérience avec la même masse de magnésium en poudre au lieu d'un ruban. La réaction :
 + est plus rapide, avec le même volume final de H₂
-- est plus lente
-- donne plus de H₂
-- donne moins de H₂
+- est plus rapide, avec un volume final plus grand
+- est plus lente, avec le même volume final de H₂
+- est plus lente, avec un volume final plus petit
 - ne se fait plus
 E: La surface de contact (facteur cinétique) augmente ; l'état final ne change pas.
 
-C: Une solution d'acide benzoïque C₆H₅COOH de concentration C = 1,0·10⁻² mol/L a un pH = 3,1 (10⁻³·¹ ≈ 7,9·10⁻⁴).
+X: fin
+
+X: Acide benzoïque (Q33 à Q36) | Une solution d'acide benzoïque C₆H₅COOH de concentration C = 1,0·10⁻² mol/L a un pH = 3,1 (10^(−3,1) ≈ 7,9·10⁻⁴).
 T: Acide faible (contexte) | P: 1.5
 Q: Le taux d'avancement final de la réaction de l'acide avec l'eau est environ :
 + 7,9 %
@@ -334,12 +366,14 @@ T: Réaction acide-base (contexte) | P: 1.5
 Q: La constante d'équilibre de la réaction de l'acide benzoïque (pKₐ = 4,2) avec l'ammoniac (pKₐ = 9,2) est :
 + 10⁵
 - 10⁻⁵
-- 10¹³·⁴
+- 10^(13,4)
 - 5
 - 2,2
 E: K = 10^(pKₐ(NH₄⁺/NH₃) − pKₐ(acide)) = 10^(9,2 − 4,2) = 10⁵ > 10⁴ : la réaction est pratiquement totale.
 
-C: L'acétate d'isoamyle (arôme de banane) est préparé à partir de 0,10 mol d'acide éthanoïque et de 0,10 mol de 3-méthylbutan-1-ol, avec quelques gouttes d'acide sulfurique. On obtient 0,067 mol d'ester.
+X: fin
+
+X: Arôme de banane (Q37 à Q39) | L'acétate d'isoamyle (arôme de banane) est préparé à partir de 0,10 mol d'acide éthanoïque et de 0,10 mol de 3-méthylbutan-1-ol, avec quelques gouttes d'acide sulfurique. On obtient 0,067 mol d'ester.
 T: Estérification (contexte) | P: 1
 Q: Le rendement de la synthèse est :
 + 67 %
@@ -367,7 +401,9 @@ Q: Pour obtenir un rendement proche de 100 %, on peut remplacer l'acide éthano�
 - le benzoate de sodium
 E: Avec l'anhydride, la réaction est rapide et totale.
 
-C: Une pile zinc-argent débite un courant d'intensité constante I = 50 mA pendant 2 h. F = 96 500 C/mol ; M(Zn) = 65,4 g/mol.
+X: fin
+
+X: Pile zinc-argent (Q40 et Q41) | Une pile zinc-argent débite un courant d'intensité constante I = 50 mA pendant 2 h. F = 96 500 C/mol ; M(Zn) = 65,4 g/mol.
 T: Pile (contexte) | P: 1
 Q: La quantité d'électricité débitée est :
 + 360 C
@@ -386,17 +422,19 @@ Q: La diminution de masse de l'électrode de zinc est environ :
 - 12 mg
 E: n(e⁻) = 360/96 500 ≈ 3,7·10⁻³ mol ; n(Zn) = n(e⁻)/2 ≈ 1,87·10⁻³ mol ; m ≈ 0,12 g.
 
+X: fin
+
 T: Électrolyse (contexte) | P: 1
 Q: Lors de l'électrolyse d'une solution concentrée de chlorure de sodium, on obtient à l'anode :
-+ du dichlore Cl₂ (oxydation des ions Cl⁻)
++ du dichlore
 - du sodium métallique
 - du dihydrogène
-- des ions Na⁺
-- du dioxygène uniquement
+- des ions sodium
+- de la soude
 E: Anode : 2Cl⁻ → Cl₂ + 2e⁻. À la cathode, c'est l'eau qui est réduite en H₂ (et il se forme des ions HO⁻).
 
 ## Maths
-C: Dans le plan complexe, on considère les points A(a) et B(b) avec a = 1 + i et b = 1 − i.
+X: Deux points du plan complexe (Q43 à Q46) | Dans le plan complexe, on considère les points A(a) et B(b) avec a = 1 + i et b = 1 − i.
 T: Complexes (contexte) | P: 1
 Q: Le quotient a/b est égal à :
 + i
@@ -409,9 +447,9 @@ E: (1 + i)/(1 − i) = (1 + i)²/2 = 2i/2 = i.
 T: Complexes (contexte) | P: 1.5
 Q: Le triangle OAB est :
 + rectangle et isocèle en O
+- rectangle et isocèle en A
+- isocèle en A, non rectangle
 - équilatéral
-- rectangle en A
-- isocèle en A
 - aplati
 E: a/b = i : |a| = |b| (OA = OB) et (OB, OA) = π/2.
 
@@ -433,7 +471,9 @@ Q: a et b sont les solutions de l'équation :
 - z² − 2 = 0
 E: Somme a + b = 2 et produit ab = 1 + 1 = 2 : z² − 2z + 2 = 0.
 
-C: Soit f la fonction définie sur ℝ par f(x) = (x − 1)·eˣ.
+X: fin
+
+X: Étude d'une fonction (Q47 à Q50) | Soit f la fonction définie sur ℝ par f(x) = (x − 1)·eˣ.
 T: Étude de fonction (contexte) | P: 1
 Q: Pour tout réel x, f'(x) est égale à :
 + x·eˣ
@@ -470,7 +510,9 @@ Q: L'intégrale de 0 à 1 de f(x) dx vaut :
 - 0
 E: Une primitive de (x − 1)eˣ est (x − 2)eˣ (on vérifie : sa dérivée est (x − 1)eˣ). [(x − 2)eˣ] de 0 à 1 = −e − (−2) = 2 − e ≈ −0,72.
 
-C: Soit (uₙ) définie par u₀ = 4 et uₙ₊₁ = 2uₙ − 3. On pose vₙ = uₙ − 3.
+X: fin
+
+X: Suite récurrente (Q51 et Q52) | Soit (uₙ) définie par u₀ = 4 et uₙ₊₁ = 2uₙ − 3. On pose vₙ = uₙ − 3.
 T: Suites (contexte) | P: 1.5
 Q: La suite (vₙ) est :
 + géométrique de raison 2 et de premier terme 1
@@ -489,7 +531,9 @@ Q: On en déduit que :
 - (uₙ) converge vers 3
 E: vₙ = 2ⁿ ⇒ uₙ = 2ⁿ + 3 → +∞.
 
-C: Une urne contient 4 boules blanches et 6 boules noires. On tire successivement 3 boules AVEC remise. X est le nombre de boules blanches tirées.
+X: fin
+
+X: Tirages avec remise (Q53 et Q54) | Une urne contient 4 boules blanches et 6 boules noires. On tire successivement 3 boules AVEC remise. X est le nombre de boules blanches tirées.
 T: Loi binomiale (contexte) | P: 1.5
 Q: P(X = 1) est égale à :
 + 0,432
@@ -508,7 +552,9 @@ Q: L'espérance de X est :
 - 0,72
 E: E(X) = n·p = 3 × 0,4 = 1,2.
 
-C: On considère les points A(1, 0, 0), B(0, 1, 0) et C(0, 0, 1).
+X: fin
+
+X: Plan de l'espace (Q55 et Q56) | On considère les points A(1, 0, 0), B(0, 1, 0) et C(0, 0, 1).
 T: Plan (contexte) | P: 1
 Q: Une équation du plan (ABC) est :
 + x + y + z − 1 = 0
@@ -526,3 +572,5 @@ Q: La distance de l'origine O au plan (ABC) est :
 - 1/3
 - 3
 E: d = |0 + 0 + 0 − 1|/√(1 + 1 + 1) = 1/√3 ≈ 0,58.
+
+X: fin

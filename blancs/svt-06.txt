@@ -1,0 +1,172 @@
+TITRE: SVT 6 — ADN, noyau et mitose (niveau concours)
+DUREE: 40
+## SVT
+T: À propos du noyau | P: 2 | N: S12 | NV: 3 | TY: piège
+Q: À propos du noyau d'une cellule eucaryote :
++ son enveloppe laisse sortir les ARN messagers
+- il est le lieu de la traduction de l'ARN messager
+- son enveloppe est une membrane simple et sans pores
+- il se divise en deux noyaux pendant la phase S
+- Aucune de ces propositions n'est juste
+E: L'enveloppe du noyau est double et percée de pores : les ARN messagers sortent par là et vont vers les ribosomes, dans le cytoplasme, où se fait la traduction. En phase S, l'ADN est répliqué mais le noyau ne se divise pas.
+X: Exercice 1 (Q2 et Q3) | On détruit le noyau d'un ovule d'une grenouille de couleur verte. On le remplace par le noyau d'une cellule de l'intestin d'un têtard albinos. L'œuf obtenu se développe normalement.
+T: Greffe de noyau | P: 1.5 | N: S12 | NV: 2 | TY: raisonnement
+Q: La grenouille obtenue est :
++ albinos, comme le têtard qui a donné le noyau
+- verte, comme la femelle qui a donné l'ovule
+- moitié verte, moitié albinos
+- verte, car le cytoplasme vient de l'ovule
+- d'une couleur nouvelle, ni verte ni albinos
+E: Le cytoplasme vient de l'ovule vert, mais le noyau vient du têtard albinos : le caractère suit le noyau.
+T: Information d'une cellule spécialisée | P: 2 | N: S12,S13 | NV: 3 | TY: raisonnement
+Q: Cette expérience montre aussi que le noyau d'une cellule de l'intestin :
++ contient toute l'information génétique de l'individu
+- contient seulement les gènes utiles à l'intestin
+- contient la moitié des chromosomes de l'individu
+- a perdu les gènes qui commandent la couleur
+- peut se diviser sans répliquer son ADN
+E: Ce noyau suffit à produire une grenouille entière. Toutes les cellules issues de l'œuf par mitose ont la même information, même si elles n'en utilisent qu'une partie.
+X: fin
+T: Nature du matériel génétique | P: 2 | N: S15 | NV: 3 | TY: document
+C: Un extrait de bactéries S tuées peut transformer des bactéries R en bactéries S. On traite l'extrait par une enzyme avant de l'ajouter aux bactéries R.
+| enzyme ajoutée à l'extrait | bactéries S obtenues |
+| aucune | oui |
+| enzyme qui détruit les protéines | oui |
+| enzyme qui détruit l'ARN | oui |
+| enzyme qui détruit l'ADN | non |
+Q: Ces résultats montrent que la molécule responsable de la transformation est :
++ l'ADN
+- l'ARN
+- une protéine
+- l'association ADN et protéine
+- l'enzyme elle-même
+E: La transformation n'a plus lieu seulement quand l'ADN est détruit. Les protéines et l'ARN peuvent disparaître sans effet : l'information génétique est portée par l'ADN.
+T: À propos de la mitose | P: 2 | N: S13 | NV: 3 | TY: piège
+Q: À propos de la mitose :
++ Aucune de ces propositions n'est juste
+- les chromatides se séparent pendant la prophase
+- chaque cellule fille reçoit la moitié des chromosomes
+- l'enveloppe nucléaire se reforme en anaphase
+- la cellule végétale se partage par étranglement
+E: Séparation des chromatides : anaphase. Chaque cellule fille reçoit autant de chromosomes que la cellule mère. L'enveloppe se reforme en télophase. L'étranglement est propre à la cellule animale.
+T: Proposition fausse sur la mitose | P: 1.5 | N: S13 | NV: 2 | TY: piège
+Q: Une seule de ces propositions sur la mitose est fausse. Laquelle ?
++ les homologues se séparent en anaphase
+- les chromosomes se condensent en prophase
+- les chromosomes s'alignent en métaphase
+- deux noyaux se reforment en télophase
+- le nombre de chromosomes est conservé
+E: En anaphase de mitose, ce sont les chromatides de chaque chromosome qui se séparent. La séparation des chromosomes homologues se fait en anaphase I de méiose.
+T: Chromosomes en anaphase | P: 2 | N: S13 | NV: 3 | TY: application
+Q: Une cellule de drosophile (2n = 8) est en anaphase de mitose. Vers chaque pôle migrent :
++ 8 chromosomes à une chromatide
+- 8 chromosomes à deux chromatides
+- 4 chromosomes à une chromatide
+- 4 chromosomes à deux chromatides
+- 16 chromosomes à une chromatide
+E: Les deux chromatides de chacun des 8 chromosomes se séparent : 8 vont à un pôle, 8 à l'autre. Il y a donc 16 chromosomes dans la cellule entière. « 4 à deux chromatides » correspond à l'anaphase I de méiose.
+T: Mitoses successives | P: 1.5 | N: S13,S14 | NV: 2 | TY: application
+Q: Une cellule contient une quantité d'ADN q en phase G1. Après 5 mitoses successives, on obtient, en G1 :
++ 32 cellules, avec q dans chacune
+- 10 cellules, avec q dans chacune
+- 32 cellules, avec q/32 dans chacune
+- 32 cellules, avec 2q dans chacune
+- 25 cellules, avec q/5 dans chacune
+E: Le nombre de cellules double à chaque mitose : 2⁵ = 32. L'ADN est répliqué avant chaque mitose, donc chaque cellule fille retrouve q.
+T: Durée de la mitose | P: 2 | N: S14 | NV: 3 | TY: application
+Q: Dans une population de cellules qui se divisent, le cycle dure 20 h. Sur 1 000 cellules observées au hasard, 50 sont en mitose. La mitose dure environ :
++ 1 h
+- 0,5 h
+- 2 h
+- 4 h
+- 5 h
+E: La proportion de cellules dans une phase est égale à la part de cette phase dans le cycle : 50/1 000 = 5 %, et 5 % de 20 h = 1 h.
+T: Colchicine | P: 2 | N: S13,S14 | NV: 3 | TY: raisonnement
+Q: La colchicine empêche la formation du fuseau de division. Des cellules traitées s'arrêtent avec :
++ des chromosomes condensés à deux chromatides
+- des chromosomes condensés à une chromatide
+- des chromosomes décondensés à une chromatide
+- deux noyaux séparés dans la même cellule
+- une quantité d'ADN égale à celle de la phase G1
+E: L'ADN a été répliqué et les chromosomes sont condensés, mais sans fuseau les chromatides ne migrent pas : la cellule reste bloquée au stade métaphase, avec 2q d'ADN. C'est ainsi qu'on prépare un caryotype.
+T: Molécules d'ADN en G2 | P: 1.5 | N: S14,S16 | NV: 2 | TY: application
+Q: Une cellule humaine en phase G2 contient :
++ 46 chromosomes et 92 molécules d'ADN
+- 46 chromosomes et 46 molécules d'ADN
+- 92 chromosomes et 92 molécules d'ADN
+- 23 chromosomes et 46 molécules d'ADN
+- 92 chromosomes et 184 molécules d'ADN
+E: La phase S est passée : chaque chromosome a deux chromatides, chacune étant une molécule d'ADN. 46 × 2 = 92 molécules. On compte les chromosomes par leurs centromères : toujours 46.
+T: Bases du brin complémentaire | P: 1.5 | N: S15 | NV: 2 | TY: application
+Q: Un brin d'ADN contient 30 % de A, 10 % de T, 40 % de G et 20 % de C. Le brin complémentaire contient :
++ 10 % de A, 30 % de T, 20 % de G, 40 % de C
+- 30 % de A, 10 % de T, 40 % de G, 20 % de C
+- 20 % de A, 20 % de T, 30 % de G, 30 % de C
+- 10 % de A, 30 % de T, 40 % de G, 20 % de C
+- 40 % de A, 20 % de T, 30 % de G, 10 % de C
+E: En face de chaque A il y a un T, en face de chaque G un C, et inversement. L'égalité A = T ne vaut que pour la molécule entière (ici A = T = 20 %, G = C = 30 %), pas pour un brin seul.
+T: Nombre de liaisons hydrogène | P: 2 | N: S15 | NV: 3 | TY: application
+Q: Un fragment d'ADN de 1 000 paires de bases contient 300 adénines. Le nombre de liaisons hydrogène entre ses deux brins est :
++ 2 700
+- 2 300
+- 2 500
+- 3 000
+- 2 000
+E: 300 paires A–T × 2 = 600. Il reste 700 paires G–C × 3 = 2 100. Total : 2 700. Le piège 2 300 inverse les 2 et 3 liaisons.
+T: À propos de l'ADN | P: 2 | N: S15 | NV: 3 | TY: piège
+Q: À propos de la molécule d'ADN :
++ ses deux brins sont antiparallèles
+- ses bases sont tournées vers l'extérieur
+- ses bases A et T sont liées par 3 liaisons hydrogène
+- ses nucléotides contiennent du ribose
+- Aucune de ces propositions n'est juste
+E: Un brin va de 5' vers 3', l'autre de 3' vers 5'. Les bases sont à l'intérieur de l'hélice, A–T a 2 liaisons hydrogène, G–C en a 3, et le sucre est le désoxyribose.
+T: À propos de la chromatine | P: 2 | N: S16 | NV: 3 | TY: piège
+Q: À propos de la chromatine :
++ Aucune de ces propositions n'est juste
+- elle est formée d'ADN, sans aucune protéine
+- elle est le plus condensée pendant la phase S
+- un nucléosome contient huit molécules d'ADN
+- elle apparaît en prophase et disparaît en télophase
+E: Chromatine = ADN + histones. Elle est décondensée en interphase et très condensée en métaphase. Un nucléosome contient huit histones entourées d'un morceau d'ADN. Ce sont les chromosomes condensés qui deviennent visibles en prophase.
+T: Du plus petit au plus grand | P: 1.5 | N: S16 | NV: 2 | TY: cours
+Q: Classés du plus petit au plus grand, on a :
++ nucléotide, nucléosome, fibre de chromatine, chromosome
+- nucléosome, nucléotide, fibre de chromatine, chromosome
+- nucléotide, fibre de chromatine, nucléosome, chromosome
+- nucléotide, nucléosome, chromosome, fibre de chromatine
+- chromosome, fibre de chromatine, nucléosome, nucléotide
+E: Des nucléotides forment l'ADN ; l'ADN enroulé autour de 8 histones forme un nucléosome ; les nucléosomes forment la fibre, qui se replie en chromosome.
+T: ADN polymérase | P: 1.5 | N: S17 | NV: 2 | TY: cours
+Q: Pendant la réplication, l'ADN polymérase :
++ allonge le brin nouveau de 5' vers 3'
+- allonge le brin nouveau de 3' vers 5'
+- écarte les deux brins de la molécule
+- remplace le brin ancien par un brin d'ARN
+- coupe la molécule à des sites précis
+E: L'ADN polymérase ajoute des nucléotides à l'extrémité 3' du brin en formation : il s'allonge donc de 5' vers 3'. C'est l'hélicase qui écarte les brins, et l'enzyme de restriction qui coupe à un site précis.
+T: Expérience de Taylor | P: 2 | N: S17,S13 | NV: 3 | TY: document
+C: Des cellules végétales font une réplication avec de la thymidine radioactive. À la métaphase qui suit, les deux chromatides de chaque chromosome sont radioactives. On les replace ensuite dans un milieu non radioactif, où elles font une seconde réplication.
+Q: À la seconde métaphase, dans chaque chromosome :
++ une chromatide est radioactive, l'autre non
+- les deux chromatides sont radioactives
+- aucune des deux chromatides n'est radioactive
+- la moitié de chaque chromatide est radioactive
+- le quart de chaque chromatide est radioactif
+E: Après la 1re réplication, chaque molécule d'ADN a un brin radioactif et un brin normal. À la 2e, chacun des deux brins reçoit un brin normal : une chromatide garde le brin radioactif, l'autre non. C'est la réplication semi-conservative.
+T: À propos de la réplication | P: 2 | N: S17 | NV: 3 | TY: piège
+Q: À propos de la réplication de l'ADN chez les eucaryotes :
++ elle débute en plusieurs points de la molécule
+- elle a lieu pendant la phase G2 de l'interphase
+- elle a lieu entre les deux divisions de la méiose
+- elle donne deux molécules de séquences différentes
+- Aucune de ces propositions n'est juste
+E: On voit au microscope de nombreux yeux de réplication sur une même molécule. La réplication a lieu en phase S, une seule fois avant la mitose ou avant la méiose, et donne deux molécules identiques.
+T: Reconnaître un acide nucléique | P: 2 | N: S15,S20 | NV: 3 | TY: raisonnement
+Q: Le matériel génétique d'un virus contient 24 % de A, 33 % de T, 24 % de G et 19 % de C. C'est :
++ un ADN simple brin
+- un ADN double brin
+- un ARN simple brin
+- un ARN double brin
+- un ADN lié à un ARN
+E: La présence de T indique de l'ADN. Comme A ≠ T et G ≠ C, les bases ne sont pas appariées deux à deux : il n'y a qu'un brin.

@@ -1,0 +1,186 @@
+TITRE: SVT 5 — Le muscle : structure, contraction, ATP (approfondi)
+DUREE: 40
+## SVT
+X: Exercice 1 (Q1 à Q3) | On stimule une fois un muscle isolé et on enregistre sa réponse.
+F: secousse
+T: Vocabulaire du myogramme | P: 1 | N: S07 | NV: 1 | TY: document
+Q: Entre 0 et 10 ms, la tension du muscle ne change pas. Cette phase s'appelle :
++ le temps de latence
+- la phase de contraction
+- la phase de relâchement
+- le tétanos imparfait
+- la période de fatigue
+E: Pendant la latence, l'excitation gagne la fibre et le Ca²⁺ est libéré par le réticulum sarcoplasmique. La tension n'augmente qu'ensuite.
+T: Fréquence et type de réponse | P: 2 | N: S07 | NV: 3 | TY: raisonnement
+Q: On stimule ce muscle à 5 Hz (toutes les 200 ms), à 10 Hz (toutes les 100 ms), puis à 50 Hz (toutes les 20 ms). On obtient dans l'ordre :
++ secousses isolées, tétanos imparfait, tétanos parfait
+- secousses isolées, tétanos parfait, tétanos imparfait
+- tétanos imparfait, secousses isolées, tétanos parfait
+- tétanos imparfait, tétanos parfait, secousses isolées
+- tétanos parfait, tétanos imparfait, secousses isolées
+E: 200 ms : la secousse (120 ms) est finie, les réponses sont isolées. 100 ms : la stimulation arrive pendant le relâchement (50 à 120 ms), fusion incomplète. 20 ms : elle arrive pendant la contraction (10 à 50 ms), fusion complète.
+T: Deux stimulations rapprochées | P: 1.5 | N: S07 | NV: 2 | TY: raisonnement
+Q: On porte deux stimulations efficaces à 80 ms d'intervalle. La seconde secousse :
++ s'ajoute à la première, qui n'est pas terminée
+- n'apparaît pas, car le muscle est fatigué
+- est séparée de la première et identique à elle
+- fusionne complètement avec la première
+- commence avant la seconde stimulation
+E: À 80 ms, le muscle est en plein relâchement : la seconde secousse part d'une tension déjà élevée et monte plus haut. C'est une fusion incomplète (sommation partielle).
+X: fin
+T: Échanges du muscle avec le sang | P: 1 | N: S08 | NV: 1 | TY: cours
+Q: Par rapport au sang qui entre dans un muscle en activité, le sang qui en sort contient :
++ moins de O₂, moins de glucose, plus de CO₂
+- plus de O₂, moins de glucose, moins de CO₂
+- moins de O₂, plus de glucose, plus de CO₂
+- plus de O₂, plus de glucose, moins de CO₂
+- moins de O₂, moins de glucose, moins de CO₂
+E: Le muscle actif prélève du dioxygène et du glucose pour produire de l'ATP, et rejette du CO₂. À l'effort, il dégage aussi de la chaleur et parfois de l'acide lactique.
+T: Consommation à l'effort | P: 1.5 | N: S08 | NV: 2 | TY: document
+C: Mesures faites sur 1 kg de muscle pendant 1 heure.
+| | au repos | en activité |
+| sang qui traverse le muscle | 12,2 L | 56,3 L |
+| O₂ consommé | 0,31 L | 5,2 L |
+| glucose consommé | 2,0 g | 8,4 g |
+| CO₂ rejeté | 0,22 L | 5,95 L |
+Q: Quand le muscle travaille, sa consommation de dioxygène est multipliée par environ :
++ 17
+- 4
+- 5
+- 27
+- 52
+E: 5,2 / 0,31 ≈ 17. Le débit sanguin, lui, est multiplié par 4,6, le glucose par 4,2 et le CO₂ par 27 : à l'effort, le muscle respire beaucoup plus.
+T: Chaleur initiale | P: 1.5 | N: S08 | NV: 2 | TY: piège
+Q: La chaleur initiale dégagée par un muscle apparaît :
++ pendant la secousse, même sans dioxygène
+- pendant la secousse, si le dioxygène est présent
+- après la secousse, même sans dioxygène
+- après la secousse, si le dioxygène est présent
+- avant la stimulation, même sans dioxygène
+E: Chaleur initiale : pendant la contraction et le relâchement, indépendante du dioxygène. Chaleur retardée : après la secousse, seulement avec dioxygène, car elle vient des oxydations de la respiration.
+X: Exercice 2 (Q7 et Q8) | Trois muscles sont stimulés de la même façon. Le muscle 1 ne reçoit rien. Dans le muscle 2, la glycolyse est bloquée. Dans le muscle 3, la glycolyse et l'utilisation de la phosphocréatine sont bloquées. Les valeurs sont en u.a. par gramme de muscle, l'essai se fait sans dioxygène.
+| | avant | muscle 1 après | muscle 2 après | muscle 3 après |
+| glycogène | 1,1 | 0,8 | 1,1 | 1,1 |
+| acide lactique | 1,0 | 1,3 | 1,0 | 1,0 |
+| phosphocréatine | 1,5 | 1,5 | 0,4 | 1,5 |
+| ATP | 2,0 | 2,0 | 2,0 | 0 |
+| durée de la contraction | – | 3 min | 1 min | quelques secondes |
+T: Rôle de la phosphocréatine | P: 2 | N: S11 | NV: 3 | TY: document
+Q: Dans le muscle 2, la quantité d'ATP n'a pas baissé parce que l'ATP est renouvelé par :
++ la phosphocréatine
+- la fermentation lactique
+- la respiration cellulaire
+- le glycogène du muscle
+- l'acide lactique
+E: Le glycogène et l'acide lactique n'ont pas changé : la glycolyse est bien bloquée. Seule la phosphocréatine a baissé (1,5 → 0,4) : phosphocréatine + ADP → créatine + ATP.
+T: Arrêt du muscle 3 | P: 2 | N: S11,S10 | NV: 3 | TY: raisonnement
+Q: Le muscle 3 s'arrête au bout de quelques secondes parce que :
++ son ATP est utilisé et n'est plus renouvelé
+- sa réserve de glycogène est épuisée
+- son acide lactique a trop augmenté
+- sa phosphocréatine est entièrement consommée
+- ses filaments d'actine se sont raccourcis
+E: Le tableau montre un ATP à 0, avec glycogène et phosphocréatine intacts mais inutilisables. Cela prouve que l'ATP est la source directe d'énergie et que le muscle doit le refaire en permanence.
+X: fin
+T: Unité contractile | P: 1 | N: S09 | NV: 1 | TY: cours
+Q: L'unité de contraction de la myofibrille, située entre deux stries Z, est :
++ le sarcomère
+- la fibre musculaire
+- le faisceau
+- le tendon
+- le réticulum sarcoplasmique
+E: Muscle → faisceaux → fibres (cellules à plusieurs noyaux) → myofibrilles → sarcomères. Le sarcomère va d'une strie Z à la suivante.
+T: Coupe transversale | P: 1.5 | N: S09 | NV: 2 | TY: raisonnement
+Q: Une coupe transversale d'une myofibrille au repos, faite au milieu de la bande sombre dans la zone H, montre :
++ des filaments de myosine seulement
+- des filaments d'actine seulement
+- des filaments d'actine et de myosine
+- des stries Z et des filaments d'actine
+- des filaments de troponine seulement
+E: Zone H : myosine seule. Reste de la bande sombre : actine et myosine imbriquées. Bande claire : actine seule. C'est une question de lecture du schéma du sarcomère.
+T: Fibre musculaire | P: 1 | N: S09 | NV: 1 | TY: cours
+Q: Une fibre musculaire squelettique est :
++ une cellule allongée à plusieurs noyaux
+- un filament formé de myosine
+- un groupe de cellules à un seul noyau
+- une molécule contractile sans noyau
+- un prolongement de cellule nerveuse
+E: La fibre est une cellule géante plurinucléée. Son cytoplasme contient des myofibrilles, beaucoup de mitochondries, du glycogène et un réticulum riche en Ca²⁺.
+T: Longueur de la bande claire | P: 2 | N: S09,S10 | NV: 3 | TY: application
+Q: Un sarcomère mesure 2,4 µm au repos, avec une bande sombre de 1,6 µm. Contracté, il mesure 2,0 µm. La longueur totale de bande claire dans ce sarcomère est passée de 0,8 µm à :
++ 0,4 µm
+- 0,2 µm
+- 0,6 µm
+- 0,8 µm
+- 1,2 µm
+E: La bande sombre ne change pas : 1,6 µm. Au repos : 2,4 − 1,6 = 0,8 µm. Contracté : 2,0 − 1,6 = 0,4 µm. Tout le raccourcissement se fait sur la bande claire.
+T: Ordre des événements | P: 1.5 | N: S10 | NV: 2 | TY: cours
+Q: Remets ces étapes dans l'ordre : a) le Ca²⁺ se fixe sur la troponine ; b) la tête de myosine s'accroche à l'actine ; c) le réticulum libère du Ca²⁺ ; d) la tête de myosine pivote et tire l'actine.
++ c – a – b – d
+- a – c – b – d
+- c – b – a – d
+- b – a – c – d
+- c – a – d – b
+E: Le Ca²⁺ sort du réticulum (c), se fixe sur la troponine (a), la tropomyosine libère les sites de l'actine où se fixe la myosine (b), qui pivote (d).
+T: Rôle de la tropomyosine | P: 1.5 | N: S10 | NV: 2 | TY: cours
+Q: Au repos, la myosine ne s'accroche pas à l'actine parce que :
++ la tropomyosine cache les sites de fixation
+- la myosine a perdu toutes ses têtes
+- l'ATP est absent de la fibre musculaire
+- l'actine est rangée dans le réticulum
+- le Ca²⁺ occupe les sites de fixation
+E: En se fixant sur la troponine, le Ca²⁺ déplace la tropomyosine et découvre les sites. Au repos, le Ca²⁺ est stocké dans le réticulum, pas sur l'actine.
+T: Conditions de la contraction | P: 2 | N: S10 | NV: 3 | TY: document
+C: On place des myofibrilles dans quatre milieux. Le salyrgan empêche l'hydrolyse de l'ATP.
+| milieu | contenu | contraction |
+| 1 | ATP + Ca²⁺ | oui |
+| 2 | Ca²⁺ | non |
+| 3 | ATP | non |
+| 4 | ATP + Ca²⁺ + salyrgan | non |
+Q: Ces résultats montrent que la contraction exige :
++ du Ca²⁺ et l'hydrolyse de l'ATP
+- du Ca²⁺ et la présence d'ATP non hydrolysé
+- de l'ATP, avec ou sans Ca²⁺
+- du Ca²⁺, avec ou sans ATP
+- du salyrgan et du Ca²⁺
+E: 1 et 2 : il faut l'ATP. 1 et 3 : il faut le Ca²⁺. 1 et 4 : la présence d'ATP ne suffit pas, il doit être hydrolysé.
+T: Relâchement du muscle | P: 2 | N: S10 | NV: 3 | TY: raisonnement
+Q: À la fin de la contraction, le muscle se relâche parce que les ions Ca²⁺ :
++ sont repompés dans le réticulum, avec dépense d'ATP
+- retournent dans le réticulum, sans dépense d'ATP
+- restent fixés sur la troponine jusqu'au repos suivant
+- sont détruits par les têtes de myosine
+- quittent la fibre et passent dans le sang
+E: Des pompes du réticulum sarcoplasmique ramènent le Ca²⁺ à l'intérieur, en hydrolysant de l'ATP. Sans Ca²⁺ sur la troponine, la tropomyosine cache de nouveau les sites de l'actine : les têtes de myosine ne s'accrochent plus.
+T: Réaction de la phosphocréatine | P: 1.5 | N: S11 | NV: 2 | TY: cours
+Q: La régénération de l'ATP par la phosphocréatine est une voie :
++ rapide, sans dioxygène et sans acide lactique
+- rapide, sans dioxygène, avec acide lactique
+- lente, avec dioxygène, sans acide lactique
+- lente, sans dioxygène, avec acide lactique
+- rapide, avec dioxygène et sans acide lactique
+E: Voie anaérobie alactique. La fermentation lactique est anaérobie lactique ; la respiration est aérobie, plus lente à démarrer.
+T: Trois courses | P: 1.5 | N: S11 | NV: 2 | TY: application
+Q: Les voies dominantes pour un 100 m (10 s), un 400 m (45 s) et un marathon sont, dans l'ordre :
++ phosphocréatine, fermentation lactique, respiration
+- phosphocréatine, respiration, fermentation lactique
+- fermentation lactique, phosphocréatine, respiration
+- respiration, fermentation lactique, phosphocréatine
+- fermentation lactique, respiration, phosphocréatine
+E: Plus l'effort est court et intense, plus il dépend des voies anaérobies. Au-delà de 2 à 3 minutes, la respiration devient dominante.
+T: À propos des voies de l'ATP | P: 2 | N: S11 | NV: 3 | TY: piège
+Q: À propos du renouvellement de l'ATP dans le muscle :
++ la voie aérobie est lente à démarrer
+- la fermentation lactique demande du dioxygène
+- la phosphocréatine donne de l'acide lactique
+- la respiration est la première voie d'un sprint
+- Aucune de ces propositions n'est juste
+E: La respiration demande un apport de dioxygène, qui augmente avec le rythme cardiaque : elle met 2 à 3 minutes à devenir dominante, mais son rendement est le plus élevé.
+T: Proposition fausse sur la contraction | P: 2 | N: S10,S09 | NV: 3 | TY: piège
+Q: Une seule de ces propositions sur la contraction est fausse. Laquelle ?
++ les filaments d'actine se raccourcissent
+- les stries Z d'un sarcomère se rapprochent
+- les têtes de myosine hydrolysent l'ATP
+- la zone H diminue ou disparaît
+- le Ca²⁺ vient du réticulum sarcoplasmique
+E: Les filaments d'actine et de myosine gardent leur longueur : ils glissent les uns sur les autres. C'est ce glissement qui rapproche les stries Z et réduit la zone H et la bande claire.

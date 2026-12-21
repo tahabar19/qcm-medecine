@@ -25,7 +25,6 @@ CHAPITRES = {
         ("Circuits LC et RLC", r"\blc\b|rlc|racine carrée|oscillations électriques"),
         ("Dipôle RL", r"\brl\b|bobine|énergie magnétique"),
         ("Dipôle RC", r"\brc\b|condensateur|décharge|charge à courant|préfixes|énergie et carré"),
-        ("Satellites et gravitation", r"satellite|gravitation|kepler|circulaire"),
         ("Oscillateurs mécaniques", r"oscillateur|ressort|pendule|période et amplitude"),
         ("Mécanique : lois de Newton, chute, plan incliné", r"newton|chute|plan incliné|projectile|tir|mouvement|cinétique|travail|énergie|sommet|frottement"),
     ],

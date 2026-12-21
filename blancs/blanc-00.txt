@@ -1,33 +1,34 @@
-TITRE: TEST DE NIVEAU — tous les chapitres du programme (à faire en premier : il repère les acquis et les lacunes)
+TITRE: Test de niveau complet — tous les chapitres, comme le jour J (à faire en premier)
 // Une à trois questions par chapitre, de la question de cours au calcul type concours.
 // Le bilan par chapitre s'affiche dans le résultat et dans l'historique.
 
+NOTIONS: S01 S04 S10 S14,S13 S20 S19 S24 S27 S31 S35,S34 S37 S40 S49 S54,S51 P02 P07 P06 P09 P10 P13 P19 P21,P20 P23 P26 P32 P31 P34 P34 C05 C04 C10 C11 C17 C18 C19 C23 C24 C20 C22 C29 C29 C07 M04 M15 M06 M07 M17 M01 M02 M23 M23 M12 M31 M30 M34 M20
 ## SVT
 T: Glycolyse | P: 1
-Q: La glycolyse :
-+ se déroule dans le hyaloplasme et donne, par glucose, 2 pyruvates, 2 ATP nets et 2 NADH,H⁺
-- se déroule dans la matrice mitochondriale et nécessite du dioxygène
-- produit 36 ATP par molécule de glucose
-- libère 6 CO₂ par molécule de glucose
-- n'a lieu qu'en absence de dioxygène
-E: La glycolyse a lieu dans le hyaloplasme, avec ou sans O₂ : glucose → 2 pyruvates + 2 ATP (bilan net) + 2 NADH,H⁺. Elle ne libère aucun CO₂ : les 6 CO₂ viennent de la décarboxylation du pyruvate (2) et du cycle de Krebs (4).
+Q: Pendant la glycolyse, la molécule de glucose :
++ est coupée en deux, sans libérer de CO₂
+- est coupée en deux, en libérant 2 CO₂
+- est oxydée totalement en CO₂ et en eau
+- entre intacte dans la mitochondrie
+- donne une seule molécule d'acide lactique
+E: Le glucose (6 carbones) donne 2 acides pyruviques (3 carbones chacun) : aucun carbone n'est perdu. La glycolyse a lieu dans le hyaloplasme, avec ou sans dioxygène. Bilan net : 2 ATP et 2 NADH,H⁺. Les CO₂ sont libérés plus tard, dans la matrice de la mitochondrie.
 
 T: Chaîne respiratoire | P: 1.5
 Q: Dans la mitochondrie, la chaîne respiratoire :
-+ réoxyde NADH,H⁺ et FADH₂ et crée un gradient de protons utilisé par l'ATP synthase
-- se situe dans la matrice et libère le CO₂
-- pompe les protons de l'espace intermembranaire vers la matrice
-- a pour accepteur final d'électrons le NAD⁺
-- produit l'acétyl-CoA
++ pompe des protons vers l'espace intermembranaire
+- pompe des protons vers la matrice mitochondriale
+- a le NAD⁺ pour accepteur final d'électrons
+- se situe dans la matrice et libère du CO₂
+- transforme le pyruvate en acétyl-CoA
 E: La chaîne est dans la membrane interne. Les électrons de NADH,H⁺ et FADH₂ passent jusqu'à l'accepteur final O₂ (qui donne H₂O). L'énergie libérée sert à pomper les protons de la matrice vers l'espace intermembranaire ; leur retour par l'ATP synthase fabrique l'ATP.
 
 T: Contraction musculaire | P: 1
 Q: Lors de la contraction d'une fibre musculaire striée, les ions Ca²⁺ :
-+ sont libérés par le réticulum sarcoplasmique et se fixent sur la troponine, ce qui démasque les sites de fixation de la myosine sur l'actine
-- se fixent sur la myosine et hydrolysent la phosphocréatine
-- sont pompés dans le réticulum sarcoplasmique pour déclencher la contraction
++ se fixent sur la troponine, ce qui démasque l'actine
+- se fixent sur la myosine, ce qui forme la phosphocréatine
+- retournent dans le réticulum, ce qui déclenche la contraction
 - raccourcissent les filaments d'actine et de myosine
-- sont produits par les mitochondries
+- sont produits par les mitochondries à partir de l'ATP
 E: Le potentiel d'action fait sortir le Ca²⁺ du réticulum sarcoplasmique. Sa fixation sur la troponine déplace la tropomyosine : les têtes de myosine s'accrochent à l'actine et la font glisser. Les filaments ne raccourcissent pas, c'est le sarcomère qui raccourcit. Le repompage du Ca²⁺ (qui consomme de l'ATP) provoque le relâchement.
 
 T: Cycle cellulaire | P: 1.5
@@ -50,29 +51,29 @@ E: L'ARNm est complémentaire et antiparallèle au brin transcrit, avec U à la 
 
 T: Mutations | P: 2
 Q: La délétion d'un seul nucléotide au milieu de la séquence codante d'un gène entraîne le plus souvent :
-+ un décalage du cadre de lecture qui change les acides aminés situés en aval et fait souvent apparaître un codon stop prématuré
++ un décalage du cadre de lecture en aval
 - le remplacement d'un seul acide aminé
-- aucune modification, grâce à la redondance du code génétique
-- la perte d'un seul acide aminé, sans autre changement
-- l'allongement de la protéine d'un acide aminé
+- la perte d'un seul acide aminé
+- l'ajout d'un seul acide aminé
+- aucun changement de la protéine
 E: Les codons sont lus 3 par 3 sans chevauchement. Retirer 1 nucléotide décale toute la lecture en aval : la séquence d'acides aminés change à partir de la mutation et un codon stop apparaît souvent plus tôt (protéine tronquée). La perte d'un seul acide aminé correspond à une délétion de 3 nucléotides.
 
 T: Génie génétique | P: 1.5
 Q: Pour faire produire de l'insuline humaine par une bactérie, on coupe le plasmide et le fragment d'ADN portant le gène :
-+ avec la même enzyme de restriction, ce qui donne des extrémités cohésives complémentaires, puis on les relie avec une ligase
-- avec deux enzymes de restriction quelconques, puis on les relie avec l'ADN polymérase
++ avec la même enzyme de restriction, puis on les relie avec une ligase
 - avec une ligase, puis on les relie avec une enzyme de restriction
+- avec deux enzymes quelconques, puis on les relie avec l'ADN polymérase
 - avec l'ARN polymérase, puis on les relie avec la transcriptase inverse
 - avec une hélicase, puis on les relie avec des ribosomes
 E: L'enzyme de restriction coupe au niveau d'une séquence précise (palindromique). Avec la même enzyme, les bouts « collants » du plasmide et du fragment s'apparient ; l'ADN ligase les soude. Le plasmide recombinant est ensuite introduit dans la bactérie.
 
 T: Méiose | P: 1
 Q: Le brassage interchromosomique a lieu :
-+ en anaphase I, par la répartition au hasard des chromosomes de chaque paire d'homologues
-- en prophase I, par crossing-over entre chromatides homologues
-- en anaphase II, par la séparation des chromatides sœurs
-- uniquement au moment de la fécondation
-- en métaphase de mitose
++ en anaphase I, par séparation au hasard des homologues
+- en prophase I, par échange entre chromatides homologues
+- en anaphase II, par séparation des chromatides sœurs
+- en métaphase de mitose, par alignement des chromosomes
+- à la fécondation, par rencontre au hasard des gamètes
 E: En anaphase I, chaque paire d'homologues se sépare indépendamment des autres : c'est le brassage interchromosomique (2ⁿ combinaisons). Le crossing-over de prophase I est le brassage intrachromosomique.
 
 T: Test-cross (gènes liés) | P: 2
@@ -95,17 +96,17 @@ E: XᴰXᵈ × XᴰY donne XᴰXᴰ, XᴰXᵈ, XᴰY, XᵈY avec la même probab
 
 T: Anomalies chromosomiques | P: 1
 Q: La trisomie 21 :
-+ peut venir d'une non-disjonction des chromosomes 21 lors de la méiose d'un parent, et se diagnostique par le caryotype
-- est une maladie monogénique récessive liée à l'X
++ peut venir d'une non-disjonction en méiose
+- est une maladie récessive liée au chromosome X
 - se traduit par un caryotype 45,X
-- est due à une mutation ponctuelle du gène de la β-globine
+- est due à une mutation du gène de la globine
 - ne touche que les garçons
 E: Un gamète à deux chromosomes 21 (non-disjonction en méiose I ou II) fécondé par un gamète normal donne 47,+21. Le caryotype fœtal (amniocentèse, choriocentèse) donne le diagnostic. 45,X correspond au syndrome de Turner.
 
 T: Hardy-Weinberg | P: 2
 Q: Dans une population à l'équilibre de Hardy-Weinberg, une personne sur 2 500 est atteinte d'une maladie autosomique récessive. La fréquence des hétérozygotes est environ :
-+ 1/25 (environ 4 %)
-- 1/50 (2 %)
++ 1/25
+- 1/50
 - 1/2 500
 - 1/1 250
 - 1/100
@@ -113,20 +114,20 @@ E: q² = 1/2 500 donc q = 1/50 et p = 49/50. Fréquence des hétérozygotes : 2p
 
 T: Immunité humorale | P: 1
 Q: Les anticorps sont produits par :
-+ les plasmocytes, issus de la différenciation des lymphocytes B
-- les lymphocytes T4
-- les lymphocytes T cytotoxiques
-- les macrophages
-- les granulocytes (polynucléaires)
++ les plasmocytes, issus des lymphocytes B
+- les lymphocytes T4, issus du thymus
+- les LT cytotoxiques, issus des LT8
+- les macrophages, issus des monocytes
+- les mastocytes, présents dans les tissus
 E: Le LB activé (reconnaissance de l'antigène + interleukines des LT4) prolifère et se différencie en plasmocytes, qui sécrètent les anticorps, et en LB mémoire.
 
 T: VIH / SIDA | P: 1.5
 Q: Le VIH fait s'effondrer à la fois la réponse humorale et la réponse cellulaire, car il détruit :
-+ les lymphocytes T4, dont les interleukines sont nécessaires à l'activation des LB et des LT8
-- les lymphocytes B, qui produisent les interleukines
-- uniquement les plasmocytes
-- les globules rouges
-- les lymphocytes T8, qui activent les LT4
++ les lymphocytes T4, qui produisent les interleukines
+- les lymphocytes T8, qui produisent les interleukines
+- les lymphocytes B, qui activent les lymphocytes T8
+- les plasmocytes, qui activent les lymphocytes T8
+- les globules rouges, qui transportent les anticorps
 E: Le VIH infecte les cellules portant CD4, surtout les LT4. Sans LT4, plus d'interleukines (IL-2…) : ni les LB ni les LT8 ne sont activés. Les maladies opportunistes apparaissent quand les LT4 chutent.
 
 ## Physique
@@ -149,7 +150,7 @@ Q: Un laser (λ = 600 nm) éclaire une fente de largeur a = 0,1 mm. L'écran est
 E: L = 2λD/a = 2 × 600·10⁻⁹ × 2 / 10⁻⁴ = 2,4·10⁻² m = 24 mm. (12 mm, c'est la demi-largeur λD/a.)
 
 T: Indice de réfraction | P: 1.5
-Q: Cette lumière (λ₀ = 600 nm dans le vide) entre dans un verre d'indice n = 1,5. Dans le verre :
+Q: Une lumière de longueur d'onde λ₀ = 600 nm dans le vide entre dans un verre d'indice n = 1,5. Dans le verre :
 + sa fréquence ne change pas et sa longueur d'onde vaut 400 nm
 - sa fréquence est divisée par 1,5 et sa longueur d'onde reste 600 nm
 - sa longueur d'onde vaut 900 nm
@@ -184,8 +185,9 @@ Q: En médecine nucléaire, un traceur a une période physique de 6 h et une pé
 - 18 h
 E: Les deux éliminations s'ajoutent : λ_eff = λ_p + λ_b, soit 1/T_eff = 1/T_p + 1/T_b = 1/6 + 1/3 = 1/2, d'où T_eff = 2 h. La période effective est toujours plus courte que chacune des deux.
 
+X: Dipôle RC (Q21 et Q22) | Un condensateur de capacité C = 2 µF, initialement déchargé, se charge à travers une résistance R = 5 kΩ sous une tension E = 10 V.
 T: Dipôle RC | P: 1
-Q: Un condensateur C = 2 µF se charge à travers R = 5 kΩ sous E = 10 V. La constante de temps et la charge finale valent :
+Q: La constante de temps et la charge finale du condensateur valent :
 + τ = 10 ms et Q = 20 µC
 - τ = 10 s et Q = 20 µC
 - τ = 10 ms et Q = 5 µC
@@ -194,13 +196,15 @@ Q: Un condensateur C = 2 µF se charge à travers R = 5 kΩ sous E = 10 V. La co
 E: τ = RC = 5·10³ × 2·10⁻⁶ = 10⁻² s = 10 ms. Q = C·E = 2·10⁻⁶ × 10 = 2·10⁻⁵ C = 20 µC.
 
 T: Décharge RC | P: 2
-Q: Ce condensateur chargé sous 10 V se décharge dans R. À t = τ, l'énergie qu'il stocke encore vaut (e⁻² ≈ 0,135) :
+Q: Une fois chargé sous 10 V, le condensateur se décharge dans la résistance R. À t = τ, l'énergie qu'il stocke encore vaut (e⁻² ≈ 0,135) :
 + 13,5 µJ
 - 37 µJ
 - 63 µJ
 - 100 µJ
 - 50 µJ
 E: Au départ E₀ = ½CU² = ½ × 2·10⁻⁶ × 100 = 100 µJ. À t = τ, u = U·e⁻¹ ; l'énergie dépend du carré de u : E = E₀·e⁻² ≈ 13,5 µJ. Le piège : 37 µJ (on oublie le carré).
+
+X: fin
 
 T: Dipôle RL | P: 1.5
 Q: Une bobine (L = 0,2 H ; r = 10 Ω) est en série avec R = 30 Ω sous E = 8 V. En régime permanent, l'intensité et la constante de temps valent :
@@ -285,7 +289,7 @@ Q: Une solution d'acide chlorhydrique de concentration 1,0·10⁻³ mol/L a un p
 E: Acide fort : [H₃O⁺] = C = 10⁻³ mol/L, donc pH = −log C = 3.
 
 T: Acide faible | P: 2
-Q: Une solution d'acide éthanoïque de concentration C = 1,0·10⁻² mol/L a un pH de 3,4. Son taux d'avancement final vaut (10⁻³·⁴ ≈ 4·10⁻⁴) :
+Q: Une solution d'acide éthanoïque de concentration C = 1,0·10⁻² mol/L a un pH de 3,4. Son taux d'avancement final vaut (10^(−3,4) ≈ 4·10⁻⁴) :
 + 4 %
 - 34 %
 - 0,4 %
@@ -313,11 +317,11 @@ E: Qr,i = [C][D]/([A][B]) = 1. Comme Qr,i < K, le système évolue dans le sens 
 
 T: Déplacement d'équilibre | P: 1
 Q: On ajoute un des produits à un équilibre chimique en solution. D'après le principe de Le Chatelier, le système :
-+ évolue dans le sens inverse, ce qui consomme une partie du produit ajouté
-- évolue dans le sens direct
-- ne bouge pas, car K est constant
-- voit sa constante d'équilibre K augmenter
-- voit sa constante d'équilibre K diminuer
++ évolue dans le sens inverse, sans que K change
+- évolue dans le sens direct, sans que K change
+- évolue dans le sens inverse, car K augmente
+- évolue dans le sens direct, car K augmente
+- n'évolue pas, car K est constante
 E: Ajouter un produit augmente Qr au-dessus de K : le système évolue dans le sens inverse jusqu'à ce que Qr = K de nouveau. K ne dépend que de la température.
 
 T: Nomenclature des esters | P: 1
@@ -331,7 +335,7 @@ E: La partie acide CH₃–COO– (2 C) donne « éthanoate », la partie alcool
 
 T: Estérification | P: 2
 Q: On mélange 2 mol d'acide éthanoïque et 2 mol d'éthanol. À l'équilibre (K = 4), on obtient :
-+ environ 1,33 mol d'ester (rendement 67 %)
++ 1,33 mol d'ester (rendement 67 %)
 - 2 mol d'ester (rendement 100 %)
 - 1 mol d'ester (rendement 50 %)
 - 0,67 mol d'ester (rendement 33 %)
@@ -340,11 +344,11 @@ E: K = x²/(2 − x)² = 4, donc x/(2 − x) = 2, soit x = 4/3 ≈ 1,33 mol. Ren
 
 T: Piles | P: 1.5
 Q: Dans la pile Zn | Zn²⁺ || Cu²⁺ | Cu qui débite :
-+ le zinc est oxydé à l'anode (pôle −) et les ions Cu²⁺ sont réduits à la cathode (pôle +)
++ le zinc est oxydé au pôle −
 - le cuivre est oxydé au pôle −
-- les électrons vont du cuivre vers le zinc dans le circuit extérieur
+- les ions Zn²⁺ sont réduits au pôle +
 - le pont salin transporte les électrons
-- la masse de l'électrode de zinc augmente
+- la masse de la lame de zinc augmente
 E: Zn → Zn²⁺ + 2e⁻ (anode, pôle −, la lame s'use) ; Cu²⁺ + 2e⁻ → Cu (cathode, pôle +, la lame grossit). Les électrons vont du zinc vers le cuivre dans les fils ; le pont salin fait circuler des ions, jamais des électrons.
 
 T: Électrolyse | P: 2

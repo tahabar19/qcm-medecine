@@ -1,0 +1,179 @@
+TITRE: Chimie 4 — Oxydoréduction, piles et électrolyse
+DUREE: 40
+## Chimie
+T: Oxydation et réduction | P: 1 | N: C01 | NV: 1 | TY: cours
+Q: Un oxydant est une espèce capable :
++ de gagner des électrons ; il est alors réduit
+- de gagner des électrons ; il est alors oxydé
+- de perdre des électrons ; il est alors réduit
+- de perdre des électrons ; il est alors oxydé
+- de gagner un proton ; il est alors réduit
+E: Oxydant + n e⁻ ⇌ réducteur. L'oxydant gagne des électrons et subit une réduction. Le réducteur perd des électrons et subit une oxydation.
+T: Demi-équation du permanganate | P: 1.5 | N: C01 | NV: 2 | TY: application
+Q: On équilibre la demi-équation MnO₄⁻ + a H⁺ + b e⁻ ⇌ Mn²⁺ + c H₂O. On trouve :
++ a = 8, b = 5, c = 4
+- a = 8, b = 7, c = 4
+- a = 4, b = 5, c = 4
+- a = 8, b = 3, c = 4
+- a = 5, b = 8, c = 4
+E: 4 atomes O donnent 4 H₂O, donc 8 H⁺. Charges : –1 + 8 – b = +2, donc b = 5.
+V: -1+8-2 = 5
+T: Équation d'oxydoréduction | P: 2 | N: C01 | NV: 3 | TY: application
+Q: En milieu acide, les ions MnO₄⁻ (couple MnO₄⁻/Mn²⁺, 5 électrons) oxydent les ions Fe²⁺ (couple Fe³⁺/Fe²⁺, 1 électron). Pour 1 mole de MnO₄⁻, le nombre de moles de Fe²⁺ qui réagissent est :
++ 5
+- 0,2
+- 1
+- 2
+- 8
+E: Les électrons gagnés par MnO₄⁻ sont ceux perdus par Fe²⁺ : 1 × 5 = 5 × 1. Équation : MnO₄⁻ + 5 Fe²⁺ + 8 H⁺ → Mn²⁺ + 5 Fe³⁺ + 4 H₂O.
+T: Reconnaître les couples | P: 1.5 | N: C01 | NV: 2 | TY: application
+Q: Dans H₂O₂ + 2 I⁻ + 2 H⁺ → I₂ + 2 H₂O, les couples oxydant/réducteur sont :
++ H₂O₂/H₂O et I₂/I⁻
+- H₂O₂/H₂O et I⁻/I₂
+- H₂O/H₂O₂ et I₂/I⁻
+- H₂O₂/I⁻ et I₂/H₂O
+- H⁺/H₂O et I₂/H₂O₂
+E: On écrit toujours l'oxydant en premier. H₂O₂ gagne des électrons (oxydant), I⁻ en perd (réducteur) et donne I₂.
+T: Repérer l'équivalence | P: 1.5 | N: C07 | NV: 2 | TY: cours
+Q: On verse du permanganate de potassium (violet) dans une solution incolore d'eau oxygénée, en milieu acide. L'équivalence est repérée quand la solution du bécher :
++ garde une couleur rose qui persiste
+- devient incolore pour la première fois
+- passe du violet à l'incolore
+- change de couleur grâce à la phénolphtaléine
+- devient bleue
+E: Avant l'équivalence, MnO₄⁻ est consommé dès son arrivée : la solution reste incolore. La première goutte en excès donne une couleur rose violacé persistante. Aucun indicateur n'est nécessaire.
+T: Dosage de l'eau oxygénée | P: 2 | N: C07 | NV: 3 | TY: application
+Q: On dose 10 mL d'eau oxygénée selon : 2 MnO₄⁻ + 5 H₂O₂ + 6 H⁺ → 2 Mn²⁺ + 5 O₂ + 8 H₂O. À l'équivalence, on a versé 8,0 mL de solution de MnO₄⁻ à 0,020 mol/L. La concentration en H₂O₂ est :
++ 0,040 mol/L
+- 0,0064 mol/L
+- 0,016 mol/L
+- 0,025 mol/L
+- 0,080 mol/L
+E: n(H₂O₂)/5 = n(MnO₄⁻)/2, donc n(H₂O₂) = 2,5 × 8,0 × 0,020 = 0,40 mmol dans 10 mL : 0,040 mol/L.
+V: 2.5*8.0*0.020/10 = 0.04
+X: Exercice 1 (Q7 à Q13) | Cette pile est formée des couples Zn²⁺/Zn et Cu²⁺/Cu. Chaque bécher contient 100 mL de solution à 0,10 mol/L. Quand elle fonctionne, du cuivre se dépose sur la plaque de cuivre.
+On donne : F ≈ 96 500 C/mol ; M(Zn) = 65 g/mol ; M(Cu) = 64 g/mol.
+F: pile
+T: Pôles de la pile | P: 1 | N: C20 | NV: 1 | TY: document
+Q: Le pôle négatif de la pile est :
++ la plaque de zinc, où a lieu une oxydation
+- la plaque de zinc, où a lieu une réduction
+- la plaque de cuivre, où a lieu une oxydation
+- la plaque de cuivre, où a lieu une réduction
+- le pont salin, qui fournit les électrons
+E: Du cuivre se dépose : Cu²⁺ + 2 e⁻ → Cu (réduction), donc le cuivre est le pôle +. Le zinc donne les électrons : Zn → Zn²⁺ + 2 e⁻ (oxydation), c'est le pôle –.
+T: Sens du courant et des électrons | P: 1.5 | N: C20 | NV: 2 | TY: raisonnement
+Q: Dans le fil et la résistance R :
++ les électrons vont du zinc au cuivre
+- les électrons vont du cuivre au zinc
+- les ions Zn²⁺ vont du zinc au cuivre
+- le courant électrique va du zinc au cuivre
+- les électrons et le courant vont dans le même sens
+E: Les électrons partent du pôle – (zinc) vers le pôle + (cuivre). Le courant va dans le sens inverse, du + vers le –. Les ions ne circulent que dans les solutions et le pont salin.
+T: Rôle du pont salin | P: 1.5 | N: C20 | NV: 2 | TY: raisonnement
+Q: Dans le pont salin, qui contient des ions K⁺ et NO₃⁻ :
++ les ions NO₃⁻ vont vers le bécher du zinc
+- les ions NO₃⁻ vont vers le bécher du cuivre
+- les ions K⁺ vont vers le bécher du zinc
+- les électrons vont vers le bécher du cuivre
+- aucun ion ne se déplace
+E: Côté zinc, des ions Zn²⁺ apparaissent : les anions NO₃⁻ viennent équilibrer les charges. Côté cuivre, des Cu²⁺ disparaissent : les cations K⁺ y arrivent. Il n'y a jamais d'électrons libres en solution.
+T: Critère d'évolution dans une pile | P: 2 | N: C18,C20 | NV: 3 | TY: raisonnement
+Q: Pour Zn(s) + Cu²⁺ ⇌ Zn²⁺ + Cu(s), la constante K est de l'ordre de 10³⁷. Au début :
++ Q_r = 1, donc le sens direct est spontané
+- Q_r = 1, donc le système est à l'équilibre
+- Q_r = 0,10, donc le sens inverse est spontané
+- Q_r = 10³⁷, donc le système est à l'équilibre
+- Q_r = 0, donc aucune réaction n'est possible
+E: Q_r = [Zn²⁺]/[Cu²⁺] = 0,10/0,10 = 1, très inférieur à K : le système évolue dans le sens direct. La pile est loin de l'équilibre, c'est pour cela qu'elle débite.
+V: 0.10/0.10 = 1
+T: Quantité d'électricité | P: 1.5 | N: C21 | NV: 2 | TY: application
+Q: La pile débite un courant constant de 0,20 A pendant 9 650 s. La quantité d'électrons échangée est :
++ 0,020 mol
+- 0,010 mol
+- 0,040 mol
+- 0,20 mol
+- 1 930 mol
+E: Q = I·Δt = 0,20 × 9 650 = 1 930 C, et n(e⁻) = Q/F = 1 930/96 500 = 0,020 mol.
+V: 0.20*9650/96500 = 0.02
+T: Masse déposée | P: 2 | N: C21 | NV: 2 | TY: application
+Q: Pendant cette durée, la masse de la plaque de cuivre :
++ augmente de 0,64 g
+- diminue de 0,64 g
+- augmente de 1,28 g
+- diminue de 1,28 g
+- augmente de 0,32 g
+E: Cu²⁺ + 2 e⁻ → Cu : n(Cu) = n(e⁻)/2 = 0,010 mol, soit 0,010 × 64 = 0,64 g. Le piège 1,28 oublie qu'il faut 2 électrons par atome.
+V: 0.020/2*64 = 0.64
+T: Fin de vie de la pile | P: 2 | N: C21 | NV: 3 | TY: raisonnement
+Q: La plaque de zinc est en excès. Depuis sa mise en service, la quantité maximale d'électricité que cette pile peut fournir est proche de :
++ 1 930 C
+- 965 C
+- 3 860 C
+- 9 650 C
+- 96 500 C
+E: Le réactif limitant est Cu²⁺ : 0,100 × 0,10 = 0,010 mol, soit 0,020 mol d'électrons. Q = 0,020 × 96 500 = 1 930 C. La pile est usée quand elle atteint l'équilibre (Q_r = K).
+V: 0.100*0.10*2*96500 = 1930
+X: fin
+T: Schéma conventionnel | P: 1 | N: C20 | NV: 1 | TY: cours
+Q: Une pile est formée des couples Ag⁺/Ag et Zn²⁺/Zn. Le zinc est le pôle négatif. Son schéma conventionnel est :
++ ⊖ Zn / Zn²⁺ // Ag⁺ / Ag ⊕
+- ⊖ Ag / Ag⁺ // Zn²⁺ / Zn ⊕
+- ⊖ Zn²⁺ / Zn // Ag / Ag⁺ ⊕
+- ⊖ Zn / Ag⁺ // Zn²⁺ / Ag ⊕
+- ⊖ Ag⁺ / Ag // Zn / Zn²⁺ ⊕
+E: On écrit le pôle – à gauche, les électrodes (métaux) aux extrémités, les solutions au centre, et // pour le pont salin.
+X: Exercice 2 (Q15 à Q18) | On fait l'électrolyse d'une solution de chlorure de cuivre (Cu²⁺ + 2 Cl⁻) avec deux électrodes de graphite A et B. L'intensité est I = 1,93 A pendant 1 000 s.
+On donne : F ≈ 96 500 C/mol ; volume molaire V_m = 24 L/mol ; couples Cu²⁺/Cu et Cl₂/Cl⁻.
+F: electrolyse
+T: Cathode | P: 1.5 | N: C22 | NV: 2 | TY: document
+Q: L'électrode A, reliée au pôle – du générateur, est :
++ la cathode : un dépôt de cuivre s'y forme
+- la cathode : un gaz, le dichlore, s'y forme
+- l'anode : un dépôt de cuivre s'y forme
+- l'anode : un gaz, le dichlore, s'y forme
+- la cathode : les ions Cl⁻ y sont réduits
+E: Le générateur envoie des électrons vers A : réduction Cu²⁺ + 2 e⁻ → Cu. La réduction a toujours lieu à la cathode.
+T: Anode | P: 1.5 | N: C22 | NV: 2 | TY: application
+Q: À l'électrode B, la réaction est :
++ 2 Cl⁻ → Cl₂ + 2 e⁻
+- Cl₂ + 2 e⁻ → 2 Cl⁻
+- Cu²⁺ + 2 e⁻ → Cu
+- Cu → Cu²⁺ + 2 e⁻
+- 2 Cl⁻ + 2 e⁻ → Cl₂
+E: B est l'anode : une oxydation, donc une perte d'électrons. Les ions Cl⁻ donnent du dichlore. L'équation 2 Cl⁻ + 2 e⁻ → Cl₂ n'est pas équilibrée en charges.
+T: Volume de gaz formé | P: 2 | N: C22 | NV: 3 | TY: application
+Q: Le volume de dichlore formé est :
++ 0,24 L
+- 0,12 L
+- 0,48 L
+- 2,4 L
+- 24 L
+E: Q = 1,93 × 1 000 = 1 930 C, n(e⁻) = 0,020 mol, n(Cl₂) = 0,010 mol. V = 0,010 × 24 = 0,24 L.
+V: 1.93*1000/96500/2*24 = 0.24
+T: Transformation forcée | P: 1.5 | N: C22 | NV: 2 | TY: raisonnement
+Q: Pendant cette électrolyse, le quotient de réaction Q_r du système :
++ s'éloigne de la constante K
+- se rapproche de la constante K
+- est toujours égal à K
+- est toujours égal à 1
+- ne varie pas
+E: Le générateur impose le sens opposé au sens spontané : c'est une transformation forcée. Dans une pile, au contraire, Q_r se rapproche de K.
+X: fin
+T: Anode et cathode | P: 2 | N: C22,C20 | NV: 3 | TY: piège
+Q: Dans une pile et dans une électrolyse, l'anode est :
++ l'électrode où a lieu l'oxydation
+- l'électrode où a lieu la réduction
+- le pôle positif dans les deux cas
+- le pôle négatif dans les deux cas
+- l'électrode dont la masse augmente
+E: Anode = oxydation, cathode = réduction, dans les deux cas. Mais l'anode est le pôle – d'une pile, et elle est reliée au pôle + du générateur dans une électrolyse.
+T: Argenture | P: 2 | N: C22 | NV: 3 | TY: application
+Q: On recouvre d'argent une cuillère en acier par électrolyse d'une solution contenant Ag⁺ (M(Ag) = 108 g/mol, F ≈ 96 500 C/mol). L'intensité est 0,50 A pendant 1 930 s. La cuillère est :
++ la cathode, et reçoit 1,08 g d'argent
+- la cathode, et reçoit 2,16 g d'argent
+- la cathode, et reçoit 0,54 g d'argent
+- l'anode, et reçoit 1,08 g d'argent
+- l'anode, et reçoit 0,54 g d'argent
+E: Dépôt : Ag⁺ + e⁻ → Ag, une réduction, donc la cuillère est la cathode. n(Ag) = n(e⁻) = 0,50 × 1 930/96 500 = 0,010 mol, soit 1,08 g.
+V: 0.50*1930/96500*108 = 1.08

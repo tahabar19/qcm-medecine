@@ -1,34 +1,50 @@
-QCM Médecine — site d'entraînement (vrais concours : national 2025 et 2021 ; 15 épreuves blanches)
+QCM Médecine — entraînement au concours d'accès (médecine, pharmacie, dentaire, Maroc)
 
-Ouvrir : double-clic sur index.html (ou glisser dans le navigateur).
-Tout est enregistré dans le navigateur, par profil. Bouton « Exporter » dans Historique pour sauvegarder.
+SITE DE MOHAMED : https://tahabar19.github.io/qcm-medecine/
+  Il ne voit que les tests ouverts, sa note et le temps passé à la fin. Pas de chrono, pas de corrigé, pas de bilan.
+  Sous chaque question : « J'ai répondu au hasard ». S'il le coche, la note ne change pas,
+  mais une bonne réponse trouvée par chance ne compte pas comme sue dans la page admin.
+  En haut de son accueil : « Prochain test conseillé » (ordre réglé dans app.js, constante ORDRE).
+  Ses copies partent dans la base Supabase (projet « rafiq », tables qcm_*, voir supabase.sql).
+  La clé publique du site permet seulement d'envoyer une copie, pas de lire les résultats.
 
-Ajouter un concours : mettre les pages dans sujets/<id>/page-01.jpg ... et ajouter un bloc dans donnees.js
-(grille de réponses, points, numéros de questions par matière).
+PAGE ADMIN (sur ce PC seulement, jamais publiée) : http://127.0.0.1:8790/admin.html
+  Raccourci « Suivi Mohamed » sur le Bureau. Si elle ne répond pas : systemctl --user restart qcm-medecine.service
+  serveur.py va chercher les copies dans Supabase avec la clé service (~/.config/achat-revente/).
+  On y voit : quoi travailler en premier, la carte de ses 163 notions, ses notes, son temps réel,
+  ses erreurs, chaque copie en détail, et on y ouvre ou ferme les tests.
+  Fichiers : admin.html, admin.js, notions.js (ignorés par git).
 
-Concours blancs (dossier blancs/) :
-  blanc-00.txt          TEST DE NIVEAU : tous les chapitres du programme, à passer en premier.
-  blanc-01 … blanc-11   blancs thématiques (pièges, documents, sans calculatrice…).
-  blanc-12, blanc-13    dans l'esprit des sujets 2024 et 2026.
-  blanc-14              chapitres peu vus dans les autres blancs.
-  Chaque question est rangée dans un chapitre du programme (blancs/chapitres.py).
-  Après modification d'un blanc : python3 blancs/construire.py  (régénère donnees-blancs.js).
+LES TESTS (dossier blancs/) — 61 tests, 1 760 questions, une seule bonne réponse sur 5
+  Ouverts (47), pour connaître son niveau :
+    blanc-00             test complet, 56 questions, comme le jour J : à faire en premier
+    diag-01 … diag-10    tests mélangés, 5 questions par matière
+    svt-01  … svt-13     SVT chapitre par chapitre (1 à 3 : les bases ; 13 : points rarement posés)
+    phy-01  … phy-08     Physique (8 : points rarement posés)
+    chi-01  … chi-07     Chimie (7 : points rarement posés)
+    mat-01  … mat-08     Maths (8 : points rarement posés)
+  Fermés, à garder pour après, comme concours blancs :
+    blanc-01 … blanc-14  et les vrais sujets nationaux 2025 et 2021 (donnees.js, sujets/)
 
-Bilan des lacunes :
-  Dans l'appli : résultat d'une épreuve → « Bilan par chapitre » ; Historique → « Niveau par chapitre ».
-  Sur le PC : python3 blancs/bilan.py  (lit donnees/etat.json, liste les chapitres faibles et les questions ratées)
-  → sert à préparer des concours blancs ciblés.
+  Chaque question porte une notion du programme (notions.py : fréquence au concours, vue ou non en Sciences Maths),
+  un niveau (1 bases, 2 application, 3 concours) et un type (cours, application, document, piège, raisonnement).
+  Les figures sont dessinées par figures.py. Format des fichiers : voir le haut de blancs/construire.py.
 
-Tests de niveau : blancs/diag-01.txt à diag-10.txt (20 QCM, 40 min, 5 par matière). Chaque question porte un chapitre (CH)
-  et un type (TY : cours, application, document, piège, raisonnement). Sur les 10 tests, chaque chapitre est testé 5 à 6 fois,
-  et la page admin montre en plus « d'où viennent ses erreurs » (réussite par type de question et par matière).
+BILAN POUR PRÉPARER DES CONCOURS BLANCS CIBLÉS
+  python3 blancs/bilan.py               lit ses copies en direct
+  python3 blancs/bilan.py export.json   lit un export de la page admin
+  → notes, lacunes classées par poids au concours, réponse choisie à chaque erreur, notions pas encore testées.
 
-En ligne :
-  Site de Mohamed : https://tahabar19.github.io/qcm-medecine/  → il ne voit que les épreuves ouvertes et sa note.
-                    Ses copies partent dans la base Supabase (projet « rafiq », tables qcm_*, voir supabase.sql).
-                    La clé publique du site permet seulement d'envoyer une copie, pas de lire les résultats.
-  Page admin (sur ce PC seulement, jamais publiée) : http://127.0.0.1:8790/admin.html  (raccourci « Suivi Mohamed » sur le Bureau)
-                    serveur.py va chercher ses copies dans Supabase avec la clé service (~/.config/achat-revente/).
-                    Résultats détaillés, temps, progression, erreurs, lacunes par chapitre, épreuves ouvertes, export.
-  config.js        : nom de l'élève, épreuves ouvertes par défaut, adresse de la base.
-  Publier une modification : git add -A && git commit -m "…" && git push  (le site se met à jour en 1 minute).
+MODIFIER ET PUBLIER
+  1. Modifier un fichier de blancs/ (ou app.js, style.css…).
+  2. cd blancs && python3 construire.py    (régénère les données, contrôle la répartition des lettres, met à jour index.html)
+     python3 verifier.py                   (refait les calculs des lignes « V: »)
+  3. git add -A && git commit -m "…" && git push   (le site se met à jour en 1 à 2 minutes)
+  ATTENTION : ne pas remplacer les questions d'un test que Mohamed a déjà passé, ses résultats deviendraient faux.
+  Corriger une faute de frappe est sans danger : les lettres des réponses ne bougent pas.
+
+  config.js : nom de l'élève, tests ouverts par défaut, adresse de la base, date de remise à zéro.
+
+LIMITES
+  Le site est public et la note est calculée dans le navigateur : quelqu'un qui sait lire le code de la page
+  peut y trouver les réponses.

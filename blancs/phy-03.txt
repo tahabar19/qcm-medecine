@@ -1,0 +1,184 @@
+TITRE: Physique 3 — Condensateur et dipôle RC
+DUREE: 40
+## Physique
+T: Loi d'Ohm | P: 1 | N: P39 | NV: 1 | TY: application
+Q: Un conducteur ohmique de résistance 2 kΩ est soumis à une tension de 12 V. Il est traversé par un courant de :
++ 6 mA
+- 24 mA
+- 6 A
+- 0,17 A
+- 60 mA
+E: I = U/R = 12/2 000 = 6 × 10⁻³ A = 6 mA. Attention au préfixe : 1 kΩ = 10³ Ω.
+V: 12/2000 = 6e-3
+T: Charge d'un condensateur | P: 1 | N: P17 | NV: 1 | TY: application
+Q: La tension aux bornes d'un condensateur de capacité 10 µF est de 6 V. La charge portée par son armature positive est :
++ 6 × 10⁻⁵ C
+- 6 × 10⁻⁴ C
+- 1,7 × 10⁻⁶ C
+- 1,8 × 10⁻⁴ C
+- 60 C
+E: q = C·u = 10 × 10⁻⁶ × 6 = 6 × 10⁻⁵ C.
+V: 10e-6*6 = 6e-5
+T: Intensité et tension | P: 1 | N: P17 | NV: 1 | TY: cours
+Q: Aux bornes d'un condensateur, en convention récepteur :
++ $i = C\frac{du_{C}}{dt}$
+- $i = \frac{1}{C}\frac{du_{C}}{dt}$
+- $i = -C\frac{du_{C}}{dt}$
+- $i = C·u_{C}$
+- $i = \frac{dC}{dt}$
+E: i = dq/dt et q = C·u_C avec C constante, donc i = C·du_C/dt. Si la tension est constante, l'intensité est nulle.
+T: Charge à courant constant | P: 1.5 | N: P17 | NV: 2 | TY: application
+Q: Un générateur de courant débite 20 µA dans un condensateur déchargé. Au bout de 10 s, la tension du condensateur est 4 V. Sa capacité est :
++ 50 µF
+- 5 µF
+- 80 µF
+- 200 µF
+- 800 µF
+E: q = I·t = 20 × 10⁻⁶ × 10 = 2 × 10⁻⁴ C, et C = q/u = 2 × 10⁻⁴/4 = 5 × 10⁻⁵ F = 50 µF.
+V: 20e-6*10/4 = 50e-6
+T: Condensateurs en série | P: 1.5 | N: P18 | NV: 2 | TY: application
+Q: Deux condensateurs de 4 µF et 12 µF sont montés en série. La capacité équivalente est :
++ 3 µF
+- 16 µF
+- 8 µF
+- 0,33 µF
+- 48 µF
+E: En série : 1/C = 1/4 + 1/12 = 4/12 = 1/3, donc C = 3 µF. En parallèle, on ajoute : 16 µF. C'est l'inverse des résistances. Le piège 0,33 oublie d'inverser à la fin.
+V: 1/(1/4+1/12) = 3
+T: Série ou parallèle | P: 2 | N: P18 | NV: 3 | TY: raisonnement
+Q: Sous une même tension U, on branche deux condensateurs identiques, d'abord en parallèle, puis en série. L'énergie totale stockée en parallèle, comparée à celle en série, est :
++ 4 fois plus grande
+- 2 fois plus grande
+- la même
+- 2 fois plus petite
+- 4 fois plus petite
+E: C(parallèle) = 2C et C(série) = C/2. À la même tension, E = ½·C·U² est proportionnelle à la capacité : 2C/(C/2) = 4.
+V: 2/0.5 = 4
+X: Exercice 1 (Q7 à Q12) | Dans ce circuit, le condensateur est déchargé. À t = 0, on ferme l'interrupteur K en position 1.
+On donne : E = 6 V ; R = 2 kΩ ; e⁻² ≈ 0,135.
+F: circuit-rc
+T: Équation de la charge | P: 1.5 | N: P19 | NV: 2 | TY: cours
+Q: Pendant la charge, la tension $u_{C}$ vérifie :
++ $RC\frac{du_{C}}{dt} + u_{C} = E$
+- $RC\frac{du_{C}}{dt} + u_{C} = 0$
+- $RC\frac{du_{C}}{dt} - u_{C} = E$
+- $\frac{1}{RC}\frac{du_{C}}{dt} + u_{C} = E$
+- $\frac{R}{C}\frac{du_{C}}{dt} + u_{C} = E$
+E: Loi d'additivité : u_R + u_C = E, avec u_R = R·i et i = C·du_C/dt.
+F: uc-charge
+T: Constante de temps sur la courbe | P: 1.5 | N: P19 | NV: 2 | TY: document
+Q: La constante de temps du circuit est :
++ 4 ms
+- 2 ms
+- 6 ms
+- 8 ms
+- 20 ms
+E: La tangente à l'origine coupe l'asymptote u = E à la date t = τ = 4 ms. On vérifie : à cette date, u_C = 0,63 × 6 = 3,8 V. Vers 5τ = 20 ms, la charge est presque terminée.
+T: Capacité du condensateur | P: 1.5 | N: P19 | NV: 2 | TY: application
+Q: On en déduit que la capacité C vaut :
++ 2 µF
+- 8 µF
+- 0,5 µF
+- 2 mF
+- 20 nF
+E: τ = R·C, donc C = τ/R = 4 × 10⁻³/2 000 = 2 × 10⁻⁶ F = 2 µF.
+V: 4e-3/2000 = 2e-6
+T: Intensité au début de la charge | P: 1.5 | N: P19 | NV: 2 | TY: piège
+Q: Juste après la fermeture de K, l'intensité du courant est :
++ 3 mA
+- 0 mA
+- 1,1 mA
+- 1,9 mA
+- 12 mA
+E: u_C est continue : elle vaut encore 0. Toute la tension E est aux bornes de R : i(0) = E/R = 6/2 000 = 3 mA. L'intensité est maximale au début, puis elle tend vers 0.
+V: 6/2000 = 3e-3
+T: Énergie à la fin de la charge | P: 1.5 | N: P21 | NV: 2 | TY: application
+Q: Quand la charge est terminée, l'énergie stockée dans le condensateur est :
++ 36 µJ
+- 72 µJ
+- 12 µJ
+- 6 µJ
+- 36 mJ
+E: E = ½·C·u² = ½ × 2 × 10⁻⁶ × 6² = 36 × 10⁻⁶ J.
+V: 0.5*2e-6*36 = 36e-6
+T: Tension à une date donnée | P: 2 | N: P19 | NV: 3 | TY: application
+Q: À la date t = 8 ms, la tension $u_{C}$ est proche de :
++ 5,2 V
+- 0,8 V
+- 3,8 V
+- 4,0 V
+- 6,0 V
+E: t = 2τ : u_C = E(1 – e⁻²) = 6 × (1 – 0,135) = 5,2 V. La valeur 0,8 V serait celle d'une décharge.
+V: 6*(1-0.135) ~ 5.19
+X: Exercice 2 (Q13 à Q15) | Dans le circuit de l'exercice 1, le condensateur (C = 2 µF) est complètement chargé sous 6 V. À une date prise comme nouvelle origine t = 0, on bascule K en position 2 (R = 2 kΩ).
+On donne : ln 2 ≈ 0,7.
+T: Tension pendant la décharge | P: 1.5 | N: P20 | NV: 2 | TY: application
+Q: Pendant la décharge, avec t en secondes et $u_{C}$ en volts :
++ $u_{C} = 6e^{-250t}$
+- $u_{C} = 6e^{-4t}$
+- $u_{C} = 6e^{-0,004t}$
+- $u_{C} = 6e^{250t}$
+- $u_{C} = 6(1 - e^{-250t})$
+E: u_C = E·e^(–t/τ) avec τ = R·C = 4 × 10⁻³ s, donc 1/τ = 250 s⁻¹.
+V: 1/(2000*2e-6) = 250
+T: Continuité | P: 2 | N: P20 | NV: 3 | TY: raisonnement
+Q: À l'instant où on bascule K de 1 vers 2, l'intensité passe :
++ de 0 à –3 mA
+- de 0 à +3 mA
+- de +3 mA à 0
+- de +3 mA à –3 mA
+- de 0 à 0
+E: En fin de charge, i = 0. La tension u_C est continue (6 V), et la loi des mailles donne u_R = –u_C, donc i = –6/2 000 = –3 mA. Le courant change de sens : l'intensité est discontinue, la tension du condensateur ne l'est pas.
+V: -6/2000 = -3e-3
+T: Durée pour perdre la moitié | P: 2 | N: P20 | NV: 3 | TY: application
+Q: La tension $u_{C}$ est divisée par 2 au bout de :
++ 2,8 ms
+- 2,0 ms
+- 4,0 ms
+- 5,7 ms
+- 8,0 ms
+E: e^(–t/τ) = 1/2 donne t = τ·ln 2 = 4 × 0,7 = 2,8 ms. C'est le même calcul que pour la demi-vie en radioactivité.
+V: 4*0.7 = 2.8
+X: fin
+T: Influence de la résistance | P: 1.5 | N: P19 | NV: 2 | TY: raisonnement
+Q: On recharge le même condensateur sous la même tension E, avec une résistance deux fois plus grande. Alors :
++ la charge est plus lente, l'énergie finale est la même
+- la charge est plus lente, l'énergie finale est plus grande
+- la charge est plus rapide, l'énergie finale est la même
+- la charge est plus rapide, l'énergie finale est plus petite
+- la durée de charge et l'énergie finale ne changent pas
+E: τ = R·C double. Mais la tension finale reste E, donc l'énergie finale ½·C·E² ne change pas. R change la durée, pas l'état final.
+T: Dimension de RC | P: 1 | N: P38 | NV: 1 | TY: cours
+Q: Le produit R·C a la même dimension :
++ qu'un temps
+- qu'une tension
+- qu'une énergie
+- qu'une fréquence
+- qu'une intensité
+E: R = U/I et C = Q/U = I·t/U, donc R·C = t. Avec R en ohms et C en farads, τ est en secondes.
+T: Visualiser l'intensité | P: 1.5 | N: P37 | NV: 2 | TY: cours
+Q: Un oscilloscope mesure des tensions. Pour voir comment varie l'intensité i(t) dans un circuit RC, on le branche aux bornes :
++ du conducteur ohmique
+- du condensateur
+- du générateur
+- de l'interrupteur
+- de l'ensemble R et C
+E: u_R = R·i : la tension du conducteur ohmique a la même forme que l'intensité. Aux bornes du condensateur, on verrait u_C, qui a la forme de la charge q.
+T: Énergie et tension | P: 1.5 | N: P21 | NV: 2 | TY: piège
+Q: Pendant une charge, l'énergie du condensateur est la moitié de l'énergie finale lorsque $u_{C}$ vaut environ :
++ 0,71 E
+- 0,25 E
+- 0,37 E
+- 0,50 E
+- 0,63 E
+E: ½·C·u² = ½ × ½·C·E² donne u = E/√2 = 0,71 E. Quand u = E/2, l'énergie n'est que le quart de l'énergie finale.
+V: 1/sqrt(2) ~ 0.707
+T: Défibrillateur | P: 2 | N: P21 | NV: 3 | TY: application
+Q: Le condensateur d'un défibrillateur (100 µF) est chargé sous 2 000 V. Il se décharge dans le corps du patient en 5 ms environ. La puissance moyenne reçue est proche de :
++ 40 kW
+- 200 W
+- 1 kW
+- 4 kW
+- 80 kW
+E: E = ½·C·U² = ½ × 10⁻⁴ × (2 × 10³)² = 200 J. P = E/Δt = 200/(5 × 10⁻³) = 4 × 10⁴ W.
+V: 0.5*100e-6*2000**2/5e-3 = 40000
