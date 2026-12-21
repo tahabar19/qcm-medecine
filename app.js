@@ -102,7 +102,6 @@ function boutonTest(c) {
   const ts = etat.tentatives.filter(t => t.concours === c.id), encours = ts.some(t => !t.termine), fini = !!bilanTest(c.id);
   return `<a class="btn${fini && !encours ? "" : " principal"}" href="#/passer/${c.id}/complet">${encours ? "Reprendre" : fini ? "Refaire" : "Commencer"}</a>`;
 }
-const infosC = c => `${c.reponses.length} QCM · ${c.dureeMin < 60 ? c.dureeMin + " min" : c.dureeMin / 60 + " h"}${c.langue === "Français" ? "" : " · " + c.langue}`;
 function pageAccueil(choix) {
   const mesT = etat.tentatives;
   const fait = c => !!bilanTest(c.id), commence = c => mesT.some(t => t.concours === c.id && !t.termine);
@@ -118,8 +117,7 @@ function pageAccueil(choix) {
       : dernierT ? `<span class="pastille ok">note : ${fr(dernierT.note)}/20</span>` : `<span class="pastille att">à faire</span>`;
     return `<div class="carte${ouvert ? "" : dernierT ? " passe" : " verrouille"}" data-test="${c.id}"${ouvert || dernierT ? "" : ' aria-disabled="true"'}>
       <h3>${echap(nomTest(c))}</h3>
-      <div class="meta">${infosC(c)}</div>
-      ${dernierT ? `<div class="meta">temps passé : ${fmtDuree(dernierT.tempsS)} · passé ${dernierT.n} fois</div>` : ""}
+      ${dernierT ? `<div class="meta">passé ${dernierT.n} fois · temps passé : ${fmtDuree(dernierT.tempsS)}</div>` : ""}
       <div class="pied">${etatC}${ouvert ? boutonTest(c) : ""}</div>
     </div>`;
   };
@@ -130,7 +128,7 @@ function pageAccueil(choix) {
     return `<a class="carte" href="#/${id}"${id === actif ? ' aria-current="page"' : ""}><b>${lib}</b><span class="meta">${l.filter(fait).length}/${l.length} faits</span></a>`; }).join("")}</nav>
   ${groupes.filter(g => g[1].length).map(([titreG, liste]) => `<h2>${titreG}</h2><div class="grille">${liste.map(carte).join("")}</div>`).join("")}
   ${prochain && !actif ? `<div class="carte conseil"><div><div class="meta">${commence(prochain) ? "Test commencé, à terminer" : "Prochain test conseillé"} · ${window.CONCOURS.filter(fait).length}/${window.CONCOURS.filter(c => estOuvert(c.id) || fait(c)).length} faits</div>
-    <h3>${echap(titreEleve(prochain))}</h3><div class="meta">${infosC(prochain)}</div></div>${boutonTest(prochain)}</div>` : ""}
+    <h3>${echap(titreEleve(prochain))}</h3></div>${boutonTest(prochain)}</div>` : ""}
   ${actif ? "" : `<div class="note-info"><b>Comment ça marche.</b> Clique ta réponse sous chaque question. Clique une 2e fois dessus pour l'effacer. Pas de points négatifs : ne laisse aucune case vide.
   <b>Si tu réponds sans savoir, clique « J'ai répondu au hasard »</b> : ta note ne change pas, et on saura quoi te faire réviser.
   Le drapeau ⚑ de la feuille réponse marque une question à revoir. Tu peux fermer la page : le test reprend où tu l'as laissé.</div>`}`;
