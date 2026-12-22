@@ -319,8 +319,20 @@ planifierEnvoi();
 const surAccueil = () => !/^#\/(passer|score)/.test(location.hash);
 lireAcces().then(() => { if (!location.hash.startsWith("#/passer")) route(); });
 // De retour sur l'accueil ou sur la page : relire ce que l'admin a ouvert, grisé ou retiré.
+// Nouvelle version du site publiée : on la charge, mais seulement hors d'un test (jamais pendant une épreuve).
+const MA_VERSION = (document.querySelector('script[src*="app.js"]')?.getAttribute("src") || "").split("v=")[1];
+let derniereVerif = 0;
+async function verifierVersion() {
+  if (!MA_VERSION || Date.now() - derniereVerif < 30000) return false; derniereVerif = Date.now();
+  try {
+    const h = await (await fetch("index.html?t=" + Date.now(), { cache: "no-store" })).text(), v = (/app\.js\?v=([\w]+)/.exec(h) || [])[1];
+    if (v && v !== MA_VERSION && surAccueil() && !tCourante) { location.reload(); return true; }
+  } catch { /* hors ligne : on garde la version actuelle */ }
+  return false;
+}
 async function relireAcces() {
   if (document.hidden || !surAccueil()) return;
+  if (await verifierVersion()) return;
   const etatA = () => JSON.stringify([acces.ouverts, acces.faits]), avant = etatA(); await lireAcces();
   if (etatA() !== avant && surAccueil()) route();
 }
