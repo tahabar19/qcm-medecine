@@ -1,0 +1,225 @@
+TITRE: Test de niveau n°11
+DUREE: 40
+
+## Physique
+
+T: Du becquerel au curie | P: 1 | N: P11 | NV: 1 | TY: application
+Q: Pour une scintigraphie des os, on injecte 740 MBq de technétium 99m. On donne 1 Ci = 3,7 × 10¹⁰ Bq. Cette activité est égale à :
++ 20 mCi
+- 2,0 mCi
+- 200 mCi
+- 50 mCi
+- 0,020 mCi
+E: 740 × 10⁶/(3,7 × 10¹⁰) = 2,0 × 10⁻² Ci = 20 mCi. Le nombre 0,020 est en curies, pas en millicuries. Le nombre 50 vient d'une division à l'envers.
+V: 740e6/3.7e10*1000 = 20
+V: 3.7e10/740e6 = 50
+
+T: Nombre de noyaux dans une masse | P: 1.5 | N: P11 | NV: 2 | TY: application
+Q: Une source médicale contient 13,7 mg de césium 137. On donne M = 137 g/mol et N_A = 6,0 × 10²³ mol⁻¹. Le nombre de noyaux de césium 137 est :
++ 6,0 × 10¹⁹
+- 6,0 × 10²²
+- 6,0 × 10¹⁶
+- 6,0 × 10²⁷
+- 1,1 × 10²⁴
+E: n = m/M = 13,7 × 10⁻³/137 = 1,0 × 10⁻⁴ mol. Puis N = n × N_A = 6,0 × 10¹⁹ noyaux. Si on oublie de convertir les mg en g, on trouve 6,0 × 10²².
+V: 13.7e-3/137*6.0e23 = 6.0e19
+V: 13.7/137*6.0e23 = 6.0e22
+V: 137/13.7e-3*6.0e23 = 6.0e27
+V: 13.7e-3*137*6.0e23 ~ 1.126e24
+
+F: pere-fils
+T: Noyau père et noyau fils | P: 2 | N: P11,P10 | NV: 3 | TY: document
+Q: Un noyau père X (courbe 1) se transforme en un noyau fils Y (courbe 2), radioactif lui aussi. Au départ, il n'y a que des noyaux X. Quand la courbe 2 passe par son maximum :
++ il se forme autant de noyaux Y qu'il s'en désintègre
+- il y a exactement autant de noyaux X que de noyaux Y dans l'échantillon
+- tous les noyaux X sont désintégrés
+- les noyaux Y ne se désintègrent plus
+- la moitié des noyaux X est désintégrée
+E: Le nombre de noyaux Y varie comme dN₂/dt = A₁ − A₂ : ce que X fabrique, moins ce qui se désintègre. Au maximum, dN₂/dt = 0, donc A₁ = A₂ : les deux courbes se croisent. Ce sont les ACTIVITÉS qui sont égales, pas les nombres de noyaux. La courbe 1 est encore à 63 % : X n'est pas à moitié désintégré.
+V: 2**(-8/12) ~ 0.63
+V: 4/3*(2**(-8/12)-2**(-8/3)) ~ 0.63
+
+T: Écart angulaire en radians | P: 1 | N: P07 | NV: 1 | TY: application
+Q: Une lumière de longueur d'onde λ = 500 nm traverse une fente de largeur a = 0,20 mm. L'écart angulaire θ entre le milieu de la tache centrale et la première extinction est :
++ 2,5 × 10⁻³ rad
+- 5,0 × 10⁻³ rad
+- 2,5 × 10⁻⁶ rad
+- 1,3 × 10⁻³ rad
+- 4,0 × 10² rad
+E: θ = λ/a = 500 × 10⁻⁹/(0,20 × 10⁻³) = 2,5 × 10⁻³ rad. La formule donne directement des radians. 5,0 × 10⁻³ rad est la largeur angulaire de toute la tache (2θ). 4,0 × 10² est le rapport à l'envers (a/λ).
+V: 500e-9/0.20e-3 = 2.5e-3
+V: 0.20e-3/500e-9 = 400
+
+T: Intensité pendant la charge | P: 1.5 | N: P19,P17 | NV: 2 | TY: application
+Q: Pendant la charge d'un condensateur de capacité C = 200 µF, la tension à ses bornes est u_C(t) = 10(1 − e^(−5t)), en volts, avec t en secondes. L'intensité du courant, en ampères, est :
++ i(t) = 1,0 × 10⁻² e^(−5t)
+- i(t) = 2,0 × 10⁻³ e^(−5t)
+- i(t) = 1,0 × 10⁻² (1 − e^(−5t))
+- i(t) = −1,0 × 10⁻² e^(−5t)
+- i(t) = 50 e^(−5t)
+E: i = C × du_C/dt. La dérivée de 10(1 − e^(−5t)) est 50e^(−5t). Donc i = 200 × 10⁻⁶ × 50e^(−5t) = 1,0 × 10⁻² e^(−5t). Le courant est maximal au début, puis il tend vers 0. Avec 2,0 × 10⁻³, on a oublié le 5 de la dérivée.
+V: 200e-6*der(lambda t: 10*(1-exp(-5*t)), 0.3) ~ 1.0e-2*exp(-5*0.3)
+
+T: Équation de la trajectoire | P: 1.5 | N: P33 | NV: 2 | TY: application
+Q: Un projectile est lancé du point O. Ses équations horaires sont x = 5t et y = −5t² + 10t (x et y en mètres, t en secondes). L'équation de sa trajectoire est :
++ y = −0,2x² + 2x
+- y = −x² + 2x
+- y = −0,2x² + 10x
+- y = −5x² + 10x
+- y = 0,2x² + 2x
+E: De x = 5t, on tire t = x/5. On remplace t dans y : y = −5 × (x/5)² + 10 × (x/5) = −0,2x² + 2x. Le carré porte aussi sur le 5 : (x/5)² = x²/25. Si on l'oublie, on trouve −x².
+V: -5*1.3**2+10*1.3 = -0.2*6.5**2+2*6.5
+
+T: Deux balles qui se rencontrent | P: 2 | N: P31 | NV: 3 | TY: raisonnement
+Q: Au même instant, on lâche une balle A d'une hauteur de 60 m et on lance du sol une balle B vers le haut, sur la même verticale, à 30 m/s. On prend g = 10 m/s² et on néglige l'air. Les deux balles se rencontrent :
++ après 2 s, à 40 m du sol
+- après 2 s, à 20 m du sol
+- après 2 s, à 60 m du sol
+- après 3 s, à 45 m du sol
+- jamais, car elles ont la même accélération
+E: Hauteur de A : 60 − 5t². Hauteur de B : 30t − 5t². Quand elles se rencontrent, les hauteurs sont égales : les −5t² s'annulent, il reste 60 = 30t, donc t = 2 s. La hauteur est 60 − 5 × 2² = 40 m. Attention : 20 m est la distance parcourue par A, pas sa hauteur.
+V: 60/30 = 2
+V: 60-5*2**2 = 40
+V: 30*2-5*2**2 = 40
+
+## Chimie
+
+T: Nom d'un alcool ramifié | P: 1 | N: C23 | NV: 1 | TY: application
+Q: Le nom de l'alcool (CH₃)₂CH–CH₂–CH₂–OH est :
++ 3-méthylbutan-1-ol
+- 2-méthylbutan-4-ol
+- 2-méthylbutan-1-ol
+- pentan-1-ol
+- 3-méthylpentan-1-ol
+E: La chaîne principale a 4 carbones : butan-1-ol. On la numérote à partir du côté le plus proche de –OH, donc CH₃ est sur le carbone 3. Avec 2-méthylbutan-4-ol, on a numéroté du mauvais côté.
+
+T: Nom d'un ester ramifié | P: 1.5 | N: C23 | NV: 2 | TY: application
+Q: L'ester CH₃–CH₂–COO–CH₂–CH(CH₃)–CH₃ s'appelle :
++ propanoate de 2-méthylpropyle
+- 2-méthylpropanoate d'éthyle
+- éthanoate de 2-méthylpropyle
+- propanoate de 1-méthylpropyle
+- propanoate de butyle
+E: Côté C=O : CH₃–CH₂–COO a 3 carbones, en comptant celui de C=O. C'est « propanoate ». Côté O : –CH₂–CH(CH₃)–CH₃ est une chaîne de 3 carbones, numérotée à partir de O, avec CH₃ sur le carbone 2. C'est « 2-méthylpropyle ».
+
+X: Exercice (Q10 et Q11) | La diméthylamine (CH₃)₂NH est une base faible. Une solution de concentration c = 1,0 × 10⁻³ mol/L a un pH de 10,7 à 25 °C.
+On donne : K_e = 10⁻¹⁴ ; 10^(−3,3) ≈ 5,0 × 10⁻⁴.
+T: Base faible dans l'eau | P: 1 | N: C09 | NV: 1 | TY: cours
+Q: L'équation de la réaction de la diméthylamine avec l'eau est :
++ (CH₃)₂NH + H₂O ⇌ (CH₃)₂NH₂⁺ + HO⁻
+- (CH₃)₂NH + H₂O ⇌ (CH₃)₂N⁻ + H₃O⁺
+- (CH₃)₂NH + H₃O⁺ ⇌ (CH₃)₂NH₂⁺ + H₂O
+- (CH₃)₂NH + HO⁻ ⇌ (CH₃)₂N⁻ + H₂O
+- (CH₃)₂NH + H₂O ⇌ CH₃OH + CH₃NH₂
+E: Une base capte un ion H⁺. Ici, c'est l'eau qui le donne : l'eau joue le rôle d'acide et devient HO⁻. La solution est donc basique. Si la diméthylamine donnait H₃O⁺, ce serait un acide.
+
+T: Taux d'avancement d'une base | P: 1.5 | N: C11,C10 | NV: 2 | TY: application
+Q: Le taux d'avancement final de cette réaction est :
++ 50 %
+- 5,0 %
+- 0,50 %
+- 100 %
+- 2,0 × 10⁻⁶ %
+E: [HO⁻] = K_e/[H₃O⁺] = 10^(10,7 − 14) = 10^(−3,3) = 5,0 × 10⁻⁴ mol/L. Donc τ = [HO⁻]/c = 0,50, soit 50 %. Pour une base, on utilise [HO⁻], pas [H₃O⁺]. τ est plus petit que 100 % : c'est bien une base faible.
+V: 10**(10.7-14)/1.0e-3 ~ 0.50
+V: 10**-10.7/1.0e-3*100 ~ 2.0e-6
+X: fin
+
+T: Aspirine effervescente | P: 1.5 | N: C16 | NV: 2 | TY: application
+Q: Dans l'eau, l'aspirine (un acide noté AH) réagit avec l'ion HCO₃⁻ : AH + HCO₃⁻ ⇌ A⁻ + CO₂ + H₂O. On donne pK_A = 3,5 pour AH/A⁻ et pK_A = 6,4 pour CO₂,H₂O/HCO₃⁻. La constante d'équilibre K est :
++ $10^{2,9}$
+- $10^{-2,9}$
+- $10^{9,9}$
+- $10^{3,5}$
+- $10^{6,4}$
+E: K = K_A(acide qui réagit)/K_A(acide formé) = 10^(−3,5)/10^(−6,4) = 10^(6,4 − 3,5) = 10^(2,9). K est plus grande que 1, car l'aspirine est un acide plus fort que CO₂,H₂O. On soustrait les pK_A, on ne les additionne jamais.
+V: 10**-3.5/10**-6.4 = 10**2.9
+
+T: Réaction d'un acide avec HO⁻ | P: 1.5 | N: C16 | NV: 2 | TY: application
+Q: On dose l'ibuprofène d'un comprimé (un acide noté AH, de pK_A = 4,5) par de la soude : AH + HO⁻ → A⁻ + H₂O. On donne K_e = 10⁻¹⁴. La constante d'équilibre de cette réaction est :
++ $10^{9,5}$
+- $10^{-9,5}$
+- $10^{4,5}$
+- $10^{-4,5}$
+- $10^{18,5}$
+E: K = [A⁻]/([AH] × [HO⁻]). On multiplie en haut et en bas par [H₃O⁺] : K = K_A/K_e = 10^(14 − 4,5) = 10^(9,5). K est très grande, donc la réaction est totale : c'est ce qu'il faut pour un dosage.
+V: 10**-4.5/1e-14 = 10**9.5
+
+T: Trouver K avec le taux d'avancement | P: 2 | N: C16,C11 | NV: 3 | TY: raisonnement
+Q: On mélange des quantités égales d'un acide AH et d'une base B : AH + B ⇌ A⁻ + BH⁺. À l'équilibre, le taux d'avancement final est 80 %. La constante d'équilibre K est égale à :
++ 16
+- 4
+- 20
+- 3,2
+- 0,063
+E: Avec 1 mol de chaque au départ, il reste 0,2 mol de AH et 0,2 mol de B, et il s'est formé 0,8 mol de A⁻ et 0,8 mol de BH⁺. Donc K = (0,8 × 0,8)/(0,2 × 0,2) = 16. Avec 4, on a oublié les carrés. 0,063 est 1/16 : les produits et les réactifs sont inversés.
+V: 0.8**2/0.2**2 = 16
+V: 1/16 ~ 0.0625
+
+## Maths
+
+T: Système avec ln | P: 1 | N: M12 | NV: 1 | TY: application
+Q: x et y sont deux réels strictement positifs. On sait que ln x + ln y = 3 et que ln x − ln y = 1. Alors :
++ x = e² et y = e
+- x = 2 et y = 1
+- x = e et y = e²
+- x = e⁴ et y = e²
+- x = e³ et y = e
+E: On additionne les deux égalités : 2 ln x = 4, donc ln x = 2 et x = e². Alors ln y = 3 − 2 = 1 et y = e. Attention : 2 et 1 sont les valeurs de ln x et de ln y, pas celles de x et de y.
+V: ln(e**2)+ln(e) = 3
+V: ln(e**2)-ln(e) = 1
+
+T: Asymptote avec ln | P: 1.5 | N: M09,M15 | NV: 2 | TY: raisonnement
+Q: Quand x tend vers +∞, la courbe de $f(x) = 3x - 2 + \frac{ln(x)}{x}$ :
++ se rapproche de la droite y = 3x − 2, en restant au-dessus
+- se rapproche de la droite y = 3x − 2, en restant en dessous
+- se rapproche de la droite y = 3x − 1, en restant en dessous
+- se rapproche de la droite y = 3x, en restant en dessous
+- s'éloigne de toutes les droites, car ln x tend vers +∞
+E: f(x) − (3x − 2) = ln(x)/x, qui tend vers 0 en +∞ : la droite y = 3x − 2 est asymptote. Pour x > 1, ln(x)/x est positif : la courbe est au-dessus. ln x tend vers +∞, mais x va beaucoup plus vite.
+V: ln(1e9)/1e9 = 0
+V: ln(50)/50 > 0 = True
+
+T: Asymptotes avec exp | P: 1.5 | N: M09,M15 | NV: 2 | TY: application
+Q: La courbe de $f(x) = \frac{3e^{x} + 1}{e^{x} + 2}$ admet deux asymptotes horizontales :
++ y = 3 en +∞ et y = 1/2 en −∞
+- y = 1/2 en +∞ et y = 3 en −∞
+- y = 3 en +∞ et y = 0 en −∞
+- y = 3 en +∞ et y = 4/3 en −∞
+- y = 3/2 en +∞ et y = 1/2 en −∞
+E: En −∞, eˣ tend vers 0 : f(x) tend vers 1/2. En +∞, on divise en haut et en bas par eˣ : f(x) = (3 + e^(−x))/(1 + 2e^(−x)), qui tend vers 3. 4/3 est la valeur de f(0), où eˣ = 1.
+V: (3*exp(40)+1)/(exp(40)+2) = 3
+V: (3*exp(-40)+1)/(exp(-40)+2) = 1/2
+V: (3*exp(0)+1)/(exp(0)+2) = 4/3
+
+T: Dérivée de cos² | P: 1.5 | N: M06 | NV: 2 | TY: piège
+Q: La dérivée de f(x) = cos²(3x) est :
++ f′(x) = −3 sin(6x)
+- f′(x) = 3 sin(6x)
+- f′(x) = −sin(6x)
+- f′(x) = −6 sin(3x)
+- f′(x) = −3 sin²(3x)
+E: f = u² avec u = cos(3x) et u′ = −3 sin(3x). Donc f′ = 2uu′ = −6 sin(3x) cos(3x). Comme 2 sin a cos a = sin 2a, on trouve −3 sin(6x). Avec −sin(6x), on a oublié le 3 de la dérivée de 3x.
+V: der(lambda x: cos(3*x)**2, 0.4) ~ -3*sin(6*0.4)
+V: der(lambda x: cos(3*x)**2, 1.1) ~ -3*sin(6*1.1)
+
+T: Droite perpendiculaire à un plan | P: 1.5 | N: M29 | NV: 2 | TY: application
+Q: La droite qui passe par A(1 ; 0 ; 2) et qui est perpendiculaire au plan 2x − y + 3z − 1 = 0 a pour représentation paramétrique (t réel) :
++ x = 1 + 2t ; y = −t ; z = 2 + 3t
+- x = 2 + t ; y = −1 ; z = 3 + 2t
+- x = 1 + 2t ; y = t ; z = 2 + 3t
+- x = 1 + t ; y = 2t ; z = 2
+- x = 1 − 2t ; y = −t ; z = 2 − 3t
+E: Une droite perpendiculaire au plan est dirigée par le vecteur normal du plan : n(2 ; −1 ; 3). On part de A et on ajoute t fois n. La réponse « x = 2 + t » échange le point et le vecteur. La direction (1 ; 2 ; 0) est celle d'une droite parallèle au plan.
+V: 1*2+2*(-1)+0*3 = 0
+
+T: Transformer a cos x + b sin x | P: 2 | N: M37 | CH: Dérivation | NV: 3 | TY: raisonnement
+Q: Pour tout réel x, $cos(x) - \sqrt{3}\,sin(x)$ est égal à :
++ 2 cos(x + π/3)
+- 2 cos(x − π/3)
+- 2 sin(x + π/3)
+- 2 cos(x + π/6)
+- 2 sin(x − π/3)
+E: √(1² + (√3)²) = 2, donc on met 2 en facteur : 2(½ cos x − (√3/2) sin x) = 2(cos(π/3) cos x − sin(π/3) sin x) = 2 cos(x + π/3), car cos(a + b) = cos a cos b − sin a sin b. Pour vérifier vite : x = 0 doit donner 1, et x = π/2 doit donner −√3.
+V: cos(0.7)-sqrt(3)*sin(0.7) = 2*cos(0.7+pi/3)
+V: cos(pi/2)-sqrt(3)*sin(pi/2) = -sqrt(3)

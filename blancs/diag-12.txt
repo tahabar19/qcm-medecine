@@ -1,0 +1,227 @@
+TITRE: Test de niveau n°12
+DUREE: 40
+
+## Physique
+
+T: Formule de la trajectoire | P: 1 | N: P33 | NV: 1 | TY: cours
+Q: Un projectile est lancé du point O avec une vitesse v₀ qui fait un angle α avec l'horizontale. On néglige l'air et l'axe Oy est dirigé vers le haut. L'équation de la trajectoire est :
++ $y = -\frac{g}{2v_{0}^{2}cos^{2}α}x^{2} + x\,tan\,α$
+- $y = \frac{g}{2v_{0}^{2}cos^{2}α}x^{2} + x\,tan\,α$
+- $y = -\frac{g}{2v_{0}^{2}sin^{2}α}x^{2} + x\,tan\,α$
+- $y = -\frac{g}{2v_{0}cos\,α}x^{2} + x\,tan\,α$
+- $y = -\frac{1}{2}gt^{2} + v_{0}t\,sin\,α$
+E: x = v₀ cos α × t donne t = x/(v₀ cos α). On remplace t dans y = −½gt² + v₀ sin α × t. L'équation de la trajectoire relie y à x : le temps t n'y est plus. La formule avec t est une équation horaire, pas la trajectoire.
+V: -0.5*10*1.5**2+20*sin(pi/6)*1.5 = -10/(2*20**2*cos(pi/6)**2)*(20*cos(pi/6)*1.5)**2+20*cos(pi/6)*1.5*tan(pi/6)
+
+T: Passer au-dessus d'un mur | P: 1.5 | N: P33 | NV: 2 | TY: application
+Q: Un ballon est tiré du sol, au point O. Sa trajectoire a pour équation y = x − 0,025x² (x et y en mètres). Un mur de 6 m de haut se trouve à x = 30 m. Le ballon :
++ passe 1,5 m au-dessus du mur
+- passe 4 m au-dessus du mur
+- passe 7,5 m au-dessus du mur
+- frappe le mur
+- retombe au sol avant le mur
+E: Au niveau du mur, x = 30 m : y = 30 − 0,025 × 900 = 7,5 m. Le mur mesure 6 m, donc le ballon passe 1,5 m plus haut. La hauteur maximale (10 m, à x = 20 m) ne sert pas ici. Le ballon retombe à x = 40 m, donc après le mur.
+V: 30-0.025*900-6 = 1.5
+V: 20-0.025*400 = 10
+V: 40-0.025*1600 = 0
+
+T: Rattraper un véhicule | P: 2 | N: P30 | NV: 3 | TY: raisonnement
+Q: Une voiture roule à la vitesse constante de 20 m/s. Quand elle passe devant une moto arrêtée, la moto démarre avec une accélération constante de 2 m/s². La moto rattrape la voiture :
++ après 20 s, à 400 m du départ
+- après 20 s, à 800 m du départ
+- après 10 s, à 200 m du départ
+- après 10 s, à 100 m du départ
+- après 40 s, à 800 m du départ
+E: Voiture : x = 20t. Moto : x = ½ × 2 × t² = t². La moto rattrape la voiture quand les DISTANCES sont égales : t² = 20t, donc t = 20 s et x = 400 m. À t = 10 s, ce sont les vitesses qui sont égales (20 m/s) : la moto est encore 100 m derrière.
+V: 0.5*2*20**2 = 20*20
+V: 20*10-0.5*2*10**2 = 100
+
+F: i-charge
+T: Lire la courbe du courant de charge | P: 1.5 | N: P19 | NV: 2 | TY: document
+Q: On charge un condensateur, d'abord déchargé, à travers une résistance R avec un générateur de tension E = 10 V. Le graphique donne l'intensité du courant. On donne e⁻¹ ≈ 0,37 et 5 × 0,37 = 1,85. On en déduit :
++ R = 2 kΩ et τ = 2 s
+- R = 2 kΩ et τ = 10 s
+- R = 2 Ω et τ = 2 s
+- R = 50 Ω et τ = 2 s
+- R = 0,5 kΩ et τ = 10 s
+E: À t = 0, u_C = 0 : toute la tension E est aux bornes de R. Donc R = E/i(0) = 10/(5 × 10⁻³) = 2 000 Ω. À t = τ, il reste 37 % du courant de départ, soit 1,85 mA : on lit τ = 2 s. Vers 10 s (5τ), la charge est presque finie.
+V: 10/5e-3 = 2000
+V: 5*exp(-2/2) ~ 1.85
+
+T: Radium et radon à l'équilibre | P: 1.5 | N: P11,P10 | NV: 2 | TY: piège
+Q: Dans un vieil échantillon de radium 226 (t½ = 1 600 ans), le radon 222 qui se forme (t½ = 3,8 jours) a la même activité que le radium. On donne 1 600 ans ≈ 5,8 × 10⁵ jours et 3,8/5,8 ≈ 0,66. Le rapport N(radon)/N(radium) des nombres de noyaux est proche de :
++ 6,6 × 10⁻⁶
+- 1
+- 1,5 × 10⁵
+- 2,4 × 10⁻³
+- 4,2 × 10²
+E: Les activités sont égales : λ₁N₁ = λ₂N₂, avec λ = ln 2/t½. Donc N(radon)/N(radium) = t½(radon)/t½(radium) = 3,8/(5,8 × 10⁵) = 6,6 × 10⁻⁶. Des activités égales ne veulent pas dire des nombres de noyaux égaux. Et 3,8/1 600 = 2,4 × 10⁻³ mélange des jours et des années.
+V: 3.8/5.8e5 ~ 6.6e-6
+V: 1600*365.25 ~ 5.8e5
+V: 3.8/1600 ~ 2.4e-3
+V: 5.8e5/3.8 ~ 1.53e5
+V: 1600/3.8 ~ 421
+
+T: Masse d'un produit radioactif | P: 2 | N: P11 | NV: 3 | TY: application
+Q: Pour soigner un cancer du foie, on utilise de l'yttrium 90 d'activité 3,0 GBq. On donne λ = 3,0 × 10⁻⁶ s⁻¹, M = 90 g/mol et N_A = 6,0 × 10²³ mol⁻¹. La masse d'yttrium 90 utilisée est :
++ 1,5 × 10⁻⁷ g
+- 4,5 × 10⁻¹³ g
+- 1,7 × 10⁻⁹ g
+- 1,5 × 10⁻¹⁰ g
+- 1,4 × 10⁻¹⁸ g
+E: A = λN, donc N = A/λ = 3,0 × 10⁹/(3,0 × 10⁻⁶) = 1,0 × 10¹⁵ noyaux. Puis m = N × M/N_A = 10¹⁵ × 90/(6,0 × 10²³) = 1,5 × 10⁻⁷ g. Avec 4,5 × 10⁻¹³, on a oublié de diviser par λ. 1,7 × 10⁻⁹ est la quantité de matière en moles, pas la masse.
+V: 3.0e9/3.0e-6*90/6.0e23 = 1.5e-7
+V: 3.0e9*90/6.0e23 = 4.5e-13
+V: 3.0e9/3.0e-6/6.0e23 ~ 1.67e-9
+V: 3.0e6/3.0e-6*90/6.0e23 = 1.5e-10
+V: 3.0e9*3.0e-6*90/6.0e23 ~ 1.35e-18
+V: ln(2)/(64.1*3600) ~ 3.0e-6
+
+## Chimie
+
+T: Ampholyte | P: 1 | N: C09 | NV: 1 | TY: cours
+Q: Un ampholyte est une espèce qui peut être un acide et aussi une base. C'est le cas de :
++ HCO₃⁻
+- CO₃²⁻
+- NH₄⁺
+- CH₃COO⁻
+- H₃O⁺
+E: HCO₃⁻ peut capter un ion H⁺ (il donne CO₂,H₂O) ou en céder un (il donne CO₃²⁻). Il est dans deux couples : CO₂,H₂O/HCO₃⁻ et HCO₃⁻/CO₃²⁻. NH₄⁺ et H₃O⁺ sont seulement des acides. CO₃²⁻ et CH₃COO⁻ sont seulement des bases.
+
+T: Retrouver l'acide et l'alcool | P: 1.5 | N: C23,C24 | NV: 2 | TY: application
+Q: L'ester (CH₃)₂CH–CH₂–COO–CH₂–CH₃ se prépare avec :
++ l'acide 3-méthylbutanoïque et l'éthanol
+- l'acide 2-méthylbutanoïque et l'éthanol
+- l'acide 2-méthylpropanoïque et l'éthanol
+- l'acide éthanoïque et le 3-méthylbutan-1-ol
+- l'acide 3-méthylbutanoïque et le méthanol
+E: On coupe l'ester entre C=O et O. Côté C=O : (CH₃)₂CH–CH₂–COOH. On compte à partir du carbone de –COOH : 4 carbones, avec CH₃ sur le carbone 3. Côté O : CH₃–CH₂–OH, l'éthanol.
+
+T: pKA d'une base faible | P: 2 | N: C14,C10 | NV: 3 | TY: application
+Q: Une solution d'une base faible B, de concentration c = 5,0 × 10⁻² mol/L, a un pH de 11,0 à 25 °C. On donne K_e = 10⁻¹⁴ et log 50 ≈ 1,7. Le pK_A du couple BH⁺/B est proche de :
++ 9,3
+- 12,7
+- 4,7
+- 11,0
+- 3,0
+E: [HO⁻] = 10^(11 − 14) = 1,0 × 10⁻³ mol/L. Chaque B qui réagit donne un BH⁺ et un HO⁻ : [BH⁺] = 1,0 × 10⁻³ et [B] ≈ 5,0 × 10⁻² mol/L. Donc [B]/[BH⁺] ≈ 50 et pK_A = pH − log 50 = 11,0 − 1,7 = 9,3. Avec une erreur de signe, on trouve 12,7. 4,7 est 14 − 9,3.
+V: 11-log10((5.0e-2-1e-3)/1e-3) ~ 9.3
+V: 11+log10(50) ~ 12.7
+
+T: Anesthésique dans le sang | P: 1.5 | N: C15 | NV: 2 | TY: application
+Q: Un anesthésique local est une base faible, notée B. Le couple BH⁺/B a un pK_A de 7,9. On donne 10^(0,5) ≈ 3,2. Dans le sang (pH = 7,4), la forme qui prédomine est :
++ BH⁺, environ 3 fois plus que B
+- B, environ 3 fois plus que BH⁺
+- BH⁺, environ 30 fois plus que B
+- BH⁺, car il ne reste plus du tout de B
+- aucune des deux : il y a autant de B que de BH⁺
+E: Le pH est plus petit que le pK_A : la forme acide BH⁺ prédomine. pH = pK_A + log([B]/[BH⁺]), donc [BH⁺]/[B] = 10^(7,9 − 7,4) = 10^(0,5) ≈ 3,2. L'écart est petit : il reste environ un quart de B.
+V: 10**(7.9-7.4) ~ 3.16
+V: 1/(1+10**0.5) ~ 0.24
+
+T: Couleur de l'indicateur | P: 1.5 | N: C17 | NV: 2 | TY: raisonnement
+Q: Le rouge de méthyle est rouge si pH < 4,2 et jaune si pH > 6,2. On en met quelques gouttes dans une solution de base faible, puis on dose cette base par un acide fort. Le pH à l'équivalence est 5,2. Autour de l'équivalence, la solution :
++ passe du jaune au rouge
+- passe du rouge au jaune
+- passe de l'incolore au rose
+- reste jaune : cet indicateur ne convient pas
+- reste rouge : cet indicateur ne convient pas
+E: Au départ, la solution est basique (pH > 6,2), donc jaune. On verse un acide : le pH descend, passe par 5,2 à l'équivalence, puis sous 4,2. La solution devient rouge. L'indicateur convient, car sa zone de virage (4,2 – 6,2) contient le pH à l'équivalence.
+
+T: pH avant l'équivalence | P: 2 | N: C17,C03 | NV: 3 | TY: raisonnement
+Q: On dose de l'acide éthanoïque CH₃COOH (pK_A = 4,8) par de la soude. L'équivalence est obtenue pour 20 mL de soude. On donne log 3 ≈ 0,5. Quand on a versé 5 mL de soude, le réactif limitant et le pH sont :
++ HO⁻ et pH ≈ 4,3
+- HO⁻ et pH ≈ 5,3
+- HO⁻ et pH = 4,8
+- CH₃COOH et pH ≈ 4,3
+- CH₃COOH et pH ≈ 8,7
+E: Avant l'équivalence, tous les ions HO⁻ versés sont consommés : HO⁻ est limitant. À 5 mL, un quart de l'acide est devenu CH₃COO⁻ et il en reste trois quarts : [CH₃COO⁻]/[CH₃COOH] = 1/3. Donc pH = 4,8 − log 3 = 4,3. Le pH vaut 4,8 à la demi-équivalence, à 10 mL.
+V: 4.8+log10(5/15) ~ 4.3
+
+T: Réaction d'une base avec H₃O⁺ | P: 1.5 | N: C16 | NV: 2 | TY: application
+Q: La triméthylamine (CH₃)₃N réagit avec un acide fort : (CH₃)₃N + H₃O⁺ → (CH₃)₃NH⁺ + H₂O. On donne pK_A = 9,8 pour (CH₃)₃NH⁺/(CH₃)₃N et K_e = 10⁻¹⁴. La constante d'équilibre de cette réaction est :
++ $10^{9,8}$
+- $10^{-9,8}$
+- $10^{4,2}$
+- $10^{-4,2}$
+- $10^{23,8}$
+E: K = [(CH₃)₃NH⁺]/([(CH₃)₃N] × [H₃O⁺]) = 1/K_A = 10^(9,8). C'est la réaction inverse de celle qui définit K_A. K est très grande, donc la réaction est totale. K_e ne sert pas ici : il sert quand HO⁻ est dans l'équation.
+V: 1/10**-9.8 = 10**9.8
+
+## Maths
+
+T: Calculer sin 2x | P: 1 | N: M37 | CH: Dérivation | NV: 1 | TY: application
+Q: x est dans l'intervalle [0 ; π/2] et sin x = 3/5. Alors sin 2x est égal à :
++ 24/25
+- 6/5
+- 12/25
+- 7/25
+- 9/25
+E: cos²x = 1 − 9/25 = 16/25 et cos x est positif sur [0 ; π/2], donc cos x = 4/5. sin 2x = 2 sin x cos x = 2 × 3/5 × 4/5 = 24/25. 6/5 est impossible : un sinus ne dépasse jamais 1. 7/25 est la valeur de cos 2x.
+V: sin(2*asin(3/5)) = 24/25
+V: cos(2*asin(3/5)) = 7/25
+
+T: Limite d'une suite avec ln | P: 1.5 | N: M03,M12 | NV: 2 | TY: piège
+Q: La suite $u_{n} = ln(3n + 1) - ln(n + 2)$ a pour limite :
++ ln 3
+- 0
+- 3
+- +∞
+- −ln 2
+E: On réunit les deux ln : $u_{n} = ln\pa{\frac{3n + 1}{n + 2}}$. Le quotient tend vers 3, donc u_n tend vers ln 3. « +∞ − ∞ » est une forme indéterminée : on ne peut pas dire que la limite est 0.
+V: ln(3e8+1)-ln(1e8+2) ~ ln(3)
+V: abs(ln(3e8+1)-ln(1e8+2)-ln(3)) = 0
+
+T: Intégrale d'un quotient | P: 1.5 | N: M17 | NV: 2 | TY: application
+Q: $\int_{0}^{1} \frac{x + 3}{x + 1}\,dx$ est égale à :
++ 1 + 2 ln 2
+- 1 + 3 ln 2
+- 1 − 2 ln 2
+- 2 ln 2
+- ln 2
+E: On fait apparaître x + 1 en haut : (x + 3)/(x + 1) = 1 + 2/(x + 1). Une primitive est x + 2 ln(x + 1). Entre 0 et 1, on trouve 1 + 2 ln 2. Le résultat 1 − 2 ln 2 est négatif : c'est impossible, car la fonction est positive.
+V: integ(lambda x: (x+3)/(x+1), 0, 1) = 1+2*ln(2)
+
+T: Position d'une droite et d'un plan | P: 1.5 | N: M29 | NV: 2 | TY: application
+Q: Soit la droite (D) : x = 1 + t ; y = 2 + t ; z = −2t (t réel) et le plan (P) : x + y + z − 6 = 0. La droite (D) est :
++ strictement parallèle à (P)
+- contenue dans (P)
+- perpendiculaire à (P)
+- sécante à (P) au point (1 ; 2 ; 0)
+- sécante à (P) au point (2 ; 2 ; 2)
+E: Direction de (D) : u(1 ; 1 ; −2). Vecteur normal de (P) : n(1 ; 1 ; 1). u·n = 1 + 1 − 2 = 0, donc (D) est parallèle à (P). Le point (1 ; 2 ; 0) de (D) n'est pas dans (P), car 1 + 2 + 0 − 6 = −3. Donc (D) n'est pas contenue dans (P).
+V: 1*1+1*1-2*1 = 0
+V: 1+2+0-6 = -3
+
+T: Projeté d'un point sur un plan | P: 2 | N: M29,M31 | NV: 3 | TY: application
+Q: Le projeté orthogonal du point A(3 ; 1 ; 2) sur le plan x + y + z − 3 = 0 est le point :
++ (2 ; 0 ; 1)
+- (4 ; 2 ; 3)
+- (1 ; 1 ; 1)
+- (3 ; 0 ; 0)
+- (0 ; −2 ; −1)
+E: Le projeté H est sur la droite qui passe par A avec la direction n(1 ; 1 ; 1) : H(3 + t ; 1 + t ; 2 + t). H est aussi dans le plan : 6 + 3t − 3 = 0, donc t = −1 et H(2 ; 0 ; 1). Les points (1 ; 1 ; 1) et (3 ; 0 ; 0) sont aussi dans le plan, mais la droite qui les relie à A n'est pas perpendiculaire au plan.
+V: 2+0+1-3 = 0
+V: (3-2)**2+(1-0)**2+(2-1)**2 = (3+1+2-3)**2/3
+
+T: Asymptote avec ln et exp | P: 2 | N: M09,M15 | NV: 3 | TY: raisonnement
+Q: Quand x tend vers +∞, la courbe de $f(x) = ln(e^{2x} + 3e^{x})$ admet pour asymptote la droite :
++ y = 2x
+- y = x
+- y = 2x + 3
+- y = 2x + ln 3
+- y = x + ln 3
+E: On met e^(2x) en facteur : f(x) = ln(e^(2x)) + ln(1 + 3e^(−x)) = 2x + ln(1 + 3e^(−x)). En +∞, e^(−x) tend vers 0, donc f(x) − 2x tend vers ln 1 = 0. La droite y = x + ln 3 est l'asymptote en −∞.
+V: ln(exp(60)+3*exp(30))-60 = 0
+V: ln(exp(-60)+3*exp(-30))-(-30+ln(3)) = 0
+
+T: Équation avec x en exposant | P: 2 | N: M13,M12 | NV: 3 | TY: raisonnement
+Q: Dans ]0 ; +∞[, les solutions de l'équation $x^{ln(x)} = e^{4}$ sont :
++ e² et e⁻²
+- e² seulement
+- e⁴ seulement
+- 2 et −2
+- e² et −e²
+E: Pour x > 0, x^(ln x) = e^(ln x × ln x) = e^((ln x)²). L'équation devient (ln x)² = 4, donc ln x = 2 ou ln x = −2, et x = e² ou x = e⁻². On oublie souvent la deuxième : e⁻² est bien un nombre positif.
+V: (e**2)**ln(e**2) = e**4
+V: (e**-2)**ln(e**-2) = e**4

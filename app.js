@@ -98,7 +98,7 @@ window.addEventListener("hashchange", route);
 // Ordre conseillé : le test complet d'abord, puis les matières en alternance, la SVT plus souvent que les autres.
 const ORDRE = `blanc-00 svt-01 phy-01 svt-02 chi-01 svt-03 mat-01 diag-01 svt-04 phy-02 svt-05 chi-02 mat-02 diag-02 svt-06 phy-03 svt-07 chi-03 mat-03 diag-03
   svt-08 phy-04 mat-04 diag-04 svt-09 chi-04 phy-05 diag-05 svt-10 mat-05 phy-06 diag-06 svt-11 chi-05 mat-06 diag-07 svt-12 phy-07 chi-06 mat-07 diag-08
-  svt-13 phy-08 chi-07 mat-08 diag-09 diag-10`.split(/\s+/);
+  svt-13 phy-08 chi-07 mat-08 diag-09 diag-10 diag-11 diag-12`.split(/\s+/);
 function boutonTest(c) {
   const ts = etat.tentatives.filter(t => t.concours === c.id), encours = ts.some(t => !t.termine), fini = !!bilanTest(c.id);
   return `<a class="btn${fini && !encours ? "" : " principal"}" href="#/passer/${c.id}/complet">${encours ? "Reprendre" : fini ? "Refaire" : "Commencer"}</a>`;

@@ -20,10 +20,11 @@ PAGE ADMIN (sur ce PC seulement, jamais publiée) : http://127.0.0.1:8790/admin.
   (caché tant que le test est rouvert).
   Fichiers : admin.html, admin.js, notions.js (ignorés par git).
 
-LES TESTS (dossier blancs/) — 61 tests, 1 760 questions, une seule bonne réponse sur 5
+LES TESTS (dossier blancs/) — 63 tests, 1 800 questions, une seule bonne réponse sur 5
   Ouverts (47), pour connaître son niveau :
     blanc-00             test complet, 56 questions, comme le jour J : à faire en premier
     diag-01 … diag-10    tests mélangés, 5 questions par matière
+    diag-11, diag-12     tests mélangés, physique, chimie et maths : points du concours qui manquaient (fermés au départ)
     svt-01  … svt-13     SVT chapitre par chapitre (1 à 3 : les bases ; 13 : points rarement posés)
     phy-01  … phy-08     Physique (8 : points rarement posés)
     chi-01  … chi-07     Chimie (7 : points rarement posés)

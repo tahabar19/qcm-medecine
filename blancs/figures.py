@@ -794,6 +794,34 @@ def f_():
     return g.svg()
 
 
+@figure("pere-fils")
+def f_():
+    g = Fig(460, 235, "Activités d'un noyau père (courbe 1) et de son noyau fils (courbe 2)"); x0, y0 = 55, 190
+    X = lambda t: x0 + t * 15; Y = lambda a: y0 - a * 1.5
+    for t in range(4, 25, 4): g.ligne(X(t), y0, X(t), Y(104), "#e3e6ec", 1)
+    for a in (25, 50, 75, 100): g.ligne(x0, Y(a), X(24), Y(a), "#e3e6ec", 1)
+    g.repere(x0, y0, 390, 172, "t (h)", "activité (%)")
+    pere = lambda t: 100 * 2 ** (-t / 12); fils = lambda t: 400 / 3 * (2 ** (-t / 12) - 2 ** (-t / 3)); ts = [i / 5 for i in range(0, 121)]
+    g.courbe([(X(t), Y(pere(t))) for t in ts], B).courbe([(X(t), Y(fils(t))) for t in ts], R)
+    for t in range(0, 25, 4): g.grad(X(t), y0, t)
+    for a in (0, 25, 50, 75, 100): g.grad(x0, Y(a), a, "y")
+    g.num(X(2) + 12, Y(pere(2)) - 12, 1, B).num(X(2) + 14, Y(fils(2)) + 14, 2, R)
+    return g.svg()
+
+
+@figure("i-charge")
+def f_():
+    g = Fig(460, 235, "Intensité du courant pendant la charge du condensateur"); x0, y0 = 55, 190
+    X = lambda t: x0 + t * 36; Y = lambda i: y0 - i * 30
+    for t in range(1, 11): g.ligne(X(t), y0, X(t), Y(5.2), "#e3e6ec", 1)
+    for i in range(1, 6): g.ligne(x0, Y(i), X(10), Y(i), "#e3e6ec", 1)
+    g.repere(x0, y0, 390, 172, "t (s)", "i (mA)")
+    g.courbe([(X(t), Y(5 * math.exp(-t / 2))) for t in [k / 10 for k in range(0, 101)]], B)
+    for t in range(0, 11, 2): g.grad(X(t), y0, t)
+    for i in range(0, 6): g.grad(x0, Y(i), i, "y")
+    return g.svg()
+
+
 # ------------------------------------------------------------------ Chimie
 def grille(g, x0, y0, xs, ys, xm, ym):
     for x in xs: g.ligne(x, y0, x, ym, "#e3e6ec", 1)
