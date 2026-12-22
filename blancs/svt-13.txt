@@ -2,168 +2,169 @@ TITRE: SVT 13 — Les cours rarement posés
 DUREE: 35
 ## SVT
 T: Prophase I | P: 1 | N: S26 | NV: 1 | TY: cours
-Q: Pendant la prophase I de la méiose :
-+ les chromosomes homologues s'associent deux à deux
-- les chromosomes homologues migrent vers les pôles
-- les chromatides sœurs migrent vers les pôles
-- la quantité d'ADN double par réplication
-- le nombre de chromosomes est divisé par deux
-E: Les homologues forment des bivalents (tétrades), où ont lieu les crossing-over. La réplication est déjà terminée (interphase). La séparation des homologues a lieu en anaphase I.
+Q: Quel événement se produit au cours de la prophase I de la méiose ?
++ L'appariement des chromosomes homologues en bivalents.
+- La migration des chromosomes homologues vers les pôles.
+- La migration des chromatides sœurs vers les pôles.
+- Le doublement de la quantité d'ADN par réplication.
+- Aucune des propositions ci-dessus n'est juste
+E: Un bivalent (ou tétrade) est une paire de chromosomes homologues collés l'un à l'autre : c'est là qu'ont lieu les crossing-over. La réplication est déjà terminée (interphase). La séparation des homologues a lieu en anaphase I.
 T: Après la première division | P: 1.5 | N: S26,S28 | NV: 2 | TY: piège
-Q: Une cellule à 2n = 46 fait la première division de la méiose. Chaque cellule obtenue contient :
-+ 23 chromosomes à deux chromatides
-- 23 chromosomes à une chromatide
+Q: Une cellule humaine à 2n = 46 effectue la première division de la méiose. Chaque cellule obtenue contient :
++ Aucune des propositions ci-dessus n'est juste
+- 23 chromosomes à une seule chromatide
 - 46 chromosomes à deux chromatides
-- 46 chromosomes à une chromatide
+- 46 chromosomes à une seule chromatide
 - 23 paires de chromosomes homologues
-E: La première division sépare les homologues : on passe de 46 à 23 chromosomes, qui ont encore deux chromatides. La deuxième division sépare les chromatides.
+E: La première division sépare les homologues : on passe de 46 à 23 chromosomes, qui ont encore DEUX chromatides. Cette réponse n'est pas proposée. C'est la deuxième division qui sépare les chromatides.
 T: Reconnaître une métaphase | P: 2 | N: S26 | NV: 3 | TY: raisonnement
-Q: Dans une cellule à 2n = 6, on voit trois paires de chromosomes homologues placées face à face, de part et d'autre de l'équateur. Cette cellule est en :
-+ métaphase I de méiose
-- métaphase II de méiose
-- métaphase de mitose
-- anaphase I de méiose
-- prophase de mitose
+Q: Dans une cellule à 2n = 6, on observe trois paires de chromosomes homologues disposées face à face, de part et d'autre du plan équatorial. Cette cellule est :
++ En métaphase I de méiose
+- En métaphase II de méiose
+- En métaphase de mitose
+- En anaphase I de méiose
+- Aucune des propositions ci-dessus n'est juste
 E: Seule la métaphase I présente des paires d'homologues face à face. En mitose, les 6 chromosomes sont alignés un par un sur l'équateur. En métaphase II, il n'y en a que 3.
 T: Sexe chez les oiseaux | P: 2 | N: S32 | NV: 3 | TY: raisonnement
-Q: Chez la poule, le mâle est ZZ et la femelle ZW. Le plumage barré est dominant sur le noir, et le gène est porté par Z. On croise un coq noir avec une poule barrée. Leurs descendants sont :
-+ des coqs barrés et des poules noires
-- des coqs noirs et des poules barrées
-- tous barrés, coqs et poules
-- tous noirs, coqs et poules
-- moitié barrés, moitié noirs, dans chaque sexe
+Q: Chez la poule, le mâle est ZZ et la femelle ZW. Le plumage barré est dominant sur le noir, et le gène est porté par Z. Le croisement d'un coq noir et d'une poule barrée donne :
++ Des coqs barrés et des poules noires.
+- Des coqs noirs et des poules barrées.
+- Des coqs et des poules tous barrés.
+- Des coqs et des poules tous noirs.
+- Aucune des propositions ci-dessus n'est juste
 E: Le coq noir est Z(n)Z(n), la poule Z(B)W. Les coqs reçoivent Z(B) de leur mère : barrés. Les poules reçoivent le seul Z(n) de leur père : noires. On peut ainsi trier les poussins selon leur sexe.
 T: Raisonner sans arbre | P: 1.5 | N: S33 | NV: 2 | TY: raisonnement
-Q: Deux parents sains ont un FILS atteint d'une maladie due à un seul gène (sans mutation nouvelle). L'allèle responsable est :
-+ récessif, porté par un autosome ou par X
-- récessif, obligatoirement porté par X
-- récessif, obligatoirement porté par un autosome
-- dominant, porté par un autosome ou par X
-- porté par le chromosome Y
-E: Parents sains, enfant malade : l'allèle est récessif. S'il est sur X, le fils l'a reçu de sa mère, conductrice. S'il est sur un autosome, les deux parents sont hétérozygotes. Les deux cas sont possibles. Avec une FILLE malade, on éliminerait X, car son père serait malade. Un gène porté par Y aurait rendu le père malade.
+Q: Deux parents sains ont un FILS atteint d'une maladie due à un seul gène (sans mutation nouvelle). Concernant l'allèle responsable, laquelle de ces propositions est exacte ?
++ Il est récessif, porté par un autosome ou par X.
+- Il est récessif, obligatoirement porté par X.
+- Il est récessif, obligatoirement porté par un autosome.
+- Il est dominant, porté par un autosome ou par X.
+- Aucune des propositions ci-dessus n'est juste
+E: Parents sains, enfant malade : l'allèle est récessif. S'il est sur X, le fils l'a reçu de sa mère, conductrice. S'il est sur un autosome, les deux parents sont hétérozygotes. Les deux cas sont possibles. Avec une FILLE malade, on éliminerait X, car son père serait malade.
 T: Mariages entre cousins | P: 1.5 | N: S33,S35 | NV: 2 | TY: raisonnement
-Q: Le mariage entre cousins germains augmente surtout le risque d'avoir un enfant atteint d'une maladie :
-+ autosomique récessive rare
-- autosomique dominante rare
-- due à une trisomie
-- liée au chromosome Y
-- due à une infection
-E: Les deux cousins peuvent avoir reçu le même allèle rare d'un grand-parent commun. L'enfant risque alors d'être homozygote. Une maladie dominante se voit déjà chez l'un des parents.
+Q: La consanguinité (union entre personnes de la même famille) augmente surtout le risque de maladies :
++ Autosomiques récessives, dues à un allèle rare.
+- Autosomiques dominantes, dues à un allèle rare.
+- Dues à une anomalie du nombre de chromosomes.
+- Dues à un gène porté par le chromosome Y.
+- Aucune des propositions ci-dessus n'est juste
+E: Deux cousins peuvent avoir reçu le même allèle rare d'un grand-parent commun. L'enfant risque alors d'être homozygote. Une maladie dominante se voit déjà chez l'un des parents.
 F: electrophorese
 T: Diagnostic par électrophorèse | P: 2 | N: S38,S24 | NV: 3 | TY: document
 Q: Dans une maladie récessive, l'allèle normal donne un fragment d'ADN de 3 kb et l'allèle muté un fragment de 5 kb. D'après ce résultat, l'enfant est :
-+ malade, et ses deux parents sont porteurs sains
-- malade, et ses deux parents sont malades
-- porteur sain, comme ses deux parents
-- sain et non porteur, comme son père
-- sain et non porteur, avec deux parents porteurs
++ Malade, et ses deux parents sont porteurs sains.
+- Malade, et ses deux parents sont malades aussi.
+- Porteur sain, comme ses deux parents.
+- Sain et non porteur, comme son père.
+- Aucune des propositions ci-dessus n'est juste
 E: Le père et la mère ont les deux fragments (3 et 5 kb) : hétérozygotes, porteurs sains. L'enfant n'a que le fragment de 5 kb : deux allèles mutés, il est malade.
 T: Quand prélever | P: 1.5 | N: S38 | NV: 2 | TY: cours
-Q: À la 11e semaine de grossesse, pour obtenir des cellules du fœtus et faire son caryotype, on réalise :
-+ un prélèvement de villosités choriales
-- une amniocentèse
-- une mesure de la clarté nucale
-- un arbre généalogique
-- une simple échographie
-E: Les villosités choriales (futur placenta) se prélèvent dès 11 semaines environ. L'amniocentèse se fait plus tard, à partir de 15 semaines. L'échographie mesure la clarté nucale mais ne donne pas de cellules.
+Q: À la 11e semaine de grossesse, quel examen permet d'obtenir des cellules du fœtus pour établir son caryotype ?
++ La choriocentèse, qui prélève des villosités choriales.
+- L'amniocentèse, qui prélève du liquide amniotique.
+- L'échographie, qui mesure la clarté nucale du fœtus.
+- La prise de sang maternel, qui mesure des protéines.
+- Aucune des propositions ci-dessus n'est juste
+E: Choriocentèse : prélèvement de villosités choriales (futur placenta), possible dès 11 semaines environ. L'amniocentèse se fait plus tard, à partir de 15 semaines. L'échographie et la prise de sang ne donnent pas de cellules du fœtus.
 T: Méthodes de l'hérédité humaine | P: 1 | N: S39 | NV: 1 | TY: cours
-Q: Chez l'Homme, on ne peut pas réaliser de croisements dirigés. Pour étudier la transmission d'un caractère, on utilise surtout :
-+ des arbres généalogiques et des analyses d'ADN
-- des lignées pures obtenues en laboratoire
-- des croisements-tests avec un homozygote
-- la culture de bactéries transformées
-- la mesure du nombre d'ATP par cellule
+Q: Chez l'Homme, les croisements dirigés sont impossibles. Pour étudier la transmission d'un caractère, on utilise surtout :
++ Des arbres généalogiques et des analyses d'ADN.
+- Des lignées pures obtenues en laboratoire.
+- Des croisements-tests avec un homozygote récessif.
+- Des croisements réciproques entre plusieurs familles.
+- Aucune des propositions ci-dessus n'est juste
 E: On observe plusieurs générations d'une même famille (arbre), on étudie les chromosomes (caryotype) et l'ADN. Le petit nombre d'enfants et les générations longues compliquent l'étude.
-T: Tester l'équilibre | P: 2 | N: S40,S41 | NV: 3 | TY: application
-Q: Pour un gène à deux allèles codominants M et N, on compte 500 personnes MM, 200 MN et 300 NN. On calcule p(M) = 0,6 et q(N) = 0,4. À l'équilibre, on attendrait :
-+ 480 MN : cette population n'est pas à l'équilibre
-- 200 MN : cette population est à l'équilibre
-- 240 MN : cette population n'est pas à l'équilibre
-- 500 MN : cette population n'est pas à l'équilibre
-- 480 MN : cette population est à l'équilibre
-E: Fréquence attendue des hétérozygotes : 2pq = 2 × 0,6 × 0,4 = 0,48, soit 480 sur 1 000. On en observe 200 : la population n'est pas à l'équilibre de Hardy-Weinberg.
+T: Risque avec deux porteurs possibles | P: 2 | N: S35 | NV: 3 | TY: raisonnement
+Q: L'albinisme est une maladie autosomique récessive. Un homme et une femme sont sains, leurs parents aussi, mais chacun d'eux a un frère albinos. Le risque que leur premier enfant soit albinos est de :
++ 1/9
+- 1/4
+- 1/16
+- 4/9
+- Aucune des propositions ci-dessus n'est juste
+E: Chacun est sain et a des parents hétérozygotes : il est porteur avec la probabilité 2/3. Deux porteurs ont 1/4 de risque. 2/3 × 2/3 × 1/4 = 1/9. Avec 1/2 au lieu de 2/3, on trouverait 1/16. Prendre 1/4 suppose qu'ils sont porteurs à coup sûr.
+V: 2/3*2/3*1/4 = 1/9
 T: Gène lié à X dans une population | P: 2 | N: S40 | NV: 3 | TY: application
-Q: Une maladie récessive liée à X touche 10 % des hommes d'une population en équilibre. La proportion de femmes conductrices (saines, mais porteuses de l'allèle) est :
+Q: Une maladie récessive liée à X touche 10 % des hommes d'une population en équilibre. La proportion de femmes conductrices (saines, mais porteuses de l'allèle) est de :
 + 18 %
 - 1 %
 - 9 %
-- 10 %
 - 20 %
+- Aucune des propositions ci-dessus n'est juste
 E: Un homme n'a qu'un X : la fréquence de l'allèle est q = 0,10, donc p = 0,90. Conductrices : 2pq = 2 × 0,9 × 0,1 = 0,18. Les femmes malades, elles, ne sont que q² = 1 %.
 V: 2*0.9*0.1 = 0.18
-T: Population à l'équilibre | P: 1.5 | N: S41 | NV: 2 | TY: cours
-Q: Dans une population à l'équilibre de Hardy-Weinberg, d'une génération à la suivante :
-+ les fréquences des allèles ne changent pas
-- l'allèle dominant devient plus fréquent
-- l'allèle récessif disparaît peu à peu
-- les fréquences des deux allèles deviennent égales
-- le nombre d'hétérozygotes devient nul
-E: Sans mutation, sélection, migration ni dérive, les fréquences des allèles et des génotypes restent constantes. Un allèle dominant n'est pas pour autant plus fréquent.
+T: Fille atteinte d'une maladie liée à X | P: 2 | N: S34 | NV: 3 | TY: raisonnement
+Q: Une fille est atteinte d'une maladie récessive liée au chromosome X. Son caryotype est normal et il n'y a pas de mutation nouvelle. Que peut-on affirmer sur ses parents ?
++ Son père est atteint et sa mère porte au moins un allèle muté.
+- Son père est sain et sa mère porte deux allèles mutés.
+- Ses deux parents sont sains et portent chacun un allèle muté.
+- Sa mère est forcément atteinte et son père est forcément sain.
+- Aucune des propositions ci-dessus n'est juste
+E: La fille a deux X, un de chaque parent, et les deux portent l'allèle muté. Le père n'a qu'un X : s'il porte l'allèle, il est malade. La mère peut être conductrice (saine) ou malade. Voilà pourquoi ces maladies touchent rarement les filles.
 T: Papillons et troncs d'arbres | P: 2 | N: S42 | NV: 2 | TY: document
 Q: On relâche des papillons marqués, clairs ou sombres, puis on en recapture une partie. Les oiseaux mangent les papillons visibles sur les troncs :
 | Région | Clairs recapturés | Sombres recapturés |
 | Polluée (troncs noirs) | 13 % | 28 % |
 | Non polluée (troncs clairs) | 13 % | 6 % |
 Ces résultats illustrent :
-+ la sélection naturelle, qui dépend du milieu
-- la dérive génétique, due au hasard
-- une mutation provoquée par la pollution
-- une migration entre les deux régions
-- un équilibre de Hardy-Weinberg
++ La sélection naturelle, qui dépend du milieu.
+- La dérive génétique, qui dépend du hasard.
+- La mutation, qui est provoquée par la pollution.
+- La migration, qui se fait entre les deux régions.
+- Aucune des propositions ci-dessus n'est juste
 E: Dans la région polluée, les sombres survivent mieux ; dans l'autre, ce sont les clairs. La pollution ne crée pas l'allèle : elle change la forme qui est avantagée.
 T: Drépanocytose et paludisme | P: 2 | N: S42,S36 | NV: 3 | TY: raisonnement
-Q: Dans les régions où le paludisme est fréquent, l'allèle HbS de la drépanocytose est plus fréquent qu'ailleurs. L'explication est que :
-+ les hétérozygotes résistent mieux au paludisme
-- les homozygotes HbS résistent à toutes les maladies
-- le paludisme provoque la mutation HbS
-- les hétérozygotes ont plus souvent la drépanocytose
-- l'allèle HbS devient dominant dans ces régions
-E: Le parasite se développe mal dans les hématies des hétérozygotes HbA/HbS : ils survivent mieux et transmettent les deux allèles. Les homozygotes HbS/HbS, eux, sont gravement malades.
+Q: Dans les régions où sévit le paludisme, l'allèle HbS de la drépanocytose est plus fréquent qu'ailleurs. Quelle en est l'explication ?
++ Les hétérozygotes HbA//HbS résistent mieux au paludisme.
+- Les homozygotes HbS//HbS résistent mieux au paludisme et vivent plus longtemps.
+- Le parasite du paludisme provoque la mutation HbS.
+- L'allèle HbS devient dominant dans ces régions.
+- Aucune des propositions ci-dessus n'est juste
+E: Le parasite se développe mal dans les hématies des hétérozygotes HbA//HbS : ils survivent mieux et transmettent les deux allèles. Les homozygotes HbS//HbS, eux, sont gravement malades.
 T: Même espèce ou non | P: 1.5 | N: S43 | NV: 2 | TY: raisonnement
-Q: Deux populations de grenouilles se ressemblent beaucoup et vivent dans le même étang. Mais elles ne se reproduisent jamais entre elles. On les classe dans :
-+ deux espèces, car il n'y a pas d'échange de gènes
-- une seule espèce, car elles se ressemblent
-- une seule espèce, car elles vivent au même endroit
-- une seule espèce, car ce sont des grenouilles
-- deux espèces, car leurs gènes sont tous différents
+Q: Deux populations de grenouilles se ressemblent beaucoup et vivent dans le même étang, mais ne se reproduisent jamais entre elles. On considère qu'elles forment :
++ Deux espèces, car elles n'échangent pas de gènes.
+- Une seule espèce, car leur morphologie est semblable.
+- Une seule espèce, car elles vivent dans le même milieu.
+- Deux espèces, car tous leurs gènes sont différents.
+- Aucune des propositions ci-dessus n'est juste
 E: Le critère principal est l'interfécondité : des individus d'une même espèce peuvent se reproduire entre eux et donner des descendants fertiles. La ressemblance ne suffit pas.
-T: Hématies d'un donneur | P: 1.5 | N: S46,S45 | NV: 2 | TY: raisonnement
-Q: Des hématies du groupe A sont transfusées par erreur à une personne du groupe O. Pour cette personne, ces hématies sont :
-+ du non-soi, attaqué par ses anticorps anti-A
-- du non-soi, attaqué par ses anticorps anti-O
-- du soi modifié, détruit par ses lymphocytes T
-- du soi, car toutes les hématies sont identiques
-- du soi, car le groupe O est donneur universel
-E: Une personne O a des anticorps anti-A et anti-B. L'antigène A est étranger pour elle : agglutination, accident grave. Donneur universel veut dire qu'elle peut DONNER, pas tout recevoir.
-T: Cellules mémoires | P: 1 | N: S52 | NV: 1 | TY: cours
-Q: La mémoire immunitaire repose sur :
-+ des lymphocytes B et T à longue durée de vie
-- des plasmocytes à longue durée de vie
-- des macrophages spécialisés
-- des anticorps stockés dans les ganglions
-- des mastocytes couverts d'IgE
-E: Après un premier contact, des LB et des LT mémoires, plus nombreux que les cellules de départ, restent pendant des années. Les plasmocytes, eux, vivent peu de temps.
+T: Chromosome Y et sexe | P: 1.5 | N: S37 | NV: 2 | TY: raisonnement
+Q: Le phénotype est féminin dans le syndrome de Turner (45,X) et masculin dans celui de Klinefelter (47,XXY). Cette comparaison montre que le sexe masculin dépend :
++ De la présence d'un chromosome Y, quel que soit le nombre de X.
+- De la présence d'un seul chromosome X, avec ou sans chromosome Y.
+- De la présence de deux chromosomes X, avec ou sans chromosome Y.
+- Du nombre total de chromosomes, inférieur ou supérieur à 46.
+- Aucune des propositions ci-dessus n'est juste
+E: 45,X : un seul X et pas de Y, phénotype féminin. 47,XXY : deux X et un Y, phénotype masculin. C'est donc le Y qui décide : il porte un gène (SRY) qui fait se former les testicules.
+T: Gène porté par le chromosome Y | P: 1.5 | N: S33 | NV: 2 | TY: raisonnement
+Q: Un gène est situé sur la partie du chromosome Y qui n'existe pas sur X. Un homme qui porte un allèle muté de ce gène le transmet :
++ À tous ses fils et à aucune de ses filles.
+- À toutes ses filles et à aucun de ses fils.
+- À la moitié de ses fils et à la moitié de ses filles.
+- À la moitié de ses fils et à aucune de ses filles.
+- Aucune des propositions ci-dessus n'est juste
+E: Un père donne son Y à tous ses fils et son X à toutes ses filles. Sur un arbre, la maladie passe donc de père en fils à chaque génération, sans jamais toucher les femmes.
 T: Anatoxine | P: 1.5 | N: S55 | NV: 2 | TY: cours
-Q: Le vaccin contre le tétanos contient une anatoxine, c'est-à-dire une toxine qui a perdu :
-+ son pouvoir toxique, mais pas son pouvoir immunogène
-- son pouvoir immunogène, mais pas son pouvoir toxique
-- son pouvoir toxique et son pouvoir immunogène
-- sa structure de protéine, mais pas sa toxicité
-- son antigène, mais pas ses anticorps
-E: L'anatoxine n'est plus dangereuse, mais elle déclenche encore la production d'anticorps antitoxines et de cellules mémoires.
+Q: Le vaccin contre le tétanos contient une anatoxine. Concernant cette anatoxine, laquelle de ces propositions est exacte ?
++ Aucune des propositions ci-dessus n'est juste
+- Elle a gardé son pouvoir toxique, mais perdu son pouvoir immunogène.
+- Elle a perdu son pouvoir toxique et son pouvoir immunogène.
+- Elle est formée d'anticorps dirigés contre la toxine tétanique.
+- Elle est formée de bactéries vivantes, mais affaiblies.
+E: Anatoxine : toxine qui a PERDU son pouvoir toxique, mais GARDÉ son pouvoir immunogène (elle déclenche encore une réponse immunitaire). Cette phrase n'est pas proposée. Elle fait produire des anticorps antitoxines et des cellules mémoires.
 T: Greffe entre jumeaux | P: 1.5 | N: S57,S44 | NV: 2 | TY: raisonnement
-Q: Une greffe de rein entre deux vrais jumeaux est acceptée sans traitement, parce que :
-+ leurs molécules du CMH sont identiques
-- le rein ne porte pas de molécules du CMH
-- leurs groupes sanguins sont toujours O
-- le receveur n'a pas de lymphocytes T
-- le donneur et le receveur ont le même âge
-E: Les vrais jumeaux ont le même génome, donc le même CMH : le greffon est reconnu comme du soi. Dans les autres cas, on cherche le donneur le plus proche et on donne des immunosuppresseurs.
+Q: Une greffe de rein entre deux vrais jumeaux est tolérée sans traitement immunosuppresseur. Pour quelle raison ?
++ Leurs cellules portent des molécules du CMH identiques.
+- Le rein est un organe dépourvu de molécules du CMH.
+- Leurs hématies appartiennent toujours au groupe sanguin O.
+- Le receveur est dépourvu de lymphocytes T cytotoxiques.
+- Aucune des propositions ci-dessus n'est juste
+E: Les vrais jumeaux ont le même génome, donc le même CMH : le greffon est reconnu comme du soi. Dans les autres cas, on cherche le donneur le plus proche et on donne des immunosuppresseurs, des médicaments qui freinent l'immunité.
 T: Groupes et paternité | P: 2 | N: S45 | NV: 3 | TY: raisonnement
-Q: Une femme du groupe A a un enfant du groupe O. L'homme qui NE PEUT PAS être le père est celui du groupe :
-+ AB
-- A
-- B
-- O
-- aucun de ces quatre groupes n'est exclu
-E: L'enfant O a reçu un allèle O de chaque parent. Un homme AB n'a pas d'allèle O. Un homme A ou B peut être hétérozygote AO ou BO.
+Q: Une femme du groupe A a un enfant du groupe O. Quel groupe sanguin permet d'exclure la paternité d'un homme ?
++ Le groupe AB, car il ne possède pas d'allèle O.
+- Le groupe A, car tous ses enfants sont du groupe A.
+- Le groupe B, car tous ses enfants sont du groupe B.
+- Le groupe O, car il ne possède pas d'allèle A.
+- Aucune des propositions ci-dessus n'est juste
+E: L'enfant O a reçu un allèle O de chaque parent. Un homme AB n'a pas d'allèle O : il ne peut pas être le père. Un homme A ou B peut être hétérozygote A//O ou B//O. Un homme O donne toujours l'allèle O : il n'est pas exclu.

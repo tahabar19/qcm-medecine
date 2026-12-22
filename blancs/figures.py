@@ -378,6 +378,15 @@ def f_():
         [("I-1", "I-2", ["II-2", "II-3", "II-4", "II-5"]), ("II-1", "II-2", ["III-1", "III-2"]), ("II-6", "II-5", ["III-3", "III-4", "III-5"])])
 
 
+@figure("arbre-5")   # récessive liée à X : myopathie de Duchenne, la mère II-4 a un frère et un fils atteints
+def f_():
+    return arbre("Arbre généalogique d'une famille touchée par la myopathie de Duchenne", 460, 270, {
+        "I-1": (140, 1, "H", 0), "I-2": (220, 1, "F", 0),
+        "II-1": (70, 2, "F", 0), "II-2": (135, 2, "H", 0), "II-3": (200, 2, "H", 1), "II-4": (275, 2, "F", 0), "II-5": (365, 2, "H", 0),
+        "III-1": (225, 3, "F", 0), "III-2": (285, 3, "H", 0), "III-3": (345, 3, "H", 1), "III-4": (405, 3, "?", 0)},
+        [("I-1", "I-2", ["II-1", "II-2", "II-3", "II-4"]), ("II-5", "II-4", ["III-1", "III-2", "III-3", "III-4"])])
+
+
 def caryotype(titre, extra=None, sexe="XY"):
     g = Fig(480, 262, titre); t = [46, 44, 38, 36, 35, 33, 31, 29, 28, 27, 27, 27, 22, 21, 20, 18, 17, 16, 13, 13, 10, 11]
     pos = [(1, 5), (6, 12), (13, 18), (19, 23)]; y = 8
@@ -397,6 +406,10 @@ def caryotype(titre, extra=None, sexe="XY"):
 
 @figure("caryotype-t21")
 def f_(): return caryotype("Caryotype humain à étudier", extra=21, sexe="XY")
+
+
+@figure("caryotype-t18")
+def f_(): return caryotype("Caryotype humain à étudier", extra=18, sexe="XX")
 
 
 @figure("caryotype-xxy")

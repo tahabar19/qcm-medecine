@@ -5,168 +5,169 @@ T: Chaîne de réactions | P: 2 | N: S18 | NV: 3 | TY: raisonnement
 C: Un champignon fabrique l'arginine en trois étapes. Chaque enzyme est codée par un gène.
 précurseur → (enzyme 1) ornithine → (enzyme 2) citrulline → (enzyme 3) arginine
 Un mutant pousse si on lui fournit de la citrulline ou de l'arginine. Il ne pousse pas avec l'ornithine.
-Q: Chez ce mutant, le gène muté est celui de :
-+ l'enzyme 2
-- l'enzyme 1
-- l'enzyme 3
-- l'enzyme 1 et l'enzyme 3
-- l'arginine
+Q: Chez ce mutant, la mutation a rendu inactive :
++ L'enzyme 2, qui convertit l'ornithine en citrulline.
+- L'enzyme 1, qui convertit le précurseur en ornithine.
+- L'enzyme 3, qui convertit la citrulline en arginine.
+- L'arginine elle-même, qui est codée directement par un gène.
+- Aucune des propositions ci-dessus n'est juste
 E: Il sait passer de la citrulline à l'arginine (enzyme 3 active), mais ne sait pas utiliser l'ornithine : c'est le passage ornithine → citrulline qui est bloqué. Un gène code une protéine, ici une enzyme, pas l'arginine.
 T: Du gène au caractère | P: 1.5 | N: S18 | NV: 2 | TY: raisonnement
-Q: L'albinisme est l'absence de mélanine. La suite logique des causes est :
-+ allèle muté → enzyme inactive → pas de mélanine
-- pas de mélanine → enzyme inactive → allèle muté
-- enzyme inactive → allèle muté → pas de mélanine
-- allèle muté → pas de mélanine → enzyme inactive
-- pas de mélanine → allèle muté → enzyme inactive
-E: Le gène commande la protéine (ici l'enzyme tyrosinase), et la protéine commande le caractère. Une mutation du gène change la protéine, donc le caractère.
+Q: L'albinisme se traduit par une absence de mélanine, un pigment fabriqué par l'enzyme tyrosinase. Quelle est la relation de causalité correcte ?
++ Allèle muté → tyrosinase inactive → absence de mélanine
+- Absence de mélanine → tyrosinase inactive → allèle muté
+- Tyrosinase inactive → allèle muté → absence de mélanine
+- Allèle muté → absence de mélanine → tyrosinase inactive
+- Aucune des propositions ci-dessus n'est juste
+E: Le gène commande la protéine (ici l'enzyme tyrosinase), et la protéine commande le caractère. L'albinisme est monogénique : un seul gène est en cause. Un caractère polygénique, comme la taille, dépend de plusieurs gènes.
 T: À propos de l'ARN messager | P: 1.5 | N: S20 | NV: 2 | TY: piège
-Q: À propos de l'ARN messager :
-+ il est formé d'un brin contenant de l'uracile
-- il est formé de deux brins complémentaires
-- il contient du désoxyribose et de la thymine
-- il est fabriqué par l'ADN polymérase
-- Aucune de ces propositions n'est juste
-E: ARNm : un seul brin, ribose, uracile à la place de la thymine. Il est fabriqué par l'ARN polymérase, dans le noyau.
+Q: À propos de l'ARN messager, laquelle de ces propositions est exacte ?
++ C'est une molécule monocaténaire qui contient de l'uracile.
+- C'est une molécule bicaténaire qui contient de l'uracile.
+- C'est une molécule monocaténaire qui contient de la thymine.
+- C'est une molécule fabriquée par l'ADN polymérase.
+- Aucune des propositions ci-dessus n'est juste
+E: « Monocaténaire » : un seul brin. L'ARNm contient du ribose, et de l'uracile à la place de la thymine. Il est fabriqué par l'ARN polymérase, dans le noyau.
 T: Longueur du gène et de l'ARNm | P: 2 | N: S20 | NV: 3 | TY: raisonnement
-Q: Chez l'Homme, un gène mesure 3 000 paires de bases et l'ARNm qui arrive au cytoplasme n'a que 900 nucléotides. Cette différence vient :
-+ de l'élimination des introns avant la sortie du noyau
-- de la destruction du brin d'ADN non transcrit
-- de la présence de plusieurs codons pour un acide aminé
-- du remplacement de la thymine par l'uracile
-- de l'arrêt de la transcription au premier codon stop
+Q: Un gène humain mesure 3 000 paires de bases, alors que son ARNm cytoplasmique ne compte que 900 nucléotides. Quelle est l'explication la plus probable ?
++ Les introns sont éliminés avant la sortie de l'ARNm du noyau.
+- Le brin d'ADN non transcrit est détruit pendant la transcription.
+- Plusieurs codons différents désignent le même acide aminé.
+- La transcription s'arrête dès le premier codon stop du gène.
+- Aucune des propositions ci-dessus n'est juste
 E: Chez les eucaryotes, l'ARN produit par la transcription contient des introns (non codants) et des exons. Les introns sont retirés dans le noyau : l'ARNm mature est plus court que le gène.
 X: Exercice 1 (Q5 à Q8) | Une partie du code génétique est donnée ici.
 | AUG | GUU | CCU | GAA | GAG | UUC | AAG | UAA |
 | Met | Val | Pro | Glu | Glu | Phe | Lys | stop |
 On étudie un gène dont le brin transcrit commence ainsi : 3'-TAC CAA CTT AAG ATT-5'
 T: Traduire une séquence | P: 2 | N: S22,S21 | NV: 3 | TY: application
-Q: La suite d'acides aminés codée par ce fragment est :
+Q: La séquence d'acides aminés codée par ce fragment est :
 + Met – Val – Glu – Phe
 - Met – Val – Glu – Lys
 - Met – Val – Pro – Phe
 - Met – Glu – Val – Phe
-- Val – Glu – Phe – Lys
+- Aucune des propositions ci-dessus n'est juste
 E: ARNm : 5'-AUG GUU GAA UUC UAA-3', soit Met – Val – Glu – Phe – stop. Le codon UAA arrête la traduction et ne code aucun acide aminé.
 T: Mutation silencieuse | P: 1.5 | N: S19,S21 | NV: 2 | TY: application
-Q: Le triplet CTT du brin transcrit devient CTC. La protéine est alors :
-+ inchangée, car GAG code aussi Glu
-- plus courte, car GAG est un codon stop
-- modifiée : Glu est remplacé par Lys
-- modifiée à partir de ce point jusqu'à la fin
-- absente, car le codon initiateur a disparu
-E: CTC donne le codon GAG, qui code aussi l'acide glutamique. C'est une substitution silencieuse, possible parce que le code génétique est redondant.
+Q: Une mutation ponctuelle transforme le triplet CTT du brin transcrit en CTC. Quelle est sa conséquence sur la protéine ?
++ Elle est inchangée, car GAG désigne aussi l'acide glutamique.
+- Elle est plus courte, car GAG est un codon stop.
+- Elle est modifiée, car l'acide glutamique est remplacé par la lysine.
+- Elle est très modifiée, car le cadre de lecture est décalé.
+- Aucune des propositions ci-dessus n'est juste
+E: « Ponctuelle » : un seul nucléotide change. CTC donne le codon GAG, qui code aussi l'acide glutamique. C'est une substitution silencieuse, possible parce que le code génétique est redondant.
 T: Délétion d'une base | P: 2 | N: S19 | NV: 3 | TY: raisonnement
-Q: Le premier nucléotide du triplet CAA est perdu. Dans la protéine :
-+ tous les acides aminés après Met peuvent changer
-- seul le deuxième acide aminé peut changer
-- seul le premier acide aminé peut changer
-- il manque un acide aminé, les autres sont inchangés
-- aucun acide aminé ne change, le code est redondant
-E: La lecture se fait trois par trois : la perte d'une base décale tous les codons suivants. La perte de 3 bases de suite, elle, enlèverait un seul acide aminé sans décaler la lecture.
+Q: La délétion du premier nucléotide du triplet CAA entraîne :
++ Un décalage du cadre de lecture après le premier acide aminé.
+- Le remplacement du deuxième acide aminé, sans autre changement.
+- La perte du deuxième acide aminé, sans autre changement.
+- Une protéine inchangée, grâce à la redondance du code génétique.
+- Aucune des propositions ci-dessus n'est juste
+E: La lecture se fait trois par trois : la perte d'une base décale tous les codons suivants, donc tous les acides aminés après Met peuvent changer. On dit aussi « frameshift ». La perte de 3 bases de suite, elle, enlèverait un seul acide aminé sans décaler la lecture.
 T: Anticodon | P: 1.5 | N: S22 | NV: 2 | TY: application
 Q: L'anticodon de l'ARNt qui apporte la valine (codon 5'-GUU-3') est :
-+ 3'-CAA-5'
-- 3'-GUU-5'
++ Aucune des propositions ci-dessus n'est juste
 - 5'-CAA-3'
+- 3'-GUU-5'
 - 3'-CTT-5'
 - 5'-GUU-3'
-E: L'anticodon est complémentaire et antiparallèle au codon : G–C, U–A, U–A, donc 3'-CAA-5'. Il est fait d'ARN, donc sans T.
+E: L'anticodon est complémentaire et antiparallèle au codon : 3'-CAA-5', et il n'est pas proposé. 5'-CAA-3' a les bonnes bases, mais la mauvaise orientation. CTT est impossible : il n'y a pas de T dans un ARN.
 X: fin
 T: Code redondant | P: 1 | N: S21 | NV: 1 | TY: cours
-Q: On dit que le code génétique est redondant parce que :
-+ plusieurs codons codent le même acide aminé
-- un codon code plusieurs acides aminés
-- il est le même chez presque tous les êtres vivants
-- chaque codon est lu plusieurs fois de suite
-- il contient trois codons stop différents
+Q: Le code génétique est dit redondant (ou dégénéré) parce que :
++ Plusieurs codons peuvent désigner le même acide aminé.
+- Un même codon peut désigner plusieurs acides aminés.
+- Il est commun à presque tous les êtres vivants.
+- Il comporte trois codons stop, sans acide aminé correspondant.
+- Aucune des propositions ci-dessus n'est juste
 E: 61 codons pour 20 acides aminés. « Universel » veut dire qu'il est le même chez presque tous les êtres vivants. « Non ambigu » : un codon ne désigne qu'un acide aminé.
 T: Élongation | P: 1.5 | N: S22 | NV: 2 | TY: cours
-Q: Pendant l'élongation de la protéine, à chaque étape, le ribosome :
-+ avance d'un codon vers l'extrémité 3' de l'ARNm
-- avance d'un nucléotide vers l'extrémité 3' de l'ARNm
-- avance d'un codon vers l'extrémité 5' de l'ARNm
-- reste fixe pendant que l'ADN défile devant lui
-- se sépare en deux sous-unités après chaque codon
-E: Le ribosome lit l'ARNm de 5' vers 3', codon par codon (3 nucléotides). Une liaison peptidique se forme à chaque étape. Les sous-unités ne se séparent qu'au codon stop.
+Q: Au cours de l'élongation de la chaîne protéique, à chaque étape, le ribosome :
++ Avance d'un codon sur l'ARNm, dans le sens 5' → 3'.
+- Avance d'un nucléotide sur l'ARNm, dans le sens 5' → 3'.
+- Avance d'un codon sur l'ARNm, dans le sens 3' → 5'.
+- Se sépare en deux sous-unités, puis se reforme sur l'ARNm.
+- Aucune des propositions ci-dessus n'est juste
+E: La traduction a trois étapes : initiation, élongation, terminaison. Pendant l'élongation, le ribosome lit l'ARNm de 5' vers 3', codon par codon, et une liaison peptidique se forme à chaque étape. Les sous-unités ne se séparent qu'à la terminaison, au codon stop.
 T: À propos de la traduction | P: 2 | N: S22 | NV: 3 | TY: piège
-Q: À propos de la traduction :
-+ Aucune de ces propositions n'est juste
-- elle commence au premier nucléotide de l'ARNm
-- le codon stop est reconnu par un ARNt sans acide aminé
-- un ARNm est lu par un seul ribosome à la fois
-- la méthionine est portée par le codon UAA
+Q: À propos de la traduction, laquelle de ces propositions est exacte ?
++ Aucune des propositions ci-dessus n'est juste
+- Elle commence au premier nucléotide de l'ARNm.
+- Le codon stop est reconnu par un ARNt sans acide aminé.
+- Un ARNm est lu par un seul ribosome à la fois.
+- La méthionine initiale est désignée par le codon UAA.
 E: Elle commence au codon AUG (méthionine), qui n'est pas le premier nucléotide. Aucun ARNt ne reconnaît un codon stop : c'est un facteur de terminaison. Plusieurs ribosomes lisent le même ARNm (polysome).
-T: Protéine tronquée | P: 1.5 | N: S19 | NV: 2 | TY: raisonnement
-Q: Une protéine normale a 300 acides aminés. Chez un malade, elle n'en a que 120, identiques aux 120 premiers. La cause la plus simple est :
-+ une substitution qui crée un codon stop
-- une substitution silencieuse au codon 121
-- la perte de trois nucléotides au codon 121
-- une substitution qui change un seul acide aminé
-- la perte du codon AUG de départ
-E: Mutation non-sens : le codon 121 devient UAA, UAG ou UGA, la traduction s'arrête trop tôt. Trois nucléotides perdus donneraient 299 acides aminés.
+T: Chaîne β tronquée | P: 2 | N: S36,S19 | NV: 3 | TY: raisonnement
+Q: La chaîne β de l'hémoglobine normale compte 146 acides aminés. Chez un patient atteint de β-thalassémie, elle n'en compte que 38, identiques aux 38 premiers. Quelle est l'explication la plus probable ?
++ Une substitution a créé un codon stop prématuré au codon 39.
+- Une substitution silencieuse a modifié le codon 39 de l'ARNm.
+- La délétion de trois nucléotides a supprimé le codon 39.
+- Une substitution faux-sens a changé l'acide aminé 39.
+- Aucune des propositions ci-dessus n'est juste
+E: Mutation non-sens : le codon 39 devient un codon stop, la traduction s'arrête trop tôt et la chaîne β est inutilisable. La β-thalassémie est justement un manque de chaînes β de l'hémoglobine. Trois nucléotides perdus donneraient 145 acides aminés.
+V: 146-1 = 145
+T: Structure de l'hémoglobine | P: 1.5 | N: S36 | NV: 2 | TY: cours
+Q: Concernant l'hémoglobine adulte normale (HbA), laquelle de ces propositions est exacte ?
++ Elle associe deux chaînes α et deux chaînes β, avec quatre hèmes.
+- Elle associe quatre chaînes β identiques, avec un seul hème.
+- Elle associe une chaîne α et une chaîne β, codées par un seul gène.
+- Elle associe deux chaînes α et deux chaînes β, sans aucun hème.
+- Aucune des propositions ci-dessus n'est juste
+E: L'hème contient le fer qui fixe le dioxygène ; chaque chaîne (globine) porte un hème. Les gènes des chaînes α sont sur le chromosome 16, celui de la chaîne β sur le chromosome 11 : ce sont donc deux gènes différents. Aucun n'est sur X.
 T: Galle du collet | P: 1.5 | N: S23 | NV: 2 | TY: cours
-Q: Dans la galle du collet, les cellules de la plante se multiplient sans arrêt parce que :
-+ l'ADN-T d'un plasmide bactérien s'est intégré à leur génome
-- des bactéries entières se divisent à l'intérieur de leur noyau
-- une toxine bactérienne a détruit leur paroi cellulaire
-- leurs mitochondries ont fusionné avec les bactéries
-- leurs chromosomes homologues ne se séparent plus
-E: Agrobacterium tumefaciens transfère un fragment de son plasmide Ti (l'ADN-T) dans l'ADN des cellules végétales. Les gènes portés par l'ADN-T provoquent la multiplication. La tumeur persiste même sans la bactérie.
+Q: Dans la galle du collet, les cellules de la plante prolifèrent de façon anarchique à la suite :
++ De l'intégration de l'ADN-T bactérien dans leur génome.
+- De la multiplication de bactéries à l'intérieur de leur noyau.
+- De la destruction de leur paroi par une toxine bactérienne.
+- D'une mutation provoquée par la chaleur du sol.
+- Aucune des propositions ci-dessus n'est juste
+E: Agrobacterium tumefaciens transfère un fragment de son plasmide Ti (l'ADN-T) dans l'ADN des cellules végétales. Les gènes de l'ADN-T provoquent la multiplication et la fabrication d'opines, des molécules dont la bactérie se nourrit. La tumeur persiste même sans la bactérie.
 T: Créer une plante transgénique | P: 2 | N: S23 | NV: 3 | TY: raisonnement
-Q: Pour faire entrer un gène de résistance dans une plante grâce à Agrobacterium, on remplace dans le plasmide Ti :
-+ les gènes de la tumeur par le gène de résistance
-- le gène de résistance par les gènes de la tumeur
-- l'origine de réplication par le gène de résistance
-- tout le plasmide par un chromosome de la plante
-- les gènes du transfert par le gène de résistance
+Q: Pour introduire un gène de résistance dans une plante au moyen d'Agrobacterium, on remplace dans le plasmide Ti :
++ Les gènes de la tumeur par le gène de résistance.
+- Les gènes du transfert par le gène de résistance.
+- L'origine de réplication par le gène de résistance.
+- Le plasmide entier par un chromosome de la plante.
+- Aucune des propositions ci-dessus n'est juste
 E: On garde la capacité de transfert et l'origine de réplication, on enlève les gènes qui provoquent la tumeur et on met le gène d'intérêt à leur place, dans l'ADN-T.
-T: Étapes du transfert d'un gène | P: 1.5 | N: S24 | NV: 2 | TY: cours
-Q: Remets dans l'ordre : a) insertion du gène dans un plasmide ; b) isolement du gène ; c) sélection et culture des bactéries transformées ; d) entrée du plasmide dans les bactéries ; e) récolte de la protéine.
-+ b – a – d – c – e
-- a – b – d – c – e
-- b – d – a – c – e
-- b – a – c – d – e
-- d – b – a – e – c
-E: On isole le gène, on l'insère dans le vecteur, on introduit le vecteur dans les bactéries, on sélectionne et on cultive celles qui l'ont reçu, puis on extrait la protéine.
 F: plasmide
 T: Sélection des bactéries | P: 2 | N: S24 | NV: 3 | TY: document
-Q: On insère le gène d'intérêt au site de coupure indiqué. Les bactéries qui ont reçu ce plasmide modifié :
-+ résistent à l'ampicilline, pas à la tétracycline
-- résistent à la tétracycline, pas à l'ampicilline
-- résistent aux deux antibiotiques
-- ne résistent à aucun des deux antibiotiques
-- ne peuvent plus répliquer le plasmide
-E: Le site est dans le gène de résistance à la tétracycline : l'insertion le coupe en deux et l'inactive. Le gène de résistance à l'ampicilline reste intact. C'est ce qui permet de repérer les bonnes bactéries.
+Q: On insère un gène d'intérêt au niveau du site de coupure indiqué. Les bactéries qui ont reçu ce plasmide recombinant sont :
++ Résistantes à l'ampicilline et sensibles à la tétracycline
+- Sensibles à l'ampicilline et résistantes à la tétracycline
+- Résistantes à l'ampicilline et à la tétracycline
+- Sensibles à l'ampicilline et à la tétracycline
+- Aucune des propositions ci-dessus n'est juste
+E: Plasmide recombinant : il contient un ADN étranger. Le site est dans le gène de résistance à la tétracycline : l'insertion le coupe en deux et l'inactive. Le gène de résistance à l'ampicilline reste intact. C'est ce qui permet de repérer les bonnes bactéries.
 T: Même enzyme de restriction | P: 1.5 | N: S24 | NV: 2 | TY: raisonnement
-Q: On coupe le plasmide et l'ADN humain avec la même enzyme de restriction pour :
-+ obtenir des extrémités complémentaires
-- détruire les gènes de la bactérie
-- transformer l'ADN humain en ARN
-- souder les deux molécules sans ligase
-- rendre les deux molécules identiques
-E: La même enzyme coupe à la même séquence : les bouts collants du gène et du plasmide s'apparient. La ligase les soude ensuite.
+Q: Pourquoi coupe-t-on le plasmide et l'ADN humain avec la même enzyme de restriction ?
++ Pour obtenir des extrémités complémentaires, qui peuvent s'apparier.
+- Pour détruire les gènes de résistance aux antibiotiques du plasmide.
+- Pour transformer l'ADN humain en ARN messager.
+- Pour souder les deux molécules sans utiliser de ligase.
+- Aucune des propositions ci-dessus n'est juste
+E: Une fois coupé, le plasmide n'est plus un anneau : il est linéaire. La même enzyme coupe à la même séquence : les extrémités (bouts collants) du gène et du plasmide s'apparient. La ligase les soude ensuite.
 T: Transcriptase inverse | P: 2 | N: S24,S25 | NV: 3 | TY: raisonnement
-Q: Pour isoler le gène de l'insuline, on part souvent de l'ARNm des cellules du pancréas. L'enzyme qui permet d'obtenir un ADN à partir de cet ARNm est :
-+ la transcriptase inverse
-- l'ARN polymérase
-- l'ADN ligase
-- l'enzyme de restriction
-- l'hélicase
-E: Elle vient de rétrovirus. Les cellules du pancréas sont riches en ARNm de l'insuline, et l'ADNc obtenu n'a pas d'introns : une bactérie peut le traduire directement.
+Q: Pour isoler le gène de l'insuline, on part de l'ARNm extrait des cellules β du pancréas. Quelle enzyme permet d'obtenir un ADN complémentaire (ADNc) ?
++ La transcriptase inverse, provenant de rétrovirus.
+- L'ARN polymérase, provenant de cellules pancréatiques.
+- L'ADN ligase, provenant de bactéries.
+- L'enzyme de restriction, provenant de bactéries.
+- Aucune des propositions ci-dessus n'est juste
+E: La transcriptase inverse copie un ARN en ADN. Les cellules β du pancréas sont riches en ARNm de l'insuline, et l'ADNc obtenu n'a pas d'introns : une bactérie peut l'exprimer directement.
 T: Maïs Bt | P: 1.5 | N: S25 | NV: 2 | TY: cours
-Q: Le maïs Bt résiste aux chenilles parce que ses cellules :
-+ fabriquent une protéine toxique pour ces insectes
-- fabriquent des anticorps contre ces insectes
-- contiennent des bactéries vivantes qui les mangent
-- ont perdu le gène qui attire ces insectes
-- ont une paroi trop épaisse pour être mangées
+Q: Le maïs Bt résiste aux larves de certains insectes ravageurs parce que ses cellules :
++ Fabriquent une protéine bactérienne toxique pour ces larves.
+- Fabriquent des anticorps dirigés contre ces larves.
+- Hébergent des bactéries vivantes qui parasitent ces larves.
+- Ont perdu par mutation le gène qui attire ces larves.
+- Aucune des propositions ci-dessus n'est juste
 E: On a introduit dans le maïs un gène de Bacillus thuringiensis qui code une protéine toxique pour les larves de certains insectes. La plante la produit elle-même.
-T: À propos du génie génétique | P: 2 | N: S24,S25,S21 | NV: 3 | TY: piège
-Q: Une bactérie peut fabriquer une protéine humaine à partir d'un gène humain parce que :
-+ le code génétique est le même chez les deux
-- les deux ont les mêmes chromosomes
-- la bactérie possède aussi un noyau
-- la bactérie remplace le gène par le sien
-- le gène humain contient déjà la protéine
-E: Le code génétique est universel : un codon désigne le même acide aminé chez la bactérie et chez l'Homme. Les bactéries n'ont pas de noyau, et un gène est de l'ADN, pas une protéine.
+T: Fabriquer une protéine humaine | P: 2 | N: S24,S25,S21 | NV: 3 | TY: piège
+Q: Une bactérie transformée peut fabriquer une protéine humaine à partir d'un gène humain. Cette possibilité repose sur :
++ L'universalité du code génétique, commun aux deux espèces.
+- La redondance du code génétique, propre aux bactéries.
+- La présence d'un noyau dans la cellule bactérienne.
+- L'identité des chromosomes de la bactérie et de ceux de l'Homme.
+- Aucune des propositions ci-dessus n'est juste
+E: Le code génétique est universel : un codon désigne le même acide aminé chez la bactérie et chez l'Homme. Les bactéries n'ont pas de noyau, et leur chromosome est différent des nôtres.

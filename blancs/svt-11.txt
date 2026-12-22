@@ -8,21 +8,21 @@ X: Exercice 1 (Q1 et Q2) | Des lymphocytes T8 sont prélevés chez une souris de
 | cellules A infectées par le virus Y | intactes |
 | cellules B infectées par X | intactes |
 T: Double reconnaissance | P: 2 | N: S50,S46 | NV: 3 | TY: document
-Q: Ces lymphocytes ne détruisent une cellule que si elle présente :
-+ un peptide du virus X sur le CMH de la lignée A
-- un peptide du virus X sur n'importe quel CMH
-- n'importe quel peptide viral sur le CMH de la lignée A
-- le CMH de la lignée B, sans peptide viral
-- des anticorps anti-X fixés sur sa membrane
+Q: D'après ces résultats, ces lymphocytes détruisent uniquement les cellules qui présentent :
++ Un peptide du virus X, associé au CMH de la lignée A.
+- Un peptide du virus X, associé à n'importe quel CMH.
+- N'importe quel peptide viral, associé au CMH de la lignée A.
+- Le CMH de la lignée B, avec ou sans peptide viral.
+- Aucune des propositions ci-dessus n'est juste
 E: Lignes 1 et 3 : le peptide doit être celui de X. Lignes 1 et 4 : le CMH doit être celui de la souris A. Le LT cytotoxique reconnaît à la fois le peptide et le CMH du soi.
 T: Mode d'action des LTc | P: 1.5 | N: S50 | NV: 2 | TY: cours
-Q: Pour détruire sa cible, le lymphocyte T cytotoxique :
-+ libère de la perforine et des granzymes
-- libère des anticorps et du complément
-- entoure la cellule puis la digère
-- lui injecte le virus qu'il transporte
-- libère de l'histamine autour d'elle
-E: La perforine crée des pores dans la membrane, les granzymes entrent et provoquent la mort de la cellule. Entourer et digérer, c'est la phagocytose.
+Q: Par quel mécanisme un lymphocyte T cytotoxique détruit-il sa cellule cible ?
++ Il libère à son contact de la perforine et des granzymes.
+- Il libère à son contact des immunoglobulines et du complément.
+- Il l'ingère, puis la digère grâce à ses lysosomes.
+- Il libère de l'histamine, qui perfore sa membrane.
+- Aucune des propositions ci-dessus n'est juste
+E: La perforine crée des pores dans la membrane, les granzymes entrent et provoquent la mort de la cellule : c'est la cytotoxicité (toxicité cellulaire). Ingérer et digérer, c'est la phagocytose.
 X: fin
 T: Coopération entre cellules | P: 2 | N: S51 | NV: 3 | TY: document
 C: On cultive des cellules immunitaires de souris avec un antigène et on compte les plasmocytes qui produisent les anticorps.
@@ -31,130 +31,130 @@ C: On cultive des cellules immunitaires de souris avec un antigène et on compte
 | lymphocytes T4 | 0 |
 | lymphocytes B + T4 | 60 |
 | lymphocytes B + T4 + macrophages | 1 200 |
-Q: Ces résultats montrent que la production d'anticorps demande :
-+ une coopération entre les trois types de cellules
-- la présence de macrophages seuls
-- la transformation des T4 en plasmocytes
-- la destruction des macrophages par les T4
-- des lymphocytes B sans aucune autre cellule
-E: Les macrophages présentent l'antigène aux T4, qui sécrètent des interleukines ; celles-ci font multiplier et différencier les B en plasmocytes. Les T4 seuls ne donnent aucun plasmocyte.
+Q: Ces résultats montrent qu'une production importante d'anticorps nécessite :
++ Une coopération entre les trois types de cellules.
+- La transformation des lymphocytes T4 en plasmocytes.
+- La présence de lymphocytes B, sans aucune autre cellule.
+- La destruction des macrophages par les lymphocytes T4.
+- Aucune des propositions ci-dessus n'est juste
+E: Les macrophages présentent l'antigène aux T4, qui sécrètent des cytokines (les interleukines) ; celles-ci font multiplier et différencier les B en plasmocytes. Les T4 seuls ne donnent aucun plasmocyte.
 T: Interleukine 2 | P: 1.5 | N: S51 | NV: 2 | TY: cours
-Q: L'interleukine 2 sécrétée par les lymphocytes T4 activés :
-+ stimule la multiplication des lymphocytes sélectionnés
-- détruit directement les cellules infectées
-- se fixe sur l'antigène et le neutralise
-- transforme les lymphocytes T en lymphocytes B
-- bloque la maturation des lymphocytes dans le thymus
-E: Elle agit sur les lymphocytes B, T8 et T4 qui ont déjà reconnu l'antigène (et portent son récepteur). C'est le message de la phase d'amplification.
+Q: Concernant l'interleukine 2 sécrétée par les lymphocytes T4 activés, laquelle de ces propositions est exacte ?
++ Aucune des propositions ci-dessus n'est juste
+- Elle détruit directement les cellules infectées par un virus.
+- Elle se fixe sur l'antigène circulant et le neutralise.
+- Elle transforme les lymphocytes T8 en lymphocytes B.
+- Elle bloque la multiplication des lymphocytes sélectionnés.
+E: Son vrai rôle n'est pas proposé : elle STIMULE la multiplication des lymphocytes B, T8 et T4 qui ont déjà reconnu l'antigène. C'est une cytokine, un message entre cellules : le message de la phase d'amplification. Les LT4 activés qui la sécrètent s'appellent LTh (« helpers », auxiliaires).
 X: Exercice 2 (Q5 et Q6) | On injecte un antigène X à une souris au jour 0, puis une seconde fois au 28e jour. On mesure la quantité d'anticorps anti-X dans son sang.
 F: reponses-1-2
 T: Réponse secondaire | P: 1.5 | N: S52 | NV: 2 | TY: document
-Q: Par rapport à la première, la réponse à la deuxième injection est :
-+ plus rapide, plus forte et plus durable
-- plus rapide, plus faible et plus courte
-- plus lente, plus forte et plus durable
-- aussi rapide, mais plus forte
-- identique, car l'antigène est le même
+Q: Comparée à la réponse primaire, la réponse secondaire contre l'antigène X est :
++ Plus rapide, plus intense et plus durable
+- Plus rapide, moins intense et moins durable
+- Plus lente, plus intense et plus durable
+- Aussi rapide, plus intense et moins durable
+- Aucune des propositions ci-dessus n'est juste
 E: Des lymphocytes mémoires spécifiques de X, formés après la 1re injection, sont plus nombreux et réagissent tout de suite. C'est le principe des rappels de vaccin.
 T: Spécificité de la mémoire | P: 2 | N: S52 | NV: 3 | TY: raisonnement
-Q: On refait l'expérience, mais au 28e jour on injecte un autre antigène, Y, au lieu de X. La réponse contre Y ressemble :
-+ à la réponse du 1er au 28e jour contre X
-- à la réponse contre X après le 28e jour
-- à une absence totale de réponse
-- à une réponse deux fois plus forte que celle contre X
-- à une réponse naturelle sans anticorps
+Q: On refait l'expérience, mais au 28e jour on injecte un antigène différent, Y, à la place de X. La réponse contre Y est :
++ Primaire, semblable à la première réponse contre X.
+- Secondaire, semblable à la seconde réponse contre X.
+- Secondaire, mais plus faible que la première réponse contre X.
+- Innée, sans aucune production d'anticorps contre Y.
+- Aucune des propositions ci-dessus n'est juste
 E: La mémoire est spécifique : l'organisme n'a jamais rencontré Y. Il fait donc une réponse primaire, lente et faible.
 X: fin
 T: Mécanisme de l'allergie | P: 1.5 | N: S53 | NV: 2 | TY: cours
-Q: Au premier contact avec l'allergène, une personne allergique :
-+ produit des IgE qui se fixent sur ses mastocytes
-- libère aussitôt de grandes quantités d'histamine
-- produit des IgG qui détruisent ses mastocytes
-- perd ses lymphocytes T4 spécifiques
-- ne produit aucun anticorps contre l'allergène
+Q: Lors du premier contact avec l'allergène, l'organisme d'une personne allergique :
++ Produit des IgE, qui se fixent sur les mastocytes.
+- Produit des IgG, qui détruisent les mastocytes.
+- Libère aussitôt de grandes quantités d'histamine.
+- Élimine ses lymphocytes T4 spécifiques de l'allergène.
+- Aucune des propositions ci-dessus n'est juste
 E: Premier contact : sensibilisation, sans symptômes. Au contact suivant, l'allergène relie les IgE à la surface des mastocytes, qui libèrent l'histamine : les symptômes apparaissent en quelques minutes.
 T: Histamine | P: 1 | N: S53 | NV: 1 | TY: cours
-Q: Au second contact avec l'allergène, les symptômes immédiats sont dus surtout à :
-+ l'histamine des mastocytes
-- la perforine des lymphocytes T8
-- la toxine de l'allergène
-- la destruction des hématies
-- l'insuline du pancréas
+Q: Lors du second contact avec l'allergène, les symptômes immédiats de l'allergie sont provoqués principalement par :
++ L'histamine, libérée par les mastocytes.
+- La perforine, libérée par les lymphocytes T8.
+- Les IgG, libérées par les plasmocytes.
+- L'insuline, libérée par le pancréas.
+- Aucune des propositions ci-dessus n'est juste
 E: L'histamine dilate les vaisseaux, augmente leur perméabilité et contracte les bronches. Les médicaments antihistaminiques bloquent cette action.
 T: À propos de l'allergie | P: 2 | N: S53 | NV: 3 | TY: piège
-Q: À propos de l'allergie immédiate :
-+ elle fait intervenir l'immunité spécifique
-- elle est due à un manque de lymphocytes B
-- elle apparaît dès le tout premier contact
-- elle met en jeu des anticorps de classe IgM
-- Aucune de ces propositions n'est juste
+Q: À propos de l'allergie (hypersensibilité immédiate), laquelle de ces propositions est exacte ?
++ Elle met en jeu une réponse spécifique de l'allergène.
+- Elle se manifeste dès le tout premier contact avec l'allergène.
+- Elle est due à un déficit en lymphocytes B.
+- Elle met en jeu des immunoglobulines de classe IgM.
+- Aucune des propositions ci-dessus n'est juste
 E: La production d'IgE dirigées contre un allergène précis demande des lymphocytes B et T4 : c'est une réponse spécifique excessive, pas un manque. Il faut un premier contact pour être sensibilisé.
 T: Structure du VIH | P: 1 | N: S54 | NV: 1 | TY: cours
-Q: Le VIH est un rétrovirus. Il contient :
-+ de l'ARN et une transcriptase inverse
-- de l'ADN et une transcriptase inverse
-- de l'ARN et des ribosomes
-- de l'ADN et une ARN polymérase
-- de l'ARN, de l'ADN et un noyau
-E: Deux molécules d'ARN, la transcriptase inverse, l'intégrase et une protéase, dans une capside entourée d'une enveloppe qui porte les protéines gp120 et gp41.
+Q: Le VIH est un rétrovirus. Cela signifie qu'il possède :
++ Un génome à ARN et une transcriptase inverse
+- Un génome à ADN et une transcriptase inverse
+- Un génome à ARN et ses propres ribosomes
+- Un génome à ADN et une ARN polymérase
+- Aucune des propositions ci-dessus n'est juste
+E: Deux molécules d'ARN, la transcriptase inverse, l'intégrase et une protéase, dans une capside entourée d'une enveloppe qui porte les protéines gp120 et gp41. La transcriptase inverse copie l'ARN en ADN.
 T: Cycle du VIH | P: 2 | N: S54 | NV: 3 | TY: cours
-Q: Après la fixation du VIH sur un lymphocyte T4, les étapes se succèdent dans l'ordre : a) intégration de l'ADN viral ; b) transcription inverse ; c) bourgeonnement ; d) synthèse des protéines virales.
+Q: On considère quatre étapes du cycle du VIH dans un lymphocyte T4 : a) intégration de l'ADN viral ; b) transcription inverse ; c) bourgeonnement ; d) synthèse des protéines virales. Leur succession correcte est :
 + b – a – d – c
 - a – b – d – c
 - b – d – a – c
 - d – b – a – c
-- b – a – c – d
+- Aucune des propositions ci-dessus n'est juste
 E: L'ARN viral est copié en ADN (b), qui s'intègre au génome de la cellule (a). La cellule fabrique ensuite l'ARN et les protéines du virus (d), et de nouveaux virus sortent par bourgeonnement (c).
 X: Exercice 3 (Q12 à Q14) | Ce graphique montre l'évolution de trois paramètres dans le sang d'une personne contaminée par le VIH et non traitée.
 F: vih-evolution
 T: Identifier les courbes | P: 1.5 | N: S54 | NV: 2 | TY: document
-Q: Les courbes a, b et c représentent dans l'ordre :
+Q: Les courbes a, b et c représentent respectivement :
 + lymphocytes T4, charge virale, anticorps anti-VIH
 - charge virale, lymphocytes T4, anticorps anti-VIH
 - anticorps anti-VIH, charge virale, lymphocytes T4
 - lymphocytes T4, anticorps anti-VIH, charge virale
-- charge virale, anticorps anti-VIH, lymphocytes T4
+- Aucune des propositions ci-dessus n'est juste
 E: a baisse lentement jusqu'à presque disparaître : T4. b a un pic au début puis remonte à la fin : le virus. c apparaît après quelques semaines et reste élevée longtemps : les anticorps.
 T: Phase III | P: 1.5 | N: S54 | NV: 2 | TY: document
-Q: Pendant la phase III, les maladies opportunistes apparaissent parce que :
-+ les lymphocytes T4 sont devenus trop peu nombreux
-- les anticorps anti-VIH détruisent les cellules du soi
-- le virus se transforme en bactérie dangereuse
-- la charge virale est redevenue très faible
-- les lymphocytes B sont trop nombreux dans le sang
+Q: Quelle est la cause des maladies opportunistes qui apparaissent pendant la phase III ?
++ Le nombre de lymphocytes T4 est devenu très faible.
+- Le nombre de lymphocytes B est devenu trop élevé.
+- La charge virale est redevenue presque indétectable.
+- Les anticorps anti-VIH détruisent les cellules du soi.
+- Aucune des propositions ci-dessus n'est juste
 E: Sans T4, les réponses à médiation humorale et cellulaire ne sont plus stimulées : des microbes d'habitude inoffensifs provoquent des maladies. C'est le stade SIDA.
 T: Séropositivité | P: 1.5 | N: S54 | NV: 2 | TY: raisonnement
-Q: Une personne contaminée depuis une semaine fait un test qui recherche les anticorps anti-VIH. Le test est négatif. Cela montre que :
-+ les anticorps ne sont pas encore détectables
-- la personne n'a pas été contaminée
-- la personne est déjà guérie
-- la personne est au stade SIDA
-- le virus a détruit tous ses anticorps
+Q: Une personne contaminée depuis une semaine réalise un test qui recherche les anticorps anti-VIH. Le résultat est négatif. Comment l'interpréter ?
++ Les anticorps ne sont pas encore détectables dans le sang.
+- La personne n'a jamais été contaminée par le virus.
+- L'organisme a déjà éliminé tous les virus présents.
+- La personne a déjà atteint le stade SIDA.
+- Aucune des propositions ci-dessus n'est juste
 E: Sur le graphique, les anticorps n'apparaissent qu'après quelques semaines. Pendant cette fenêtre, la personne est contaminée et contagieuse alors que le test d'anticorps est négatif.
 X: fin
 T: Contenu d'un vaccin | P: 1 | N: S55 | NV: 1 | TY: cours
-Q: Un vaccin contient :
-+ un antigène rendu inoffensif
-- des anticorps d'un animal immunisé
-- des lymphocytes T d'une personne guérie
-- un antibiotique à faible dose
-- le microbe actif à forte dose
-E: Microbe tué ou atténué, toxine inactivée (anatoxine) ou fragment d'antigène : il a perdu son pouvoir de rendre malade mais garde son pouvoir de déclencher la réponse immunitaire.
+Q: Concernant le contenu d'un vaccin, laquelle de ces propositions est exacte ?
++ Aucune des propositions ci-dessus n'est juste
+- Il contient des anticorps prélevés chez un animal immunisé.
+- Il contient des lymphocytes prélevés chez une personne guérie.
+- Il contient l'agent pathogène actif, à très forte dose.
+- Il contient un antibiotique, à très faible dose.
+E: Un vaccin contient un ANTIGÈNE RENDU INOFFENSIF : microbe tué ou atténué, toxine inactivée (anatoxine) ou fragment d'antigène. Il ne rend plus malade, mais il déclenche encore la réponse immunitaire. Les anticorps d'un animal immunisé, c'est un sérum.
 T: Intérêt des rappels | P: 1.5 | N: S55,S52 | NV: 2 | TY: raisonnement
-Q: Un rappel de vaccin sert surtout à :
-+ augmenter le nombre de lymphocytes mémoires
-- remplacer les anticorps perdus par ceux d'un sérum
-- supprimer les cellules mémoires devenues trop vieilles
-- déclencher une nouvelle réponse primaire
-- apprendre à l'organisme à reconnaître un autre microbe
+Q: Quel est l'intérêt immunologique d'un rappel de vaccination ?
++ Il augmente le nombre de lymphocytes mémoires spécifiques.
+- Il remplace les anticorps perdus par ceux d'un sérum.
+- Il déclenche une nouvelle réponse primaire, lente et faible.
+- Il prépare l'organisme à reconnaître un autre agent pathogène.
+- Aucune des propositions ci-dessus n'est juste
 E: Chaque nouveau contact avec l'antigène provoque une réponse secondaire : plus de cellules mémoires et plus d'anticorps, donc une protection plus longue.
 T: Vaccination et sérothérapie | P: 1.5 | N: S56,S55 | NV: 2 | TY: piège
-Q: Par rapport à la vaccination, la sérothérapie donne une protection :
-+ immédiate, de courte durée, par des anticorps apportés
-- lente, de longue durée, par des anticorps apportés
-- immédiate, de longue durée, grâce à une mémoire
-- lente, de courte durée, grâce à une mémoire
-- immédiate, de longue durée, par des lymphocytes apportés
+Q: Comparée à la vaccination, la sérothérapie confère une protection :
++ Immédiate et de courte durée, par un apport d'anticorps.
+- Retardée et de longue durée, par un apport d'anticorps.
+- Immédiate et de longue durée, par une mémoire immunitaire.
+- Retardée et de courte durée, par une mémoire immunitaire.
+- Aucune des propositions ci-dessus n'est juste
 E: Le sérum contient des anticorps déjà faits : effet immédiat, mais ils disparaissent en quelques semaines et ne laissent pas de mémoire. On l'utilise en urgence.
 T: Souris et tétanos | P: 2 | N: S56,S55 | NV: 3 | TY: document
 C: Tous les lots reçoivent la toxine tétanique au jour 15.
@@ -163,26 +163,26 @@ C: Tous les lots reçoivent la toxine tétanique au jour 15.
 | 2 | anatoxine tétanique | aucun | survie |
 | 3 | aucun | sérum du lot 2 | survie |
 | 4 | anatoxine diphtérique | aucun | mort |
-Q: Le lot 3 survit parce que le sérum du lot 2 contient :
-+ des anticorps contre la toxine tétanique
-- des lymphocytes T8 cytotoxiques
-- de l'anatoxine tétanique
-- des cellules mémoires contre la diphtérie
-- des antibiotiques contre la bactérie
-E: Le lot 2, vacciné 15 jours avant, a fabriqué des anticorps qui passent dans son sérum (le sérum ne contient pas de cellules). Le lot 4 montre que la protection est spécifique.
+Q: Quel constituant du sérum du lot 2 explique la survie du lot 3 ?
++ Des anticorps dirigés contre la toxine tétanique.
+- Des lymphocytes T8 dirigés contre la toxine tétanique.
+- Des lymphocytes mémoires dirigés contre la toxine tétanique.
+- Des antibiotiques dirigés contre la bactérie du tétanos.
+- Aucune des propositions ci-dessus n'est juste
+E: Le lot 2, vacciné 15 jours avant, a fabriqué des anticorps qui passent dans son sérum. Le sérum ne contient pas de cellules, donc aucun lymphocyte. Le lot 4 montre que la protection est spécifique.
 T: Rejet de greffe | P: 2 | N: S57,S52 | NV: 3 | TY: raisonnement
-Q: Une souris A rejette en 12 jours une première greffe de peau d'une souris B. Une deuxième greffe de peau de la même souris B est rejetée en 6 jours. La raison est :
-+ une mémoire immunitaire contre le CMH de B
-- une mémoire immunitaire contre toutes les greffes
-- une maladie transmise par la première greffe
-- un épuisement du système immunitaire de A
-- une ressemblance entre les CMH de A et de B
+Q: Une souris A rejette en 12 jours une première greffe de peau d'une souris B. Une seconde greffe de peau de la même souris B est rejetée en 6 jours. Quelle est la cause de cette accélération ?
++ Une mémoire immunitaire dirigée contre le CMH de B.
+- Une mémoire immunitaire dirigée contre toutes les greffes.
+- Une réponse innée, renforcée par la première greffe.
+- Un épuisement du système immunitaire de la souris A.
+- Aucune des propositions ci-dessus n'est juste
 E: Le rejet est une réponse spécifique, surtout cellulaire, contre le CMH du donneur. Le second rejet est plus rapide car des lymphocytes mémoires existent. Une greffe d'une autre lignée C serait rejetée en 12 jours.
 T: Greffe de moelle osseuse | P: 2 | N: S57 | NV: 3 | TY: raisonnement
-Q: Avant une greffe de moelle osseuse, on détruit la moelle du malade. Le but est de :
-+ éviter le rejet et faire place aux cellules du donneur
-- fabriquer des anticorps contre les cellules du donneur
-- augmenter le nombre de lymphocytes du malade
-- changer le CMH des cellules du donneur
-- vacciner le malade contre les infections
-E: Le malade n'a alors presque plus de défenses : il est isolé en milieu stérile. Le donneur doit avoir un CMH le plus proche possible, pour que les lymphocytes greffés n'attaquent pas les cellules du malade.
+Q: Avant une allogreffe de moelle osseuse, on détruit la moelle du receveur. Quel est le but de ce traitement ?
++ Éviter le rejet et laisser la place aux cellules du donneur.
+- Modifier le CMH des cellules du donneur avant la greffe.
+- Augmenter le nombre de lymphocytes du receveur avant la greffe.
+- Stimuler la production d'anticorps contre les cellules du donneur.
+- Aucune des propositions ci-dessus n'est juste
+E: Allogreffe : greffe entre deux personnes différentes. Le malade n'a alors presque plus de défenses : il est isolé en milieu stérile. Le donneur doit avoir un CMH le plus proche possible, pour que les lymphocytes greffés n'attaquent pas les cellules du malade.

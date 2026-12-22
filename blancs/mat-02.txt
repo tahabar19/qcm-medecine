@@ -6,8 +6,8 @@ Q: Sur ]0 ; +∞[, la dérivée de $f(x) = \frac{e^{x}}{x}$ est :
 + $\frac{(x - 1)e^{x}}{x^{2}}$
 - $\frac{(x + 1)e^{x}}{x^{2}}$
 - $\frac{(1 - x)e^{x}}{x^{2}}$
-- $\frac{e^{x}}{x^{2}}$
 - $e^{x}$
+- Aucune des propositions ci-dessus n'est juste
 E: (u/v)′ = (u′·v – u·v′)/v² = (x·eˣ – eˣ)/x² = (x – 1)eˣ/x². Dériver le haut et le bas séparément (eˣ/1) est faux.
 V: der(lambda x: exp(x)/x, 2) ~ exp(2)/4
 T: Dérivée d'une fonction composée | P: 1.5 | N: M06 | NV: 2 | TY: application
@@ -16,7 +16,7 @@ Q: La dérivée de $f(x) = cos(x^{2})$ est :
 - $-sin(x^{2})$
 - $2x\,sin(x^{2})$
 - $-2x\,sin(2x)$
-- $-sin(2x)$
+- Aucune des propositions ci-dessus n'est juste
 E: (cos u)′ = –u′·sin u avec u = x² et u′ = 2x. L'intérieur du sinus reste x².
 V: der(lambda x: cos(x*x), 1.1) ~ -2.2*sin(1.21)
 T: Nombre dérivé d'une racine | P: 1.5 | N: M06 | NV: 2 | TY: application
@@ -25,26 +25,26 @@ Q: Pour $f(x) = \sqrt{x^{2} + 3}$, le nombre dérivé f′(1) est égal à :
 - $\frac{1}{4}$
 - 1
 - 2
-- $\frac{1}{8}$
+- Aucune des propositions ci-dessus n'est juste
 E: (√u)′ = u′/(2√u) = 2x/(2√(x² + 3)) = x/√(x² + 3). En 1 : 1/√4 = 1/2. Le piège 1/4 oublie u′ = 2x.
 V: der(lambda x: sqrt(x*x+3), 1) ~ 0.5
 T: Dérivabilité en un point | P: 2 | N: M06 | NV: 3 | TY: raisonnement
 Q: La fonction $f(x) = x|x|$ est :
 + dérivable en 0, et f′(0) = 0
 - dérivable en 0, et f′(0) = 1
-- dérivable en 0, et f′(0) = 2
 - continue en 0, mais pas dérivable en 0
 - non continue en 0
+- Aucune des propositions ci-dessus n'est juste
 E: (f(x) – f(0))/x = |x|, qui tend vers 0 à gauche comme à droite : f′(0) = 0. Attention : la fonction |x| seule n'est pas dérivable en 0.
 V: der(lambda x: x*abs(x), 0) = 0
 T: Équation d'une tangente | P: 1.5 | N: M07 | NV: 2 | TY: application
 Q: La tangente à la courbe de $f(x) = x^{3} - 2x$ au point d'abscisse 1 a pour équation :
-+ y = x – 2
++ Aucune des propositions ci-dessus n'est juste
 - y = x – 1
 - y = x + 2
 - y = –x
 - y = 3x – 4
-E: f(1) = –1 et f′(x) = 3x² – 2, donc f′(1) = 1. y = 1·(x – 1) – 1 = x – 2.
+E: f(1) = –1 et f′(x) = 3x² – 2, donc f′(1) = 1. y = 1·(x – 1) – 1 = x – 2 : cette équation n'est pas proposée. Les droites y = –x et y = 3x – 4 passent bien par le point (1 ; –1), mais leur coefficient directeur n'est pas f′(1).
 V: der(lambda x: x**3-2*x, 1) ~ 1
 T: Tangentes parallèles | P: 2 | N: M07 | NV: 3 | TY: raisonnement
 Q: La courbe de $f(x) = x^{3}$ admet une tangente parallèle à la droite y = 12x + 5 aux points d'abscisses :
@@ -52,7 +52,7 @@ Q: La courbe de $f(x) = x^{3}$ admet une tangente parallèle à la droite y = 12
 - 2 seulement
 - –4 et 4
 - 4 seulement
-- 0 et 12
+- Aucune des propositions ci-dessus n'est juste
 E: Tangente parallèle : même coefficient directeur, f′(x) = 3x² = 12, donc x² = 4, soit x = 2 ou x = –2.
 V: 3*2**2 = 12
 T: Minimum d'une fonction | P: 1.5 | N: M08 | NV: 2 | TY: application
@@ -60,8 +60,8 @@ Q: Sur ]0 ; +∞[, la fonction $f(x) = x - ln(x)$ admet :
 + un minimum égal à 1
 - un minimum égal à 0
 - un maximum égal à 1
-- un minimum égal à e – 1
 - ni minimum ni maximum
+- Aucune des propositions ci-dessus n'est juste
 E: f′(x) = 1 – 1/x = (x – 1)/x : négative avant 1, positive après. Minimum en x = 1 : f(1) = 1 – 0 = 1. Donc ln x < x pour tout x > 0.
 V: 1-log(1) = 1
 F: courbe-derivee
@@ -71,15 +71,15 @@ Q: ATTENTION : cette courbe est celle de la DÉRIVÉE f′. On peut affirmer que
 - ]–∞ ; 1]
 - [1 ; +∞[
 - ]–∞ ; –1]
-- [0 ; 3] seulement
+- Aucune des propositions ci-dessus n'est juste
 E: f est croissante là où f′ est positive, c'est-à-dire là où sa courbe est au-dessus de l'axe : entre –1 et 3. Le piège ]–∞ ; 1] donne les variations de f′, pas celles de f.
 T: Position par rapport à une tangente | P: 2 | N: M08 | NV: 3 | TY: raisonnement
 Q: Le nombre de solutions de l'équation $e^{x} = x + 1$ dans ℝ est :
 + 1
 - 0
 - 2
-- 3
 - une infinité
+- Aucune des propositions ci-dessus n'est juste
 E: g(x) = eˣ – x – 1 a pour dérivée eˣ – 1 : elle décroît avant 0 et croît après. Son minimum est g(0) = 0 : une seule solution, x = 0. La droite y = x + 1 est la tangente en 0.
 V: exp(0)-0-1 = 0
 T: Point d'inflexion | P: 1.5 | N: M08 | NV: 2 | TY: application
@@ -88,7 +88,7 @@ Q: La courbe de $f(x) = x^{3} - 3x^{2} + 1$ admet un point d'inflexion d'absciss
 - 0
 - 2
 - 3
-- –1
+- Aucune des propositions ci-dessus n'est juste
 E: f″(x) = 6x – 6 s'annule en changeant de signe en x = 1. En 0 et 2, c'est la dérivée PREMIÈRE qui s'annule : ce sont des extremums.
 V: 6*1-6 = 0
 T: Fonction réciproque | P: 1.5 | N: M10 | NV: 2 | TY: application
@@ -96,35 +96,35 @@ Q: La réciproque de $f(x) = ln(x - 1)$, définie sur ]1 ; +∞[, est :
 + $e^{x} + 1$
 - $e^{x} - 1$
 - $e^{x - 1}$
-- $e^{x + 1}$
 - $\frac{1}{ln(x - 1)}$
+- Aucune des propositions ci-dessus n'est juste
 E: y = ln(x – 1) donne eʸ = x – 1, donc x = eʸ + 1. Le piège 1/ln(x – 1) confond réciproque et inverse.
 V: log((exp(0.4)+1)-1) = 0.4
 T: Dérivée de la réciproque | P: 2 | N: M10 | NV: 3 | TY: application
 Q: Soit $f(x) = x^{3} + x$, bijection de ℝ sur ℝ, et g sa réciproque. Alors g′(2) est égal à :
-+ $\frac{1}{4}$
++ Aucune des propositions ci-dessus n'est juste
 - $\frac{1}{13}$
 - $\frac{1}{2}$
 - 4
 - 13
-E: g′(b) = 1/f′(a) avec f(a) = b. f(1) = 2, donc a = 1 et f′(1) = 3 + 1 = 4 : g′(2) = 1/4. Le piège 1/13 calcule f′(2) au lieu de f′(1).
+E: g′(b) = 1/f′(a) avec f(a) = b. f(1) = 2, donc a = 1 et f′(1) = 3 + 1 = 4 : g′(2) = 1/4. Cette valeur n'est pas proposée. 1/13 calcule f′(2) au lieu de f′(1) ; 4 oublie l'inverse.
 V: 1/der(lambda x: x**3+x, 1) ~ 0.25
 T: Calcul avec ln | P: 1 | N: M12 | NV: 1 | TY: application
 Q: $ln(e^{3}) - ln\pa{\frac{1}{e}}$ est égal à :
 + 4
 - 2
 - 3
-- –3
 - $e^{4}$
+- Aucune des propositions ci-dessus n'est juste
 E: ln(e³) = 3 et ln(1/e) = –1, donc 3 – (–1) = 4.
 V: log(e**3)-log(1/e) = 4
 T: Équation avec ln | P: 1.5 | N: M12 | NV: 2 | TY: piège
 Q: L'ensemble des solutions de l'équation ln(x) + ln(x – 2) = ln 3 est :
 + {3}
 - {–1 ; 3}
-- {1 ; 3}
 - {5/2}
 - ∅
+- Aucune des propositions ci-dessus n'est juste
 E: Il faut d'abord x > 2. Ensuite x(x – 2) = 3, soit x² – 2x – 3 = 0 : x = 3 ou x = –1. La valeur –1 n'est pas dans le domaine : il reste x = 3. Écrire ln a + ln b = ln(a + b) donnerait 5/2.
 V: log(3)+log(3-2) = log(3)
 T: Équation du second degré en ln | P: 2 | N: M12 | NV: 3 | TY: application
@@ -133,7 +133,7 @@ Q: Les solutions de l'équation $(ln\,x)^{2} - ln\,x - 2 = 0$ sont :
 - –1 et 2
 - $e^{2}$ seulement
 - e et $e^{2}$
-- $\frac{1}{e^{2}}$ et e
+- Aucune des propositions ci-dessus n'est juste
 E: On pose X = ln x : X² – X – 2 = 0, donc X = 2 ou X = –1. Il faut revenir à x : x = e² ou x = e⁻¹. ln x peut être négatif, les deux solutions conviennent.
 V: log(1/e)**2-log(1/e)-2 = 0
 T: Inéquation avec ln | P: 1.5 | N: M12 | NV: 2 | TY: piège
@@ -142,7 +142,7 @@ Q: L'ensemble des solutions de l'inéquation ln(2x – 1) < 0 est :
 - ]–∞ ; 1[
 - ]0 ; 1[
 - $]\frac{1}{2} ; +\inf[$
-- $]-\inf ; \frac{1}{2}[$
+- Aucune des propositions ci-dessus n'est juste
 E: Domaine : x > 1/2. ln(2x – 1) < 0 = ln 1 donne 2x – 1 < 1, soit x < 1. Il ne faut pas oublier le domaine.
 T: Équation avec exp | P: 1.5 | N: M13 | NV: 2 | TY: application
 Q: L'ensemble des solutions réelles de l'équation $e^{2x} + e^{x} - 6 = 0$ est :
@@ -150,16 +150,16 @@ Q: L'ensemble des solutions réelles de l'équation $e^{2x} + e^{x} - 6 = 0$ est
 - {ln 2 ; –ln 3}
 - {ln 2 ; ln 3}
 - {2 ; –3}
-- ∅
+- Aucune des propositions ci-dessus n'est juste
 E: On pose X = eˣ : X² + X – 6 = 0, donc X = 2 ou X = –3. Une exponentielle est toujours positive : eˣ = –3 est impossible. Il reste x = ln 2.
 V: exp(2*log(2))+exp(log(2))-6 = 0
 T: Règles de calcul de exp | P: 1 | N: M13 | NV: 1 | TY: application
 Q: $e^{ln 3 + 2}$ est égal à :
 + $3e^{2}$
-- 5
 - 6
 - $3 + e^{2}$
 - $e^{6}$
+- Aucune des propositions ci-dessus n'est juste
 E: e^(a + b) = eᵃ × eᵇ, et e^(ln 3) = 3.
 V: exp(log(3)+2) = 3*exp(2)
 T: Équation avec le logarithme décimal | P: 1.5 | N: M14 | NV: 2 | TY: application
@@ -168,7 +168,7 @@ Q: On donne log 2 ≈ 0,3. La solution de l'équation $10^{x} = 50$ est proche d
 - 0,7
 - 1,3
 - 2,3
-- 5
+- Aucune des propositions ci-dessus n'est juste
 E: x = log 50 = log(100/2) = 2 – log 2 = 1,7.
 V: log10(50) ~ 1.7
 T: Centre de symétrie | P: 2 | N: M09 | NV: 3 | TY: raisonnement
@@ -177,6 +177,6 @@ Q: Le centre de symétrie de la courbe de $f(x) = \frac{2x + 1}{x - 1}$ est le p
 - (2 ; 1)
 - (–1 ; 2)
 - (0 ; –1)
-- (1 ; 0)
+- Aucune des propositions ci-dessus n'est juste
 E: C'est l'intersection des deux asymptotes x = 1 et y = 2. On vérifie : f(1 + h) + f(1 – h) = 4 = 2 × 2.
 V: (2*1.5+1)/(1.5-1)+(2*0.5+1)/(0.5-1) = 4

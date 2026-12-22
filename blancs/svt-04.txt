@@ -2,112 +2,113 @@ TITRE: SVT 4 — Respiration et fermentations (approfondi)
 DUREE: 40
 ## SVT
 T: À propos de la glycolyse | P: 1.5 | N: S01 | NV: 2 | TY: piège
-Q: À propos de la glycolyse, la proposition juste est :
-+ elle a lieu avec ou sans dioxygène
-- elle libère deux molécules de CO₂
-- elle fournit un gain net de 4 ATP
-- elle se passe dans la matrice mitochondriale
-- elle oxyde le NADH,H⁺ en NAD⁺
-E: La glycolyse est commune à la respiration et aux fermentations. Elle ne dégage pas de CO₂, donne 2 ATP nets (4 produits, 2 consommés), se passe dans le hyaloplasme et réduit 2 NAD⁺ en 2 NADH,H⁺.
+Q: À propos de la glycolyse, première étape du catabolisme du glucose, laquelle de ces propositions est exacte ?
++ Elle est commune à la respiration cellulaire et aux fermentations.
+- Elle libère deux molécules de CO₂ par molécule de glucose.
+- Elle permet un gain énergétique net de quatre molécules d'ATP.
+- Elle oxyde le NADH,H⁺ en NAD⁺ à l'intérieur de la matrice mitochondriale.
+- Aucune des propositions ci-dessus n'est juste
+E: Catabolisme : dégradation des molécules, qui libère de l'énergie. La glycolyse a lieu avec ou sans dioxygène. Elle ne dégage pas de CO₂, donne 2 ATP nets (4 produits, 2 consommés), se passe dans le hyaloplasme et réduit 2 NAD⁺ en 2 NADH,H⁺.
 T: Bilan pour plusieurs glucoses | P: 1.5 | N: S01 | NV: 2 | TY: application
-Q: Une cellule transforme 5 molécules de glucose en acide pyruvique. Son gain net est :
+Q: Une cellule dégrade 5 molécules de glucose en acide pyruvique. Le bilan net de cette glycolyse est :
 + 10 acides pyruviques, 10 ATP et 10 NADH,H⁺
 - 10 acides pyruviques, 20 ATP et 10 NADH,H⁺
-- 5 acides pyruviques, 10 ATP et 5 NADH,H⁺
 - 10 acides pyruviques, 10 ATP et 20 NADH,H⁺
-- 5 acides pyruviques, 5 ATP et 10 NADH,H⁺
+- 5 acides pyruviques, 10 ATP et 5 NADH,H⁺
+- Aucune des propositions ci-dessus n'est juste
 E: Par glucose : 2 acides pyruviques, 2 ATP nets, 2 NADH,H⁺. On multiplie par 5. Le piège est de compter les 4 ATP produits sans retirer les 2 consommés.
 T: Structure et activité de la mitochondrie | P: 1.5 | N: S02 | NV: 2 | TY: raisonnement
-Q: Les fibres du muscle cardiaque ont des mitochondries aux crêtes très nombreuses. L'intérêt est d'augmenter :
-+ la surface qui porte les chaînes respiratoires
-- le volume disponible pour la glycolyse
-- la surface qui laisse entrer le glucose
-- la réserve de dioxygène de la mitochondrie
-- la quantité de CO₂ stockée dans la matrice
-E: Les crêtes sont des replis de la membrane interne, qui porte les chaînes respiratoires et les ATP synthases. Plus il y a de crêtes, plus la cellule peut produire d'ATP. La glycolyse est hors de la mitochondrie.
+Q: Les cellules du muscle cardiaque possèdent des mitochondries aux crêtes très nombreuses. Quel est l'intérêt de cette ultrastructure ?
++ Elle augmente la surface portant les chaînes respiratoires.
+- Elle augmente le volume disponible pour la glycolyse.
+- Elle augmente la quantité de glucose entrant dans la matrice.
+- Elle augmente la réserve de dioxygène dissous dans la matrice.
+- Aucune des propositions ci-dessus n'est juste
+E: Ultrastructure : structure vue au microscope électronique. Les crêtes sont des replis de la membrane interne, qui porte les chaînes respiratoires et les ATP synthases. Plus il y a de crêtes, plus la cellule peut produire d'ATP. La glycolyse est hors de la mitochondrie.
 T: Sphères pédonculées | P: 1 | N: S02,S04 | NV: 1 | TY: cours
-Q: Les sphères pédonculées visibles sur la membrane interne de la mitochondrie sont :
-+ des ATP synthases
-- des ribosomes
-- des enzymes du cycle de Krebs
-- des molécules d'ADN
-- des pores à glucose
-E: Leur tête est tournée vers la matrice : c'est là que l'ADP est phosphorylé en ATP. Les enzymes du cycle de Krebs sont libres dans la matrice.
+Q: Les sphères pédonculées visibles sur la membrane interne de la mitochondrie correspondent :
++ À des ATP synthases, qui catalysent la phosphorylation de l'ADP.
+- À des ribosomes, qui assurent la synthèse de protéines.
+- À des transporteurs, qui font entrer le glucose dans la matrice.
+- À des enzymes, qui catalysent les réactions du cycle de Krebs.
+- Aucune des propositions ci-dessus n'est juste
+E: Leur tête est tournée vers la matrice : c'est là que l'ADP reçoit un phosphate et devient de l'ATP (phosphorylation). Les enzymes du cycle de Krebs sont libres dans la matrice.
 T: De l'acide pyruvique à l'acétyl-CoA | P: 1.5 | N: S03 | NV: 2 | TY: cours
-Q: La transformation de l'acide pyruvique en acétyl-CoA :
-+ libère un CO₂ et réduit un NAD⁺, dans la matrice
-- libère un CO₂ et réduit un FAD, dans le cytoplasme
-- fixe un CO₂ et oxyde un NADH,H⁺, dans la matrice
-- libère un O₂ et réduit un NAD⁺, dans les crêtes
-- libère un CO₂ et consomme un ATP, dans la matrice
-E: Pyruvate (3 C) + CoA + NAD⁺ → acétyl-CoA (2 C) + CO₂ + NADH,H⁺. C'est une décarboxylation oxydative, dans la matrice.
+Q: Dans la mitochondrie, la conversion de l'acide pyruvique en acétyl-CoA s'accompagne :
++ De la libération d'un CO₂ et de la réduction d'un NAD⁺.
+- De la fixation d'un CO₂ et de l'oxydation d'un NADH,H⁺.
+- De la libération d'un CO₂ et de la réduction d'un FAD.
+- De la consommation d'un O₂ et de la production d'un ATP.
+- Aucune des propositions ci-dessus n'est juste
+E: Pyruvate (3 C) + CoA + NAD⁺ → acétyl-CoA (2 C) + CO₂ + NADH,H⁺. C'est une décarboxylation oxydative (perte de CO₂ et oxydation), dans la matrice.
 T: Origine du CO₂ | P: 2 | N: S03 | NV: 3 | TY: application
-Q: L'oxydation complète d'une molécule de glucose libère 6 CO₂. Ils viennent :
-+ pour 2 de la formation de l'acétyl-CoA, pour 4 du cycle de Krebs
-- pour 2 de la glycolyse, pour 4 du cycle de Krebs
-- pour 4 de la formation de l'acétyl-CoA, pour 2 du cycle de Krebs
-- tous les 6 du cycle de Krebs
-- tous les 6 de la chaîne respiratoire
+Q: L'oxydation complète d'une molécule de glucose libère 6 CO₂. Quelle est leur origine ?
++ 2 viennent de la formation de l'acétyl-CoA et 4 du cycle de Krebs.
+- 2 viennent de la glycolyse et 4 du cycle de Krebs.
+- 4 viennent de la formation de l'acétyl-CoA et 2 du cycle de Krebs.
+- 2 viennent du cycle de Krebs et 4 de la chaîne respiratoire.
+- Aucune des propositions ci-dessus n'est juste
 E: 1 glucose → 2 pyruvates → 2 acétyl-CoA + 2 CO₂. Puis 2 tours de Krebs à 2 CO₂ chacun = 4 CO₂. Ni la glycolyse ni la chaîne respiratoire n'en produisent.
-X: Exercice 1 (Q7 à Q9) | On suit la concentration en dioxygène d'une suspension de mitochondries isolées. On ajoute du glucose, puis de l'acide pyruvique avec de l'ADP et du Pi, puis du cyanure. Le cyanure bloque le dernier transporteur de la chaîne respiratoire.
+X: Exercice 1 (Q7 à Q9) | On suit la concentration en dioxygène d'une suspension de mitochondries isolées. On ajoute successivement du glucose, de l'acide pyruvique avec de l'ADP et du Pi, puis du cyanure. Le cyanure inhibe (bloque) le dernier transporteur d'électrons de la chaîne respiratoire.
 F: o2-mitochondries
 T: Effet du glucose | P: 1.5 | N: S02,S01 | NV: 2 | TY: document
-Q: L'ajout de glucose ne change presque rien parce que :
-+ les mitochondries ne savent pas utiliser le glucose
-- le glucose a déjà été transformé en acide lactique
-- les mitochondries isolées sont toutes mortes
-- le glucose empêche le dioxygène d'entrer
-- la dégradation du glucose produit du dioxygène
-E: La glycolyse se fait dans le hyaloplasme, absent ici. La mitochondrie n'utilise que l'acide pyruvique. Les mitochondries ne sont pas mortes, puisqu'elles respirent dès qu'on ajoute l'acide pyruvique.
+Q: L'ajout de glucose ne modifie presque pas la concentration en dioxygène. Quelle en est la raison ?
++ Les mitochondries isolées sont incapables d'utiliser le glucose.
+- Les mitochondries isolées ont perdu leurs chaînes respiratoires.
+- Le glucose est converti en acide lactique dans la matrice.
+- Le glucose empêche le dioxygène d'entrer dans les mitochondries.
+- Aucune des propositions ci-dessus n'est juste
+E: La glycolyse se fait dans le hyaloplasme, absent ici. La mitochondrie n'utilise que l'acide pyruvique. Ses chaînes respiratoires marchent, puisque le dioxygène baisse dès qu'on ajoute l'acide pyruvique.
 T: Effet de l'acide pyruvique | P: 1.5 | N: S04,S03 | NV: 2 | TY: document
-Q: Entre 4 et 6 minutes, la baisse du dioxygène montre que les mitochondries :
-+ oxydent l'acide pyruvique et produisent de l'ATP
-- fermentent l'acide pyruvique en acide lactique
-- transforment l'acide pyruvique en glucose
-- stockent le dioxygène dans leur matrice
-- libèrent du dioxygène grâce au cycle de Krebs
+Q: Entre 4 et 6 minutes, la diminution rapide du dioxygène traduit :
++ L'oxydation de l'acide pyruvique, couplée à une synthèse d'ATP.
+- La fermentation de l'acide pyruvique, couplée à une synthèse d'ATP.
+- La conversion de l'acide pyruvique en glucose dans la matrice.
+- Le stockage du dioxygène dans la matrice des mitochondries.
+- Aucune des propositions ci-dessus n'est juste
 E: L'acide pyruvique alimente le cycle de Krebs, qui fournit des NADH,H⁺ et FADH₂ à la chaîne respiratoire. Celle-ci consomme O₂ et permet ADP + Pi → ATP. La fermentation ne consommerait pas de dioxygène.
 T: Effet du cyanure | P: 2 | N: S04 | NV: 3 | TY: raisonnement
-Q: Après l'ajout de cyanure, dans ces mitochondries :
-+ le transfert des électrons et la synthèse d'ATP s'arrêtent
-- le transfert des électrons s'arrête, la synthèse d'ATP continue
-- le CO₂ remplace le dioxygène comme accepteur d'électrons
-- le gradient de protons augmente et l'ATP s'accumule
-- la glycolyse des mitochondries prend le relais
+Q: Quelle modification l'ajout de cyanure provoque-t-il dans ces mitochondries ?
++ Le transfert des électrons et la synthèse d'ATP s'arrêtent.
+- Le transfert des électrons s'arrête, la synthèse d'ATP continue.
+- Le CO₂ remplace le dioxygène comme accepteur final des électrons.
+- Le gradient de protons augmente et l'ATP s'accumule.
+- Aucune des propositions ci-dessus n'est juste
 E: Sans transfert d'électrons, plus de pompage de H⁺ : le gradient disparaît et l'ATP synthase s'arrête. Le dioxygène n'est plus consommé, la courbe devient horizontale.
 X: fin
 T: Gradient de protons | P: 2 | N: S04 | NV: 3 | TY: raisonnement
-C: Des mitochondries sans dioxygène reçoivent de l'ADP et du Pi. Leur matrice est à pH 8. Dans un milieu à pH 8, elles ne produisent pas d'ATP. Dans un milieu à pH 4, elles en produisent pendant quelques secondes.
-Q: On en conclut que la synthèse d'ATP par la mitochondrie dépend directement :
-+ d'une différence de concentration en H⁺
-- de la présence de dioxygène
-- de la présence de glucose dans la matrice
-- d'un pH de la matrice proche de 4
-- du nombre de tours du cycle de Krebs
+C: Des mitochondries privées de dioxygène reçoivent de l'ADP et du Pi. Le pH de leur matrice est égal à 8. Dans un milieu à pH 8, elles ne produisent pas d'ATP. Dans un milieu à pH 4, elles en produisent pendant quelques secondes.
+Q: Cette expérience montre que la synthèse d'ATP mitochondriale dépend directement :
++ D'un gradient de protons H⁺ entre l'extérieur et la matrice.
+- De la présence de dioxygène près de la chaîne respiratoire.
+- De la présence de glucose et de ses enzymes dans la matrice.
+- D'une acidification de la matrice jusqu'à un pH voisin de 4.
+- Aucune des propositions ci-dessus n'est juste
 E: À pH 4, les H⁺ sont bien plus nombreux dehors que dans la matrice : ils entrent par l'ATP synthase, qui fabrique de l'ATP même sans dioxygène. Le rôle du dioxygène est d'entretenir ce gradient grâce à la chaîne respiratoire.
 T: NADH et FADH₂ | P: 1.5 | N: S04,S06 | NV: 2 | TY: raisonnement
-Q: Un NADH,H⁺ permet de former 3 ATP, un FADH₂ seulement 2. C'est parce que le FADH₂ :
-+ cède ses électrons plus loin dans la chaîne
-- transporte un électron au lieu de deux
-- est fabriqué hors de la mitochondrie
-- ne peut pas réagir avec le dioxygène
-- est oxydé avant d'atteindre la membrane
+Q: La réoxydation d'un NADH,H⁺ permet de former 3 ATP, celle d'un FADH₂ seulement 2. Quelle en est la raison ?
++ Le FADH₂ cède ses électrons plus loin dans la chaîne respiratoire.
+- Le FADH₂ transporte un seul électron, au lieu de deux.
+- Le FADH₂ est produit dans le hyaloplasme et entre mal dans la mitochondrie.
+- Le FADH₂ cède ses électrons au CO₂ et non au dioxygène.
+- Aucune des propositions ci-dessus n'est juste
 E: Les électrons du FADH₂ entrent dans la chaîne après le premier complexe : ils font pomper moins de H⁺, donc moins d'ATP est produit. Les deux coenzymes transportent 2 électrons.
 T: ATP fourni par un acétyl-CoA | P: 1.5 | N: S06,S03 | NV: 2 | TY: application
 Q: L'oxydation complète d'une molécule d'acétyl-CoA (cycle de Krebs, puis chaîne respiratoire) fournit :
-+ 12 ATP
++ Aucune des propositions ci-dessus n'est juste
 - 1 ATP
 - 11 ATP
 - 15 ATP
 - 24 ATP
-E: 3 NADH,H⁺ × 3 = 9 ; 1 FADH₂ × 2 = 2 ; 1 ATP formé dans le cycle : 9 + 2 + 1 = 12. Pour un glucose, les 2 acétyl-CoA donnent 24 ATP. À partir d'un pyruvate, on aurait 15 (un NADH,H⁺ de plus).
+E: 3 NADH,H⁺ × 3 = 9 ; 1 FADH₂ × 2 = 2 ; 1 ATP formé dans le cycle : 9 + 2 + 1 = 12 ATP, une valeur qui n'est pas proposée. 11 oublie l'ATP du cycle, 15 compte un NADH,H⁺ de plus (à partir du pyruvate), 24 correspond aux 2 acétyl-CoA d'un glucose.
+V: 3*3+2+1 = 12
 T: Fermentation alcoolique | P: 1.5 | N: S05 | NV: 2 | TY: cours
-Q: La fermentation alcoolique d'une molécule de glucose produit :
+Q: Le bilan de la fermentation alcoolique d'une molécule de glucose est :
 + 2 éthanol, 2 CO₂ et 2 ATP
 - 2 éthanol, 6 CO₂ et 2 ATP
 - 2 éthanol, 2 CO₂ et 38 ATP
 - 1 éthanol, 1 CO₂ et 2 ATP
-- 2 acides lactiques, 2 CO₂ et 2 ATP
+- Aucune des propositions ci-dessus n'est juste
 E: C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂, avec 2 ATP nets de la glycolyse. La fermentation lactique, elle, ne dégage pas de CO₂.
 T: Levures avec et sans dioxygène | P: 2 | N: S05,S06 | NV: 3 | TY: document
 C: On cultive des levures dans deux milieux qui contiennent du glucose.
@@ -115,58 +116,60 @@ C: On cultive des levures dans deux milieux qui contiennent du glucose.
 | glucose consommé | 1 g | 1 g |
 | masse de levures formée | 0,6 g | 0,02 g |
 | éthanol produit | 0 | présent |
-Q: Sans dioxygène, les levures se multiplient peu parce que :
-+ chaque glucose leur fournit beaucoup moins d'ATP
-- elles consomment beaucoup moins de glucose
-- elles ne peuvent plus faire la glycolyse
-- l'éthanol qu'elles forment est riche en ATP
-- elles utilisent le glucose pour former de l'eau
+Q: Comment expliquer la faible multiplication des levures en anaérobiose ?
++ Chaque glucose fermenté leur fournit beaucoup moins d'ATP.
+- Elles consomment beaucoup moins de glucose sans dioxygène.
+- Elles sont incapables de réaliser la glycolyse sans dioxygène.
+- Elles convertissent le glucose en eau, sans produire d'ATP.
+- Aucune des propositions ci-dessus n'est juste
 E: La masse de glucose consommée est la même. En fermentant, elles tirent 2 ATP par glucose au lieu de 38 : elles ont moins d'énergie pour fabriquer leur matière. L'éthanol garde une grande partie de l'énergie du glucose.
 T: À propos de la fermentation lactique | P: 2 | N: S05 | NV: 3 | TY: piège
-Q: À propos de la fermentation lactique :
-+ Aucune de ces propositions n'est juste
-- elle libère 2 CO₂ par molécule de glucose
-- elle se déroule dans la matrice de la mitochondrie
-- elle oxyde complètement la molécule de glucose
-- elle forme 2 ATP pendant la réduction du pyruvate
+Q: À propos de la fermentation lactique, laquelle de ces propositions est exacte ?
++ Aucune des propositions ci-dessus n'est juste
+- Elle libère deux molécules de CO₂ par molécule de glucose.
+- Elle se déroule dans la matrice de la mitochondrie.
+- Elle réalise une oxydation complète de la molécule de glucose.
+- Elle forme deux ATP lors de la réduction du pyruvate.
 E: Pas de CO₂, tout se passe dans le hyaloplasme, l'oxydation du glucose est incomplète, et les 2 ATP viennent de la glycolyse : la réduction du pyruvate en lactate n'en produit aucun, elle redonne du NAD⁺.
 T: Rendement de la respiration | P: 1.5 | N: S06 | NV: 2 | TY: application
-Q: L'oxydation d'une mole de glucose libère 2 860 kJ. L'hydrolyse d'une mole d'ATP libère 30,5 kJ. Avec 38 ATP par glucose, le rendement de la respiration est proche de (38 × 30,5 = 1 159) :
+Q: L'oxydation d'une mole de glucose libère 2 860 kJ, et l'hydrolyse d'une mole d'ATP 30,5 kJ. Avec 38 ATP par glucose (38 × 30,5 = 1 159), le rendement énergétique de la respiration est voisin de :
 + 40 %
 - 2 %
 - 25 %
 - 60 %
-- 95 %
+- Aucune des propositions ci-dessus n'est juste
 E: 1 159 / 2 860 ≈ 0,405, soit 40 % environ. Le reste est dissipé en chaleur. Pour la fermentation : 2 × 30,5 / 2 860 ≈ 2 %.
+V: 38*30.5/2860 ~ 0.405
 T: Énergie restée dans l'acide lactique | P: 1.5 | N: S06,S05 | NV: 2 | TY: raisonnement
-Q: Le rendement de la fermentation lactique n'est que de 2 % environ. La plus grande partie de l'énergie du glucose se trouve encore dans :
-+ l'acide lactique
-- le dioxyde de carbone
-- les 2 ATP formés
-- le NAD⁺ régénéré
-- l'eau de la cellule
+Q: Le rendement énergétique de la fermentation lactique n'est que de 2 % environ. Où se trouve la majeure partie de l'énergie du glucose ?
++ Dans les molécules d'acide lactique produites.
+- Dans les molécules de dioxyde de carbone libérées.
+- Dans les deux molécules d'ATP formées.
+- Dans les molécules d'eau formées par la chaîne respiratoire.
+- Aucune des propositions ci-dessus n'est juste
 E: L'acide lactique est une molécule organique encore riche en énergie : le glucose n'a été oxydé que partiellement. La fermentation lactique ne produit ni CO₂ ni eau.
 T: Respiration et fermentation ensemble | P: 2 | N: S06 | NV: 3 | TY: application
-Q: Un muscle consomme 0,5 mmol de glucose par respiration (38 ATP par glucose) et 2 mmol par fermentation lactique. Il produit en tout :
-+ 23 mmol d'ATP
-- 19 mmol d'ATP
-- 20 mmol d'ATP
-- 80 mmol d'ATP
-- 95 mmol d'ATP
+Q: Un muscle dégrade 0,5 mmol de glucose par respiration (38 ATP par glucose) et 2 mmol par fermentation lactique. La quantité totale d'ATP produite est :
++ 23 mmol
+- 19 mmol
+- 20 mmol
+- 95 mmol
+- Aucune des propositions ci-dessus n'est juste
 E: Respiration : 0,5 × 38 = 19 mmol. Fermentation : 2 × 2 = 4 mmol. Total : 23 mmol. Le piège : 95 = 2,5 × 38 compte tout le glucose comme respiré.
+V: 0.5*38+2*2 = 23
 T: Suivre le carbone | P: 2 | N: S03,S04 | NV: 3 | TY: raisonnement
-Q: On donne à des cellules, en présence de dioxygène, de l'acide pyruvique dont les carbones sont radioactifs. La radioactivité quitte la cellule surtout sous forme de :
-+ CO₂
-- H₂O
-- O₂
-- ATP
-- NAD⁺
-E: Les 3 carbones du pyruvate deviennent du CO₂ : un à la formation de l'acétyl-CoA, deux dans le cycle de Krebs. L'eau formée au bout de la chaîne respiratoire ne contient pas de carbone.
+Q: On fournit à des cellules, en aérobiose, de l'acide pyruvique dont les carbones sont radioactifs. La radioactivité quitte ensuite ces cellules surtout sous la forme :
++ De CO₂, issu des décarboxylations mitochondriales.
+- D'eau, issue de la chaîne respiratoire.
+- De dioxygène, issu de la membrane interne.
+- D'ATP, issu de la phosphorylation oxydative de l'ADP.
+- Aucune des propositions ci-dessus n'est juste
+E: « Aérobiose » : présence de dioxygène. Les 3 carbones du pyruvate deviennent du CO₂ : un à la formation de l'acétyl-CoA, deux dans le cycle de Krebs. L'eau formée au bout de la chaîne respiratoire ne contient pas de carbone.
 T: Perte d'un CO₂ | P: 2 | N: S05,S03 | NV: 3 | TY: piège
-Q: L'acide pyruvique (3 carbones) perd un carbone, sous forme de CO₂ :
-+ dans la respiration et la fermentation alcoolique
-- dans la respiration et la fermentation lactique
-- dans les deux fermentations seulement
-- dans la respiration seulement
-- dans la fermentation lactique seulement
+Q: L'acide pyruvique (3 carbones) subit une décarboxylation, c'est-à-dire la perte d'un CO₂ :
++ Dans la respiration et dans la fermentation alcoolique.
+- Dans la respiration et dans la fermentation lactique.
+- Dans la fermentation lactique et dans la fermentation alcoolique.
+- Dans la glycolyse et dans la fermentation lactique.
+- Aucune des propositions ci-dessus n'est juste
 E: Respiration : acide pyruvique (3 C) → acétyl-CoA (2 C) + CO₂. Fermentation alcoolique : acide pyruvique → éthanol (2 C) + CO₂. Fermentation lactique : acide pyruvique (3 C) → acide lactique (3 C), sans aucun CO₂.

@@ -7,7 +7,7 @@ Q: Une onde sonore de fréquence 40 kHz est :
 - un son grave, audible pour l'homme
 - un son aigu, audible pour l'homme
 - un infrason, inaudible pour l'homme
-- une onde lumineuse invisible
+- Aucune des propositions ci-dessus n'est juste
 E: L'oreille humaine entend de 20 Hz à 20 kHz environ. Au-dessus, ce sont des ultrasons (échographie), en dessous, des infrasons.
 T: Entendre sans voir | P: 1.5 | N: P04 | NV: 2 | TY: raisonnement
 Q: Une personne parle derrière le bord d'une porte ouverte. On l'entend, mais on ne la voit pas. La raison est que la longueur d'onde :
@@ -15,33 +15,41 @@ Q: Une personne parle derrière le bord d'une porte ouverte. On l'entend, mais o
 - du son est très petite devant la largeur de la porte
 - de la lumière est proche de la largeur de la porte
 - du son est la même que celle de la lumière
-- de la lumière est plus grande que celle du son
+- Aucune des propositions ci-dessus n'est juste
 E: Pour la voix (autour de 300 Hz), λ = 340/300 ≈ 1 m : la porte diffracte le son, qui contourne le bord. Pour la lumière, λ < 1 µm : aucune diffraction visible.
 V: 340/300 ~ 1.13
+T: Ordre des domaines | P: 1 | N: P05 | NV: 1 | TY: piège
+Q: Classées par FRÉQUENCE croissante, ces radiations sont dans l'ordre :
++ infrarouge, rouge, violet, ultraviolet
+- ultraviolet, violet, rouge, infrarouge
+- infrarouge, violet, rouge, ultraviolet
+- ultraviolet, rouge, violet, infrarouge
+- Aucune des propositions ci-dessus n'est juste
+E: ν = c/λ : plus la longueur d'onde est petite, plus la fréquence est grande. L'infrarouge a la plus grande longueur d'onde, donc la plus petite fréquence. Par longueur d'onde croissante, l'ordre serait inversé : c'est le piège.
 T: Masse d'un noyau | P: 1 | N: P14 | NV: 1 | TY: cours
 Q: La masse d'un noyau, comparée à la somme des masses de ses nucléons séparés, est :
 + toujours plus petite
 - toujours plus grande
 - toujours égale
 - plus petite seulement si le noyau est instable
-- plus grande seulement si le noyau est lourd
+- Aucune des propositions ci-dessus n'est juste
 E: Le défaut de masse Δm est toujours positif. Il correspond à l'énergie de liaison : E = Δm·c², l'énergie à fournir pour séparer tous les nucléons.
 T: Équation d'une fission | P: 1.5 | N: P15,P09 | NV: 2 | TY: application
 Q: Dans la fission ²³⁵₉₂U + ¹₀n → ¹⁴⁰₅₄Xe + ⁹⁴₃₈Sr + x ¹₀n, le nombre x est :
-+ 2
++ Aucune des propositions ci-dessus n'est juste
 - 0
 - 1
 - 3
 - 4
-E: Conservation de A : 235 + 1 = 140 + 94 + x, donc x = 2. Z se conserve aussi : 92 = 54 + 38. Ces neutrons peuvent provoquer d'autres fissions : c'est la réaction en chaîne.
+E: Conservation de A : 235 + 1 = 140 + 94 + x, donc x = 2 : cette valeur n'est pas proposée. Z se conserve aussi : 92 = 54 + 38. Ces neutrons peuvent provoquer d'autres fissions : c'est la réaction en chaîne.
 V: 235+1-140-94 = 2
 T: Énergie libérée | P: 2 | N: P15 | NV: 3 | TY: application
 Q: La fission d'un noyau d'uranium 235 libère environ 200 MeV. Un gramme d'uranium 235 contient 2,5 × 10²¹ noyaux, et 1 MeV = 1,6 × 10⁻¹³ J. L'énergie libérée par la fission complète d'un gramme est :
 + 8 × 10¹⁰ J
 - 8 × 10⁸ J
-- 4 × 10⁸ J
 - 5 × 10²³ J
 - 3,2 × 10⁻¹¹ J
+- Aucune des propositions ci-dessus n'est juste
 E: 200 × 1,6 × 10⁻¹³ × 2,5 × 10²¹ = 8 × 10¹⁰ J. 5 × 10²³ est le résultat en MeV, et 3,2 × 10⁻¹¹ J l'énergie d'un seul noyau.
 V: 200*1.6e-13*2.5e21 = 8e10
 T: Datation par le potassium 40 | P: 2 | N: P12 | NV: 3 | TY: raisonnement
@@ -50,7 +58,7 @@ Q: Le potassium 40 se transforme en argon 40 avec une demi-vie de 1,3 × 10⁹ a
 - 1,3 × 10⁹ ans
 - 3,9 × 10⁹ ans
 - 5,2 × 10⁹ ans
-- 0,65 × 10⁹ ans
+- Aucune des propositions ci-dessus n'est juste
 E: Au départ : N₀ = 3 + 1 = 4 noyaux de potassium. Il en reste 1 sur 4 = 1/2² : deux demi-vies, soit 2,6 × 10⁹ ans. Le piège 3,9 compte trois demi-vies à cause du chiffre 3.
 V: 2*1.3 = 2.6
 T: Se protéger des rayonnements | P: 1 | N: P16 | NV: 1 | TY: cours
@@ -59,9 +67,17 @@ Q: Le rayonnement qui traverse le corps, et que l'on arrête avec une forte épa
 - α
 - β⁻
 - β⁺
-- la lumière visible
+- Aucune des propositions ci-dessus n'est juste
 E: Les particules α sont arrêtées par une feuille de papier, les β par quelques millimètres d'aluminium. Les rayons γ, très pénétrants, demandent plusieurs centimètres de plomb. Mais une source α avalée ou respirée est très dangereuse.
-X: Exercice 1 (Q8 et Q9) | On étudie la charge d'un condensateur avec un oscilloscope à deux voies, branché comme sur le schéma. L'inverseur n'est pas représenté.
+T: Rayonnement γ | P: 1 | N: P09 | NV: 2 | TY: cours
+Q: L'émission d'un rayonnement γ par un noyau :
++ ne change ni son nombre de masse ni son numéro atomique
+- augmente son numéro atomique de 1
+- diminue son nombre de masse de 4
+- diminue son numéro atomique de 1
+- Aucune des propositions ci-dessus n'est juste
+E: Après une désintégration α ou β, le noyau fils a souvent un surplus d'énergie (état excité). Il le perd en émettant un rayonnement γ, une onde de très grande énergie : A et Z ne changent pas. Z + 1 : β⁻. A – 4 : α. Z – 1 : β⁺.
+X: Exercice 1 (Q10 et Q11) | On étudie la charge d'un condensateur avec un oscilloscope à deux voies, branché comme sur le schéma. L'inverseur n'est pas représenté.
 F: montage-oscillo
 T: Tensions observées | P: 1.5 | N: P37 | NV: 2 | TY: document
 Q: Les voies Y₁ et Y₂ montrent, dans cet ordre :
@@ -69,35 +85,26 @@ Q: Les voies Y₁ et Y₂ montrent, dans cet ordre :
 - la tension du générateur et $u_{R}$
 - $u_{R}$ et $u_{C}$
 - $u_{C}$ et la tension du générateur
-- $u_{C}$ et l'intensité
+- Aucune des propositions ci-dessus n'est juste
 E: Chaque voie mesure la tension entre son point de branchement et la masse M : Y₁ donne u(AM) = E et Y₂ donne u(BM) = u_C.
 T: Voir l'intensité | P: 2 | N: P37 | NV: 3 | TY: raisonnement
 Q: Pour observer directement une tension proportionnelle à l'intensité sur l'une des voies, il suffit :
 + d'échanger les places de R et de C
 - d'échanger les voies Y₁ et Y₂
 - de doubler la capacité C
-- de doubler la tension E
 - de brancher la masse au point A et Y₂ en M
+- Aucune des propositions ci-dessus n'est juste
 E: Avec R entre B et M, la voie Y₂ mesure u_R = R·i. Le conducteur ohmique doit avoir une borne à la masse. Échanger les voies montre les mêmes tensions.
-X: Exercice 2 (Q10 à Q13) | Un condensateur C = 10 µF, chargé, est relié à une bobine d'inductance L et de résistance r. L'écran montre la tension du condensateur.
-Sensibilité verticale : 2 V par division. Durée : 5 ms par division. On prend π² = 10.
+X: Exercice 2 (Q12 et Q13) | Un condensateur C = 10 µF, chargé, est relié à une bobine d'inductance L et de résistance r. L'écran montre la tension du condensateur.
+Durée : 5 ms par division. On prend π² = 10.
 F: oscillo-rlc
-T: Tension initiale | P: 1 | N: P37,P25 | NV: 1 | TY: document
-Q: La tension initiale du condensateur est :
-+ 6 V
-- 1,5 V
-- 3 V
-- 5 V
-- 15 V
-E: À t = 0, la courbe est à 3 divisions au-dessus de zéro : 3 × 2 V = 6 V.
-V: 3*2 = 6
 T: Pseudo-période | P: 1.5 | N: P25 | NV: 2 | TY: document
 Q: La pseudo-période des oscillations est :
 + 20 ms
 - 4 ms
 - 8 ms
 - 10 ms
-- 50 ms
+- Aucune des propositions ci-dessus n'est juste
 E: Entre deux maximums voisins, il y a 4 divisions : 4 × 5 ms = 20 ms.
 V: 4*5 = 20
 T: Inductance avec la pseudo-période | P: 2 | N: P25,P26 | NV: 3 | TY: application
@@ -106,17 +113,9 @@ Q: La pseudo-période est presque égale à la période propre. L'inductance L e
 - 0,1 H
 - 0,5 H
 - 2 H
-- 50 H
+- Aucune des propositions ci-dessus n'est juste
 E: L = T²/(4π²C) = (2 × 10⁻²)²/(40 × 10⁻⁵) = 4 × 10⁻⁴/(4 × 10⁻⁴) = 1 H.
 V: (20e-3)**2/(4*10*10e-6) = 1
-T: Passer à un autre régime | P: 1.5 | N: P25 | NV: 2 | TY: raisonnement
-Q: On ajoute en série une résistance très grande. Le condensateur se décharge alors :
-+ sans osciller : régime apériodique
-- en oscillant avec une amplitude constante
-- en oscillant beaucoup plus vite
-- instantanément, car R est grande
-- pas du tout : sa tension reste à 6 V
-E: Si l'amortissement est fort, les oscillations disparaissent : u_C revient lentement à zéro sans changer de signe. C'est le régime apériodique.
 X: fin
 T: Générateur d'entretien | P: 2 | N: P27 | NV: 3 | TY: application
 Q: Un circuit contient un condensateur, une bobine (L ; r = 8 Ω), un conducteur ohmique R = 42 Ω et un générateur qui délivre $u_{G} = ki$. Pour obtenir des oscillations d'amplitude constante, il faut :
@@ -124,17 +123,17 @@ Q: Un circuit contient un condensateur, une bobine (L ; r = 8 Ω), un conducteur
 - k = 8 Ω
 - k = 34 Ω
 - k = 42 Ω
-- k = 336 Ω
+- Aucune des propositions ci-dessus n'est juste
 E: Le générateur doit compenser l'effet Joule dans TOUTES les résistances : k = R + r = 42 + 8 = 50 Ω. Le piège 42 Ω oublie la bobine.
 V: 42+8 = 50
 T: Partage de la tension en série | P: 2 | N: P18,P17 | NV: 3 | TY: application
 Q: Deux condensateurs déchargés, C₁ = 1 µF et C₂ = 3 µF, sont mis en série sous 12 V. La tension aux bornes de C₁ est :
-+ 9 V
++ Aucune des propositions ci-dessus n'est juste
 - 3 V
 - 4 V
 - 6 V
 - 12 V
-E: En série, les deux portent la même charge : q = C₁u₁ = C₂u₂, donc u₁ = 3u₂. Avec u₁ + u₂ = 12 V : u₁ = 9 V et u₂ = 3 V. La plus petite capacité prend la plus grande tension.
+E: En série, les deux condensateurs portent la même charge : q = C₁u₁ = C₂u₂, donc u₁ = 3u₂. Avec u₁ + u₂ = 12 V : u₁ = 9 V, une valeur qui n'est pas proposée, et u₂ = 3 V. La plus petite capacité prend la plus grande tension.
 V: 12*3/(1+3) = 9
 F: frottements
 T: Frottement fluide ou solide | P: 1.5 | N: P36 | NV: 2 | TY: document
@@ -143,7 +142,7 @@ Q: Un oscillateur est ralenti, dans un cas par un frottement fluide faible, dans
 - 1 est le frottement solide, 2 le frottement fluide
 - 1 et 2 sont des frottements fluides
 - 1 et 2 sont des frottements solides
-- 1 et 2 sont des mouvements sans frottement
+- Aucune des propositions ci-dessus n'est juste
 E: Frottement fluide : l'amplitude diminue de façon exponentielle (courbe rouge arrondie). Frottement solide : elle diminue de la même quantité à chaque oscillation (droite), puis le solide s'arrête.
 F: resonance
 T: Courbes de résonance | P: 1.5 | N: P36 | NV: 2 | TY: document
@@ -152,15 +151,15 @@ Q: Ces deux courbes sont obtenues avec le même résonateur, plus ou moins amort
 - la fréquence propre est proche de 2 Hz et 2 est le moins amorti
 - la fréquence propre est proche de 1 Hz et 1 est le moins amorti
 - la fréquence propre est proche de 5 Hz et 2 est le moins amorti
-- la fréquence propre de 1 est le double de celle de 2
+- Aucune des propositions ci-dessus n'est juste
 E: Résonance vers 2 Hz. Moins il y a d'amortissement, plus le pic est haut et étroit (résonance aiguë). Avec un fort amortissement, la résonance est floue.
 T: Accélération dans la base de Frenet | P: 2 | N: P28 | NV: 3 | TY: application
 Q: Un mobile décrit un cercle de rayon 4 m avec une vitesse v = 3t (en m/s). À t = 2 s, la valeur de son accélération est proche de (9² + 3² = 90 ; √90 ≈ 9,5) :
 + 9,5 m/s²
 - 3 m/s²
-- 6 m/s²
 - 9 m/s²
 - 12 m/s²
+- Aucune des propositions ci-dessus n'est juste
 E: a_T = dv/dt = 3 m/s². À t = 2 s, v = 6 m/s et a_N = v²/r = 36/4 = 9 m/s². a = √(a_T² + a_N²) = √90 = 9,5 m/s². On ne peut pas ajouter 3 + 9.
 V: sqrt(3**2+(36/4)**2) ~ 9.49
 F: ressort-x-t
@@ -170,7 +169,7 @@ Q: Un solide accroché à un ressort oscille sans frottement selon cette courbe.
 - sa vitesse est positive et son accélération est nulle
 - sa vitesse est nulle et son accélération est négative
 - sa vitesse est négative et son accélération est positive
-- sa vitesse et son accélération sont nulles
+- Aucune des propositions ci-dessus n'est juste
 E: La vitesse est la pente de x(t) : à t = 0,1 s, la courbe descend, donc v < 0 (et |v| est maximale). x = 0, donc a = –(K/m)·x = 0.
 T: Inertie | P: 1 | N: P29 | NV: 1 | TY: raisonnement
 Q: Un bus roule à vitesse constante en ligne droite, puis freine brusquement. Un passager debout est projeté vers l'avant parce que :
@@ -178,5 +177,5 @@ Q: Un bus roule à vitesse constante en ligne droite, puis freine brusquement. U
 - le bus exerce sur lui une force vers l'avant
 - son poids augmente pendant le freinage
 - l'air le pousse vers l'avant
-- son accélération est plus grande que g
+- Aucune des propositions ci-dessus n'est juste
 E: Principe d'inertie, dans le référentiel terrestre : sans force suffisante pour le freiner, le corps continue en ligne droite à la même vitesse. Aucune force ne le pousse vers l'avant.

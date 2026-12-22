@@ -6,16 +6,16 @@ Q: Un vecteur normal au plan d'équation 2x – y + 3z – 5 = 0 est :
 + (2 ; –1 ; 3)
 - (2 ; 1 ; 3)
 - (2 ; –1 ; –5)
-- (–1 ; 3 ; –5)
 - (1 ; 2 ; 0)
+- Aucune des propositions ci-dessus n'est juste
 E: Les coordonnées d'un vecteur normal sont les coefficients de x, y et z. (1 ; 2 ; 0) est orthogonal à (2 ; –1 ; 3) : c'est une direction du plan.
 T: Équation d'un plan | P: 1.5 | N: M29 | NV: 2 | TY: application
 Q: Le plan passant par A(1 ; 0 ; 2) et de vecteur normal (1 ; –2 ; 1) a pour équation :
 + x – 2y + z – 3 = 0
 - x – 2y + z + 3 = 0
-- x + 2z – 3 = 0
 - x – 2y + z = 0
 - x + 2y + z – 3 = 0
+- Aucune des propositions ci-dessus n'est juste
 E: x – 2y + z + d = 0, et A est dans le plan : 1 – 0 + 2 + d = 0, donc d = –3.
 V: 1-0+2-3 = 0
 T: Vecteurs orthogonaux | P: 1.5 | N: M29 | NV: 2 | TY: application
@@ -24,7 +24,7 @@ Q: Les vecteurs (1 ; 2 ; m) et (2 ; –3 ; 4) sont orthogonaux si m est égal à
 - –1
 - 0
 - 2
-- 4
+- Aucune des propositions ci-dessus n'est juste
 E: Produit scalaire nul : 2 – 6 + 4m = 0, donc m = 1.
 V: 2-6+4*1 = 0
 T: Droite et plan | P: 2 | N: M29 | NV: 3 | TY: application
@@ -32,8 +32,8 @@ Q: La droite de représentation x = 1 + t, y = 2 – t, z = t coupe le plan x + 
 + (3 ; 0 ; 2)
 - (1 ; 2 ; 0)
 - (2 ; 1 ; 1)
-- (2 ; 0 ; 3)
 - (6 ; –3 ; 5)
+- Aucune des propositions ci-dessus n'est juste
 E: (1 + t) + (2 – t) + t – 5 = 0 donne t = 2. On remplace : (3 ; 0 ; 2).
 V: 3+0+2 = 5
 T: Centre et rayon d'une sphère | P: 1.5 | N: M30 | NV: 2 | TY: application
@@ -42,7 +42,7 @@ Q: La sphère x² + y² + z² + 6x – 2z + 6 = 0 a pour centre et pour rayon :
 - (3 ; 0 ; –1) et 2
 - (–3 ; 0 ; 1) et 4
 - (–3 ; 0 ; 1) et $\sqrt{6}$
-- (–6 ; 0 ; 2) et 2
+- Aucune des propositions ci-dessus n'est juste
 E: (x + 3)² – 9 + y² + (z – 1)² – 1 + 6 = 0, donc (x + 3)² + y² + (z – 1)² = 4 = 2².
 V: sqrt(9+1-6) = 2
 T: Ensemble MA·MB = 0 | P: 1.5 | N: M30 | NV: 2 | TY: cours
@@ -50,8 +50,8 @@ Q: Dans l'espace, l'ensemble des points M tels que $\vec{MA}·\vec{MB} = 0$ est 
 + la sphère de diamètre [AB]
 - la sphère de centre A passant par B
 - le plan médiateur de [AB]
-- la droite (AB)
 - le plan perpendiculaire à (AB) en A
+- Aucune des propositions ci-dessus n'est juste
 E: Le triangle AMB est rectangle en M : M est sur la sphère de diamètre [AB]. Dans le plan, ce serait le cercle de diamètre [AB].
 T: Sphère et plan | P: 2 | N: M30,M31 | NV: 3 | TY: raisonnement
 Q: La sphère de centre Ω(1 ; –2 ; 0) et de rayon 3 et le plan 2x + 2y + z + 8 = 0 :
@@ -59,25 +59,25 @@ Q: La sphère de centre Ω(1 ; –2 ; 0) et de rayon 3 et le plan 2x + 2y + z + 
 - se coupent selon un cercle de rayon 1
 - se coupent selon un cercle de rayon 2
 - sont tangents
-- n'ont aucun point commun
+- Aucune des propositions ci-dessus n'est juste
 E: d = |2 – 4 + 0 + 8|/√(4 + 4 + 1) = 6/3 = 2 < 3 : ils se coupent. Rayon du cercle : √(R² – d²) = √(9 – 4) = √5.
 V: sqrt(9-(abs(2-4+8)/3)**2) = sqrt(5)
 T: Distance d'un point à un plan | P: 1.5 | N: M31 | NV: 2 | TY: application
 Q: La distance du point A(1 ; 2 ; –1) au plan 2x – y + 2z + 8 = 0 est :
-+ 2
++ Aucune des propositions ci-dessus n'est juste
 - 6
 - $\frac{2}{3}$
 - 3
 - $\frac{8}{3}$
-E: d = |2 – 2 – 2 + 8|/√(4 + 1 + 4) = 6/3 = 2.
+E: d = |2 – 2 – 2 + 8|/√(4 + 1 + 4) = 6/3 = 2 : cette valeur n'est pas proposée. 6 oublie de diviser par la norme du vecteur normal. 2/3 divise par 9 au lieu de √9 = 3.
 V: abs(2-2-2+8)/3 = 2
 T: Produit vectoriel | P: 1.5 | N: M32 | NV: 2 | TY: application
 Q: Le produit vectoriel (1 ; 0 ; 1) ∧ (0 ; 1 ; 1) est égal à :
 + (–1 ; –1 ; 1)
 - (1 ; 1 ; 1)
 - (–1 ; 1 ; 1)
-- (0 ; 0 ; 1)
 - 1
+- Aucune des propositions ci-dessus n'est juste
 E: (0×1 – 1×1 ; 1×0 – 1×1 ; 1×1 – 0×0) = (–1 ; –1 ; 1). On vérifie qu'il est orthogonal aux deux vecteurs. 1 est leur produit scalaire.
 V: 1*(-1)+0*(-1)+1*1 = 0
 T: Aire d'un triangle | P: 2 | N: M32 | NV: 3 | TY: application
@@ -86,16 +86,16 @@ Q: On donne $\vec{AB}∧\vec{AC} = (2 ; –1 ; 2)$. L'aire du triangle ABC est :
 - 3
 - $\frac{9}{2}$
 - 9
-- $\sqrt{3}$
+- Aucune des propositions ci-dessus n'est juste
 E: Aire = ½·‖AB ∧ AC‖ = ½·√(4 + 1 + 4) = 3/2. 3 est l'aire du parallélogramme.
 V: sqrt(4+1+4)/2 = 1.5
 T: Choisir une combinaison | P: 1 | N: M33 | NV: 1 | TY: application
 Q: Dans un groupe de 10 personnes, chacune serre la main de toutes les autres une seule fois. Le nombre de poignées de main est :
 + 45
 - 20
-- 50
 - 90
 - 100
+- Aucune des propositions ci-dessus n'est juste
 E: On choisit 2 personnes parmi 10, sans ordre : 10 × 9/2 = 45. 90 compte chaque poignée deux fois.
 V: C(10,2) = 45
 T: Choisir un arrangement | P: 1.5 | N: M33 | NV: 2 | TY: application
@@ -103,18 +103,18 @@ Q: Le nombre de codes de 4 chiffres TOUS DIFFÉRENTS (chiffres de 0 à 9) est :
 + 5 040
 - 210
 - 3 024
-- 6 561
 - 10 000
+- Aucune des propositions ci-dessus n'est juste
 E: L'ordre compte, sans répétition : 10 × 9 × 8 × 7 = 5 040. Avec répétition, ce serait 10⁴ ; sans tenir compte de l'ordre, 210.
 V: 10*9*8*7 = 5040
 T: Au moins un | P: 2 | N: M33 | NV: 3 | TY: raisonnement
 Q: On choisit un comité de 3 personnes parmi 5 femmes et 4 hommes. Le nombre de comités qui contiennent AU MOINS un homme est :
-+ 74
++ Aucune des propositions ci-dessus n'est juste
 - 40
 - 70
 - 80
 - 84
-E: Tous les comités moins ceux sans homme : C(9 ; 3) – C(5 ; 3) = 84 – 10 = 74.
+E: Tous les comités moins ceux sans homme : C(9 ; 3) – C(5 ; 3) = 84 – 10 = 74, une valeur qui n'est pas proposée. 40 compte seulement les comités avec exactement un homme. 84 compte tous les comités.
 V: C(9,3)-C(5,3) = 74
 T: Probabilité d'une réunion | P: 1 | N: M34 | NV: 1 | TY: application
 Q: On donne P(A) = 0,5 ; P(B) = 0,4 ; P(A ∩ B) = 0,2. Alors P(A ∪ B) est égale à :
@@ -122,16 +122,16 @@ Q: On donne P(A) = 0,5 ; P(B) = 0,4 ; P(A ∩ B) = 0,2. Alors P(A ∪ B) est ég
 - 0,2
 - 0,9
 - 1,1
-- 0,3
+- Aucune des propositions ci-dessus n'est juste
 E: P(A ∪ B) = P(A) + P(B) – P(A ∩ B) = 0,5 + 0,4 – 0,2 = 0,7.
 V: 0.5+0.4-0.2 = 0.7
 T: Tirage simultané | P: 1.5 | N: M34 | NV: 2 | TY: application
 Q: Une urne contient 3 boules rouges et 2 vertes. On tire 2 boules en même temps. La probabilité d'obtenir deux boules de la même couleur est :
 + $\frac{2}{5}$
 - $\frac{3}{10}$
-- $\frac{1}{2}$
 - $\frac{3}{5}$
 - $\frac{13}{25}$
+- Aucune des propositions ci-dessus n'est juste
 E: (C(3 ; 2) + C(2 ; 2))/C(5 ; 2) = (3 + 1)/10 = 2/5. 13/25 serait le résultat AVEC remise.
 V: (C(3,2)+C(2,2))/C(5,2) = 0.4
 X: Exercice 1 (Q16 et Q17) | Dans une population, 10 % des personnes ont une maladie. Un test est positif chez 90 % des malades, et aussi chez 10 % des non-malades (faux positifs).
@@ -141,8 +141,8 @@ Q: La probabilité qu'une personne choisie au hasard ait un test positif est :
 + 0,18
 - 0,09
 - 0,10
-- 0,81
 - 0,90
+- Aucune des propositions ci-dessus n'est juste
 E: Deux chemins mènent à « positif » : 0,1 × 0,9 + 0,9 × 0,1 = 0,09 + 0,09 = 0,18.
 V: 0.1*0.9+0.9*0.1 = 0.18
 T: Être malade avec un test positif | P: 2 | N: M35 | NV: 3 | TY: raisonnement
@@ -150,8 +150,8 @@ Q: Le test d'une personne est positif. La probabilité qu'elle soit vraiment mal
 + 0,50
 - 0,09
 - 0,18
-- 0,81
 - 0,90
+- Aucune des propositions ci-dessus n'est juste
 E: P(malade sachant positif) = 0,09/0,18 = 0,5. 0,90 est l'inverse : la probabilité d'être positif quand on est malade. Quand une maladie est rare, beaucoup de positifs sont des faux positifs.
 V: 0.09/0.18 = 0.5
 X: fin
@@ -160,8 +160,8 @@ Q: On donne P(A) = 0,3 et P(B) = 0,5. A et B sont indépendants si P(A ∩ B) es
 + 0,15
 - 0
 - 0,2
-- 0,6
 - 0,8
+- Aucune des propositions ci-dessus n'est juste
 E: Indépendants : P(A ∩ B) = P(A) × P(B) = 0,15. Si P(A ∩ B) = 0, les événements sont incompatibles, pas indépendants.
 V: 0.3*0.5 = 0.15
 T: Loi binomiale | P: 2 | N: M36 | NV: 3 | TY: application
@@ -170,7 +170,7 @@ Q: Un couple a 4 enfants. On suppose qu'à chaque naissance la probabilité d'av
 - $\frac{1}{2}$
 - $\frac{1}{4}$
 - $\frac{1}{16}$
-- $\frac{3}{4}$
+- Aucune des propositions ci-dessus n'est juste
 E: Loi binomiale : C(4 ; 2) × (1/2)² × (1/2)² = 6/16 = 3/8. Le piège 1/2 paraît naturel, mais il est faux.
 V: C(4,2)/2**4 = 0.375
 T: Espérance | P: 1.5 | N: M36 | NV: 2 | TY: application
@@ -180,8 +180,8 @@ Q: Une variable aléatoire X a la loi suivante :
 Son espérance E(X) est égale à :
 + 1,2
 - 0,3
-- 1
 - 2
 - 8
+- Aucune des propositions ci-dessus n'est juste
 E: E(X) = 0 × 0,4 + 1 × 0,3 + 2 × 0,2 + 5 × 0,1 = 0,3 + 0,4 + 0,5 = 1,2. Ce n'est pas la moyenne simple des valeurs (2).
 V: 0*0.4+1*0.3+2*0.2+5*0.1 = 1.2

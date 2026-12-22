@@ -5,9 +5,9 @@ T: Logarithme décimal | P: 1 | N: M14 | NV: 1 | TY: application
 Q: log(1 000) – log(0,01) est égal à :
 + 5
 - 1
-- –5
 - 999,99
 - 100 000
+- Aucune des propositions ci-dessus n'est juste
 E: log(10³) = 3 et log(10⁻²) = –2, donc 3 – (–2) = 5.
 V: log10(1000)-log10(0.01) = 5
 T: Inéquation avec 10 puissance x | P: 1.5 | N: M14 | NV: 2 | TY: application
@@ -16,15 +16,15 @@ Q: L'ensemble des solutions de l'inéquation $10^{x} \le 0,001$ est :
 - [–3 ; +∞[
 - ]–∞ ; 3]
 - [0 ; 0,001]
-- ]0 ; –3]
+- Aucune des propositions ci-dessus n'est juste
 E: 0,001 = 10⁻³ et la fonction log est croissante : x ≤ –3. x peut être n'importe quel réel plus petit que –3.
 T: pH et logarithme | P: 2 | N: M14 | NV: 3 | TY: raisonnement
 Q: Le pH est défini par pH = –log[H₃O⁺]. On donne log 2 ≈ 0,3. Si [H₃O⁺] est multipliée par 2, le pH :
 + diminue de 0,3
 - augmente de 0,3
 - est divisé par 2
-- est multiplié par 2
 - diminue de 2
+- Aucune des propositions ci-dessus n'est juste
 E: –log(2c) = –log c – log 2 : le pH diminue de log 2 = 0,3. Un sang qui passe de pH 7,4 à 7,1 a donc deux fois plus d'ions H₃O⁺.
 V: log10(2) ~ 0.301
 T: Racine double | P: 2 | N: M21 | NV: 2 | TY: application
@@ -32,8 +32,8 @@ Q: Les solutions de l'équation y″ + 2y′ + y = 0 sont de la forme :
 + $(Ax + B)e^{-x}$
 - $(Ax + B)e^{x}$
 - $Ae^{x} + Be^{-x}$
-- $Ae^{-x} + Be^{-2x}$
 - A cos(x) + B sin(x)
+- Aucune des propositions ci-dessus n'est juste
 E: r² + 2r + 1 = (r + 1)² = 0 : racine double –1, donc (Ax + B)e⁻ˣ.
 V: (0.3-2)*exp(-0.3)+2*(1-0.3)*exp(-0.3)+0.3*exp(-0.3) = 0
 T: Racines complexes | P: 2 | N: M21 | NV: 3 | TY: application
@@ -41,8 +41,8 @@ Q: Les solutions de l'équation y″ – 2y′ + 5y = 0 sont de la forme :
 + $e^{x}(A cos(2x) + B sin(2x))$
 - $e^{2x}(A cos(x) + B sin(x))$
 - $e^{-x}(A cos(2x) + B sin(2x))$
-- $Ae^{x} + Be^{2x}$
 - $A cos(2x) + B sin(2x)$
+- Aucune des propositions ci-dessus n'est juste
 E: r² – 2r + 5 = 0 : Δ = –16, r = 1 ± 2i. La partie réelle (1) va dans l'exponentielle, la partie imaginaire (2) dans cos et sin.
 V: complex(1,2)**2-2*complex(1,2)+5 = 0
 T: Équation y″ = ω²y | P: 1.5 | N: M21 | NV: 2 | TY: piège
@@ -50,8 +50,8 @@ Q: Les solutions de l'équation y″ = 9y sont de la forme :
 + $Ae^{3x} + Be^{-3x}$
 - A cos(3x) + B sin(3x)
 - $(Ax + B)e^{3x}$
-- $Ae^{9x}$
 - $Ae^{3x}$ seulement
+- Aucune des propositions ci-dessus n'est juste
 E: r² = 9, donc r = 3 ou r = –3. Avec y″ = –9y, on aurait des cosinus et des sinus.
 T: Élimination d'un médicament | P: 2 | N: M20 | NV: 3 | TY: raisonnement
 Q: La concentration y d'un médicament vérifie y′ = –0,1·y (t en heures). On donne ln 2 ≈ 0,7. La concentration est divisée par 2 au bout de :
@@ -59,25 +59,25 @@ Q: La concentration y d'un médicament vérifie y′ = –0,1·y (t en heures). 
 - 0,07 h
 - 5 h
 - 10 h
-- 20 h
+- Aucune des propositions ci-dessus n'est juste
 E: y = y₀·e^(–0,1·t). e^(–0,1·t) = 1/2 donne 0,1·t = ln 2 et t = 0,7/0,1 = 7 h.
 V: 0.7/0.1 = 7
 T: Reconnaître une rotation | P: 2 | N: M26 | NV: 3 | TY: application
 Q: La transformation z′ = iz + 2 est la rotation d'angle $\frac{π}{2}$ et de centre d'affixe :
-+ 1 + i
++ Aucune des propositions ci-dessus n'est juste
 - 2
 - 1 – i
 - 2i
 - 2 + 2i
-E: Point invariant : z = iz + 2, donc z(1 – i) = 2 et z = 2/(1 – i) = 1 + i.
+E: Point invariant : z = iz + 2, donc z(1 – i) = 2 et z = 2/(1 – i) = 1 + i. Cette affixe n'est pas proposée. 2 n'est pas le centre : c'est l'image de l'origine.
 V: complex(0,1)*complex(1,1)+2 = complex(1,1)
 T: Expression d'une rotation | P: 2 | N: M26 | NV: 2 | TY: application
 Q: La rotation de centre A d'affixe 2 et d'angle π a pour expression :
 + z′ = –z + 4
 - z′ = –z + 2
 - z′ = –z – 4
-- z′ = z + 4
 - z′ = iz + 4
+- Aucune des propositions ci-dessus n'est juste
 E: z′ – 2 = e^(iπ)(z – 2) = –(z – 2), donc z′ = –z + 4. C'est la symétrie de centre A : 2 donne bien 2.
 V: -2+4 = 2
 T: Réciproque d'une fonction | P: 1.5 | N: M10 | NV: 2 | TY: application
@@ -86,7 +86,7 @@ Q: La réciproque de $f(x) = x^{2} + 1$, définie sur [0 ; +∞[, est :
 - $\sqrt{x - 1}$, définie sur [0 ; +∞[
 - $\sqrt{x} - 1$, définie sur [0 ; +∞[
 - $-\sqrt{x - 1}$, définie sur [1 ; +∞[
-- $\frac{1}{x^{2} + 1}$, définie sur ℝ
+- Aucune des propositions ci-dessus n'est juste
 E: f va de [0 ; +∞[ vers [1 ; +∞[. y = x² + 1 avec x ≥ 0 donne x = √(y – 1).
 V: sqrt((3*3+1)-1) = 3
 T: Courbes d'une fonction et de sa réciproque | P: 1.5 | N: M10 | NV: 2 | TY: raisonnement
@@ -94,8 +94,8 @@ Q: Le point (2 ; 5) est sur la courbe d'une bijection f et la tangente en ce poi
 + le point (5 ; 2), avec une tangente de coefficient $\frac{1}{4}$
 - le point (5 ; 2), avec une tangente de coefficient –4
 - le point (5 ; 2), avec une tangente de coefficient 4
-- le point (–2 ; –5), avec une tangente de coefficient 4
 - le point $(\frac{1}{2} ; \frac{1}{5})$, avec une tangente de coefficient $\frac{1}{4}$
+- Aucune des propositions ci-dessus n'est juste
 E: Les deux courbes sont symétriques par rapport à la droite y = x : on échange les coordonnées, et le coefficient devient son inverse.
 T: Intégrale par linéarisation | P: 2 | N: M27,M17 | NV: 3 | TY: application
 Q: $\int_{0}^{\frac{π}{2}} cos^{2}(x)\,dx$ est égale à :
@@ -103,7 +103,7 @@ Q: $\int_{0}^{\frac{π}{2}} cos^{2}(x)\,dx$ est égale à :
 - $\frac{π}{2}$
 - 1
 - $\frac{1}{2}$
-- $\frac{1}{3}$
+- Aucune des propositions ci-dessus n'est juste
 E: cos²x = (1 + cos 2x)/2, donc l'intégrale vaut [x/2 + sin(2x)/4] = π/4 + 0.
 V: integ(lambda x: cos(x)**2, 0, pi/2) ~ pi/4
 T: Linéariser sin³ | P: 2 | N: M27 | NV: 3 | TY: application
@@ -112,16 +112,16 @@ Q: $sin^{3}(x)$ est égal à :
 - $\frac{3sin(x) + sin(3x)}{4}$
 - $\frac{sin(3x) - 3sin(x)}{4}$
 - $\frac{3cos(x) - cos(3x)}{4}$
-- $\frac{sin(3x)}{3}$
+- Aucune des propositions ci-dessus n'est juste
 E: sin x = (eⁱˣ – e⁻ⁱˣ)/(2i). Vérification rapide en x = π/2 : sin³ = 1 et (3 × 1 – (–1))/4 = 1.
 V: (3*sin(0.7)-sin(2.1))/4 = sin(0.7)**3
 T: Distance d'un point à une droite | P: 2 | N: M31,M32 | NV: 3 | TY: application
 Q: La droite (D) passe par A(1 ; 0 ; 0) et a pour vecteur directeur u(1 ; 1 ; 0). La distance du point M(0 ; 0 ; 2) à (D) est (d = ‖AM ∧ u‖/‖u‖) :
 + $\frac{3\sqrt{2}}{2}$
 - 3
-- 2
 - $\sqrt{5}$
 - $\frac{\sqrt{2}}{2}$
+- Aucune des propositions ci-dessus n'est juste
 E: AM = (–1 ; 0 ; 2), AM ∧ u = (–2 ; 2 ; –1), de norme 3. d = 3/√2 = 3√2/2. √5 est la distance AM, plus grande que d.
 V: sqrt(4+4+1)/sqrt(2) = 3*sqrt(2)/2
 T: Quatre points coplanaires | P: 2 | N: M32 | NV: 3 | TY: raisonnement
@@ -130,7 +130,7 @@ Q: On donne $\vec{AB}∧\vec{AC} = (1 ; 2 ; –1)$ et $\vec{AD} = (3 ; m ; 1)$. 
 - 1
 - 0
 - 2
-- –2
+- Aucune des propositions ci-dessus n'est juste
 E: Coplanaires : (AB ∧ AC)·AD = 0, soit 3 + 2m – 1 = 0, donc m = –1.
 V: 3+2*(-1)-1 = 0
 T: Paramètres d'une loi binomiale | P: 1.5 | N: M36 | NV: 2 | TY: application
@@ -139,17 +139,17 @@ Q: X suit la loi binomiale de paramètres n = 10 et p = 0,2. Son espérance et s
 - 2 et 0,16
 - 2 et 4
 - 8 et 1,6
-- 5 et 2,5
+- Aucune des propositions ci-dessus n'est juste
 E: E(X) = np = 10 × 0,2 = 2 et V(X) = np(1 – p) = 2 × 0,8 = 1,6.
 V: 10*0.2*0.8 = 1.6
 T: Efficacité d'un vaccin | P: 2 | N: M36 | NV: 3 | TY: application
 Q: Un vaccin protège une personne avec une probabilité de 0,9. On vaccine 3 personnes, de façon indépendante. La probabilité qu'exactement 2 soient protégées est :
-+ 0,243
++ Aucune des propositions ci-dessus n'est juste
 - 0,081
 - 0,271
 - 0,729
 - 0,810
-E: C(3 ; 2) × 0,9² × 0,1 = 3 × 0,081 = 0,243. Le piège 0,081 oublie les 3 façons de choisir la personne non protégée.
+E: C(3 ; 2) × 0,9² × 0,1 = 3 × 0,081 = 0,243 : cette valeur n'est pas proposée. 0,081 oublie les 3 façons de choisir la personne non protégée. 0,729 est la probabilité que les 3 soient protégées.
 V: 3*0.81*0.1 = 0.243
 T: Existence et position d'une solution | P: 2 | N: M05 | NV: 3 | TY: raisonnement
 Q: Soit f(x) = x + ln x sur ]0 ; +∞[ (ln 2 ≈ 0,69). L'équation f(x) = 0 admet :
@@ -157,7 +157,7 @@ Q: Soit f(x) = x + ln x sur ]0 ; +∞[ (ln 2 ≈ 0,69). L'équation f(x) = 0 adm
 - une seule solution, comprise entre 0 et 0,5
 - une seule solution, comprise entre 1 et 2
 - deux solutions
-- aucune solution
+- Aucune des propositions ci-dessus n'est juste
 E: f est strictement croissante (1 + 1/x > 0). f(0,5) = 0,5 – 0,69 < 0 et f(1) = 1 > 0 : une seule solution, entre 0,5 et 1 (environ 0,57).
 V: 0.567143+log(0.567143) = 0
 T: Aire avec l'exponentielle | P: 2 | N: M19 | NV: 2 | TY: application
@@ -165,8 +165,8 @@ Q: L'aire du domaine compris entre la courbe de $e^{x}$, la droite y = 1 et les 
 + e – 2
 - e – 1
 - e
-- 1
 - 2 – e
+- Aucune des propositions ci-dessus n'est juste
 E: Sur [0 ; 1], eˣ ≥ 1 : ∫(eˣ – 1) dx = [eˣ – x] = (e – 1) – 1 = e – 2 ≈ 0,72. Une aire est positive : 2 – e est impossible.
 V: integ(lambda x: exp(x)-1, 0, 1) ~ e-2
 T: Axe de symétrie | P: 1.5 | N: M09 | NV: 2 | TY: application
@@ -175,6 +175,6 @@ Q: La courbe de $f(x) = x^{2} - 6x + 1$ admet pour axe de symétrie la droite :
 - x = –3
 - x = 6
 - y = 3
-- y = x
+- Aucune des propositions ci-dessus n'est juste
 E: f(3 + h) = f(3 – h) = h² – 8 : axe x = 3. Pour une parabole, l'axe est x = –b/(2a).
 V: ((3+1.7)**2-6*(3+1.7)) = ((3-1.7)**2-6*(3-1.7))

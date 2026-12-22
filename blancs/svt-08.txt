@@ -1,174 +1,182 @@
-TITRE: SVT 8 — Méiose et lois de l'hérédité
+TITRE: SVT 8 — Méiose, anomalies de chromosomes et lois de l'hérédité
 DUREE: 40
 ## SVT
 X: Exercice 1 (Q1 et Q2) | Ces quatre cellules d'une espèce à 2n = 4 sont en méiose.
 F: meiose-4-cellules
 T: Ordre des phases de la méiose | P: 2 | N: S26 | NV: 3 | TY: document
-Q: L'ordre chronologique est :
-+ 3 – 2 – 4 – 1
-- 3 – 4 – 2 – 1
-- 4 – 1 – 3 – 2
-- 3 – 2 – 1 – 4
-- 2 – 3 – 4 – 1
+Q: La succession chronologique correcte de ces étapes est :
++ 3 (métaphase I), 2 (anaphase I), 4 (métaphase II), 1 (anaphase II)
+- 3 (métaphase I), 1 (anaphase I), 4 (métaphase II), 2 (anaphase II)
+- 4 (métaphase I), 1 (anaphase I), 3 (métaphase II), 2 (anaphase II)
+- 4 (métaphase I), 2 (anaphase I), 3 (métaphase II), 1 (anaphase II)
+- Aucune des propositions ci-dessus n'est juste
 E: 3 : métaphase I (paires d'homologues à l'équateur). 2 : anaphase I (les homologues se séparent, chacun à deux chromatides). 4 : métaphase II (n = 2 chromosomes à l'équateur). 1 : anaphase II (les chromatides se séparent).
 T: Anaphase I | P: 1.5 | N: S26 | NV: 2 | TY: document
-Q: Dans la cellule 2, on observe la séparation :
-+ des chromosomes homologues
-- des chromatides sœurs
-- des deux brins de l'ADN
-- de deux noyaux haploïdes
-- des centromères de chaque chromosome
+Q: Dans la cellule 2, on observe :
++ La séparation des chromosomes homologues.
+- La séparation des chromatides sœurs.
+- L'appariement des chromosomes homologues.
+- L'alignement des chromosomes à l'équateur.
+- Aucune des propositions ci-dessus n'est juste
 E: Les chromosomes qui migrent ont encore deux chromatides : c'est l'anaphase I. Les centromères ne se séparent qu'en anaphase II (cellule 1).
 X: Exercice 2 (Q3 et Q4) | La courbe montre la quantité d'ADN par noyau dans une lignée de cellules, de la formation des gamètes jusqu'à la cellule-œuf.
 F: adn-meiose
 T: Événements de la courbe | P: 2 | N: S28,S26 | NV: 3 | TY: document
-Q: Les événements 1, 2, 3 et 4 sont dans l'ordre :
-+ réplication, division I, division II, fécondation
-- réplication, division II, division I, fécondation
-- fécondation, division I, division II, réplication
-- réplication, division I, fécondation, division II
-- division I, réplication, division II, fécondation
-E: 1 : l'ADN double (phase S). 2 : de 4q à 2q, séparation des homologues. 3 : de 2q à q, séparation des chromatides. 4 : de q à 2q d'un coup, réunion de deux gamètes.
+Q: Les événements 1, 2, 3 et 4 correspondent respectivement à :
++ réplication, première division, deuxième division, fécondation
+- réplication, première division, fécondation, deuxième division
+- fécondation, première division, deuxième division, réplication
+- première division, réplication, deuxième division, fécondation
+- Aucune des propositions ci-dessus n'est juste
+E: 1 : l'ADN double (phase S). 2 : de 4q à 2q, séparation des homologues (division réductionnelle). 3 : de 2q à q, séparation des chromatides (division équationnelle). 4 : de q à 2q d'un coup, réunion de deux gamètes.
 T: ADN dans les cellules de la lignée | P: 2 | N: S28 | NV: 3 | TY: application
-Q: Avant toute réplication, une cellule mère de gamètes contient 6 pg d'ADN. Une cellule en métaphase II et un gamète en contiennent :
+Q: Avant toute réplication, une cellule mère de gamètes contient 6 pg d'ADN. Une cellule en métaphase II et un gamète en contiennent respectivement :
 + 6 pg et 3 pg
 - 12 pg et 6 pg
-- 3 pg et 3 pg
 - 12 pg et 3 pg
-- 6 pg et 6 pg
+- 3 pg et 3 pg
+- Aucune des propositions ci-dessus n'est juste
 E: Réplication : 12 pg. Division I : 6 pg par cellule (n chromosomes à deux chromatides). Division II : 3 pg par gamète.
+V: 6*2/2 = 6
+V: 6*2/4 = 3
 X: fin
 T: Formule chromosomique d'un gamète | P: 1.5 | N: S28 | NV: 2 | TY: application
-Q: Chez la drosophile, 2n = 8 et les chromosomes sexuels sont X et Y comme chez l'Homme. Les gamètes d'un mâle ont pour formule :
+Q: Chez la drosophile, 2n = 8 et le mâle possède les chromosomes sexuels X et Y. Les gamètes haploïdes d'un mâle ont pour formule :
 + 3 autosomes + X ou 3 autosomes + Y
-- 3 autosomes + XY dans tous les gamètes
 - 4 autosomes + X ou 4 autosomes + Y
 - 6 autosomes + X ou 6 autosomes + Y
-- 3 paires d'autosomes + X dans tous les gamètes
-E: 2n = 6 autosomes + XY. La méiose garde un chromosome de chaque paire : 3 autosomes et X, ou 3 autosomes et Y, donc n = 4.
+- 3 autosomes + XY, dans tous les cas
+- Aucune des propositions ci-dessus n'est juste
+E: Haploïde : un seul chromosome de chaque paire. 2n = 6 autosomes + XY. La méiose garde un chromosome de chaque paire : 3 autosomes et X, ou 3 autosomes et Y, donc n = 4.
 T: Combinaisons de chromosomes | P: 1.5 | N: S27 | NV: 2 | TY: application
-Q: Sans crossing-over, un individu à 2n = 8 peut produire par brassage interchromosomique un nombre de types de gamètes égal à :
-+ 16
+Q: En l'absence de crossing-over, le brassage interchromosomique permet à un individu à 2n = 8 de produire un nombre de types de gamètes égal à :
++ Aucune des propositions ci-dessus n'est juste
 - 4
 - 8
 - 32
 - 256
-E: Chaque paire d'homologues se sépare au hasard : 2 choix par paire. Avec n = 4 paires : 2⁴ = 16. Chez l'Homme : 2²³.
+E: Chaque paire d'homologues se sépare au hasard : 2 choix par paire. Avec n = 4 paires : 2⁴ = 16, une valeur qui n'est pas proposée. Chez l'Homme : 2²³.
+V: 2**4 = 16
 F: crossing-over
 T: Gamètes recombinés | P: 1.5 | N: S27,S31 | NV: 2 | TY: document
-Q: Après cet échange, les gamètes recombinés sont :
+Q: Après ce crossing-over, les gamètes recombinés sont :
 + Ab et aB
 - AB et ab
 - AB et Ab
 - Aa et Bb
-- aB et ab
-E: AB et ab sont les combinaisons de départ (parentales). L'échange entre chromatides de deux homologues crée les combinaisons nouvelles Ab et aB : c'est le brassage intrachromosomique, en prophase I.
-T: À propos des brassages | P: 2 | N: S27 | NV: 3 | TY: piège
-Q: À propos du brassage génétique :
-+ la fécondation augmente encore la diversité
-- le crossing-over a lieu entre chromatides sœurs
-- le crossing-over a lieu pendant la métaphase II
-- la mitose sépare les chromosomes homologues
-- Aucune de ces propositions n'est juste
-E: La méiose donne des gamètes tous différents (crossing-over en prophase I, séparation au hasard des homologues en anaphase I). La rencontre au hasard de deux gamètes multiplie encore les combinaisons. Le crossing-over se fait entre chromatides d'homologues, pas entre chromatides sœurs. La mitose ne sépare pas les homologues.
+- Aucune des propositions ci-dessus n'est juste
+E: AB et ab sont les combinaisons de départ (parentales). L'échange entre chromatides de deux homologues crée les combinaisons nouvelles Ab et aB : c'est le brassage intrachromosomique, en prophase I. Les deux brassages de la méiose créent la variabilité génétique.
+T: Non-disjonction et trisomie 21 | P: 2 | N: S37 | NV: 3 | TY: raisonnement
+Q: Chez une femme, les deux chromosomes 21 ne se séparent pas en anaphase I de la méiose (non-disjonction). Après fécondation d'un de ses ovules par un spermatozoïde normal, l'œuf aura :
++ Soit trois chromosomes 21, soit un seul.
+- Toujours trois chromosomes 21, jamais un seul.
+- Toujours deux chromosomes 21, comme un œuf normal.
+- Soit quatre chromosomes 21, soit aucun.
+- Aucune des propositions ci-dessus n'est juste
+E: Un ovule reçoit les deux chromosomes 21 ou aucun. Le spermatozoïde en apporte un : 2 + 1 = 3 (trisomie 21) ou 0 + 1 = 1 (monosomie 21, qui ne permet pas à l'embryon de vivre). C'est l'origine la plus fréquente de la trisomie 21 libre.
+T: Origine du syndrome de Klinefelter | P: 2 | N: S37 | NV: 3 | TY: raisonnement
+Q: Quelle fécondation peut être à l'origine d'un syndrome de Klinefelter (47,XXY) ? Tous les gamètes portent 22 autosomes.
++ Un ovule XX et un spermatozoïde Y
+- Un ovule XX et un spermatozoïde X
+- Un ovule X et un spermatozoïde YY
+- Un ovule X et un spermatozoïde sans chromosome sexuel
+- Aucune des propositions ci-dessus n'est juste
+E: XX + Y = XXY : Klinefelter. XX + X = XXX : trisomie X. X + YY = XYY. X + rien = 45,X : syndrome de Turner. Un ovule X et un spermatozoïde XY donneraient aussi XXY : l'erreur peut venir du père ou de la mère.
+T: Retrouver la division anormale | P: 2 | N: S37,S26 | NV: 3 | TY: raisonnement
+Q: À partir d'une cellule mère humaine, la méiose donne deux gamètes à 23 chromosomes, un gamète à 24 et un gamète à 22. L'anomalie s'est produite :
++ En anaphase II, dans une seule des deux cellules.
+- En anaphase I, par non-séparation de deux homologues.
+- En prophase I, par un crossing-over entre deux homologues.
+- En phase S, par absence de réplication d'un chromosome.
+- Aucune des propositions ci-dessus n'est juste
+E: Si l'erreur a lieu en anaphase I, les QUATRE gamètes sont anormaux : deux à 24 et deux à 22. Si elle a lieu en anaphase II, dans une seule cellule, les deux chromatides d'un chromosome vont du même côté : un gamète à 24, un à 22, et les deux autres sont normaux.
 T: Gène létal | P: 2 | N: S29 | NV: 3 | TY: raisonnement
-Q: On croise entre elles des souris jaunes. À chaque fois, on obtient 2/3 de souris jaunes et 1/3 de souris grises. L'explication est que :
-+ les embryons homozygotes pour l'allèle jaune meurent
-- les embryons homozygotes pour l'allèle gris meurent
-- l'allèle gris est dominant sur l'allèle jaune
-- les deux allèles sont codominants chez l'adulte
-- les souris jaunes sont toutes de lignée pure
-E: J//g × J//g donne 1/4 J//J, 1/2 J//g, 1/4 g//g. Si J//J meurt, il reste 2/3 de jaunes et 1/3 de grises. Les souris jaunes sont donc toutes hétérozygotes.
+Q: Le croisement de souris jaunes entre elles donne toujours 2/3 de souris jaunes et 1/3 de souris grises. Comment interpréter ces proportions ?
++ L'allèle jaune est létal à l'état homozygote.
+- L'allèle gris est létal à l'état homozygote.
+- L'allèle gris est dominant sur l'allèle jaune.
+- Les souris jaunes sont toutes de lignée pure.
+- Aucune des propositions ci-dessus n'est juste
+E: Létal : qui provoque la mort. J//g × J//g donne 1/4 J//J, 1/2 J//g, 1/4 g//g. Si J//J meurt, il reste 2/3 de jaunes et 1/3 de grises. Les souris jaunes sont donc toutes hétérozygotes.
 T: Codominance | P: 1.5 | N: S29 | NV: 2 | TY: application
-Q: Des fleurs rouges de lignée pure croisées avec des blanches de lignée pure donnent des fleurs roses. Le croisement d'une rose avec une blanche donne :
-+ 1/2 de roses et 1/2 de blanches
-- 1/2 de rouges et 1/2 de blanches
-- 3/4 de roses et 1/4 de blanches
-- 1/4 de rouges, 1/2 de roses, 1/4 de blanches
-- des fleurs roses seulement
-E: Rose = R//B, blanche = B//B. Le croisement donne 1/2 R//B (roses) et 1/2 B//B (blanches). La répartition 1/4, 1/2, 1/4 vient de deux roses croisées entre elles.
+Q: Le croisement de fleurs rouges et de fleurs blanches, de lignées pures, donne des fleurs roses. Le croisement d'une fleur rose avec une fleur blanche donnera :
++ 50 % de fleurs roses et 50 % de fleurs blanches
+- 50 % de fleurs rouges et 50 % de fleurs blanches
+- 75 % de fleurs roses et 25 % de fleurs blanches
+- 100 % de fleurs roses, sans aucune fleur blanche
+- Aucune des propositions ci-dessus n'est juste
+E: Rose = R//B, blanche = B//B : les deux allèles sont codominants. Le croisement donne 1/2 R//B (roses) et 1/2 B//B (blanches). La répartition 1/4, 1/2, 1/4 vient de deux roses croisées entre elles.
 T: Croisement test | P: 1.5 | N: S29 | NV: 2 | TY: cours
-Q: Pour savoir si un individu de phénotype dominant est homozygote ou hétérozygote, on le croise avec un individu :
-+ homozygote récessif
-- homozygote dominant
-- hétérozygote
-- de même phénotype que lui
-- issu des mêmes parents
+Q: Pour déterminer si un individu de phénotype dominant est homozygote ou hétérozygote, on le croise avec un individu :
++ Homozygote récessif, qui n'apporte que des allèles récessifs.
+- Homozygote dominant, qui n'apporte que des allèles dominants.
+- Hétérozygote, qui apporte les deux allèles du gène.
+- De même phénotype, choisi dans la même descendance.
+- Aucune des propositions ci-dessus n'est juste
 E: C'est le test-cross. Descendance toute dominante : homozygote. Moitié-moitié : hétérozygote. L'individu récessif n'apporte que l'allèle récessif, donc le phénotype des descendants révèle les gamètes de l'autre.
-T: Effectif attendu en F2 | P: 1.5 | N: S30 | NV: 2 | TY: application
-Q: Deux individus AaBb (gènes indépendants, A et B dominants) donnent 320 descendants. Le nombre attendu de descendants [A b] est :
-+ 60
-- 20
-- 40
-- 80
-- 180
-E: [A] = 3/4 et [b] = 1/4, donc [A b] = 3/16. 3/16 × 320 = 60. Les autres : [A B] 180, [a B] 60, [a b] 20.
 T: Croisement AaBb × Aabb | P: 2 | N: S30 | NV: 3 | TY: application
-Q: Avec des gènes indépendants, le croisement AaBb × Aabb donne le phénotype [a B] avec la probabilité :
-+ 1/8
+Q: Avec deux gènes indépendants, le croisement AaBb × Aabb donne des descendants de phénotype [a B] avec une probabilité de :
++ Aucune des propositions ci-dessus n'est juste
 - 1/4
 - 1/16
 - 3/8
 - 3/16
-E: Aa × Aa donne [a] = 1/4. Bb × bb donne [B] = 1/2. Les gènes sont indépendants : 1/4 × 1/2 = 1/8.
+E: Aa × Aa donne [a] = 1/4. Bb × bb donne [B] = 1/2. Les gènes sont indépendants : 1/4 × 1/2 = 1/8, une valeur qui n'est pas proposée. 3/16 serait le résultat de AaBb × AaBb.
+V: 1/4*1/2 = 1/8
 T: Retrouver les parents | P: 2 | N: S30 | NV: 3 | TY: raisonnement
-Q: Un croisement donne 3/8 [A B], 3/8 [A b], 1/8 [a B] et 1/8 [a b]. Les parents sont :
+Q: Un croisement donne 3/8 [A B], 3/8 [A b], 1/8 [a B] et 1/8 [a b]. Quels sont les génotypes des parents ?
 + AaBb et Aabb
 - AaBb et AaBb
 - AaBb et aabb
 - AaBb et aaBb
-- AABb et aaBb
+- Aucune des propositions ci-dessus n'est juste
 E: Caractère A : 3/4 [A] et 1/4 [a], donc Aa × Aa. Caractère B : 1/2 [B] et 1/2 [b], donc Bb × bb. AaBb × aaBb aurait donné 3/8 [A B], 1/8 [A b], 3/8 [a B], 1/8 [a b].
+V: 3/4*1/2 = 3/8
 T: Distance entre deux gènes | P: 1.5 | N: S31 | NV: 2 | TY: application
-Q: Un test-cross donne 412 [A B], 408 [a b], 88 [A b] et 92 [a B]. La distance entre les deux gènes est :
+Q: Un test-cross donne 412 [A B], 408 [a b], 88 [A b] et 92 [a B]. La distance génétique entre les deux gènes est de :
 + 18 cM
 - 9 cM
 - 41 cM
 - 82 cM
-- 36 cM
+- Aucune des propositions ci-dessus n'est juste
 E: Les phénotypes minoritaires sont les recombinés : 88 + 92 = 180 sur 1 000, soit 18 %, donc 18 cM.
+V: (88+92)/(412+408+88+92)*100 = 18
 T: Ordre de trois gènes | P: 2 | N: S31 | NV: 3 | TY: raisonnement
-Q: Les distances entre trois gènes liés sont : A–B = 12 cM, A–C = 7 cM, B–C = 19 cM. L'ordre des gènes est :
+Q: Les distances entre trois gènes liés sont : A–B = 12 cM, A–C = 7 cM et B–C = 19 cM. L'ordre de ces gènes sur le chromosome est :
 + B – A – C
 - A – B – C
 - A – C – B
-- C – B – A
-- impossible à déterminer
+- impossible à déterminer avec ces distances
+- Aucune des propositions ci-dessus n'est juste
 E: La plus grande distance est entre les deux gènes extrêmes : B et C (19). A est entre eux, puisque 12 + 7 = 19.
+V: 12+7 = 19
 T: Proportion d'un gamète recombiné | P: 2 | N: S31 | NV: 3 | TY: application
-Q: Un individu Ab//aB a deux gènes distants de 12 cM. La proportion de ses gamètes AB est :
+Q: Un individu de génotype Ab//aB porte deux gènes distants de 12 cM. La proportion de ses gamètes AB est de :
 + 6 %
-- 3 %
 - 12 %
 - 25 %
 - 44 %
+- Aucune des propositions ci-dessus n'est juste
 E: Attention à la position des allèles : ici, les gamètes parentaux sont Ab et aB (44 % chacun). Les recombinés AB et ab font ensemble 12 %, donc 6 % chacun. 25 % serait la réponse pour des gènes indépendants.
+V: 12/2 = 6
 V: (100-12)/2 = 44
-T: Liaison complète | P: 1.5 | N: S31 | NV: 2 | TY: raisonnement
-Q: Le test-cross d'un individu hétérozygote pour deux gènes donne seulement deux phénotypes, 50 % chacun, identiques à ceux des grands-parents. Les deux gènes sont :
-+ liés, sans crossing-over entre eux
-- liés, avec beaucoup de crossing-over
-- indépendants et codominants
-- indépendants, sur deux chromosomes
-- portés par le chromosome Y
-E: Gènes indépendants : quatre phénotypes à 25 %. Gènes liés avec crossing-over : quatre phénotypes inégaux. Deux phénotypes parentaux seulement : liaison complète.
 X: Exercice 3 (Q19 et Q20) | Chez la drosophile, on croise des lignées pures.
 | croisement | femelle | mâle | descendants F1 |
 | 1 | yeux rouges | yeux blancs | tous aux yeux rouges |
 | 2 | yeux blancs | yeux rouges | femelles aux yeux rouges, mâles aux yeux blancs |
 T: Croisements réciproques | P: 2 | N: S32 | NV: 3 | TY: raisonnement
-Q: Ces résultats montrent que l'allèle « yeux blancs » est :
-+ récessif et porté par le chromosome X
-- dominant et porté par le chromosome X
-- récessif et porté par un autosome
-- dominant et porté par un autosome
-- récessif et porté par le chromosome Y
+Q: Ces croisements réciproques montrent que l'allèle « yeux blancs » est :
++ Récessif et porté par le chromosome X
+- Dominant et porté par le chromosome X
+- Récessif et porté par un autosome
+- Récessif et porté par le chromosome Y
+- Aucune des propositions ci-dessus n'est juste
 E: Deux croisements réciproques qui donnent des résultats différents indiquent un gène porté par un chromosome sexuel. Croisement 1 : F1 rouge, donc « rouge » est dominant. Croisement 2 : les mâles reçoivent leur X de leur mère aux yeux blancs.
 T: Descendance de la F1 | P: 2 | N: S32 | NV: 3 | TY: application
-Q: On croise entre eux les individus F1 du croisement 2. Parmi leurs descendants, ont les yeux blancs :
-+ la moitié des femelles et la moitié des mâles
-- la moitié des mâles et aucune femelle
-- tous les mâles et aucune femelle
-- le quart des femelles et le quart des mâles
-- tous les mâles et la moitié des femelles
+Q: On croise entre eux les individus F1 du croisement 2. Dans leur descendance, ont les yeux blancs :
++ La moitié des femelles et la moitié des mâles.
+- La moitié des mâles et aucune femelle.
+- Tous les mâles et aucune femelle.
+- Le quart des femelles et le quart des mâles.
+- Aucune des propositions ci-dessus n'est juste
 E: Femelle XᴿXᵇ × mâle XᵇY. Femelles : 1/2 XᴿXᵇ (rouges), 1/2 XᵇXᵇ (blancs). Mâles : 1/2 XᴿY (rouges), 1/2 XᵇY (blancs).

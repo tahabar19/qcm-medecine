@@ -6,8 +6,8 @@ Q: On dissout 9,0 g de glucose (M = 180 g/mol) dans de l'eau pour obtenir 500 mL
 + 0,10 mol/L
 - 0,025 mol/L
 - 0,050 mol/L
-- 0,20 mol/L
 - 18 mol/L
+- Aucune des propositions ci-dessus n'est juste
 E: n = 9,0/180 = 0,050 mol et C = n/V = 0,050/0,500 = 0,10 mol/L. 18 g/L est la concentration en MASSE.
 V: 9.0/180/0.500 = 0.10
 T: Matériel de dilution | P: 1.5 | N: C30,C28 | NV: 2 | TY: cours
@@ -15,18 +15,18 @@ Q: Pour diluer précisément une solution 10 fois et obtenir 100 mL, on utilise 
 + une pipette de 10 mL et une fiole jaugée de 100 mL
 - une pipette de 1 mL et une fiole jaugée de 100 mL
 - une éprouvette de 10 mL et un bécher de 100 mL
-- une burette et un ballon de 100 mL
 - un bécher de 10 mL et une fiole jaugée de 100 mL
+- Aucune des propositions ci-dessus n'est juste
 E: Facteur 10 : 100/10 = 10 mL à prélever. La pipette jaugée et la fiole jaugée sont précises. Un bécher ou une éprouvette ne le sont pas assez.
 V: 100/10 = 10
 T: Concentration après mélange | P: 2 | N: C30 | NV: 3 | TY: piège
 Q: On mélange 50 mL de NaCl à 0,20 mol/L et 50 mL de CaCl₂ à 0,10 mol/L. La concentration des ions Cl⁻ dans le mélange est :
-+ 0,20 mol/L
++ Aucune des propositions ci-dessus n'est juste
 - 0,10 mol/L
 - 0,15 mol/L
 - 0,30 mol/L
 - 0,40 mol/L
-E: n(Cl⁻) = 50 × 0,20 + 2 × 50 × 0,10 = 10 + 10 = 20 mmol dans 100 mL : 0,20 mol/L. Chaque CaCl₂ apporte 2 Cl⁻.
+E: n(Cl⁻) = 50 × 0,20 + 2 × 50 × 0,10 = 10 + 10 = 20 mmol, dans 100 mL au total : 20/100 = 0,20 mol/L. Cette valeur n'est pas proposée. Chaque CaCl₂ apporte 2 Cl⁻ : l'oublier donne 0,15 mol/L.
 V: (50*0.20+2*50*0.10)/100 = 0.2
 X: Exercice 1 (Q4 à Q6) | On étudie une réaction qui produit des ions, en mesurant la conductivité σ du mélange. Au départ, il n'y a presque pas d'ions. La conductivité est proportionnelle à l'avancement x.
 | t (min) | 0 | 5 | 10 | 20 | 40 | 80 | 120 |
@@ -38,7 +38,7 @@ Q: À t = 5 min, l'avancement est :
 - 0,3 mmol
 - 2,5 mmol
 - 3,0 mmol
-- 3,3 mmol
+- Aucune des propositions ci-dessus n'est juste
 E: x = x_max × σ/σ(finale) = 5,0 × 60/200 = 1,5 mmol.
 V: 5.0*60/200 = 1.5
 T: t½ avec la conductivité | P: 2 | N: C05,C06 | NV: 3 | TY: document
@@ -47,7 +47,7 @@ Q: Le temps de demi-réaction est :
 - un peu supérieur à 10 min
 - exactement 20 min
 - environ 40 min
-- environ 60 min
+- Aucune des propositions ci-dessus n'est juste
 E: À t½, σ = 200/2 = 100 mS/m. À 10 min, σ = 105 : la valeur 100 est atteinte juste avant 10 min.
 T: Choisir une méthode de suivi | P: 1.5 | N: C06 | NV: 2 | TY: raisonnement
 Q: On peut suivre une réaction par conductimétrie seulement si :
@@ -55,7 +55,7 @@ Q: On peut suivre une réaction par conductimétrie seulement si :
 - la réaction produit un gaz
 - la solution devient colorée
 - la réaction est terminée en moins d'une seconde
-- aucun ion n'est présent dans le mélange
+- Aucune des propositions ci-dessus n'est juste
 E: Chaque méthode suit une grandeur qui varie : volume ou pression pour un gaz, conductivité pour des ions, couleur (spectrophotométrie) pour une espèce colorée, dosage après trempe dans les autres cas.
 X: fin
 T: Conductance et concentration | P: 1.5 | N: C12 | NV: 2 | TY: raisonnement
@@ -64,7 +64,7 @@ Q: On dilue 2 fois une solution de chlorure de sodium. On mesure sa conductance 
 - est divisée par 4
 - est multipliée par 2
 - ne change pas
-- devient nulle
+- Aucune des propositions ci-dessus n'est juste
 E: G est proportionnelle à σ, et σ = λ(Na⁺)[Na⁺] + λ(Cl⁻)[Cl⁻]. Les deux concentrations sont divisées par 2, donc G aussi.
 T: Sens d'une réaction acide-base | P: 2 | N: C16 | NV: 3 | TY: raisonnement
 Q: On donne pK_A(HF/F⁻) = 3,2 et pK_A(NH₄⁺/NH₃) = 9,2. Pour NH₄⁺ + F⁻ ⇌ NH₃ + HF, la constante K est :
@@ -72,7 +72,7 @@ Q: On donne pK_A(HF/F⁻) = 3,2 et pK_A(NH₄⁺/NH₃) = 9,2. Pour NH₄⁺ + F
 - $10^{6}$ : la réaction est presque totale
 - $10^{-12,4}$ : la réaction est très peu avancée
 - $10^{12,4}$ : la réaction est presque totale
-- 6 : la réaction est limitée
+- Aucune des propositions ci-dessus n'est juste
 E: L'acide qui réagit est NH₄⁺ : K = K_A(NH₄⁺)/K_A(HF) = $10^{-9,2 + 3,2} = 10^{-6}$. L'acide le plus fort est HF : la réaction favorisée est l'inverse.
 V: -9.2+3.2 = -6
 F: dosage-base-faible
@@ -82,98 +82,95 @@ Q: On dose 15 mL d'une solution d'ammoniac NH₃ par de l'acide chlorhydrique. D
 - 5,3
 - 7,0
 - 11,1
-- 14,0
+- Aucune des propositions ci-dessus n'est juste
 E: Demi-équivalence : V_A = 15/2 = 7,5 mL, où pH = pK_A ≈ 9,2. 5,3 est le pH à l'équivalence, acide car la solution contient NH₄⁺.
-T: Eau présente au départ | P: 2 | N: C25,C24 | NV: 3 | TY: raisonnement
-Q: On prépare un mélange équimolaire d'acide éthanoïque et d'éthanol, mais on y ajoute aussi de l'eau. Par rapport au même mélange sans eau, le rendement :
-+ diminue, et K ne change pas
-- diminue, car K diminue
-- augmente, et K ne change pas
-- augmente, car K augmente
-- ne change pas : l'eau est le solvant
-E: L'eau est un produit de la réaction : en ajouter déplace l'équilibre vers l'hydrolyse de l'ester, et le rendement passe sous 67 %. Ici, l'eau n'est pas le solvant : elle compte dans Q_r. K ne dépend que de la température.
-V: (lambda K: ((1.1*K)-((1.1*K)**2-4*(K-1)*K*0.1)**0.5)/(2*(K-1))/0.1)(4) ~ 0.968
+T: Énergie d'activation | P: 1.5 | N: C08,C02 | NV: 2 | TY: cours
+Q: L'énergie d'activation d'une réaction chimique est :
++ l'énergie minimale nécessaire pour que les réactifs réagissent
+- l'énergie totale libérée quand la réaction est terminée
+- la différence d'énergie entre les produits formés et les réactifs
+- l'énergie apportée aux réactifs par le catalyseur
+- Aucune des propositions ci-dessus n'est juste
+E: Les réactifs doivent franchir une « barrière » d'énergie pour réagir. Plus elle est haute, plus la réaction est lente. Un catalyseur n'apporte pas d'énergie : il abaisse cette barrière. La différence d'énergie entre les produits et les réactifs est l'enthalpie de réaction ΔH.
+T: Pression et équilibre entre gaz | P: 2 | N: C19 | NV: 3 | TY: raisonnement
+Q: On augmente la pression en réduisant le volume du récipient, à température constante. Lequel de ces équilibres se déplace dans le sens direct ?
++ N₂(g) + 3 H₂(g) ⇌ 2 NH₃(g)
+- H₂(g) + I₂(g) ⇌ 2 HI(g)
+- N₂O₄(g) ⇌ 2 NO₂(g)
+- CaCO₃(s) ⇌ CaO(s) + CO₂(g)
+- Aucune des propositions ci-dessus n'est juste
+E: Le système s'oppose à la hausse de pression : il évolue vers le côté qui contient le moins de moles de gaz. Pour l'ammoniac : 4 moles de gaz à gauche, 2 à droite, donc sens direct. Pour HI : 2 et 2, l'équilibre ne se déplace pas. Pour NO₂ et CaCO₃ : plus de gaz à droite, donc sens inverse.
+T: Ajouter un solide à l'équilibre | P: 2 | N: C19,C13 | NV: 3 | TY: piège
+Q: Une solution est saturée en sel : il reste du sel solide au fond, et NaCl(s) ⇌ Na⁺(aq) + Cl⁻(aq) est à l'équilibre. On ajoute encore du sel solide, à température constante. La concentration des ions Na⁺ :
++ ne change pas, car un solide ne figure pas dans Q_r
+- augmente, car on ajoute un réactif
+- diminue, car l'équilibre se déplace dans le sens inverse
+- augmente, car la constante K augmente
+- Aucune des propositions ci-dessus n'est juste
+E: Q_r = [Na⁺][Cl⁻] : le solide n'y figure pas. En ajouter ne change donc pas Q_r, qui reste égal à K : l'équilibre ne se déplace pas et le sel ajouté reste au fond. « J'ajoute un réactif, donc sens direct » n'est vrai que pour une espèce dissoute ou un gaz.
+T: K à deux températures | P: 2 | N: C19,C29 | NV: 3 | TY: raisonnement
+Q: La constante d'équilibre d'une réaction vaut K = 50 à 300 K et K = 12 à 400 K. Dans le sens direct, cette réaction est :
++ exothermique : la chaleur favorise le sens inverse
+- endothermique : la chaleur favorise le sens direct
+- exothermique : la chaleur favorise le sens direct
+- athermique : la chaleur ne déplace pas l'équilibre
+- Aucune des propositions ci-dessus n'est juste
+E: Quand on chauffe, K diminue : il y a moins de produits à l'équilibre, le sens inverse est favorisé. Chauffer favorise toujours le sens qui absorbe de la chaleur (endothermique). Le sens inverse est donc endothermique, et le sens direct exothermique (ΔH° < 0).
 T: Ester volatil | P: 1.5 | N: C25,C28 | NV: 2 | TY: raisonnement
 Q: Le méthanoate d'éthyle bout à 54 °C, l'éthanol à 78 °C, l'eau à 100 °C et l'acide méthanoïque à 101 °C. Pour augmenter le rendement de sa synthèse, on peut :
 + distiller l'ester pendant sa formation
 - distiller l'acide pendant la réaction
 - ajouter de l'eau pendant la réaction
 - refroidir le mélange avec de la glace
-- filtrer le mélange sous vide
+- Aucune des propositions ci-dessus n'est juste
 E: L'ester est le plus volatil : on le retire du mélange au fur et à mesure. Q_r reste inférieur à K et la réaction continue dans le sens direct.
-T: Hydrolyse d'un ester | P: 1.5 | N: C24 | NV: 2 | TY: application
-Q: On mélange 1 mol d'éthanoate d'éthyle et 1 mol d'eau. Pour l'estérification, K = 4. Pour cette hydrolyse, la constante et la quantité d'ester restant à l'équilibre sont :
-+ K′ = 0,25 et 0,67 mol
-- K′ = 0,25 et 0,33 mol
-- K′ = 4 et 0,67 mol
-- K′ = 4 et 0,33 mol
-- K′ = –4 et 0,50 mol
-E: K′ = 1/4. On atteint le même équilibre qu'en partant de l'acide et de l'alcool : 0,67 mol d'ester et d'eau, 0,33 mol d'acide et d'alcool.
-V: (1/3)**2/(2/3)**2 = 0.25
-T: Savon dans l'eau salée | P: 1.5 | N: C27,C28 | NV: 2 | TY: raisonnement
-Q: Après une saponification, on verse le mélange dans de l'eau très salée (relargage). Le but est :
-+ de faire précipiter le savon
-- d'accélérer la saponification
-- de neutraliser la soude
-- de dissoudre le savon
-- de transformer le savon en ester
-E: Le savon est beaucoup moins soluble dans l'eau salée que dans l'eau pure. Il forme un solide que l'on récupère par filtration, puis que l'on rince.
-T: Action d'un savon | P: 1.5 | N: C27 | NV: 2 | TY: raisonnement
-Q: Le savon enlève une tache de graisse parce que ses ions carboxylate :
-+ fixent leur chaîne carbonée dans la graisse
-- fixent leur groupe COO⁻ dans la graisse
-- transforment la graisse en eau
-- sont insolubles dans l'eau et dans la graisse
-- transforment la graisse en anhydride
-E: La chaîne hydrophobe se place dans la graisse, la tête COO⁻ reste dans l'eau. Les gouttes de graisse entourées d'ions (micelles) partent avec l'eau de rinçage.
-T: Eau dure et eau acide | P: 2 | N: C27 | NV: 3 | TY: raisonnement
-Q: Dans une eau très acide, un savon mousse mal parce que les ions carboxylate R–COO⁻ :
-+ se transforment en acide R–COOH, peu soluble
-- se transforment en alcool R–OH, peu soluble
-- se transforment en ester, peu soluble
-- perdent leur chaîne carbonée
-- captent des électrons
-E: R–COO⁻ est une base : R–COO⁻ + H₃O⁺ → R–COOH + H₂O. L'acide gras à longue chaîne est peu soluble et précipite. Dans une eau dure, le savon précipite avec les ions Ca²⁺ ou Mg²⁺.
-T: Saponification et rendement | P: 2 | N: C27 | NV: 3 | TY: application
-Q: On fait réagir 0,050 mol de benzoate d'éthyle avec un excès de soude, puis on ajoute un acide fort. On récupère 4,88 g d'acide benzoïque (M = 122 g/mol). Le rendement est :
-+ 80 %
-- 40 %
-- 61 %
-- 98 %
-- 125 %
-E: n(acide obtenu) = 4,88/122 = 0,040 mol, pour 0,050 mol au maximum : 80 %. La soude donne l'ion benzoate, l'acide fort le transforme en acide benzoïque.
-V: 4.88/122/0.050 = 0.8
+T: Poche de froid | P: 1.5 | N: C29 | NV: 2 | TY: raisonnement
+Q: Une poche de froid contient de l'eau et un sel, séparés. Quand on la presse, le sel se dissout et la poche devient très froide. Cette dissolution est :
++ endothermique : ΔH° > 0
+- endothermique : ΔH° < 0
+- exothermique : ΔH° > 0
+- exothermique : ΔH° < 0
+- Aucune des propositions ci-dessus n'est juste
+E: La dissolution prend de la chaleur à l'eau et à la peau, qui se refroidissent. Absorber de la chaleur = endothermique = ΔH° > 0. Elle est pourtant spontanée, parce que le désordre augmente quand le sel se disperse dans l'eau (ΔS° > 0).
+T: Variation d'entropie | P: 2 | N: C29 | NV: 3 | TY: piège
+Q: Parmi ces transformations, laquelle s'accompagne d'une AUGMENTATION de l'entropie (du désordre) du système ?
++ Aucune des propositions ci-dessus n'est juste
+- La liquéfaction de la vapeur d'eau
+- La transformation de l'eau liquide en glace
+- La réaction N₂(g) + 3 H₂(g) → 2 NH₃(g)
+- La réaction 2 H₂(g) + O₂(g) → 2 H₂O(l)
+E: Le désordre est très grand dans un gaz, plus petit dans un liquide, encore plus petit dans un solide. La liquéfaction et la formation de glace vont vers un état plus ordonné. Dans les deux réactions, le nombre de moles de gaz diminue : de 4 à 2 pour NH₃, de 3 à 0 pour l'eau. Les quatre ont donc ΔS° < 0. La fusion ou la vaporisation, elles, augmentent le désordre.
 T: Pile et concentration | P: 2 | N: C21,C20 | NV: 3 | TY: application
 Q: Une pile Ni/Ni²⁺//Ag⁺/Ag contient 100 mL de solution d'ions Ag⁺ à 0,20 mol/L. Le nickel est le pôle –. Après passage de 0,010 mol d'électrons, la concentration en Ag⁺ est :
 + 0,10 mol/L
 - 0 mol/L
 - 0,15 mol/L
-- 0,19 mol/L
 - 0,30 mol/L
+- Aucune des propositions ci-dessus n'est juste
 E: Au pôle + : Ag⁺ + e⁻ → Ag, donc 0,010 mol d'Ag⁺ disparaît. Il reste 0,020 – 0,010 = 0,010 mol dans 0,100 L.
 V: (0.100*0.20-0.010)/0.100 = 0.10
 T: Capacité d'une pile | P: 2 | N: C21 | NV: 3 | TY: application
 Q: La pile d'un appareil fournit 40 mA pendant 24 h. La quantité d'électrons échangée est proche de (F ≈ 96 500 C/mol ; 3 456/965 ≈ 3,6) :
 + 0,036 mol
-- 0,010 mol
 - 0,36 mol
 - 3,6 mol
 - 36 mol
+- Aucune des propositions ci-dessus n'est juste
 E: Q = 0,040 × 24 × 3 600 = 3 456 C, et n = 3 456/96 500 = 0,036 mol. Il faut convertir les mA en A et les heures en secondes.
 V: 0.040*24*3600/96500 ~ 0.0358
 T: Doser une eau de Javel | P: 2 | N: C07 | NV: 3 | TY: raisonnement
 Q: On fait réagir un oxydant avec un EXCÈS d'ions I⁻, puis on dose le diiode formé. Il faut un excès de I⁻ pour que :
 + tout l'oxydant soit transformé
 - le diiode soit entièrement consommé
-- la réaction de dosage soit lente
 - le mélange reste incolore
 - l'oxydant soit en excès
+- Aucune des propositions ci-dessus n'est juste
 E: On veut connaître la quantité d'oxydant : il doit être le réactif limitant de la première réaction. Le diiode formé est alors proportionnel à l'oxydant de départ.
 T: Colorer le diiode | P: 1 | N: C07 | NV: 1 | TY: cours
 Q: À la fin du dosage du diiode par les ions thiosulfate, on ajoute un peu d'empois d'amidon. Il sert à :
 + mieux voir la disparition du diiode
 - accélérer la réaction de dosage
 - transformer les ions I⁻ en diiode
-- neutraliser l'acide restant
 - bloquer la réaction de dosage
+- Aucune des propositions ci-dessus n'est juste
 E: L'empois d'amidon donne une couleur bleu foncé avec le diiode. À l'équivalence, la solution devient d'un coup incolore : on repère mieux le changement que le jaune pâle.

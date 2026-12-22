@@ -2,167 +2,171 @@ TITRE: SVT 2 — Respiration et muscle (les bases)
 DUREE: 40
 ## SVT
 T: Lieu de la glycolyse | P: 1 | N: S01 | NV: 1 | TY: cours
-Q: La glycolyse se déroule :
-+ dans le cytoplasme (hyaloplasme)
-- dans la matrice de la mitochondrie
-- dans la membrane interne de la mitochondrie
-- dans le noyau de la cellule
-- dans le réticulum endoplasmique
-E: La glycolyse a lieu dans le hyaloplasme, avec ou sans dioxygène. Seule la suite de la respiration se passe dans la mitochondrie.
+Q: Concernant la localisation de la glycolyse dans une cellule eucaryote, laquelle de ces propositions est exacte ?
++ Elle se déroule dans le hyaloplasme, avec ou sans dioxygène.
+- Elle se déroule dans la matrice mitochondriale, uniquement en présence de dioxygène.
+- Elle se déroule dans la membrane interne mitochondriale, avec ou sans dioxygène.
+- Elle se déroule dans le noyau, uniquement en absence de dioxygène.
+- Aucune des propositions ci-dessus n'est juste
+E: Le hyaloplasme est la partie liquide du cytoplasme. La glycolyse y a lieu avec ou sans dioxygène. Seule la suite de la respiration se passe dans la mitochondrie.
 T: Bilan de la glycolyse | P: 1 | N: S01 | NV: 1 | TY: cours
-Q: Le bilan net de la glycolyse, pour une molécule de glucose, est :
+Q: Le bilan net de la glycolyse, à partir d'une molécule de glucose, correspond à :
 + 2 acides pyruviques, 2 ATP et 2 NADH,H⁺
 - 2 acides pyruviques, 4 ATP et 4 NADH,H⁺
-- 1 acide pyruvique, 2 ATP et 1 NADH,H⁺
 - 2 acides pyruviques, 2 ATP et 2 FADH₂
-- 6 CO₂, 2 ATP et 2 NADH,H⁺
-E: La glycolyse consomme 2 ATP puis en produit 4 : gain net 2 ATP. Elle ne dégage pas de CO₂ et ne produit pas de FADH₂.
+- 2 acétyl-CoA, 2 ATP et 2 CO₂
+- Aucune des propositions ci-dessus n'est juste
+E: La glycolyse consomme 2 ATP puis en produit 4 : gain net 2 ATP. Elle ne dégage pas de CO₂ et ne produit ni FADH₂ ni acétyl-CoA.
 F: mitochondrie
 T: Schéma de la mitochondrie | P: 1.5 | N: S02,S03,S04 | NV: 2 | TY: document
-Q: Sur ce schéma, le cycle de Krebs et la chaîne respiratoire se trouvent :
-+ Krebs en 4, chaîne respiratoire en 3
-- Krebs en 3, chaîne respiratoire en 4
-- Krebs en 2, chaîne respiratoire en 1
-- Krebs en 4, chaîne respiratoire en 1
-- Krebs en 1, chaîne respiratoire en 2
-E: 1 : membrane externe. 2 : espace intermembranaire. 3 : membrane interne (crêtes), qui porte la chaîne respiratoire et l'ATP synthase. 4 : matrice, qui contient les enzymes du cycle de Krebs.
+Q: Sur ce schéma d'une mitochondrie, le cycle de Krebs et la phosphorylation oxydative se déroulent respectivement :
++ Dans la matrice (4) et dans la membrane interne (3)
+- Dans la membrane interne (3) et dans la matrice (4)
+- Dans l'espace intermembranaire (2) et dans la matrice (4)
+- Dans la matrice (4) et dans la membrane externe (1)
+- Aucune des propositions ci-dessus n'est juste
+E: 1 : membrane externe. 2 : espace intermembranaire. 3 : membrane interne, qui porte la chaîne respiratoire et l'ATP synthase. 4 : matrice, avec les enzymes du cycle de Krebs. La phosphorylation oxydative, c'est la fabrication d'ATP (ADP + Pi → ATP) grâce à la chaîne respiratoire.
 T: Entrée du cycle de Krebs | P: 1 | N: S03 | NV: 1 | TY: cours
-Q: La molécule qui entre dans le cycle de Krebs est :
-+ l'acétyl-coenzyme A
-- le glucose
-- l'acide lactique
-- l'acide pyruvique
-- l'éthanol
-E: L'acide pyruvique entre dans la matrice, perd un CO₂ et devient de l'acétyl-CoA : c'est l'acétyl-CoA (2 carbones) qui se fixe sur l'acide oxaloacétique pour former l'acide citrique.
+Q: Quelle molécule alimente directement le cycle de Krebs, en se fixant sur l'acide oxaloacétique ?
++ L'acétyl-CoA, issu de la décarboxylation de l'acide pyruvique.
+- L'acide pyruvique, issu de la dégradation du glucose.
+- L'acide lactique, issu de la réduction de l'acide pyruvique.
+- Le glucose, transporté du hyaloplasme vers la matrice mitochondriale.
+- Aucune des propositions ci-dessus n'est juste
+E: « Décarboxylation » veut dire perte d'un CO₂. L'acide pyruvique entre dans la matrice, perd un CO₂ et devient de l'acétyl-CoA. C'est l'acétyl-CoA (2 carbones) qui se fixe sur l'acide oxaloacétique pour former l'acide citrique.
 T: Bilan d'un tour de Krebs | P: 1.5 | N: S03 | NV: 2 | TY: cours
-Q: Un tour du cycle de Krebs, à partir d'une molécule d'acétyl-CoA, produit :
-+ 3 NADH,H⁺, 1 FADH₂, 1 ATP et 2 CO₂
+Q: Un tour du cycle de Krebs, à partir d'une molécule d'acétyl-CoA, permet la production de :
++ Aucune des propositions ci-dessus n'est juste
 - 1 NADH,H⁺, 3 FADH₂, 1 ATP et 2 CO₂
 - 3 NADH,H⁺, 1 FADH₂, 2 ATP et 3 CO₂
 - 2 NADH,H⁺, 2 FADH₂, 1 ATP et 1 CO₂
 - 3 NADH,H⁺, 1 FADH₂, 12 ATP et 2 O₂
-E: Les 2 carbones de l'acétyl partent en 2 CO₂. Pour un glucose, il y a 2 tours : 6 NADH,H⁺, 2 FADH₂, 2 ATP, 4 CO₂. Le O₂ n'intervient pas dans le cycle lui-même.
+E: Le bon bilan n'est pas proposé : 3 NADH,H⁺, 1 FADH₂, 1 ATP et 2 CO₂. Les 2 carbones de l'acétyl partent en 2 CO₂. Pour un glucose, il y a 2 tours : 6 NADH,H⁺, 2 FADH₂, 2 ATP, 4 CO₂. Le O₂ n'intervient pas dans le cycle lui-même.
 T: Accepteur final | P: 1 | N: S04 | NV: 1 | TY: cours
-Q: Au bout de la chaîne respiratoire, les électrons sont acceptés par :
-+ le dioxygène, qui devient de l'eau
-- le dioxyde de carbone, qui devient du glucose
-- le NAD⁺, qui devient du NADH,H⁺
-- l'eau, qui devient du dioxygène
-- l'acide pyruvique, qui devient de l'acide lactique
-E: ½ O₂ + 2 H⁺ + 2 e⁻ → H₂O. C'est pourquoi la respiration s'arrête sans dioxygène. Le CO₂, lui, vient de l'acide pyruvique et du cycle de Krebs.
+Q: Au cours de la respiration cellulaire, quel est l'accepteur final des électrons de la chaîne respiratoire ?
++ Le dioxygène, qui est réduit en eau.
+- Le dioxyde de carbone, qui est réduit en glucose.
+- Le NAD⁺, qui est réduit en NADH,H⁺.
+- L'acide pyruvique, qui est réduit en acide lactique.
+- Aucune des propositions ci-dessus n'est juste
+E: ½ O₂ + 2 H⁺ + 2 e⁻ → H₂O. C'est pourquoi la respiration s'arrête sans dioxygène. « Réduit » veut dire « qui a gagné des électrons ». Le CO₂, lui, vient de l'acide pyruvique et du cycle de Krebs.
 T: ATP synthase | P: 1.5 | N: S04 | NV: 2 | TY: cours
-Q: L'ATP synthase fabrique de l'ATP quand les protons H⁺ passent :
-+ de l'espace intermembranaire vers la matrice
-- de la matrice vers l'espace intermembranaire
-- du cytoplasme vers l'espace intermembranaire
-- de la matrice vers le cytoplasme
-- du noyau vers la matrice de la mitochondrie
-E: Les électrons fournissent l'énergie qui pompe les H⁺ de la matrice vers l'espace intermembranaire. Les H⁺ reviennent ensuite dans la matrice par l'ATP synthase : ce retour fournit l'énergie de la réaction ADP + Pi → ATP.
+Q: La synthèse d'ATP par l'ATP synthase est couplée au passage des protons H⁺ :
++ De l'espace intermembranaire vers la matrice, dans le sens de leur gradient.
+- De la matrice vers l'espace intermembranaire, contre leur gradient de concentration.
+- Du hyaloplasme vers l'espace intermembranaire, à travers la membrane externe.
+- De la matrice vers le hyaloplasme, à travers les deux membranes.
+- Aucune des propositions ci-dessus n'est juste
+E: Le gradient, c'est la différence de concentration. Les électrons fournissent l'énergie qui pompe les H⁺ de la matrice vers l'espace intermembranaire. Les H⁺ reviennent ensuite dans la matrice par l'ATP synthase : ce retour fournit l'énergie de la réaction ADP + Pi → ATP.
 T: Fermentation lactique | P: 1 | N: S05 | NV: 1 | TY: cours
-Q: Sans dioxygène, une cellule musculaire transforme l'acide pyruvique en :
-+ acide lactique
-- éthanol et CO₂
-- acétyl-coenzyme A
-- eau et CO₂
-- acide citrique
-E: Muscle : fermentation lactique (pas de CO₂). Les levures, elles, font la fermentation alcoolique : éthanol + CO₂.
+Q: En anaérobiose, la cellule musculaire transforme l'acide pyruvique en :
++ Acide lactique, sans dégagement de CO₂
+- Éthanol, avec dégagement de CO₂
+- Acétyl-coenzyme A, avec dégagement de CO₂
+- Acide citrique, sans dégagement de CO₂
+- Aucune des propositions ci-dessus n'est juste
+E: « Anaérobiose » : absence de dioxygène. Le muscle fait alors la fermentation lactique, sans CO₂. Les levures, elles, font la fermentation alcoolique : éthanol + CO₂.
 T: Utilité de la fermentation | P: 1.5 | N: S05 | NV: 2 | TY: raisonnement
-Q: L'étape qui transforme l'acide pyruvique en acide lactique ne produit pas d'ATP. Elle est utile parce qu'elle :
-+ redonne le NAD⁺ nécessaire à la glycolyse
-- fournit l'acétyl-CoA nécessaire au cycle de Krebs
-- redonne le dioxygène nécessaire à la respiration
-- fabrique le glucose nécessaire à la glycolyse
-- produit le CO₂ nécessaire à la chaîne respiratoire
-E: Pyruvate + NADH,H⁺ → lactate + NAD⁺. Sans NAD⁺, la glycolyse s'arrêterait, et avec elle les 2 ATP par glucose.
+Q: La réduction de l'acide pyruvique en acide lactique ne produit pas d'ATP. Quel est son intérêt pour la cellule ?
++ Elle régénère le NAD⁺, indispensable à la poursuite de la glycolyse.
+- Elle produit l'acétyl-CoA, indispensable au démarrage du cycle de Krebs.
+- Elle libère du dioxygène, indispensable au fonctionnement de la chaîne respiratoire.
+- Elle régénère le glucose, indispensable à la reconstitution du glycogène.
+- Aucune des propositions ci-dessus n'est juste
+E: Pyruvate + NADH,H⁺ → lactate + NAD⁺ : le NADH,H⁺ est réoxydé. Sans NAD⁺, la glycolyse s'arrêterait, et avec elle les 2 ATP par glucose.
 T: Comparer deux rendements | P: 1.5 | N: S06 | NV: 2 | TY: application
-Q: Une molécule de glucose donne 38 ATP par respiration et 2 ATP par fermentation. Pour obtenir 380 ATP, une cellule doit consommer :
-+ 10 glucoses en respirant, 190 en fermentant
-- 10 glucoses en respirant, 19 en fermentant
-- 190 glucoses en respirant, 10 en fermentant
-- 38 glucoses en respirant, 2 en fermentant
-- 19 glucoses en respirant, 190 en fermentant
+Q: Une molécule de glucose fournit 38 ATP par respiration et 2 ATP par fermentation. Pour produire 380 ATP, une cellule doit dégrader :
++ 10 glucoses par respiration, ou 190 par fermentation
+- 10 glucoses par respiration, ou 19 par fermentation
+- 19 glucoses par respiration, ou 190 par fermentation
+- 190 glucoses par respiration, ou 10 par fermentation
+- Aucune des propositions ci-dessus n'est juste
 E: 380/38 = 10 et 380/2 = 190. Une cellule qui fermente consomme 19 fois plus de glucose pour la même énergie.
+V: 380/38 = 10
+V: 380/2 = 190
 T: Source d'énergie du muscle | P: 1 | N: S10 | NV: 1 | TY: cours
-Q: La molécule directement utilisée par la contraction du muscle est :
-+ l'ATP
-- le glycogène
-- la phosphocréatine
-- le glucose
-- l'acide lactique
+Q: Quelle est la source immédiate d'énergie utilisée par les myofilaments pendant la contraction musculaire ?
++ L'ATP, hydrolysé au niveau des têtes de myosine.
+- Le glycogène, hydrolysé au niveau des filaments d'actine.
+- La phosphocréatine, hydrolysée au niveau de la troponine.
+- Le glucose, oxydé au niveau des stries Z.
+- Aucune des propositions ci-dessus n'est juste
 E: Seul l'ATP est hydrolysé par les têtes de myosine. Glycogène, glucose et phosphocréatine servent à refaire de l'ATP.
 F: sarcomere
 T: Schéma du sarcomère | P: 1.5 | N: S09 | NV: 2 | TY: document
-Q: Sur ce schéma, les repères 1, 2, 3 et 4 désignent dans l'ordre :
+Q: Sur ce schéma d'un sarcomère, les éléments 1, 2, 3 et 4 correspondent respectivement à :
 + strie Z, bande sombre, zone H, bande claire
 - strie Z, bande claire, zone H, bande sombre
 - zone H, bande sombre, strie Z, bande claire
 - strie Z, zone H, bande sombre, bande claire
-- bande claire, bande sombre, strie Z, zone H
+- Aucune des propositions ci-dessus n'est juste
 E: Le sarcomère va d'une strie Z (1) à la suivante. Bande sombre A (2) : longueur des filaments épais. Zone H (3) : filaments épais seuls. Bande claire I (4) : filaments fins seuls, de part et d'autre de la strie Z.
 T: Filaments fins et épais | P: 1 | N: S09 | NV: 1 | TY: cours
-Q: Les filaments fins des myofibrilles sont formés :
-+ d'actine, de troponine et de tropomyosine
-- de myosine, de troponine et de tropomyosine
-- d'actine et de myosine en quantités égales
-- de myosine seulement, enroulée en hélice
-- d'actine et de phosphocréatine
+Q: Concernant la composition des myofilaments fins, laquelle de ces propositions est exacte ?
++ Ils sont constitués d'actine, de tropomyosine et de troponine.
+- Ils sont constitués de myosine, de tropomyosine et de troponine.
+- Ils sont constitués d'actine et de myosine en quantités égales.
+- Ils sont constitués de myosine et de molécules de phosphocréatine.
+- Aucune des propositions ci-dessus n'est juste
 E: Filaments fins : actine + tropomyosine + troponine. Filaments épais : myosine (queue et têtes). C'est la tête de myosine qui hydrolyse l'ATP.
 T: Raccourcissement du sarcomère | P: 1.5 | N: S10,S09 | NV: 2 | TY: piège
-Q: Pendant la contraction, la partie du sarcomère dont la longueur ne change pas est :
-+ la bande sombre
-- la bande claire
-- la zone H
-- l'espace entre deux stries Z
-- la partie sans filaments épais
+Q: Au cours de la contraction d'un sarcomère, quelle modification observe-t-on ?
++ La bande sombre garde sa longueur, la bande claire se raccourcit.
+- La bande sombre se raccourcit, la bande claire garde sa longueur.
+- La bande sombre et la bande claire se raccourcissent toutes les deux.
+- La zone H s'allonge, tandis que les stries Z s'écartent.
+- Aucune des propositions ci-dessus n'est juste
 E: Les filaments glissent sans se raccourcir. La bande sombre a la longueur des filaments de myosine : elle ne change pas. La bande claire et la zone H diminuent, les stries Z se rapprochent.
-T: Ion de la contraction | P: 1 | N: S10 | NV: 1 | TY: cours
-Q: La contraction commence quand le réticulum sarcoplasmique libère des ions :
-+ calcium Ca²⁺
-- sodium Na⁺
-- potassium K⁺
-- magnésium Mg²⁺
-- chlorure Cl⁻
-E: Le Ca²⁺ se fixe sur la troponine, la tropomyosine se déplace et libère les sites de l'actine où s'accroche la myosine.
+T: Déclenchement de la contraction | P: 1 | N: S10 | NV: 1 | TY: cours
+Q: Dans la fibre musculaire, quel événement déclenche la contraction après l'arrivée de l'excitation ?
++ Aucune des propositions ci-dessus n'est juste
+- La libération des ions Na⁺ par les mitochondries.
+- Le pompage des ions Ca²⁺ vers l'intérieur du réticulum sarcoplasmique.
+- La synthèse de nouveaux filaments d'actine par les ribosomes.
+- L'épuisement de l'ATP au contact des têtes de myosine.
+E: C'est la LIBÉRATION des ions Ca²⁺ par le réticulum sarcoplasmique, et elle n'est pas proposée. Le Ca²⁺ se fixe sur la troponine, la tropomyosine se déplace et libère les sites de l'actine où s'accroche la myosine. Le pompage du Ca²⁺ vers le réticulum provoque au contraire le relâchement.
 F: secousse
 T: Lire une secousse | P: 1.5 | N: S07 | NV: 2 | TY: document
-Q: Sur ce myogramme, les durées de la latence, de la contraction et du relâchement sont :
+Q: Sur ce myogramme, les durées de la latence, de la contraction et du relâchement sont respectivement :
 + 10 ms, 40 ms et 70 ms
 - 10 ms, 50 ms et 120 ms
-- 50 ms, 10 ms et 70 ms
-- 10 ms, 40 ms et 120 ms
+- 10 ms, 70 ms et 40 ms
 - 40 ms, 10 ms et 70 ms
+- Aucune des propositions ci-dessus n'est juste
 E: Latence : de la stimulation (0) au départ de la courbe (10 ms). Contraction : de 10 à 50 ms, soit 40 ms. Relâchement : de 50 à 120 ms, soit 70 ms.
+V: 50-10 = 40
+V: 120-50 = 70
 F: myogrammes
 T: Tétanos parfait et imparfait | P: 1.5 | N: S07 | NV: 2 | TY: document
-Q: On augmente la fréquence des stimulations. Les enregistrements qui montrent un tétanos sont :
-+ 2 (imparfait) et 3 (parfait)
-- 2 (parfait) et 3 (imparfait)
-- 1 (imparfait) et 2 (parfait)
-- 1 (parfait) et 3 (imparfait)
-- 3 seulement, car 2 est une suite de secousses isolées
+Q: On augmente la fréquence des stimulations d'un muscle isolé. Concernant ces trois enregistrements, laquelle de ces propositions est exacte ?
++ L'enregistrement 2 est un tétanos imparfait et le 3 un tétanos parfait.
+- L'enregistrement 2 est un tétanos parfait et le 3 un tétanos imparfait.
+- L'enregistrement 1 est un tétanos imparfait et le 2 un tétanos parfait.
+- L'enregistrement 1 est un tétanos parfait et le 3 une secousse isolée.
+- Aucune des propositions ci-dessus n'est juste
 E: 1 : secousses isolées. 2 : chaque stimulation arrive pendant le relâchement, la fusion est incomplète (dents visibles) : tétanos imparfait. 3 : les stimulations arrivent pendant la contraction, fusion complète : tétanos parfait.
 T: Chaleur retardée | P: 1.5 | N: S08 | NV: 2 | TY: raisonnement
-Q: Après la contraction, le muscle dégage une chaleur dite retardée. Elle disparaît si le muscle est privé de dioxygène. Cette chaleur vient donc :
-+ de la respiration des fibres musculaires
-- de la fermentation lactique des fibres
-- de l'hydrolyse de la phosphocréatine
-- du glissement de l'actine sur la myosine
-- du passage du message nerveux
+Q: La chaleur retardée se dégage après la secousse musculaire et disparaît en absence de dioxygène. Elle provient donc :
++ Des réactions d'oxydation de la respiration cellulaire.
+- De la fermentation lactique dans le hyaloplasme.
+- De l'hydrolyse de la phosphocréatine de la fibre.
+- Du glissement des filaments d'actine et de myosine.
+- Aucune des propositions ci-dessus n'est juste
 E: Seule la respiration a besoin de dioxygène. La chaleur initiale, dégagée pendant la secousse, existe même sans dioxygène : elle vient des réactions anaérobies (hydrolyse de l'ATP, phosphocréatine).
 F: voies-energie
 T: Voies de régénération de l'ATP | P: 1.5 | N: S11 | NV: 2 | TY: document
-Q: Les courbes 1, 2 et 3 représentent dans l'ordre :
+Q: Ces courbes montrent la part de chaque voie de régénération de l'ATP selon la durée de l'effort. Les voies 1, 2 et 3 correspondent respectivement à :
 + phosphocréatine, fermentation lactique, respiration
 - fermentation lactique, phosphocréatine, respiration
 - respiration, fermentation lactique, phosphocréatine
 - phosphocréatine, respiration, fermentation lactique
-- respiration, phosphocréatine, fermentation lactique
+- Aucune des propositions ci-dessus n'est juste
 E: 1 : voie immédiate, épuisée en quelques secondes (phosphocréatine). 2 : voie rapide, dominante autour d'une minute (fermentation lactique). 3 : voie lente à démarrer mais durable (respiration).
 T: Effort de longue durée | P: 1 | N: S11 | NV: 1 | TY: application
-Q: Pendant une course de 2 heures, l'ATP est renouvelé surtout grâce :
-+ à la respiration
-- à la phosphocréatine
-- à la fermentation lactique
-- à la fermentation alcoolique
-- à l'ATP stocké dans le muscle
-E: La respiration démarre lentement (une à deux minutes), mais elle dure tant que le muscle reçoit du dioxygène et des nutriments. Les réserves d'ATP et de phosphocréatine sont épuisées en quelques secondes ; la fermentation lactique domine pendant une à deux minutes d'effort intense.
+Q: Au cours d'une course de deux heures, la régénération de l'ATP musculaire est assurée essentiellement par :
++ La voie aérobie, c'est-à-dire la respiration
+- La voie anaérobie alactique, c'est-à-dire la phosphocréatine
+- La voie anaérobie lactique, c'est-à-dire la fermentation
+- Les réserves d'ATP présentes dans la fibre au repos
+- Aucune des propositions ci-dessus n'est juste
+E: « Aérobie » veut dire avec dioxygène, « alactique » sans acide lactique. La respiration démarre lentement (une à deux minutes), mais elle dure tant que le muscle reçoit du dioxygène et des nutriments. Les réserves d'ATP et de phosphocréatine sont épuisées en quelques secondes.

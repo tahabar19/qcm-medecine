@@ -1,4 +1,4 @@
-TITRE: Chimie 5 — Esters, anhydrides, savons et montages
+TITRE: Chimie 5 — Esters, anhydrides, savons et équilibre chimique
 DUREE: 40
 ## Chimie
 T: Groupe ester | P: 1 | N: C23 | NV: 1 | TY: cours
@@ -6,44 +6,60 @@ Q: La formule qui représente un ester est :
 + CH₃–COO–CH₂–CH₃
 - CH₃–CH₂–CH₂–COOH
 - CH₃–CO–O–CO–CH₃
-- CH₃–CH₂–CH₂–CHO
 - CH₃–O–CH₂–CH₃
+- Aucune des propositions ci-dessus n'est juste
 E: Ester : –COO– entre deux chaînes carbonées. –COOH : acide carboxylique. –CO–O–CO– : anhydride d'acide.
 T: Nom d'un ester | P: 1.5 | N: C23 | NV: 2 | TY: application
 Q: L'ester CH₃–CH₂–COO–CH₃ s'appelle :
 + propanoate de méthyle
 - éthanoate d'éthyle
-- méthanoate de propyle
 - éthanoate de méthyle
 - butanoate de méthyle
+- Aucune des propositions ci-dessus n'est juste
 E: Côté C=O : 3 carbones (propanoate), en comptant le carbone de –COO–. Côté O : CH₃ (méthyle). L'éthanoate d'éthyle, CH₃–COO–CH₂–CH₃, est un isomère.
+T: Nom d'un alcool ramifié | P: 1.5 | N: C23 | NV: 2 | TY: application
+Q: L'alcool de formule CH₃–CH₂–CH(CH₃)–CH₂–OH s'appelle :
++ 2-méthylbutan-1-ol
+- 3-méthylbutan-1-ol
+- 3-méthylbutan-4-ol
+- 2-éthylpropan-1-ol
+- Aucune des propositions ci-dessus n'est juste
+E: La chaîne la plus longue qui porte –OH a 4 carbones : butan. On numérote en partant du côté de –OH : –OH est sur le carbone 1 et –CH₃ sur le carbone 2. « 3-méthylbutan-4-ol » numérote du mauvais côté. « 2-éthylpropan-1-ol » n'a pas choisi la chaîne la plus longue.
+T: Formule d'un acide ramifié | P: 1.5 | N: C23 | NV: 2 | TY: application
+Q: La formule semi-développée de l'acide 3-méthylbutanoïque est :
++ CH₃–CH(CH₃)–CH₂–COOH
+- CH₃–CH₂–CH(CH₃)–COOH
+- CH₃–CH(CH₃)–CH₂–CH₂–COOH
+- CH₃–CH(CH₃)–CH₂–CHO
+- Aucune des propositions ci-dessus n'est juste
+E: Butanoïque : 4 carbones, en comptant celui de –COOH, qui porte toujours le numéro 1. Un groupe –CH₃ est fixé sur le carbone 3. CH₃–CH₂–CH(CH₃)–COOH est l'acide 2-méthylbutanoïque. Le groupe –CHO est celui d'un aldéhyde.
 T: Retrouver l'acide et l'alcool | P: 2 | N: C23,C24 | NV: 3 | TY: application
 Q: L'ester HCOO–CH(CH₃)–CH₃ est préparé à partir :
 + d'acide méthanoïque et de propan-2-ol
 - d'acide méthanoïque et de propan-1-ol
 - d'acide éthanoïque et d'éthanol
 - d'acide propanoïque et de méthanol
-- d'acide butanoïque et de méthanol
+- Aucune des propositions ci-dessus n'est juste
 E: On coupe l'ester entre CO et O : HCOO– vient de l'acide méthanoïque HCOOH, et –O–CH(CH₃)–CH₃ du propan-2-ol (groupe OH sur le carbone du milieu).
 T: Caractères de l'estérification | P: 1 | N: C24 | NV: 1 | TY: cours
 Q: La réaction entre un acide carboxylique et un alcool est :
 + lente et limitée
 - lente et totale
 - rapide et limitée
-- rapide et totale
 - impossible sans catalyseur
+- Aucune des propositions ci-dessus n'est juste
 E: L'estérification est lente et limitée par la réaction inverse, l'hydrolyse. Un catalyseur (ions H₃O⁺) l'accélère, mais elle se produit aussi sans lui.
-X: Exercice 1 (Q5 à Q9) | On mélange 1,0 mol d'acide éthanoïque et 1,0 mol d'éthanol. On fait l'expérience deux fois à la même température, une fois avec quelques gouttes d'acide sulfurique, une fois sans.
+X: Exercice 1 (Q7 à Q10) | On mélange 1,0 mol d'acide éthanoïque et 1,0 mol d'éthanol. On fait l'expérience deux fois à la même température, une fois avec quelques gouttes d'acide sulfurique, une fois sans.
 On donne : 0,67/0,33 ≈ 2,0 ; √112 ≈ 10,6.
 F: ester-t
 T: Rendement | P: 1.5 | N: C24 | NV: 2 | TY: document
 Q: Le rendement de cette estérification est :
-+ 67 %
++ Aucune des propositions ci-dessus n'est juste
 - 33 %
 - 50 %
 - 75 %
 - 100 %
-E: r = n(ester formé)/n(ester maximal) = 0,67/1,0 = 67 %.
+E: r = n(ester formé)/n(ester maximal) = 0,67/1,0 = 67 % : cette valeur n'est pas proposée. 33 % est la part des réactifs qui restent. Pour un mélange équimolaire d'acide et d'alcool primaire, on trouve toujours 67 %.
 V: 0.67/1.0 = 0.67
 T: Constante d'équilibre | P: 2 | N: C24 | NV: 2 | TY: application
 Q: La constante d'équilibre K de cette estérification est proche de :
@@ -51,7 +67,7 @@ Q: La constante d'équilibre K de cette estérification est proche de :
 - 0,25
 - 0,67
 - 2
-- 9
+- Aucune des propositions ci-dessus n'est juste
 E: À l'équilibre : 0,67 mol d'ester et d'eau, 0,33 mol d'acide et d'alcool. K = (0,67 × 0,67)/(0,33 × 0,33) = 2² = 4. L'eau compte ici, car elle n'est pas le solvant.
 V: (2/3)**2/(1/3)**2 = 4
 T: Rôle de l'acide sulfurique | P: 1.5 | N: C08,C24 | NV: 2 | TY: document
@@ -59,26 +75,51 @@ Q: La courbe obtenue avec l'acide sulfurique est :
 + la courbe 1 : l'équilibre est atteint plus vite
 - la courbe 2 : l'équilibre est atteint moins vite
 - la courbe 1 : le rendement final est plus grand
-- la courbe 2 : le rendement final est plus petit
 - la courbe 1 : la constante K est plus grande
+- Aucune des propositions ci-dessus n'est juste
 E: Les ions H₃O⁺ sont un catalyseur : la réaction est plus rapide, mais le palier (0,67 mol) est le même.
 T: Mettre un réactif en excès | P: 3 | N: C25,C24 | NV: 3 | TY: raisonnement
 Q: On recommence avec 3,0 mol d'acide éthanoïque et 1,0 mol d'éthanol (K = 4). L'équation donne 3x² – 16x + 12 = 0. Le rendement devient proche de :
 + 90 %
 - 30 %
 - 67 %
-- 75 %
 - 100 %
+- Aucune des propositions ci-dessus n'est juste
 E: x²/[(3 – x)(1 – x)] = 4 donne x = (16 – √112)/6 = 0,90 mol. L'alcool est limitant : r = 0,90/1,0. L'excès d'un réactif augmente le rendement, mais K reste égale à 4.
 V: (16-sqrt(112))/6 ~ 0.9
-T: Augmenter le rendement | P: 1.5 | N: C25 | NV: 2 | TY: raisonnement
-Q: Pour augmenter le rendement de cette synthèse, on peut aussi :
-+ éliminer l'eau au fur et à mesure qu'elle se forme
-- ajouter de l'eau au mélange de départ
-- ajouter davantage d'acide sulfurique
-- chauffer plus fort sous le réfrigérant à reflux
-- attendre deux fois plus longtemps après l'équilibre
-E: Retirer un produit (l'eau, ou l'ester s'il est volatil) maintient Q_r < K : le système continue d'évoluer dans le sens direct. Chauffer ou catalyser change la vitesse, pas le rendement (réaction athermique).
+X: fin
+T: Transformation non totale | P: 1.5 | N: C13,C24 | NV: 2 | TY: cours
+Q: L'estérification est une transformation non totale (ou incomplète). Cela signifie qu'à l'état final :
++ les réactifs et les produits coexistent dans le mélange réactionnel
+- les réactifs ont été entièrement transformés en produits
+- la réaction directe et la réaction inverse sont toutes les deux arrêtées
+- la réaction directe est plus rapide que la réaction inverse
+- Aucune des propositions ci-dessus n'est juste
+E: Une transformation non totale n'utilise pas tout le réactif limitant : à la fin, il reste des réactifs avec les produits (ils « coexistent »). À l'équilibre, les deux réactions continuent, mais à la même vitesse : l'une compense l'autre.
+T: Quotient de réaction au départ | P: 1.5 | N: C18,C13 | NV: 2 | TY: raisonnement
+Q: On mélange seulement un acide carboxylique et un alcool. Juste avant que la réaction commence, le quotient de réaction Q_r est :
++ nul : le système évolue dans le sens direct
+- nul : le système ne peut pas évoluer
+- égal à 1 : le système évolue dans le sens direct
+- égal à K : le système est déjà à l'équilibre
+- Aucune des propositions ci-dessus n'est juste
+E: Q_r = [ester][eau]/([acide][alcool]). Au départ, il n'y a ni ester ni eau : Q_r = 0, donc Q_r < K. Le système évolue dans le sens direct, celui qui forme les produits, jusqu'à Q_r = K.
+T: Ajout d'un produit à l'équilibre | P: 1.5 | N: C19 | NV: 2 | TY: raisonnement
+Q: Un mélange d'acide, d'alcool, d'ester et d'eau est à l'équilibre. On ajoute une certaine quantité d'ester, à température constante. Cette perturbation déplace l'équilibre :
++ vers la formation de l'acide et de l'alcool
+- vers la formation de l'ester et de l'eau
+- vers la formation de l'ester, car K augmente
+- dans aucun sens, car K ne change pas
+- Aucune des propositions ci-dessus n'est juste
+E: Ajouter un produit rend Q_r plus grand que K. D'après le principe de Le Chatelier, le système s'oppose à la perturbation : il consomme une partie de l'ester ajouté (c'est l'hydrolyse), jusqu'à Q_r = K. K ne change pas, car la température est la même, mais cela n'empêche pas l'équilibre de se déplacer.
+T: Chauffer une réaction athermique | P: 2 | N: C19,C02 | NV: 3 | TY: piège
+Q: L'estérification est une réaction athermique : sa variation d'enthalpie est presque nulle (ΔH° ≈ 0). Si on augmente la température du mélange, l'équilibre est :
++ atteint plus vite, sans être déplacé
+- atteint plus vite, avec un meilleur rendement
+- atteint moins vite, sans être déplacé
+- déplacé dans le sens inverse, et K diminue
+- Aucune des propositions ci-dessus n'est juste
+E: La température est un facteur cinétique : elle accélère toujours la réaction. Mais elle ne déplace un équilibre que si la réaction absorbe ou libère de la chaleur. « Athermique » veut dire : ni l'un, ni l'autre. K et le rendement restent donc les mêmes.
 X: fin
 T: Anhydride d'acide et alcool | P: 1 | N: C26 | NV: 1 | TY: cours
 Q: Pour obtenir un ester par une réaction rapide et totale, on fait réagir un alcool avec :
@@ -86,7 +127,7 @@ Q: Pour obtenir un ester par une réaction rapide et totale, on fait réagir un 
 - un acide carboxylique
 - un autre ester
 - de la soude
-- de l'eau
+- Aucune des propositions ci-dessus n'est juste
 E: L'anhydride d'acide est beaucoup plus réactif que l'acide carboxylique. Il ne se forme pas d'eau, donc pas de réaction inverse d'hydrolyse de l'ester.
 T: Produits de la réaction | P: 1.5 | N: C26 | NV: 2 | TY: application
 Q: L'anhydride éthanoïque CH₃–CO–O–CO–CH₃ réagit avec le méthanol CH₃–OH. On obtient :
@@ -94,7 +135,7 @@ Q: L'anhydride éthanoïque CH₃–CO–O–CO–CH₃ réagit avec le méthano
 - de l'éthanoate de méthyle et de l'eau
 - du méthanoate d'éthyle et de l'acide éthanoïque
 - de l'éthanoate d'éthyle et de l'acide méthanoïque
-- du propanoate de méthyle et de l'eau
+- Aucune des propositions ci-dessus n'est juste
 E: (CH₃CO)₂O + CH₃OH → CH₃COOCH₃ + CH₃COOH. Le second produit est un acide carboxylique, pas de l'eau.
 T: Chlorure d'acyle | P: 2 | N: C26 | NV: 3 | TY: application
 Q: Le chlorure d'éthanoyle est CH₃–CO–Cl. Il réagit avec l'éthanol comme un anhydride (réaction rapide et totale). Les produits sont :
@@ -102,25 +143,16 @@ Q: Le chlorure d'éthanoyle est CH₃–CO–Cl. Il réagit avec l'éthanol comm
 - CH₃–COO–CH₂–CH₃ et H₂O
 - CH₃–CO–CH₂–CH₃ et HCl
 - CH₃–COOH et CH₃–CH₂–Cl
-- CH₃–CH₂–COO–CH₃ et HCl
+- Aucune des propositions ci-dessus n'est juste
 E: R–CO–Cl + R′–OH → R–COO–R′ + HCl. Le chlorure d'acyle est tombé en 2026, alors qu'il n'est pas dans le cadre du concours.
-T: Synthèse de l'aspirine | P: 2 | N: C26 | NV: 3 | TY: application
-Q: On prépare l'aspirine (M = 180 g/mol) avec 13,8 g d'acide salicylique (M = 138 g/mol), réactif limitant, et de l'anhydride éthanoïque en excès. On obtient 13,5 g d'aspirine. Le rendement est :
-+ 75 %
-- 67 %
-- 77 %
-- 98 %
-- 135 %
-E: n(acide salicylique) = 13,8/138 = 0,10 mol, donc au maximum 0,10 × 180 = 18 g d'aspirine. r = 13,5/18 = 75 %. Le piège 98 % compare directement les deux masses.
-V: 13.5/(13.8/138*180) = 0.75
 T: Saponification | P: 1.5 | N: C27 | NV: 2 | TY: cours
 Q: L'hydrolyse basique d'un ester (saponification) diffère de son hydrolyse par l'eau parce qu'elle est :
-+ totale et donne un ion carboxylate
++ Aucune des propositions ci-dessus n'est juste
 - totale et donne un acide carboxylique
 - limitée et donne un ion carboxylate
 - limitée et donne un acide carboxylique
 - totale et donne un anhydride d'acide
-E: R–COO–R′ + HO⁻ → R–COO⁻ + R′–OH. L'ion carboxylate ne réagit pas avec l'alcool : il n'y a pas de réaction inverse.
+E: R–COO–R′ + HO⁻ → R–COO⁻ + R′–OH. L'hydrolyse basique est TOTALE et donne un ION CARBOXYLATE : aucune réponse ne réunit les deux. L'ion carboxylate ne réagit pas avec l'alcool : il n'y a donc pas de réaction inverse.
 F: savon
 T: Structure d'un savon | P: 1.5 | N: C27 | NV: 2 | TY: document
 Q: Dans cet ion présent dans un savon :
@@ -128,17 +160,8 @@ Q: Dans cet ion présent dans un savon :
 - la partie 1 est hydrophile et la partie 2 hydrophobe
 - les parties 1 et 2 sont toutes les deux hydrophiles
 - les parties 1 et 2 sont toutes les deux hydrophobes
-- la partie 1 est hydrophile et la partie 2 lipophile
+- Aucune des propositions ci-dessus n'est juste
 E: La longue chaîne carbonée (1) fuit l'eau et se fixe sur les graisses : hydrophobe, ou lipophile. La tête COO⁻ (2), chargée, aime l'eau : hydrophile.
-T: Masse de savon | P: 2 | N: C27 | NV: 3 | TY: application
-Q: Un corps gras (triester, M = 884 g/mol) réagit avec la soude : 1 triester + 3 HO⁻ → glycérol + 3 savon. Le savon a pour masse molaire 304 g/mol. Avec 8,84 g de corps gras et de la soude en excès, la masse maximale de savon est :
-+ 9,12 g
-- 3,04 g
-- 6,08 g
-- 8,84 g
-- 26,5 g
-E: n(triester) = 8,84/884 = 0,010 mol, donc n(savon) = 0,030 mol et m = 0,030 × 304 = 9,12 g. Le piège 3,04 g oublie le coefficient 3.
-V: 8.84/884*3*304 = 9.12
 F: reflux
 T: Chauffage à reflux | P: 1.5 | N: C28 | NV: 2 | TY: document
 Q: Dans ce montage, l'élément 3 :
@@ -146,30 +169,5 @@ Q: Dans ce montage, l'élément 3 :
 - condense les vapeurs, que l'on recueille à côté
 - chauffe le mélange pour accélérer la réaction
 - sépare les produits selon leur densité
-- empêche l'air d'entrer dans le ballon
+- Aucune des propositions ci-dessus n'est juste
 E: 1 : chauffe-ballon ; 2 : ballon ; 3 : réfrigérant à eau. On chauffe pour accélérer la réaction sans perdre de réactifs ni de produits.
-F: distillation
-T: Distillation fractionnée | P: 1.5 | N: C28 | NV: 2 | TY: document
-Q: Avec ce montage, le premier liquide recueilli en 4 est celui qui a :
-+ la température d'ébullition la plus basse
-- la température d'ébullition la plus haute
-- la masse molaire la plus grande
-- la densité la plus grande
-- la solubilité dans l'eau la plus grande
-E: La distillation fractionnée sépare des liquides selon leur température d'ébullition. Le plus volatil arrive le premier en haut de la colonne (1). Le thermomètre (2) indique la température des vapeurs.
-T: Récupérer un solide | P: 1.5 | N: C28 | NV: 2 | TY: application
-Q: Après la synthèse, l'aspirine forme des cristaux dans l'eau froide. Pour les séparer rapidement du liquide, on utilise :
-+ une filtration sous vide
-- une distillation fractionnée
-- un chauffage à reflux
-- une ampoule à décanter
-- un dosage acide-base
-E: La filtration sous vide (sur un entonnoir Büchner) sépare un solide d'un liquide, plus vite qu'une filtration simple. L'ampoule à décanter sépare deux liquides qui ne se mélangent pas.
-T: Sécurité au laboratoire | P: 1 | N: C28 | NV: 1 | TY: cours
-Q: Pour diluer de l'acide sulfurique concentré, on doit :
-+ verser l'acide dans l'eau, avec gants et lunettes
-- verser l'eau dans l'acide, avec gants et lunettes
-- verser l'acide dans l'eau, sans protection
-- chauffer l'acide avant d'ajouter l'eau
-- mélanger dans un flacon fermé, loin du visage
-E: Le mélange dégage beaucoup de chaleur. Si on verse l'eau dans l'acide, elle peut bouillir et projeter de l'acide.

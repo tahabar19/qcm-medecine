@@ -5,9 +5,9 @@ T: Produit de complexes | P: 1 | N: M22 | NV: 1 | TY: application
 Q: (2 + i)(1 – 3i) est égal à :
 + 5 – 5i
 - –1 – 5i
-- 2 – 3i
 - 5 + 7i
 - –1 + 7i
+- Aucune des propositions ci-dessus n'est juste
 E: 2 – 6i + i – 3i² = 2 – 5i + 3 = 5 – 5i, car i² = –1. Le piège –1 – 5i prend i² = +1.
 V: complex(2,1)*complex(1,-3) = complex(5,-5)
 T: Quotient de complexes | P: 1.5 | N: M22 | NV: 2 | TY: application
@@ -16,7 +16,7 @@ Q: La forme algébrique de $\frac{3 + i}{1 - i}$ est :
 - 1 – 2i
 - 2 + i
 - 2 + 4i
-- 3 – i
+- Aucune des propositions ci-dessus n'est juste
 E: On multiplie par le conjugué 1 + i : (3 + i)(1 + i)/2 = (3 + 3i + i – 1)/2 = (2 + 4i)/2 = 1 + 2i.
 V: complex(3,1)/complex(1,-1) = complex(1,2)
 T: Module d'un quotient | P: 1.5 | N: M22 | NV: 2 | TY: application
@@ -25,16 +25,16 @@ Q: Le module de $\frac{3 - 4i}{1 + i}$ est :
 - $5\sqrt{2}$
 - 5
 - $\frac{5}{2}$
-- $\frac{1}{2}$
+- Aucune des propositions ci-dessus n'est juste
 E: |3 – 4i| = √(9 + 16) = 5 et |1 + i| = √2 : le module vaut 5/√2 = 5√2/2. Pas besoin de calculer la forme algébrique.
 V: abs(complex(3,-4)/complex(1,1)) = 5*sqrt(2)/2
 T: Équation avec conjugué | P: 1.5 | N: M22,M24 | NV: 2 | TY: application
 Q: La solution de l'équation $z + 2\bar{z} = 6 + i$ est :
 + 2 – i
 - 2 + i
-- 6 – i
 - 3 – i
 - $2 + \frac{i}{3}$
+- Aucune des propositions ci-dessus n'est juste
 E: Avec z = x + iy : (x + iy) + 2(x – iy) = 3x – iy. Donc 3x = 6 et –y = 1 : z = 2 – i.
 V: complex(2,-1)+2*complex(2,1) = complex(6,1)
 T: Argument | P: 1 | N: M23 | NV: 1 | TY: application
@@ -43,7 +43,7 @@ Q: Un argument de –1 + i est :
 - $\frac{π}{4}$
 - $-\frac{π}{4}$
 - $\frac{5π}{4}$
-- $\frac{2π}{3}$
+- Aucune des propositions ci-dessus n'est juste
 E: Partie réelle négative, partie imaginaire positive : l'angle est entre π/2 et π. cos θ = –1/√2 et sin θ = 1/√2, donc θ = 3π/4.
 V: atan2(1,-1) = 3*pi/4
 T: Forme exponentielle | P: 1.5 | N: M23 | NV: 2 | TY: application
@@ -52,25 +52,25 @@ Q: La forme exponentielle de $\sqrt{3} - i$ est :
 - $2e^{i\frac{π}{6}}$
 - $2e^{-i\frac{π}{3}}$
 - $4e^{-i\frac{π}{6}}$
-- $\sqrt{2}e^{-i\frac{π}{6}}$
+- Aucune des propositions ci-dessus n'est juste
 E: Module : √(3 + 1) = 2. cos θ = √3/2 et sin θ = –1/2, donc θ = –π/6.
 V: abs(2*cexp(complex(0,-pi/6))-complex(sqrt(3),-1)) = 0
 T: Puissance d'un complexe | P: 1.5 | N: M23 | NV: 2 | TY: application
 Q: $(1 - i)^{6}$ est égal à :
-+ 8i
++ Aucune des propositions ci-dessus n'est juste
 - –8i
 - 8
 - –8
 - 64i
-E: (1 – i)² = –2i, puis (–2i)³ = –8·i³ = 8i. Ou bien (√2)⁶ = 8 et l'angle 6 × (–π/4) = –3π/2, c'est-à-dire π/2.
+E: (1 – i)² = –2i, puis (–2i)³ = –8·i³ = 8i : cette valeur n'est pas proposée. Autre méthode : (√2)⁶ = 8 et l'angle 6 × (–π/4) = –3π/2, c'est-à-dire π/2. Attention : i³ = –i, donc –8·i³ = +8i.
 V: complex(1,-1)**6 = complex(0,8)
 T: Puissance réelle | P: 2 | N: M23 | NV: 3 | TY: raisonnement
 Q: Le plus petit entier n > 0 pour lequel $(\sqrt{3} + i)^{n}$ est un nombre RÉEL est :
 + 6
-- 2
 - 3
 - 4
 - 12
+- Aucune des propositions ci-dessus n'est juste
 E: Un argument de √3 + i est π/6. La puissance n a pour argument nπ/6 : réel si nπ/6 est un multiple de π, donc n = 6 (on obtient –64). Pour n = 3, on obtient 8i. 12 donne le premier réel positif.
 V: abs((complex(sqrt(3),1)**6).imag) = 0
 T: Équation à discriminant négatif | P: 1 | N: M24 | NV: 1 | TY: application
@@ -79,7 +79,7 @@ Q: Les solutions dans ℂ de l'équation z² + 2z + 10 = 0 sont :
 - 1 – 3i et 1 + 3i
 - –1 – 6i et –1 + 6i
 - –3 – i et –3 + i
-- aucune solution
+- Aucune des propositions ci-dessus n'est juste
 E: Δ = 4 – 40 = –36 = (6i)². z = (–2 ± 6i)/2 = –1 ± 3i. On vérifie : somme –2, produit 1 + 9 = 10.
 V: complex(-1,3)**2+2*complex(-1,3)+10 = 0
 T: Forme des solutions | P: 2 | N: M24,M23 | NV: 3 | TY: raisonnement
@@ -88,7 +88,7 @@ Q: Les solutions de l'équation z² – 4z + 8 = 0 ont pour forme exponentielle 
 - $2\sqrt{2}e^{i\frac{3π}{4}}$ et $2\sqrt{2}e^{-i\frac{3π}{4}}$
 - $8e^{i\frac{π}{4}}$ et $8e^{-i\frac{π}{4}}$
 - $2e^{i\frac{π}{4}}$ et $2e^{-i\frac{π}{4}}$
-- $2\sqrt{2}e^{i\frac{π}{3}}$ et $2\sqrt{2}e^{-i\frac{π}{3}}$
+- Aucune des propositions ci-dessus n'est juste
 E: Δ = 16 – 32 = –16 : z = 2 ± 2i. Module √8 = 2√2 et arguments ±π/4.
 V: complex(2,2)**2-4*complex(2,2)+8 = 0
 T: Équation bicarrée | P: 1.5 | N: M24 | NV: 2 | TY: application
@@ -97,7 +97,7 @@ Q: L'ensemble des solutions dans ℂ de l'équation z⁴ = 1 est :
 - {1 ; –1}
 - {1}
 - {i ; –i}
-- {1 ; i}
+- Aucune des propositions ci-dessus n'est juste
 E: z⁴ – 1 = (z² – 1)(z² + 1) = 0, donc z² = 1 ou z² = –1. Dans ℂ, il y a quatre solutions.
 V: complex(0,-1)**4 = 1
 T: Médiatrice | P: 1.5 | N: M25 | NV: 2 | TY: application
@@ -105,17 +105,17 @@ Q: L'ensemble des points M d'affixe z tels que |z – 1| = |z + i| est :
 + la médiatrice de [AB], avec A(1) et B(–i)
 - la médiatrice de [AB], avec A(1) et B(i)
 - la médiatrice de [AB], avec A(–1) et B(i)
-- le cercle de diamètre [AB], avec A(1) et B(–i)
 - le cercle de centre A(1) passant par B(–i)
+- Aucune des propositions ci-dessus n'est juste
 E: |z – 1| = MA avec A(1), et |z + i| = |z – (–i)| = MB avec B(–i). MA = MB : médiatrice de [AB].
 T: Cercle | P: 1.5 | N: M25 | NV: 2 | TY: piège
 Q: L'ensemble des points M d'affixe z tels que |z – 2 + i| = 3 est le cercle de rayon 3 et de centre d'affixe :
-+ 2 – i
++ Aucune des propositions ci-dessus n'est juste
 - 2 + i
 - –2 + i
 - –2 – i
 - 3
-E: |z – 2 + i| = |z – (2 – i)| : le centre a pour affixe 2 – i. Il faut écrire l'expression sous la forme |z – a|.
+E: |z – 2 + i| = |z – (2 – i)| : le centre a pour affixe 2 – i, qui n'est pas proposée. Il faut toujours écrire l'expression sous la forme |z – a|. 2 + i se trompe de signe sur la partie imaginaire.
 F: points-complexes
 T: Nature d'un triangle | P: 2 | N: M25 | NV: 3 | TY: document
 Q: Les affixes de A, B et C sont a = 1 + i, b = 4 + 2i et c = 4i. Alors $\frac{c - a}{b - a}$ est égal à :
@@ -123,7 +123,7 @@ Q: Les affixes de A, B et C sont a = 1 + i, b = 4 + 2i et c = 4i. Alors $\frac{c
 - i, donc ABC est équilatéral
 - –1, donc A, B et C sont alignés
 - $\frac{1}{2}i$, donc ABC est rectangle en A
-- 1 + i, donc ABC est rectangle en B
+- Aucune des propositions ci-dessus n'est juste
 E: b – a = 3 + i et c – a = –1 + 3i = i(3 + i). Le rapport vaut i : module 1 (AC = AB) et argument π/2 (angle droit en A).
 V: (complex(0,4)-complex(1,1))/(complex(4,2)-complex(1,1)) = complex(0,1)
 T: Points alignés | P: 1.5 | N: M25 | NV: 2 | TY: raisonnement
@@ -132,7 +132,7 @@ Q: Trois points distincts A, B, C d'affixes a, b, c sont alignés si et seulemen
 - un imaginaire pur
 - de module 1
 - égal à 0
-- égal à i
+- Aucune des propositions ci-dessus n'est juste
 E: Un argument du rapport est l'angle entre AB et AC. Points alignés : angle 0 ou π, donc rapport réel. Imaginaire pur : angle droit en A.
 T: Rotation de centre O | P: 1.5 | N: M26 | NV: 2 | TY: application
 Q: L'image du point d'affixe 2 + i par la rotation de centre O et d'angle $\frac{π}{2}$ a pour affixe :
@@ -140,7 +140,7 @@ Q: L'image du point d'affixe 2 + i par la rotation de centre O et d'angle $\frac
 - 1 – 2i
 - 1 + 2i
 - –2 + i
-- –2 – i
+- Aucune des propositions ci-dessus n'est juste
 E: On multiplie par e^(iπ/2) = i : i(2 + i) = 2i – 1 = –1 + 2i.
 V: complex(0,1)*complex(2,1) = complex(-1,2)
 T: Reconnaître une homothétie | P: 2 | N: M26 | NV: 3 | TY: application
@@ -148,17 +148,17 @@ Q: La transformation z′ = 2z – 3 est l'homothétie de rapport 2 et de centre
 + 3
 - –3
 - 1
-- 2
 - $\frac{3}{2}$
+- Aucune des propositions ci-dessus n'est juste
 E: Le centre est le point invariant : z = 2z – 3 donne z = 3.
 V: 2*3-3 = 3
 T: Linéarisation | P: 2 | N: M27 | NV: 3 | TY: application
 Q: L'expression linéarisée de $cos^{3}(x)$ est :
 + $\frac{cos(3x) + 3cos(x)}{4}$
-- $\frac{cos(3x) + cos(x)}{4}$
 - $\frac{3cos(3x) + cos(x)}{4}$
 - $\frac{cos(3x) - 3cos(x)}{4}$
 - $\frac{cos(3x) + 3cos(x)}{8}$
+- Aucune des propositions ci-dessus n'est juste
 E: cos x = (eⁱˣ + e⁻ⁱˣ)/2, donc cos³x = (e³ⁱˣ + 3eⁱˣ + 3e⁻ⁱˣ + e⁻³ⁱˣ)/8 = (2cos 3x + 6cos x)/8. Vérification rapide en x = 0 : (1 + 3)/4 = 1.
 V: (cos(2.1)+3*cos(0.7))/4 = cos(0.7)**3
 T: Racine cubique de l'unité | P: 2 | N: M28 | NV: 3 | TY: raisonnement
@@ -166,8 +166,8 @@ Q: Soit $j = e^{i\frac{2π}{3}}$. Alors $j^{2027} + j + 1$ est égal à :
 + 0
 - 1
 - 3
-- j
 - 2j + 1
+- Aucune des propositions ci-dessus n'est juste
 E: j³ = 1 et 2027 = 3 × 675 + 2, donc j²⁰²⁷ = j². Et 1 + j + j² = 0 : la somme des racines cubiques de l'unité est nulle.
 V: abs(cexp(complex(0,2*pi/3*(2027%3)))+cexp(complex(0,2*pi/3))+1) = 0
 T: Complexe de module 1 | P: 2 | N: M22 | NV: 3 | TY: raisonnement
@@ -176,6 +176,6 @@ Q: Si |z| = 1, alors $z + \frac{1}{z}$ est :
 - un imaginaire pur
 - égal à 2
 - de module 1
-- égal à 0
+- Aucune des propositions ci-dessus n'est juste
 E: Si |z| = 1, z × z̄ = 1, donc 1/z = z̄. z + z̄ = 2Re(z), un nombre réel (entre –2 et 2).
 V: abs((cexp(complex(0,0.9))+1/cexp(complex(0,0.9))).imag) = 0

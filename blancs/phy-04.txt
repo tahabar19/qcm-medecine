@@ -7,7 +7,7 @@ Q: En convention récepteur, la tension aux bornes d'une bobine d'inductance L e
 - $u = ri - L\frac{di}{dt}$
 - $u = Li + r\frac{di}{dt}$
 - $u = ri + \frac{1}{L}\frac{di}{dt}$
-- $u = (r + L)i$
+- Aucune des propositions ci-dessus n'est juste
 E: Le terme r·i est la tension de la résistance de la bobine, L·di/dt celle due à la variation du courant. L s'exprime en henry (H).
 T: Bobine en courant constant | P: 1.5 | N: P22 | NV: 2 | TY: piège
 Q: Une bobine (L = 0,5 H ; r = 10 Ω) est traversée par un courant constant de 0,2 A. La tension à ses bornes est :
@@ -15,19 +15,29 @@ Q: Une bobine (L = 0,5 H ; r = 10 Ω) est traversée par un courant constant de 
 - 0 V
 - 0,1 V
 - 2,1 V
-- 5 V
+- Aucune des propositions ci-dessus n'est juste
 E: Le courant est constant, donc di/dt = 0 : il reste u = r·i = 10 × 0,2 = 2 V. La bobine se comporte comme un simple conducteur ohmique.
 V: 10*0.2 = 2
 T: Courant qui augmente régulièrement | P: 2 | N: P22 | NV: 3 | TY: application
 Q: Dans une bobine de résistance négligeable (L = 40 mH), l'intensité augmente régulièrement de 0 à 0,1 A en 5 ms. La tension aux bornes de la bobine est :
-+ 0,8 V
++ Aucune des propositions ci-dessus n'est juste
 - 0,2 V
 - 0,02 V
 - 2 V
 - 20 V
-E: di/dt = 0,1/(5 × 10⁻³) = 20 A/s et u = L·di/dt = 40 × 10⁻³ × 20 = 0,8 V. La tension est constante tant que la pente ne change pas.
+E: di/dt = 0,1/(5 × 10⁻³) = 20 A/s et u = L·di/dt = 40 × 10⁻³ × 20 = 0,8 V. Cette valeur n'est pas proposée. 20 est la valeur de di/dt (en A/s), pas la tension.
 V: 40e-3*0.1/5e-3 = 0.8
-X: Exercice 1 (Q4 à Q10) | Dans ce circuit, on ferme l'interrupteur K à t = 0. Le générateur a une tension constante E.
+T: Annuler la tension de la bobine | P: 2 | N: P22 | NV: 3 | TY: raisonnement
+Q: Une bobine (L = 0,2 H ; r = 4 Ω) est traversée par un courant qui diminue régulièrement : i = 3 – 20t (i en ampères, t en secondes). La tension à ses bornes s'annule à la date :
++ t = 0,10 s
+- t = 0,05 s
+- t = 0,15 s
+- t = 0,20 s
+- Aucune des propositions ci-dessus n'est juste
+E: di/dt = –20 A/s, donc L·di/dt = –4 V. La tension u = r·i + L·di/dt est nulle quand r·i = 4 V, soit i = 1 A : 3 – 20t = 1 donne t = 0,10 s. À 0,15 s, c'est l'intensité qui s'annule, pas la tension.
+V: (3-1)/20 = 0.1
+V: 4*(3-20*0.1)+0.2*(-20) = 0
+X: Exercice 1 (Q5 à Q11) | Dans ce circuit, on ferme l'interrupteur K à t = 0. Le générateur a une tension constante E.
 On donne : E = 12 V ; R = 35 Ω. La bobine a une inductance L et une résistance r.
 F: circuit-rl
 T: Équation du circuit RL | P: 1.5 | N: P23 | NV: 2 | TY: cours
@@ -35,26 +45,26 @@ Q: Après la fermeture de K, l'intensité i vérifie :
 + $L\frac{di}{dt} + (R + r)i = E$
 - $L\frac{di}{dt} + (R - r)i = E$
 - $L\frac{di}{dt} + (R + r)i = 0$
-- $\frac{di}{dt} + L(R + r)i = E$
 - $(R + r)\frac{di}{dt} + Li = E$
+- Aucune des propositions ci-dessus n'est juste
 E: Loi d'additivité : u(bobine) + u_R = E, soit L·di/dt + r·i + R·i = E.
 F: i-rl
 T: Résistance de la bobine | P: 2 | N: P23 | NV: 2 | TY: document
 Q: La courbe donne i(t). La résistance r de la bobine est :
 + 5 Ω
 - 0 Ω
-- 3,6 Ω
 - 35 Ω
 - 40 Ω
+- Aucune des propositions ci-dessus n'est juste
 E: En régime permanent, di/dt = 0 et I = E/(R + r) = 0,3 A. Donc R + r = 12/0,3 = 40 Ω et r = 40 – 35 = 5 Ω.
 V: 12/0.3-35 = 5
 T: Inductance de la bobine | P: 2 | N: P23 | NV: 2 | TY: document
 Q: Sur la même courbe, la tangente à l'origine permet de trouver τ = 5 ms. L'inductance de la bobine est :
 + 0,20 H
 - 0,025 H
-- 0,125 H
 - 0,175 H
 - 8,0 H
+- Aucune des propositions ci-dessus n'est juste
 E: τ = L/(R + r), donc L = 5 × 10⁻³ × 40 = 0,20 H. Le piège 0,175 H oublie la résistance r de la bobine.
 V: 5e-3*40 = 0.2
 T: Début du régime transitoire | P: 2 | N: P23 | NV: 3 | TY: piège
@@ -63,17 +73,17 @@ Q: Juste après la fermeture de K, la tension aux bornes de la bobine est :
 - 0 V
 - 1,5 V
 - 10,5 V
-- 6 V
+- Aucune des propositions ci-dessus n'est juste
 E: L'intensité est continue : i(0) = 0, donc u_R = 0 et r·i = 0. Toute la tension E = 12 V se trouve aux bornes de la bobine. En régime permanent, il ne restera que r·I = 1,5 V.
 V: 5*0.3 = 1.5
 T: Énergie de la bobine | P: 1.5 | N: P24 | NV: 2 | TY: application
 Q: En régime permanent, l'énergie stockée dans la bobine est :
-+ 9 mJ
++ Aucune des propositions ci-dessus n'est juste
 - 18 mJ
 - 30 mJ
 - 60 mJ
 - 1,8 J
-E: E = ½·L·I² = ½ × 0,20 × 0,3² = 9 × 10⁻³ J.
+E: E = ½·L·I² = ½ × 0,20 × 0,3² = 9 × 10⁻³ J = 9 mJ : cette valeur n'est pas proposée. 18 mJ oublie le facteur ½ ; 30 mJ oublie le carré de l'intensité.
 V: 0.5*0.2*0.09 = 9e-3
 T: Ouverture du circuit | P: 1.5 | N: P24 | NV: 2 | TY: raisonnement
 Q: Quand on ouvre K, une étincelle apparaît entre ses bornes. La cause est que la bobine :
@@ -81,34 +91,61 @@ Q: Quand on ouvre K, une étincelle apparaît entre ses bornes. La cause est que
 - s'oppose au passage de tout courant constant
 - crée des charges électriques à l'ouverture
 - stocke des charges comme un condensateur
-- perd sa résistance à l'ouverture
+- Aucune des propositions ci-dessus n'est juste
 E: L'intensité dans une bobine ne peut pas s'annuler d'un coup : di/dt est très grand, donc la surtension L·di/dt aussi. On met une diode en parallèle avec la bobine pour laisser passer ce courant et protéger le circuit.
 T: Énergie pendant la rupture | P: 2 | N: P24 | NV: 3 | TY: raisonnement
 Q: Le courant s'annule ensuite à travers une diode, selon $i = I_{0}e^{-t/τ}$. À la date t = τ, l'énergie restante dans la bobine est, par rapport à l'énergie initiale (e⁻¹ ≈ 0,37 ; e⁻² ≈ 0,14) :
 + 14 %
 - 37 %
-- 50 %
 - 63 %
 - 86 %
+- Aucune des propositions ci-dessus n'est juste
 E: L'énergie dépend de i² : E(τ)/E₀ = (e⁻¹)² = e⁻² = 14 %. C'est l'intensité qui est à 37 %.
 V: exp(-2) ~ 0.1353
-X: Exercice 2 (Q11 et Q12) | Un circuit contient un générateur de tension E, un conducteur ohmique R = 50 Ω et une bobine d'inductance L et de résistance négligeable. On trace la dérivée de la tension $u_{R}$ en fonction de $u_{R}$.
+X: fin
+T: Exploiter l'expression de i(t) | P: 2 | N: P23 | NV: 2 | TY: application
+Q: Dans un circuit RL de résistance totale 20 Ω, l'intensité s'écrit $i = 0,5(1 - e^{-200t})$, avec i en ampères et t en secondes. L'inductance de la bobine est :
++ 0,10 H
+- 10 H
+- 0,05 H
+- 0,25 mH
+- Aucune des propositions ci-dessus n'est juste
+E: L'exposant est –t/τ : 1/τ = 200 s⁻¹, donc τ = 5 × 10⁻³ s. L = τ·R(totale) = 5 × 10⁻³ × 20 = 0,10 H. On lit aussi I = 0,5 A en régime permanent : le générateur a donc une tension E = 20 × 0,5 = 10 V.
+V: 20/200 = 0.1
+T: Début de l'établissement du courant | P: 2 | N: P23 | NV: 3 | TY: raisonnement
+Q: On ferme un circuit formé d'un générateur E = 12 V, d'une résistance et d'une bobine L = 0,4 H. Juste après la fermeture, l'intensité augmente de :
++ 30 A par seconde
+- 4,8 A par seconde
+- 12 A par seconde
+- 0 A par seconde
+- Aucune des propositions ci-dessus n'est juste
+E: À t = 0, i = 0 : toute la tension est aux bornes de la bobine, L·di/dt = E, donc di/dt = 12/0,4 = 30 A/s. L'intensité est nulle, mais sa variation est maximale.
+V: 12/0.4 = 30
+T: Changer l'inductance | P: 1.5 | N: P23 | NV: 2 | TY: raisonnement
+Q: Dans un circuit RL, on remplace la bobine par une autre de même résistance, mais d'inductance deux fois plus grande. Le courant s'établit alors :
++ plus lentement, et atteint la même valeur
+- plus lentement, et atteint une valeur plus petite
+- plus vite, et atteint la même valeur
+- à la même vitesse, et atteint une valeur double
+- Aucune des propositions ci-dessus n'est juste
+E: τ = L/(R + r) double : l'établissement dure deux fois plus longtemps. En régime permanent, I = E/(R + r) ne dépend pas de L.
+X: Exercice 2 (Q15 et Q16) | Un circuit contient un générateur de tension E, un conducteur ohmique R = 50 Ω et une bobine d'inductance L et de résistance négligeable. On trace la dérivée de la tension $u_{R}$ en fonction de $u_{R}$.
 F: derivee-ur
 T: Tension du générateur sur une droite | P: 2 | N: P23 | NV: 3 | TY: document
 Q: La tension E du générateur est :
 + 8 V
 - 4 V
-- 16 V
 - 25 V
 - 200 V
+- Aucune des propositions ci-dessus n'est juste
 E: L'équation est du_R/dt = R·E/L – (R/L)·u_R. En régime permanent, la dérivée est nulle et u_R = E : c'est le point où la droite coupe l'axe horizontal, soit 8 V.
 T: Inductance sur une droite | P: 2 | N: P23 | NV: 3 | TY: document
 Q: L'inductance L de la bobine est :
 + 2 H
 - 0,5 H
 - 0,25 H
-- 4 H
 - 6,25 H
+- Aucune des propositions ci-dessus n'est juste
 E: La pente vaut –R/L = –200/8 = –25 s⁻¹, donc L = 50/25 = 2 H.
 V: 50/(200/8) = 2
 X: fin
@@ -119,67 +156,31 @@ Q: Un condensateur chargé se décharge dans une bobine. Les régimes 1, 2 et 3 
 - périodique, apériodique, pseudo-périodique
 - apériodique, pseudo-périodique, périodique
 - pseudo-périodique, périodique, apériodique
-- périodique, pseudo-périodique, apériodique
+- Aucune des propositions ci-dessus n'est juste
 E: 1 : l'amplitude diminue (résistance faible). 2 : pas d'oscillation (résistance grande). 3 : amplitude constante (résistance nulle, ou oscillations entretenues).
-T: Amortissement | P: 1.5 | N: P25 | NV: 2 | TY: raisonnement
-Q: Dans un circuit RLC libre, l'amplitude des oscillations diminue parce que :
-+ l'énergie est dissipée par effet Joule dans les résistances
-- l'énergie est stockée peu à peu dans la bobine
-- l'énergie est stockée peu à peu dans le condensateur
-- la capacité du condensateur diminue pendant les oscillations
-- la période propre du circuit augmente à chaque oscillation
-E: La bobine et le condensateur échangent l'énergie, mais ne la perdent pas. Seules les résistances la dissipent en chaleur. Si l'amortissement est faible, la pseudo-période est presque égale à la période propre T₀.
-X: Exercice 3 (Q15 à Q19) | Un condensateur de capacité C, chargé sous 4 V, est relié à t = 0 à une bobine d'inductance L et de résistance négligeable. Les courbes donnent l'énergie du condensateur et celle de la bobine.
-On prend π² = 10.
+X: Exercice 3 (Q18 à Q20) | Un condensateur chargé est relié à t = 0 à une bobine d'inductance L et de résistance négligeable. Les courbes donnent l'énergie du condensateur et celle de la bobine.
 F: energies-lc
 T: Équation du circuit LC | P: 1.5 | N: P26 | NV: 2 | TY: cours
 Q: La tension $u_{C}$ aux bornes du condensateur vérifie :
 + $\frac{d^{2}u_{C}}{dt^{2}} + \frac{1}{LC}u_{C} = 0$
 - $\frac{d^{2}u_{C}}{dt^{2}} + LCu_{C} = 0$
 - $\frac{d^{2}u_{C}}{dt^{2}} - \frac{1}{LC}u_{C} = 0$
-- $\frac{d^{2}u_{C}}{dt^{2}} + \frac{L}{C}u_{C} = 0$
 - $\frac{du_{C}}{dt} + \frac{1}{LC}u_{C} = 0$
+- Aucune des propositions ci-dessus n'est juste
 E: u_L + u_C = 0 avec u_L = L·di/dt et i = C·du_C/dt : L·C·u_C″ + u_C = 0.
 T: Période sur les courbes d'énergie | P: 2 | N: P26 | NV: 3 | TY: piège
 Q: La période propre T₀ des oscillations de $u_{C}$ est :
 + 8 ms
-- 1 ms
 - 2 ms
 - 4 ms
 - 16 ms
+- Aucune des propositions ci-dessus n'est juste
 E: L'énergie ½·C·u² passe par un maximum deux fois par période (quand u = +4 V et quand u = –4 V). Elle varie avec la période T₀/2 = 4 ms, donc T₀ = 8 ms.
-T: Capacité à partir de l'énergie | P: 2 | N: P26,P21 | NV: 2 | TY: application
-Q: La capacité C du condensateur est :
-+ 5 µF
-- 2,5 µF
-- 10 µF
-- 20 µF
-- 160 µF
-E: À t = 0, E = ½·C·U² = 40 µJ, donc C = 2 × 40/4² = 5 µF.
-V: 2*40e-6/16 = 5e-6
-T: Inductance à partir de la période | P: 2 | N: P26 | NV: 3 | TY: application
-Q: L'inductance L de la bobine est :
-+ 0,32 H
-- 0,08 H
-- 0,64 H
-- 1,28 H
-- 3,2 H
-E: T₀ = 2π√(LC), donc L = T₀²/(4π²C) = (8 × 10⁻³)²/(40 × 5 × 10⁻⁶) = 64 × 10⁻⁶/(2 × 10⁻⁴) = 0,32 H.
-V: (8e-3)**2/(4*10*5e-6) = 0.32
 T: Échange d'énergie | P: 1.5 | N: P26 | NV: 2 | TY: document
 Q: À la date t = 2 ms :
 + le condensateur est déchargé et |i| est maximale
 - le condensateur est déchargé et i est nulle
 - le condensateur est chargé et |i| est maximale
 - le condensateur est chargé et i est nulle
-- l'énergie totale du circuit est nulle
+- Aucune des propositions ci-dessus n'est juste
 E: À 2 ms, toute l'énergie est dans la bobine (½·L·i² maximale) et u_C = 0. L'énergie totale reste égale à 40 µJ.
-X: fin
-T: Entretien des oscillations | P: 2 | N: P27 | NV: 2 | TY: raisonnement
-Q: On ajoute à un circuit RLC de résistance totale R un générateur qui délivre la tension $u_{G} = ki$. Les oscillations sont sinusoïdales si :
-+ k = R
-- k = 0
-- k = 1/R
-- k = L/R
-- k = LC
-E: L·C·u″ + (R – k)·C·u′ + u = 0. Si k = R, le terme d'amortissement disparaît : le générateur apporte à chaque instant l'énergie perdue par effet Joule. La période est alors T₀.

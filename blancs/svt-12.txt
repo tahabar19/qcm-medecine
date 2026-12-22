@@ -2,163 +2,165 @@ TITRE: SVT 12 — Façon concours 2024-2026 (toute la SVT)
 DUREE: 40
 ## SVT
 T: À propos de la chaîne respiratoire | P: 2 | N: S04 | NV: 3 | TY: piège
-Q: À propos de la chaîne respiratoire :
-+ elle crée une différence de concentration en H⁺
-- elle se trouve dans la membrane externe de la mitochondrie
-- elle transforme le dioxygène en dioxyde de carbone
-- elle continue à fonctionner sans dioxygène
-- Aucune de ces propositions n'est juste
-E: Les transporteurs de la membrane interne pompent des H⁺ vers l'espace intermembranaire. Le dioxygène, accepteur final, devient de l'eau, pas du CO₂. Sans lui, la chaîne s'arrête.
+Q: À propos de la chaîne respiratoire mitochondriale, laquelle de ces propositions est exacte ?
++ Elle crée un gradient de protons entre l'espace intermembranaire et la matrice.
+- Elle est localisée dans la membrane externe, au contact du hyaloplasme.
+- Elle réduit le dioxygène en dioxyde de carbone, rejeté par la cellule.
+- Elle continue de fonctionner en absence de dioxygène, mais plus lentement.
+- Aucune des propositions ci-dessus n'est juste
+E: Les transporteurs de la membrane interne pompent des H⁺ (protons) vers l'espace intermembranaire. Le dioxygène, accepteur final, devient de l'eau, pas du CO₂. Sans lui, la chaîne s'arrête.
 T: Proposition fausse sur le cycle de Krebs | P: 1.5 | N: S03 | NV: 2 | TY: piège
-Q: Une seule de ces propositions sur le cycle de Krebs est fausse. Laquelle ?
-+ il consomme directement du dioxygène
-- il réduit du NAD⁺ et du FAD
-- il libère du dioxyde de carbone
-- il se déroule dans la matrice
-- il commence par la formation d'acide citrique
+Q: Parmi les propositions suivantes sur le cycle de Krebs, laquelle est FAUSSE ?
++ Il consomme directement du dioxygène.
+- Il réduit des molécules de NAD⁺ et de FAD.
+- Il libère du dioxyde de carbone.
+- Il se déroule dans la matrice mitochondriale.
+- Il débute par la formation d'acide citrique.
 E: Aucune réaction du cycle n'utilise O₂. Le cycle dépend pourtant de lui indirectement : sans dioxygène, la chaîne respiratoire ne redonne plus de NAD⁺ ni de FAD.
 T: À propos du muscle en activité | P: 2 | N: S11,S08 | NV: 3 | TY: piège
-Q: À propos du muscle strié en activité :
-+ Aucune de ces propositions n'est juste
-- l'acide lactique est produit dans la mitochondrie
-- la chaleur retardée se dégage même sans dioxygène
-- l'ATP est stocké en grande quantité dans la fibre
-- la phosphocréatine vient de la fermentation lactique
-E: L'acide lactique est produit dans le hyaloplasme. La chaleur retardée dépend de la respiration. L'ATP ne suffit que pour 1 à 2 secondes. La phosphocréatine est refaite au repos à partir de créatine et d'ATP.
+Q: À propos du muscle strié squelettique en activité, laquelle de ces propositions est exacte ?
++ Aucune des propositions ci-dessus n'est juste
+- L'acide lactique y est produit dans la matrice mitochondriale.
+- La chaleur retardée s'y dégage même en anaérobiose.
+- L'ATP y est stocké en grande quantité avant l'effort.
+- La phosphocréatine y est produite par la fermentation lactique.
+E: L'acide lactique est produit dans le hyaloplasme. La chaleur retardée dépend de la respiration. L'ATP stocké ne suffit que pour 1 à 2 secondes. La phosphocréatine est refaite au repos à partir de créatine et d'ATP.
 T: À propos du tétanos du muscle | P: 2 | N: S07 | NV: 3 | TY: piège
-Q: À propos du tétanos observé sur un myogramme :
-+ le tétanos parfait donne un plateau sans oscillations
-- le tétanos parfait est provoqué par une seule stimulation
-- le tétanos imparfait est une suite de secousses séparées
-- le tétanos parfait est dû à une bactérie du sol
-- Aucune de ces propositions n'est juste
-E: Le tétanos est ici une réponse normale à des stimulations très rapprochées (fusion complète, tension forte et stable). La maladie du même nom, due à une bactérie, est autre chose.
+Q: À propos du tétanos physiologique observé sur un myogramme, laquelle de ces propositions est exacte ?
++ Le tétanos parfait se traduit par un plateau sans oscillations.
+- Le tétanos parfait est provoqué par une stimulation unique et intense.
+- Le tétanos imparfait est une suite de secousses entièrement séparées.
+- Le tétanos imparfait exige une fréquence plus élevée que le tétanos parfait.
+- Aucune des propositions ci-dessus n'est juste
+E: « Physiologique » : qui fait partie du fonctionnement normal. C'est la réponse à des stimulations très rapprochées : fusion complète (plateau) si elles arrivent pendant la contraction, incomplète si elles arrivent pendant le relâchement. La maladie du même nom, due à une bactérie, est autre chose.
 T: Gènes d'une cellule spécialisée | P: 2 | N: S12,S18 | NV: 3 | TY: piège
-Q: À propos de l'information génétique chez l'Homme :
-+ une cellule de la peau et un neurone ont les mêmes gènes
-- une cellule de la peau a moins de gènes que la cellule-œuf
-- le gène de l'insuline n'existe que dans le pancréas
-- un spermatozoïde contient 46 chromosomes à une chromatide
-- Aucune de ces propositions n'est juste
-E: Toutes les cellules nucléées issues de l'œuf par mitose ont le même génome ; seuls les gènes utilisés changent. Un spermatozoïde a 23 chromosomes.
+Q: À propos de l'information génétique des cellules humaines, laquelle de ces propositions est exacte ?
++ Une cellule de la peau et un neurone possèdent les mêmes gènes.
+- Une cellule de la peau possède moins de gènes que la cellule-œuf.
+- Le gène de l'insuline est présent uniquement dans les cellules du pancréas.
+- Un spermatozoïde possède 46 chromosomes, à une seule chromatide.
+- Aucune des propositions ci-dessus n'est juste
+E: Toutes les cellules nucléées issues de l'œuf par mitose ont le même génome ; seuls les gènes utilisés changent. Un spermatozoïde est haploïde : il a 23 chromosomes.
 T: À propos du cycle cellulaire | P: 2 | N: S14,S13 | NV: 3 | TY: piège
-Q: À propos du cycle cellulaire :
-+ en G2, chaque chromosome a déjà deux chromatides
-- la phase S se place entre la prophase et la métaphase
-- la quantité d'ADN double pendant l'anaphase
-- l'interphase est la phase la plus courte du cycle
-- Aucune de ces propositions n'est juste
+Q: À propos du cycle cellulaire, laquelle de ces propositions est exacte ?
++ En phase G2, chaque chromosome possède déjà deux chromatides.
+- La phase S se situe entre la prophase et la métaphase.
+- La quantité d'ADN du noyau double au cours de l'anaphase.
+- L'interphase est la phase la plus courte du cycle.
+- Aucune des propositions ci-dessus n'est juste
 E: L'ordre est G1, S, G2, puis mitose. La réplication (phase S) donne à chaque chromosome sa deuxième chromatide. L'interphase occupe en général plus de 90 % du cycle.
 T: Rapport des bases | P: 1.5 | N: S15 | NV: 2 | TY: application
-Q: Dans un ADN double brin, (A + T)/(G + C) = 1,5. Le pourcentage d'adénine est :
+Q: Dans un ADN bicaténaire, le rapport (A + T)/(G + C) est égal à 1,5. Le pourcentage d'adénine est de :
 + 30 %
 - 20 %
-- 25 %
 - 40 %
 - 60 %
-E: A + T = 1,5 × (G + C) et le total fait 100 % : G + C = 40 %, A + T = 60 %. Comme A = T, A = 30 %.
+- Aucune des propositions ci-dessus n'est juste
+E: « Bicaténaire » : à deux brins. A + T = 1,5 × (G + C) et le total fait 100 % : G + C = 40 %, A + T = 60 %. Comme A = T, A = 30 %.
+V: 1.5/(1+1.5)/2*100 = 30
 T: À propos de l'insuline humaine | P: 2 | N: S25 | NV: 3 | TY: cours
-Q: À propos de l'insuline humaine :
-+ elle est formée de deux chaînes d'acides aminés
-- elle est produite naturellement par le foie
-- c'est un ARN qui passe dans le sang
-- son gène ne peut pas s'exprimer dans une bactérie
-- Aucune de ces propositions n'est juste
-E: 51 acides aminés en deux chaînes (21 et 30) reliées par des ponts disulfures. Elle est produite par le pancréas. Les bactéries transgéniques la fabriquent, car le code génétique est universel.
-T: Coupures et fragments | P: 2 | N: S24 | NV: 3 | TY: raisonnement
-Q: Une enzyme de restriction coupe en 3 endroits un ADN linéaire et en 3 endroits un plasmide circulaire. On obtient :
-+ 4 fragments pour l'ADN linéaire, 3 pour le plasmide
-- 3 fragments pour l'ADN linéaire, 4 pour le plasmide
-- 3 fragments pour chacune des deux molécules
-- 4 fragments pour chacune des deux molécules
-- 3 fragments pour l'ADN linéaire, 2 pour le plasmide
-E: Couper un fil 3 fois donne 4 morceaux. Couper un anneau une fois l'ouvre, puis chaque coupure ajoute un morceau : 3 coupures, 3 morceaux.
+Q: À propos de l'insuline humaine, laquelle de ces propositions est exacte ?
++ Aucune des propositions ci-dessus n'est juste
+- Elle est formée d'une seule chaîne de 146 acides aminés.
+- Elle est sécrétée par les cellules du foie après un repas.
+- Elle est constituée d'un ARN qui circule dans le sang.
+- Elle ne peut pas être fabriquée par une bactérie transformée.
+E: L'insuline est une petite protéine de 51 acides aminés, en deux chaînes (21 et 30) reliées par des ponts disulfures. Elle est sécrétée par les cellules β du pancréas. Des bactéries transformées la fabriquent, car le code génétique est universel. 146 acides aminés, c'est la chaîne β de l'hémoglobine.
+T: À propos de l'hémophilie | P: 2 | N: S34,S36 | NV: 3 | TY: piège
+Q: À propos de l'hémophilie, maladie récessive liée au chromosome X, laquelle de ces propositions est exacte ?
++ Un homme hémophile transmet l'allèle muté à toutes ses filles.
+- Un homme hémophile transmet l'allèle muté à tous ses fils.
+- Une femme conductrice transmet la maladie à la moitié de ses filles.
+- Elle est due à un nombre insuffisant de plaquettes sanguines.
+- Aucune des propositions ci-dessus n'est juste
+E: Un père donne son X à toutes ses filles et son Y à tous ses fils. Les filles d'une conductrice reçoivent l'X normal d'un père sain : elles peuvent être conductrices, pas malades. L'hémophilie vient du manque d'une protéine de la coagulation (facteur VIII ou IX), pas des plaquettes.
 T: À propos de la drépanocytose | P: 2 | N: S36,S19 | NV: 3 | TY: cours
-Q: À propos de la drépanocytose :
-+ elle est due à une substitution dans le gène de la bêta-globine
-- elle est due à une délétion dans le gène de l'alpha-globine
-- elle touche surtout les garçons, car le gène est porté par X
-- elle est due à la présence d'un chromosome 11 supplémentaire
-- Aucune de ces propositions n'est juste
-E: GAG → GTG au 6e codon du gène de la bêta-globine (chromosome 11) : Glu devient Val. L'hémoglobine S forme des fibres sans dioxygène et déforme les hématies. Transmission autosomique récessive.
+Q: À propos de la drépanocytose, laquelle de ces propositions est exacte ?
++ Elle est due à une substitution dans le gène de la β-globine.
+- Elle est due à une délétion dans le gène de l'α-globine.
+- Elle est liée au chromosome X et touche surtout les garçons.
+- Elle est due à la présence d'un chromosome 11 supplémentaire.
+- Aucune des propositions ci-dessus n'est juste
+E: GAG → GTG au 6e codon du gène de la β-globine (chromosome 11) : Glu devient Val. L'hémoglobine S forme des fibres sans dioxygène et déforme les hématies. Transmission autosomique récessive.
 T: Mère daltonienne | P: 1.5 | N: S34 | NV: 2 | TY: application
-Q: Le daltonisme est récessif et lié à X. Une femme daltonienne et un homme à la vision normale ont :
-+ des fils tous daltoniens et des filles toutes conductrices
-- des fils tous normaux et des filles toutes daltoniennes
-- la moitié des fils daltoniens et des filles toutes normales
-- des fils tous daltoniens et des filles toutes daltoniennes
-- la moitié des fils et la moitié des filles daltoniens
+Q: Le daltonisme est un caractère récessif lié au chromosome X. Une femme daltonienne et un homme à vision normale auront :
++ Des fils tous daltoniens et des filles toutes conductrices.
+- Des fils tous normaux et des filles toutes daltoniennes.
+- Des fils tous daltoniens et des filles toutes daltoniennes.
+- La moitié des fils daltoniens et des filles toutes conductrices.
+- Aucune des propositions ci-dessus n'est juste
 E: La mère XᵈXᵈ donne Xᵈ à tous ses enfants. Les fils (XᵈY) sont daltoniens. Les filles reçoivent le X normal de leur père : conductrices, à vision normale.
 F: caryotype-x
 T: Caryotype 45,X | P: 1.5 | N: S37 | NV: 2 | TY: document
-Q: La personne qui a ce caryotype est :
-+ une femme, en général stérile
-- un homme, en général stérile
-- une femme sans aucun trouble possible
-- un homme atteint de trisomie
-- un fœtus qui n'a pas encore de sexe
-E: 45,X : syndrome de Turner. Sans chromosome Y, le phénotype est féminin ; les ovaires ne se développent pas normalement, la taille est petite.
+Q: Ce caryotype est celui :
++ D'une femme atteinte du syndrome de Turner.
+- D'une femme dont le caryotype est normal.
+- D'un homme atteint du syndrome de Klinefelter.
+- D'une femme atteinte du syndrome de Down.
+- Aucune des propositions ci-dessus n'est juste
+E: 45,X : il manque un chromosome sexuel, c'est le syndrome de Turner. Sans chromosome Y, le phénotype est féminin ; les ovaires ne se développent pas normalement (stérilité) et la taille est petite.
 T: Techniques du diagnostic prénatal | P: 1.5 | N: S38 | NV: 2 | TY: cours
-Q: L'amniocentèse permet de faire le caryotype du fœtus parce que :
-+ le liquide amniotique contient des cellules du fœtus
-- le liquide amniotique contient des cellules de la mère seulement
-- elle donne une image des chromosomes par ultrasons
-- elle prélève des globules rouges du fœtus, riches en ADN
-- elle mesure la taille du fœtus et de sa tête
-E: Ces cellules sont cultivées, bloquées en métaphase par la colchicine, puis leurs chromosomes sont classés. L'échographie utilise les ultrasons mais ne montre pas les chromosomes. Les globules rouges matures n'ont pas de noyau.
+Q: Pourquoi l'amniocentèse permet-elle d'établir le caryotype du fœtus ?
++ Le liquide amniotique contient des cellules fœtales, que l'on cultive.
+- Le liquide amniotique contient des hématies fœtales, riches en ADN.
+- Les ultrasons donnent une image précise des chromosomes fœtaux.
+- Le sang maternel contient des fragments d'ADN fœtal, que l'on analyse.
+- Aucune des propositions ci-dessus n'est juste
+E: Ces cellules sont cultivées, bloquées en métaphase par la colchicine, puis leurs chromosomes sont classés. Les hématies matures sont anucléées. L'échographie utilise les ultrasons mais ne montre pas les chromosomes. L'ADN fœtal dans le sang de la mère sert au DPNI, un dépistage.
 T: Risque avec une personne prise au hasard | P: 3 | N: S35 | NV: 3 | TY: raisonnement
-Q: Un homme sain a un frère atteint de mucoviscidose (maladie autosomique récessive) et des parents sains. Sa femme vient d'une population où 1 personne sur 25 est porteuse. Le risque que leur enfant soit atteint est :
+Q: Un homme sain a un frère atteint de mucoviscidose (maladie autosomique récessive) et des parents sains. Sa femme, saine, vient d'une population où 1 personne sur 25 est porteuse. Le risque que leur enfant soit atteint est de :
 + 1/150
 - 1/50
-- 1/75
 - 1/100
 - 1/200
+- Aucune des propositions ci-dessus n'est juste
 E: L'homme est porteur avec la probabilité 2/3 (il est sain et ses parents sont Aa). La femme : 1/25. Deux porteurs ont 1/4 de risque. 2/3 × 1/25 × 1/4 = 2/300 = 1/150. Avec 1/2 au lieu de 2/3, on trouverait 1/200.
-T: Trois gènes indépendants | P: 1.5 | N: S30,S27 | NV: 2 | TY: application
-Q: Trois gènes sont indépendants. Le croisement AaBbCc × aabbcc donne un nombre de phénotypes différents égal à :
-+ 8
-- 3
-- 4
-- 6
-- 27
-E: Le premier parent produit 2 × 2 × 2 = 8 types de gamètes, le second un seul. Chaque gamète donne un phénotype : 8 phénotypes, chacun avec la probabilité 1/8.
+V: 2/3*1/25*1/4 = 1/150
+T: À propos de la trisomie 21 | P: 2 | N: S37 | NV: 3 | TY: piège
+Q: À propos de la trisomie 21 libre, laquelle de ces propositions est exacte ?
++ Sa fréquence augmente avec l'âge de la mère.
+- Sa fréquence diminue avec l'âge de la mère.
+- Elle est due à la mutation d'un gène du chromosome 21.
+- Elle apparaît surtout quand les deux parents sont porteurs sains.
+- Aucune des propositions ci-dessus n'est juste
+E: « Libre » : le chromosome 21 en trop n'est pas soudé à un autre chromosome. C'est un accident de la méiose, plus fréquent quand la mère est plus âgée. Aucun gène n'est muté, et les deux parents ont en général un caryotype normal.
 T: À propos de l'évolution des populations | P: 2 | N: S42 | NV: 3 | TY: piège
-Q: À propos des facteurs de variation d'une population :
-+ les mutations sont la source des nouveaux allèles
-- la sélection naturelle fabrique les allèles utiles
-- la dérive génétique agit surtout dans les grandes populations
-- la migration n'a pas d'effet sur les fréquences des allèles
-- Aucune de ces propositions n'est juste
-E: La sélection trie les allèles existants, elle n'en crée pas. La dérive est forte dans les petites populations. La migration rapproche les fréquences des populations qui échangent des individus.
+Q: À propos des facteurs de variation génétique d'une population, laquelle de ces propositions est exacte ?
++ Les mutations sont à l'origine des nouveaux allèles.
+- La sélection naturelle crée les allèles utiles à l'espèce.
+- La dérive génétique agit surtout dans les grandes populations.
+- Les migrations sont sans effet sur les fréquences alléliques.
+- Aucune des propositions ci-dessus n'est juste
+E: La sélection trie les allèles existants, elle n'en crée pas : elle élimine peu à peu les allèles délétères (nuisibles). La dérive est forte dans les petites populations. La migration rapproche les fréquences des populations qui échangent des individus.
 T: À propos des marqueurs du soi | P: 2 | N: S44,S45 | NV: 3 | TY: piège
-Q: À propos des marqueurs du soi :
-+ les antigènes A et B sont portés par les hématies
-- les hématies humaines portent le CMH de classe II
-- le CMH de classe I est absent des cellules du foie
-- deux frères ont toujours exactement le même CMH
-- Aucune de ces propositions n'est juste
+Q: À propos des marqueurs du soi, laquelle de ces propositions est exacte ?
++ Les antigènes A et B sont portés par la membrane des hématies.
+- Les molécules du CMH de classe II sont portées par les hématies.
+- Les molécules du CMH de classe I sont absentes des cellules du foie.
+- Deux frères possèdent toujours des molécules du CMH identiques.
+- Aucune des propositions ci-dessus n'est juste
 E: Le système ABO est un marqueur mineur, porté par les hématies, qui n'ont pas de CMH. Le CMH I est présent sur toutes les cellules nucléées. Deux frères ont 1 chance sur 4 d'avoir le même CMH.
 T: À propos de l'immunité cellulaire | P: 2 | N: S50,S51 | NV: 3 | TY: piège
-Q: À propos de la réponse à médiation cellulaire :
-+ elle demande l'aide des lymphocytes T4
-- elle est assurée par les anticorps du plasma
-- elle vise surtout les toxines libres dans le sang
-- elle est identique contre tous les virus
-- Aucune de ces propositions n'est juste
-E: Les T8 sélectionnés se multiplient et deviennent cytotoxiques sous l'effet de l'interleukine 2 des T4. Leur cible est une cellule infectée, cancéreuse ou greffée, et la réponse est spécifique.
+Q: À propos de la réponse immunitaire à médiation cellulaire, laquelle de ces propositions est exacte ?
++ Elle nécessite les cytokines sécrétées par les lymphocytes T4.
+- Elle est assurée par les immunoglobulines présentes dans le plasma.
+- Elle est dirigée surtout contre les toxines libres dans le sang.
+- Elle est identique contre tous les virus et toutes les bactéries.
+- Aucune des propositions ci-dessus n'est juste
+E: Les T8 sélectionnés se multiplient et deviennent cytotoxiques sous l'effet de l'interleukine 2 (une cytokine) des T4. Leur cible est une cellule infectée, cancéreuse ou greffée, et la réponse est spécifique.
 T: À propos du VIH | P: 2 | N: S54 | NV: 3 | TY: piège
-Q: À propos du VIH :
-+ Aucune de ces propositions n'est juste
-- il se fixe surtout sur les lymphocytes B
-- son matériel génétique est un ADN double brin
-- les antibiotiques arrêtent sa multiplication
-- une personne séropositive est toujours au stade SIDA
-E: Il se fixe sur CD4 (lymphocytes T4, macrophages). C'est un rétrovirus à ARN. Les antibiotiques agissent sur les bactéries, pas sur les virus. Séropositif veut dire « qui a des anticorps anti-VIH », parfois des années avant le SIDA.
+Q: À propos du VIH, laquelle de ces propositions est exacte ?
++ Aucune des propositions ci-dessus n'est juste
+- Il se fixe principalement sur les lymphocytes B.
+- Il possède un génome formé d'ADN bicaténaire.
+- Il est éliminé de l'organisme par les antibiotiques.
+- Il provoque le stade SIDA dès la première semaine.
+E: Il se fixe sur CD4 (lymphocytes T4, macrophages). C'est un rétrovirus à ARN. Les antibiotiques agissent sur les bactéries, pas sur les virus. Le SIDA n'apparaît en général que des années après la contamination.
 T: À propos de la moelle osseuse | P: 1.5 | N: S48,S57 | NV: 2 | TY: piège
-Q: À propos de la moelle osseuse rouge :
-+ elle produit tous les types de cellules du sang
-- elle est le lieu de maturation des lymphocytes T
-- elle fait partie du système nerveux, comme la moelle épinière
-- elle ne produit que des globules rouges
-- Aucune de ces propositions n'est juste
+Q: À propos de la moelle osseuse rouge, laquelle de ces propositions est exacte ?
++ Elle produit toutes les catégories de cellules sanguines.
+- Elle est le lieu de maturation des lymphocytes T.
+- Elle appartient au système nerveux, comme la moelle épinière.
+- Elle produit uniquement des hématies et des plaquettes.
+- Aucune des propositions ci-dessus n'est juste
 E: Ses cellules souches donnent les hématies, les plaquettes et tous les leucocytes. Les lymphocytes B y mûrissent, les T dans le thymus. C'est pourquoi sa greffe peut soigner une leucémie ou un déficit immunitaire.
